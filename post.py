@@ -17,18 +17,21 @@ DONE = ROOT / "posted.json"
 KEY = {"Authorization": f"Apikey {os.environ.get('UPLOAD_POST_KEY', '')}"}
 
 
-def connected():
-    """Every platform connected in Upload-Post, without the ones that need a paid plan or extra details."""
-    r = requests.get(f"{API}/uploadposts/users/{CFG['upload_post_user']}", headers=KEY, timeout=60)
-    if r.status_code == 404:
-        sys.exit(f"Upload-Post has no profile named '{CFG['upload_post_user']}'. Create it or change config.json.")
+def find_profile():
+    """The Upload-Post profile that holds our Instagram account, whatever it is called."""
+    r = requests.get(f"{API}/uploadposts/users", headers=KEY, timeout=60)
     if r.status_code in (401, 403):
         sys.exit("Upload-Post does not accept the key. Check the secret UPLOAD_POST_KEY.")
     r.raise_for_status()
-    on = [p for p, v in r.json()["profile"]["social_accounts"].items() if v]
-    print("Connected:", ", ".join(on) or "nothing")
-    use = [p for p in on if p in CFG["platforms"]]
-    return use or sys.exit("No platform is connected in Upload-Post yet.")
+    want = CFG["instagram"].lower()
+    for p in r.json().get("profiles", []):
+        accounts = {k: v for k, v in (p.get("social_accounts") or {}).items() if v}
+        shown = {k: (v.get("handle") or v.get("username") or v.get("display_name")) if isinstance(v, dict) else v for k, v in accounts.items()}
+        print(f"Profile '{p['username']}':", ", ".join(f"{k} ({n})" for k, n in shown.items()) or "nothing connected")
+        insta = accounts.get("instagram")
+        if isinstance(insta, dict) and want in [str(insta.get(k, "")).lower().lstrip("@") for k in ("handle", "username", "display_name")]:
+            return p["username"], [k for k in accounts if k in CFG["platforms"]]
+    sys.exit(f"The Instagram account {CFG['instagram']} is not connected in Upload-Post yet (Manage Users).")
 
 
 def main(now, dry):
@@ -47,8 +50,9 @@ def main(now, dry):
     print(f"{ep['title']}:", "now" if now or late else f"{when:%d.%m.%Y %H:%M}")
     if dry:
         return
-    data = [("user", CFG["upload_post_user"]), ("title", text), ("youtube_title", f"{ep['title']} | Yesterday Was Better #shorts"), ("youtube_description", text),
-            ("media_type", "REELS"), ("is_ai_generated", "true"), ("async_upload", "true")] + [("platform[]", p) for p in connected()]
+    user, platforms = find_profile()
+    data = [("user", user), ("title", text), ("youtube_title", f"{ep['title']} | Yesterday Was Better #shorts"), ("youtube_description", text),
+            ("media_type", "REELS"), ("is_ai_generated", "true"), ("async_upload", "true")] + [("platform[]", p) for p in platforms]
     if not (now or late):
         data += [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]
     with (ROOT / "fertig" / f"{ep['name']}.mp4").open("rb") as f:

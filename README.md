@@ -12,7 +12,7 @@ Brody Barrels, surfer. Gary, boogieboarder. Steve, gull. The finished videos are
 - Secret `UPLOAD_POST_KEY`: the API key from upload-post.com
 - Variable `AUTOPILOT`: `on` starts posting, `off` pauses it
 
-The Upload-Post profile must be named `surf`. The free plan covers 10 uploads a month, without TikTok.
+The script finds the Upload-Post profile that holds the Instagram account `brody.the.surfer`. The free plan covers 10 uploads a month, without TikTok.
 
 Posting time, platforms, hashtags and the number of days between posts: `config.json`. How to write an episode: `EPISODES.md`.
 
