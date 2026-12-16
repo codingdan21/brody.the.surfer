@@ -4,7 +4,7 @@ const V = (x, y, z) => new T.Vector3(x, y, z)
 
 Object.assign(TIMES, {
   tropen: { sky: ['#2f9be0', '#c8f2f0'], fog: '#c8f2f0', sun: '#fff3d0', si: 2.8, hemi: 1.3, dir: [5, 12, 8], sea: ['#0fa3b8', '#8df0dd'] },
-  gold: { sky: ['#5a78c8', '#ffd9a0'], fog: '#ffdcae', sun: '#ffd08a', si: 2.7, hemi: 1.15, dir: [-7, 5, 7], sea: ['#1f7fa8', '#ffe2b0'] },
+  gold: { sky: ['#5a78c8', '#ffd9a0'], fog: '#ffdcae', sun: '#ffd08a', si: 2.7, hemi: 1.15, dir: [-7, 5, 7], sea: ['#0c74a6', '#86d6dc'] },
   polar: { sky: ['#7d95b5', '#dfe9f2'], fog: '#dfe9f2', sun: '#f2f6ff', si: 1.7, hemi: 1.7, dir: [4, 8, 7], sea: ['#27495f', '#8fb2c4'] },
   polarnacht: { sky: ['#071329', '#1d4a5a'], fog: '#1a3d4c', sun: '#b8ffe6', si: 1.3, hemi: .95, dir: [4, 9, 7], sea: ['#12324a', '#4d9aa0'] },
   sturm: { sky: ['#3d4a57', '#9fb0b5'], fog: '#97a8ad', sun: '#e6ecef', si: 1.5, hemi: 1.25, dir: [5, 9, 7], sea: ['#1d4450', '#7fa3a3'] },
