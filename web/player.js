@@ -1,6 +1,7 @@
 // Plays one episode frame by frame. make.py decides the timing from the real length of the voices.
 import { World, reseed, ease, mix, clamp } from './world.js'
 import './more.js'
+import './travel.js'
 const W = 1080, H = 1920, FPS = 30
 const out = document.createElement('canvas'); out.width = W; out.height = H; document.body.append(out)
 const g = out.getContext('2d')
@@ -25,7 +26,12 @@ function caption(l, k, y) {
   const groups = [[]]; ws.forEach((x, i) => { const c = groups.at(-1); c.push(i); if (/[.?!,]$/.test(x) && i < ws.length - 1 && (c.length > 1 || /[.?!]$/.test(x)) || c.length >= 4 && ws.length - i > 2) groups.push([]) })
   const c = groups.find(c => c.includes(now)), F = 84; g.save(); g.font = `${F}px Lilita`; g.textBaseline = 'middle'; g.lineJoin = 'round'
   const rows = [[]]; let x = 0; for (const i of c) { const w = g.measureText(ws[i].toUpperCase()).width; if (x + w > 900 && rows.at(-1).length) { rows.push([]); x = 0 } rows.at(-1).push([i, w]); x += w + 24 }
-  rows.forEach((r, n) => { let x = W / 2 - (r.reduce((a, b) => a + b[1], 0) + 24 * (r.length - 1)) / 2; for (const [i, w] of r) { const on = i === now, yy = y + n * F * 1.12; g.save(); g.translate(x + w / 2, yy); if (on) g.scale(1.08, 1.08); g.textAlign = 'center'; g.lineWidth = 20; g.strokeStyle = '#10212e'; g.strokeText(ws[i].toUpperCase(), 0, 3); g.fillStyle = on ? INK[l.who] : '#fff'; g.fillText(ws[i].toUpperCase(), 0, 0); g.restore(); x += w + 24 } }); g.restore()
+  rows.forEach((r, n) => { let x = W / 2 - (r.reduce((a, b) => a + b[1], 0) + 24 * (r.length - 1)) / 2; for (const [i, w] of r) { const on = i === now, yy = y + n * F * 1.12; g.save(); g.translate(x + w / 2, yy); if (on) g.scale(1.08, 1.08); g.textAlign = 'center'; g.lineWidth = 20; g.strokeStyle = '#10212e'; g.strokeText(ws[i].toUpperCase(), 0, 3); g.fillStyle = on ? INK[l.who] || '#ffc7a0' : '#fff'; g.fillText(ws[i].toUpperCase(), 0, 0); g.restore(); x += w + 24 } }); g.restore()
+}
+function wash(g, k) { // k 0..1 covers the picture, 1..2 uncovers it
+  g.save(); const x = k <= 1 ? -1300 + k * 1300 : (k - 1) * 1500; g.translate(x, 0)
+  const blob = (c, d) => { g.fillStyle = c; g.beginPath(); g.moveTo(-400, -50); if (k <= 1) { g.lineTo(1080 + d, -50); for (let y = 0; y <= 1970; y += 110) g.quadraticCurveTo(1230 + d + (y / 110 % 2 ? 70 : 0), y - 55, 1100 + d + Math.sin(y * .02) * 50, y); g.lineTo(-400, 1970) } else { g.lineTo(1500, -50); g.lineTo(1500, 1970); for (let y = 1970; y >= 0; y -= 110) g.quadraticCurveTo(-190 - d + (y / 110 % 2 ? 60 : 0), y - 55, -60 - d + Math.sin(y * .02) * 50, y) } g.fill() }
+  blob('#ffffff', 60); blob('#7df3e6', 0); blob('#1b98a6', -70); g.restore()
 }
 window.frame = i => {
   let n = starts.findLastIndex(a => a <= i); const s = ep.shots[n], p = plan[n], f = i - starts[n], t = f / FPS, dt = 1 / FPS, T = i / FPS
@@ -34,16 +40,18 @@ window.frame = i => {
     const amp = { T: 0, G: 0 }; for (const l of p.lines) { const e = Math.floor((t - l.start) * FPS); if (e >= 0 && e < l.env.length) amp[l.who] = l.env[e] }
     s.tick?.(w, t, info); w.T.update(T + t * 0, dt, amp.T); w.G.update(T + 3, dt, amp.G); w.extras.forEach((f, q) => f.update(T + q * 1.7, dt, amp[f.name] || 0)); for (const q in w.say) w.say[q].talk(amp[q] || 0); w.update(T, dt)
   }
-  if (n !== cur) { cur = n; reseed(ep.nr * 100 + n); w.reset(); w.set(s.set || 'strand'); w.time(s.time || 'tag'); w.shadow = s.shadow; s.init?.(w, info); const a = s.cam; w.view(a[0], a[1], a[2]); for (let q = 0; q < 12; q++) { w.T.update(T, .1, 0); w.G.update(T + 3, .1, 0) } }
+  if (n !== cur) { cur = n; reseed(ep.nr * 100 + n); w.reset(); w.T.lively = w.G.lively = ep.nr > 5; w.place(s.place || ep.place); w.set(s.set || 'strand'); w.time(s.time || 'tag'); w.shadow = s.shadow; s.init?.(w, info); const a = s.cam; w.view(a[0], a[1], a[2]); for (let q = 0; q < 12; q++) { w.T.update(T, .1, 0); w.G.update(T + 3, .1, 0) } }
   step(t, dt)
   const a = s.cam, b = s.cam2, k = ease(info.k), sh = s.shake?.(t) || 0
   const push = s.push ?? .07, punch = Math.exp(-t * 14) * (s.punch ?? .05); const pull = v => v.map((c, q) => c + (a[1][q] - c) * (push * k - punch))
   if (!s.freecam) w.view(b ? a[0].map((v, q) => mix(v, b[0][q], k)) : pull(a[0]).map((v, q) => v + Math.sin(T * (1.1 + q * .3)) * .006 + Math.sin(T * 61 + q) * sh), b ? a[1].map((v, q) => mix(v, b[1][q], k)) : a[1], b ? mix(a[2], b[2], k) : a[2])
   w.render(); g.drawImage(w.r.domElement, 0, 0)
   s.over?.(g, t, info, w)
+  // a foam wave washes one place away and the next one in
+  if (s.wipe && f < 10) wash(g, 1 + f / 10); else if (ep.shots[n + 1]?.wipe && p.frames - f <= 9) wash(g, 1 - (p.frames - f) / 9)
   if (T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
   else if (s.big && t < 1.7) words(s.big.split('\n'), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
   for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390)
-  if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false) { g.globalAlpha = .9; words(['YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }
+  if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false) { g.globalAlpha = .9; words([ep.tag || 'YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }
   return out.toDataURL('image/jpeg', .93)
 }

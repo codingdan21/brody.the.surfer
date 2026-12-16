@@ -193,14 +193,16 @@ class Figure {
     for (const p in w) { n[p] ??= [0, 0, 0]; for (let i = 0; i < 4; i++) n[p][i] = mix(n[p][i] || 0, w[p][i] || 0, k) }
     this.amp = mix(this.amp, amp, .55); if (amp > .08) this.talkT += dt
     this.phase += dt * this.walkV * 5.2
+    this.gA = mix(this.gA || 0, amp > .1 && this.lively ? 1 : 0, 1 - Math.exp(-dt * 5)); const gs = this.gA, busy = k => this.j['h' + k].children.length > 6 || this.torso.children.some(o => o.carried && Math.sign(o.position.x) === (k === 'L' ? 1 : -1))
     const g = Math.min(1, Math.abs(this.walkV)), sw = Math.sin(this.phase) * .62 * g, up = x => Math.max(0, x) * .9 * g, c = Math.cos(this.phase)
     for (const [K, s] of [['L', 1], ['R', -1]]) {
-      const a = n['a' + K], l = n['l' + K]
+      const a = [...n['a' + K]], l = n['l' + K]
+      if (gs > .01 && a[0] < .35 && a[1] < .5 && !busy(K)) { const q = Math.sin(this.talkT * (K === 'L' ? 5.1 : 6.3) + (K === 'L' ? 1.2 : 0)); a[0] += gs * (.42 + .3 * q); a[1] += gs * (.12 + .1 * q); a[2] += gs * (1.05 + .45 * q) }
       j['a' + K].rotation.set(-a[0] + s * sw * .5 * (a[0] < .3 ? 1 : .1), 0, s * a[1]); j['e' + K].rotation.set(-a[2], 0, -s * (a[3] || 0))
       j['l' + K].rotation.set(-l[0] - s * sw, 0, s * l[1]); j['n' + K].rotation.x = l[2] + up(s * c) * 1.1; j['f' + K].rotation.x = -up(s * c) * .5
     }
     const br = Math.sin(t * 1.9 + this.d.leg * 9) * .012, nod = Math.sin(this.talkT * 9) * .05 * Math.min(1, this.amp * 2)
-    this.torso.rotation.set(n.t[0] + br, n.t[1], n.t[2] + Math.sin(this.phase) * .07 * g); this.body.position.y = this.d.leg * 2 + this.d.foot + Math.abs(c) * .05 * g - (this.sink || 0)
+    this.torso.rotation.set(n.t[0] + br + (this.lively ? nod * .5 : 0), n.t[1] + (this.lively ? Math.sin(t * .7 + this.d.leg * 5) * .05 : 0), n.t[2] + Math.sin(this.phase) * .07 * g + (this.lively ? Math.sin(t * .9) * .018 : 0)); this.body.position.y = this.d.leg * 2 + this.d.foot + Math.abs(c) * .05 * g - (this.sink || 0)
     let hx = n.h[0], hy = n.h[1], ex = 0, ey = 0
     if (this.gaze) {
       const o = this.neck.getWorldPosition(V(0, 0, 0)); o.y += this.d.headY; const p = this.gaze.eyePos ? this.gaze.eyePos() : this.gaze.clone(); const q = this.torso.getWorldQuaternion(new T.Quaternion()).invert(), v = p.sub(o).applyQuaternion(q)
@@ -268,7 +270,7 @@ export function extra(i) {
 }
 
 // ---------- sets ----------
-const TIMES = {
+export const TIMES = {
   tag: { sky: ['#4f9fd0', '#cfe8ee'], fog: '#cfe8ee', sun: '#fff2d8', si: 2.5, hemi: 1.25, dir: [6, 11, 9], sea: ['#1d7f8f', '#7fd0cb'] },
   grau: { sky: ['#8fa3ae', '#d5dcdd'], fog: '#d5dcdd', sun: '#f2f4f5', si: 1.5, hemi: 1.6, dir: [4, 12, 7], sea: ['#4e7680', '#a9c3c2'] },
   abend: { sky: ['#4a4f8c', '#ffb072'], fog: '#f2a878', sun: '#ffbf86', si: 2.2, hemi: 1.25, dir: [-9, 4, 4], sea: ['#1f5fb0', '#8fb6ee'] },

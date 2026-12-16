@@ -14,7 +14,7 @@ ROOT = Path(__file__).parent
 OUT, VOICES = ROOT / "out", ROOT / "voices"
 FPS, SR = 30, 44100
 KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"  # Apache 2.0, free for commercial use
-CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05)}  # Brody, Gary, gull, crab, shark, Linda, the kid
+CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05), "D": ("af_bella", 1.02), "B": ("am_fenrir", .95), "O": ("bf_isabella", .92), "P": ("am_michael", 1.0), "H": ("am_adam", .95), "N": ("bm_lewis", 1.0)}  # Brody, Gary, gull, crab, shark, Linda, the kid
 rng = np.random.default_rng(4)
 
 
@@ -102,6 +102,14 @@ def fx(name):
     if name == "slide": return band(noise(.8), 900, 5000) * np.sin(np.linspace(0, np.pi, int(.8 * SR))) * .14
     if name == "rustle": return np.concatenate([band(noise(.1), 2000, 9000) * fade(.1, 1.5) * rng.uniform(.4, 1) for _ in range(6)]) * .3
     if name == "squeal": t = np.arange(int(.7 * SR)) / SR; return band(np.sign(np.sin(2 * np.pi * (760 * t + 8 * np.sin(33 * t)))), 600, 3000) * fade(.7, 1) * .12
+    if name == "wash": t = np.arange(int(.75 * SR)) / SR; return band(noise(.75), 400, 6500) * np.sin(np.pi * t / .75) ** 1.5 * .34
+    if name == "plane": t = np.arange(int(3.2 * SR)) / SR; return (band(noise(3.2), 80, 1400) * .5 + np.sin(2 * np.pi * (140 * t + 30 * t * t)) * .07) * np.sin(np.pi * t / 3.2)
+    if name == "stamp": return band(noise(.09), 100, 1800) * fade(.09, 2) * 1.2
+    if name == "tape": return np.concatenate([band(noise(.06), 1500, 8000) * rng.uniform(.4, 1) for _ in range(9)]) * .3
+    if name == "shiver": t = np.arange(int(.8 * SR)) / SR; return band(noise(.8), 2500, 8000) * (np.sin(2 * np.pi * 13 * t) > .2) * .25
+    if name == "page": return band(noise(.28), 1500, 8000) * np.sin(np.linspace(0, np.pi, int(.28 * SR))) * .22
+    if name == "cheer": t = np.arange(int(2.2 * SR)) / SR; return band(noise(2.2), 500, 3200) * np.sin(np.pi * t / 2.2) ** .6 * (.8 + .2 * np.sin(2 * np.pi * 7 * t)) * .5
+    if name == "scribble": return np.concatenate([band(noise(.07), 2500, 7000) * fade(.07, .6) * rng.uniform(.5, 1) for _ in range(5)]) * .3
     if name == "bonk": t = np.arange(int(.4 * SR)) / SR; return (np.sin(2 * np.pi * (210 * t + 6 * (1 - np.exp(-t * 30)))) * np.exp(-t * 11) + band(noise(.4), 500, 3000) * np.exp(-t * 40) * .8) * .8
     if name == "thud": t = np.arange(int(.5 * SR)) / SR; return np.sin(2 * np.pi * (55 * t + 4 * (1 - np.exp(-t * 20)))) * np.exp(-t * 9) * .9 + band(noise(.5), 100, 900) * np.exp(-t * 14) * .5
     if name == "rumble": t = np.arange(int(3 * SR)) / SR; return band(noise(3), 30, 260) * np.sin(np.pi * t / 3) ** .7 * .9
@@ -122,6 +130,9 @@ def twang(n, sec=1.4):  # spring-reverb guitar
     return room(x, .9, .5) * .3
 
 
+def pad(n, sec):
+    t = np.arange(int(sec * SR)) / SR; f = note(n); x = sum(np.sin(2 * np.pi * f * d * t + p) for d, p in ((1, 0), (1.004, 1), (.996, 2), (2, 0.5))) * .05
+    return x * np.minimum(1, t / .9) * np.minimum(1, (sec - t) / 1.0)
 def bass(n, sec): t = np.arange(int(sec * SR)) / SR; return (np.sin(2 * np.pi * note(n) * t) + .35 * np.sin(4 * np.pi * note(n) * t)) * np.exp(-t * 3) * .3
 def kick(): t = np.arange(int(.22 * SR)) / SR; return np.sin(2 * np.pi * (48 * t + 5 * (1 - np.exp(-t * 40)))) * np.exp(-t * 14) * .6
 def snare(): return band(noise(.16), 900, 7000) * fade(.16, 3) * .28
@@ -149,6 +160,28 @@ def music(style, sec):
         for i in range(int(sec / .3) + 1):
             c = ch[i // 8 % 4]; put(i * .3, room(pluck(note(c[i % 4]), .9, .5) * fade(.9, .6), .5, .3) * .3)
             if i % 8 == 0: put(i * .3, bass([48, 43, 45, 41][i // 8 % 4], 2.0), .9)
+    if style == "island":  # lazy off-beat guitar
+        ch = [[60, 64, 67], [65, 69, 72], [67, 71, 74], [65, 69, 72]]
+        for i in range(int(sec / .3) + 1):
+            c = ch[i // 8 % 4]
+            if i % 2: [put(i * .3, pluck(note(n), .22, .5) * fade(.22, .8) * .2) for n in c]
+            if i % 8 in (0, 3, 5): put(i * .3, bass(c[0] - 24 + (7 if i % 8 == 5 else 0), .55), 1.2)
+            if i % 4 == 2: put(i * .3, snare(), .55)
+            if i % 2: put(i * .3 + .15, hat(), .8)
+    if style == "sneaky":  # tiptoe
+        for i, n in enumerate([45, 0, 48, 0, 51, 50, 0, 48, 45, 0, 44, 0, 45, 0, 0, 0] * (int(sec / 3.5) + 1)):
+            if n: put(i * .24, pluck(note(n), .3, .45) * fade(.3, 1.2) * .75)
+            if i % 4 == 2: put(i * .24, hat(), .9)
+    if style == "epic":  # drums of doom
+        for i in range(int(sec / .25) + 1):
+            if i % 8 in (0, 3, 6): put(i * .25, kick(), 1.5); put(i * .25, fx("thud"), .35)
+            if i % 16 == 0:
+                for n in ([40, 47, 52], [43, 50, 55], [45, 52, 57], [47, 54, 59])[i // 16 % 4]: put(i * .25, pad(n, 4.2), .8)
+            if i % 4 == 2: put(i * .25, snare(), .6)
+    if style == "dream":  # inside the wave
+        for i in range(int(sec / 4) + 1):
+            for n in ([60, 64, 67, 71], [57, 60, 64, 67], [65, 69, 72, 76], [55, 59, 62, 69])[i % 4]: put(i * 4, pad(n, 5.2), .62)
+        for i in range(int(sec / .4) + 1): put(i * .4, room(pluck(note([72, 76, 79, 83, 84, 79, 76, 71][i % 8]), .9, .5) * fade(.9, .7), .8, .5) * .16)
     if style == "surf":  # full band
         b = .19; riff = [52, 52, 55, 52, 57, 52, 55, 52, 50, 50, 54, 50, 55, 54, 50, 47]
         for i in range(int(sec / b) + 1):
@@ -182,6 +215,7 @@ def plan_audio(ep):
             stop = min(f.get("to", dur), dur) if "every" in f else at + .01
             while at < stop:
                 track.append((t0 + at, fx(f["n"]) * f.get("vol", 1))); at += f.get("every", 99)
+        if s.get("wipe"): track.append((max(0, t0 - .38), fx("wash")))
         plan.append({"frames": frames, "lines": lines}); t0 += dur
     last = t0 - plan[-1]["frames"] / FPS + max([l["end"] for l in plan[-1]["lines"]], default=0)
     track.append((max(t0 - .85, last + .05), fx("sting")))  # never over the punchline; track.append((0, fx("hit")))

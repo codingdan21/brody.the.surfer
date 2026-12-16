@@ -21,3 +21,12 @@ Lines: `['T', 'Subtitle', { say: 'spoken text', speed: 1, gap: .25, muffle: .5 }
 Figures and basic props are in `web/world.js`, the rest of the cast in `web/more.js`, sounds and music in `make.py`.
 
 `python preview.py NAME` draws one picture per shot, `python make.py NAME` films it, `make.retake("NAME", [3, 7])` re-films single shots.
+
+## From season 2 on (number 6 and up)
+Read `SERIES.md` first. Places and travel props are in `web/travel.js`.
+- `place` per episode or shot: none, `portugal`, `island`, `iceland`. Call `w.scenery()` in `init` for palms, lighthouse or mountains.
+- More times of day: tropen, gold, polar, polarnacht, sturm, drinnen. More music: island, sneaky, epic, dream.
+- `wipe: 1` on a shot washes the old place away and the new one in. Use it only when place or time changes.
+- `tag` is the small line at the very end.
+- Figures gesture by themselves while they talk, as long as their hands are free.
+- Two people next to each other need about 2.5 m of picture width. Check with `python preview.py NAME`.
