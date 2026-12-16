@@ -9,6 +9,7 @@ const tree = (w, f) => { const c = props.palm(2).top; c.removeFromParent(); c.sc
 const hut = w => { const g = w.add(new T.Group()); return g }
 const note = (w, lines) => { w.add(props.page(lines), 0, 1.6, 6) }
 export default {
+  comment: "Everyone knows a Gary. Tag them, they will not say anything.",
   nr: 10, title: 'Where Gary Goes', caption: 'You never asked. You were talking.', tag: 'NEXT STOP: SOMEWHERE COLD', place: 'island',
   shots: [
     { music: 'sneaky', big: '5:00 AM', time: 'abend', cam: [[0, 1.95, 12.4], [.0, 1.45, 4.4], 32], push: .1, pre: 1.5, post: .3, lines: [['T', 'Every morning at five, he disappears.', { speed: .95, gap: .3 }], ['M', 'So follow him.', { speed: .95, gap: .45 }], ['M', 'That advice was twenty euros.', { speed: .95 }]], init: w => { w.scenery(); w.swell = .05; w.put(props.palm(3.6), -.95, 3.5, 1); w.stand(w.T, -.42, 4.3, .5).mood('suspicious'); w.put(props.post(1.1), .72, 4.4); steve(w, .72, w.constructor.ground(.72, 4.4) + 1.1, 4.4, -.35); w.carry(w.G, props.bodyboard(), 'R') }, tick: (w, t, s) => { w.stand(w.G, mix(-1.0, 2.6, clamp(t / 4)), .6, 1.4).walk(.8); w.g.turn = t > s.L[1].start - .3 ? -.4 : .5; w.T.look(t < s.L[0].end ? w.G : V(.72, 1.7, 4.4)).mood(t > s.L[2].start + .6 ? 'shock' : 'suspicious') } },

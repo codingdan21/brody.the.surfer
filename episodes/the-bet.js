@@ -15,6 +15,7 @@ const hp = f => f.eyePos()
 const book = w => { w.saus.removeFromParent(); w.nb = w.G.hold(props.notebook(), 'L'); w.nb.rotation.set(-.6, 0, 0); w.nb.scale.setScalar(1.25); w.G.pose({ aL: [.85, -.1, 1.25], aR: [.95, -.35, 1.45], lL: [1.5, .12, 1.45], lR: [1.5, .12, 1.45], h: [.35, 0, 0] }, true) }
 const BRO = [[.25, 1.95, 8.2], [-.6, 1.98, 4.5], 27], GAR = [[.1, 1.5, 8.0], [.68, 1.32, 4.6], 25], WIDE = [[.1, 2.35, 12.4], [.05, 1.25, 5], 34]
 export default {
+  comment: "Who wins this one? Team Brody 🏄 or Team Gary 🟧",
   nr: 6, title: 'The Bet', caption: 'Nobody ever saw your best wave either, right?', tag: 'NEXT STOP: THE AIRPORT',
   shots: [
     { music: 'island', time: 'abend', cam: [[.15, 1.85, 9.4], [-.35, 1.85, 4.6], 30], cam2: [[.15, 2.0, 11.4], [-.05, 1.5, 4.8], 34], pre: .25, post: .35, lines: [['T', "So I'm deep inside the barrel.", { gap: .15 }], ['T', 'Time stops. I can HEAR colours.', { say: 'Time stops. I can hear colours.', speed: .92 }]], init: w => camp(w), tick: (w, t) => { burn(w, t); w.T.want.aL = [1.3 + Math.sin(t * 2.2) * .5, .7, .5]; w.T.want.aR = [1.6 + Math.sin(t * 1.7) * .5, .6, .4]; w.T.look(w.ki); w.ki.look(w.T); w.li.look(w.T); w.G.look(null); w.G.want.h = [.2, 0, 0] } },

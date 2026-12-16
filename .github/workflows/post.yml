@@ -1,7 +1,7 @@
 name: Post next episode
 on:
   schedule:
-    - cron: "17 8 * * *" # looks every morning; post.py only posts every second day, at 18:00
+    - cron: "17 8 * * *" # looks every morning; config.json says which days and what time
   push: { paths: ["post-now.txt"] } # changing this file posts the next episode immediately
   workflow_dispatch:
     inputs:

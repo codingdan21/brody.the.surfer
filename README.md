@@ -3,7 +3,7 @@
 Brody Barrels, surfer. Gary, boogieboarder. Steve, gull. The finished videos are in `fertig/`.
 
 ## What runs by itself
-- **Post next episode:** every second evening at 18:00 (German time) the next video goes out on every platform connected in Upload-Post.
+- **Post next episode:** on the days and times in `config.json` (German time) the next video goes out on every platform connected in Upload-Post. At most one a day. `STRATEGY.md` explains why.
 - To post one immediately: Actions > Post next episode > Run workflow.
 - **Film new episodes:** every new file in `episodes/` is filmed and put into `fertig/`. Filming is free.
 - When only 2 episodes are left you get a message (a GitHub issue).
@@ -12,7 +12,7 @@ Brody Barrels, surfer. Gary, boogieboarder. Steve, gull. The finished videos are
 - Secret `UPLOAD_POST_KEY`: the API key from upload-post.com
 - Variable `AUTOPILOT`: `on` starts posting, `off` pauses it
 
-The script finds the Upload-Post profile that holds the Instagram account `brody.the.surfer`. The free plan covers 10 uploads a month, without TikTok.
+The script finds the Upload-Post profile that holds the Instagram account `brody.the.surfer`. TikTok is used automatically as soon as it is connected there.
 
 Posting time, platforms, hashtags and the number of days between posts: `config.json`. How to write an episode: `EPISODES.md`.
 

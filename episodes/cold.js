@@ -8,6 +8,7 @@ const sit = (w, t, shiver = .5, ty = .15, gy = -.15) => { const s = Math.sin(t *
 const breath = (w, t, f, k = 0) => { const b = w['br' + k] ??= null; if (!b || !b.parent) { w['br' + k] = w.add(props.steam(5, .03)); w['br' + k].scale.setScalar(.32) } const g = w['br' + k], p = f.eyePos(); g.position.set(p.x + Math.sin(f.root.rotation.y) * .4, p.y - .25, p.z + Math.cos(f.root.rotation.y) * .4); g.tick(t + k * .7) }
 const TWO = [[.15, 1.65, -3.4], [.04, 1.15, Z], 33], LAND = [[0, 2.0, 12.6], [.02, 1.45, 4.5], 32]
 export default {
+  comment: "Coldest water you have ever surfed in? 🥶",
   nr: 11, title: 'Cold', caption: 'Two ways to get warm in a wetsuit. You know the other one.', tag: 'NEXT: THEY SWAP BOARDS', place: 'iceland',
   shots: [
     { music: 'western', time: 'polar', cam: LAND, push: .1, pre: .5, post: .4, lines: [['T', "It's not cold. Cold is a mindset.", { speed: .96, gap: .4 }], ['G', "You're crying ice.", { speed: .9, gap: .3 }], ['T', 'Happy tears.', { speed: .92 }]], sfx: [{ n: 'tink', after: 1, at: .15 }], init: w => { w.scenery(); w.stand(w.T, -.55, 4.6, .55).mood('proud'); w.carry(w.T, kevin(1), 'L'); w.stand(w.G, .78, 4.5, -.55).mood('dry'); w.carry(w.G, props.bodyboard(), 'L'); for (const x of [-.1, .1]) w.wear(w.T, props.icicle(.17), x, -.015, .3); w.wear(w.T, props.beanie('#e8483f'), 0, .13, -.03) }, tick: (w, t, s) => { w.T.root.position.x = -.55 + Math.sin(t * 46) * .006; breath(w, t, w.T); breath(w, t, w.G, 1); w.G.look(w.T); w.T.look(t > s.L[1].end ? w.G : V(-.3, 1.9, 10)).mood(t > s.L[2].start - .1 ? 'worried' : 'proud') } },

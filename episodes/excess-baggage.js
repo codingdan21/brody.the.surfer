@@ -14,6 +14,7 @@ const dress = (w, x, z, ry, y = 0) => { // Kevin, incognito
 const box2 = g => { const t = ball(.03, '#8d8883', 0, 1.37, .05, g, 3.2, .7, .6); return t }
 const ALL = [[-.1, 2.0, 11.0], [-.06, 1.42, -.2], 33]
 export default {
+  comment: "What did your airline charge for the board? Worst number wins.",
   nr: 7, title: 'Excess Baggage', caption: "It's not a surfboard. It's ONE golf club.", tag: 'NEXT STOP: PORTUGAL',
   shots: [
     { music: 'sneaky', set: 'none', time: 'drinnen', sea: 0, cam: ALL, push: .08, pre: .35, post: .3, lines: [['T', 'Good morning. One small bag.', { gap: .75 }], ['D', "What's in it?", { gap: .5 }], ['T', 'Golf clubs.', { speed: .9 }]], sfx: [{ n: 'ding', at: .05 }], init: w => desk(w, { bag: 1 }), tick: (w, t, s) => { w.T.look(w.d); w.G.look(w.T); w.d.look(t > s.L[0].end + .1 && t < s.L[1].start ? V(-.8, 2.6, -.3) : w.T); w.T.mood(t > s.L[1].end ? 'suspicious' : 'proud') } },

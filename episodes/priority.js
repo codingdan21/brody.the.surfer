@@ -11,6 +11,7 @@ const TWO = [[.15, 1.65, -3.4], [.04, 1.15, Z], 33], B = [[-.35, 1.35, -7.2], [-
 const across = (w, t, s, o, y = 1.15) => { // somebody takes the wave, right behind them
   const x = mix(3.4, -3.8, clamp((t - .35) / 2.1)), z = -13.1; w.trail(t, x + .8, y - .2, z, 4); return [x, y, z] }
 export default {
+  comment: "Would you have given him the wave?",
   nr: 8, title: 'Priority', caption: 'Who in your crew would actually let you have the good one?', tag: 'NEXT STOP: THE ISLAND', place: 'portugal',
   shots: [
     { music: 'island', time: 'gold', cam: TWO, push: .08, pre: .4, post: .25, lines: [['T', "There are RULES out here, Gary. It's called priority.", { say: "There are rules out here, Gary. It's called priority.", gap: .15 }], ['T', 'I was here first. So the next wave... is mine.', { say: 'I was here first. So the next wave, is mine.', speed: .95 }]], init: w => line(w), tick: (w, t, s) => { sit(w, t, .35); w.T.look(t < s.L[1].end - .7 ? w.G : V(-.6, 1, -5)); w.G.look(t > .6 && t < s.L[0].end ? w.T : null); w.T.want.aR = t < s.L[1].start ? [1.1, .3, .9] : [.5, .2, .4] } },

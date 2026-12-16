@@ -1,16 +1,13 @@
 {
   "instagram": "brody.the.surfer",
-  "platforms": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "threads",
-    "x",
-    "bluesky",
-    "linkedin"
-  ],
-  "post_time": "18:00",
+  "platforms": ["instagram", "youtube", "tiktok", "facebook", "threads", "x", "bluesky", "linkedin"],
   "timezone": "Europe/Berlin",
-  "every_days": 2,
-  "hashtags": "#surf #surfing #surfhumor #bodyboarding #surflife #comedy #animation"
+  "calendar": {
+    "Tue": ["story", "20:00"],
+    "Wed": ["meme", "20:00"],
+    "Thu": ["story", "20:00"],
+    "Fri": ["meme", "21:00"],
+    "Sun": ["story", "17:00"]
+  },
+  "hashtags": "#surfing #surfhumor #bodyboarding #animation #comedy"
 }

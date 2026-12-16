@@ -11,6 +11,7 @@ const crab = (w, x, z, s = 1.7, ry = 0) => { const c = w.put(props.crab(), x, z,
 const kneel = (f, d = .62) => { f.want = { ...f.want, lL: [1.35, .15, 2.5], lR: [.35, .15, 1.75], t: [.12, 0, 0] }; f.sink = d }
 const ALL = [[-.02, 2.1, 14.2], [-.06, 1.5, 4.4], 31]
 export default {
+  comment: "How long until you count as a local? Wrong answers only.",
   nr: 9, title: 'Locals Only', caption: "Tag someone who's been local since Tuesday.", tag: 'NEXT: WHAT IS GARY HIDING?', place: 'island',
   shots: [
     { music: 'island', time: 'tropen', cam: [[0, 2.1, 13.6], [.1, 1.62, 4.4], 32], push: .08, pre: .45, post: .5, lines: [['T', 'Shaka, brah!', { say: 'Shahka, brah!', speed: 1.02, gap: .6 }], ['B', 'No.', { speed: .9 }]], init: w => { set(w); big(w); w.T.pose({ aR: [2.1, .6, .9], aL: [0, .14, .15] }) }, tick: (w, t, s) => { w.T.look(w.b).mood(t > s.L[1].end ? 'worried' : 'proud'); if (t < s.L[0].end + .2) w.T.want.aR = [2.1, .6 + Math.sin(t * 16) * .14, .9]; else w.T.want.aR = [.1, .2, .3]; w.b.look(w.T); w.G.look(w.b) } },

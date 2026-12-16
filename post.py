@@ -1,6 +1,6 @@
 """Posts the next finished episode to every connected platform.
 
-python post.py          every other day: schedules it for tonight at the posting time
+python post.py          on the days in config.json: schedules the next film for that day's posting time
 python post.py --now    posts immediately
 python post.py --dry    only shows what would happen
 python post.py --status what became of the last post
@@ -51,40 +51,75 @@ def status(request_id, wait=420):
         print(f"{x['platform']}:", x.get("post_url") if x.get("success") else f"failed, {x.get('error_message')}")
 
 
+def build(ep, user, platforms):
+    """Everything the platforms want to know about a film."""
+    text = f"{ep['caption']}\n\n{CFG['hashtags']}"
+    data = [("user", user), ("title", text), ("youtube_title", f"{ep['title']} 🏄 {ep['caption']}"[:88] + " #shorts"), ("youtube_description", text),
+            ("media_type", "REELS"), ("thumb_offset", "1100"), ("cover_timestamp", "1100"), ("is_ai_generated", "true"),
+            ("categoryId", "23"), ("defaultLanguage", "en"), ("defaultAudioLanguage", "en"), ("async_upload", "true")]
+    data += [("tags[]", t) for t in ("surfing", "surf comedy", "bodyboarding", "animation", "funny")] + [("platform[]", p) for p in platforms]
+    return data + ([("first_comment", ep["comment"])] if ep.get("comment") else [])
+
+
+def send(ep, data):
+    with (ROOT / "fertig" / f"{ep['name']}.mp4").open("rb") as f:
+        r = requests.post(f"{API}/upload", headers=KEY, data=data, files={"video": (f"{ep['name']}.mp4", f, "video/mp4")}, timeout=900)
+    print("Upload-Post answered:", r.status_code, r.text[:800])
+    if r.status_code == 429:
+        print("The uploads for this month are used up. Trying again tomorrow.")
+    elif not r.ok:
+        sys.exit("Not posted.")
+    return r
+
+
+def catch_up(done, today, dry):
+    """A day without a new film: TikTok, if it was connected later, gets the oldest film it has not seen."""
+    old = next((d for d in done if "tiktok" not in d.get("platforms", []) and not d.get("tiktok")), None)
+    if dry or not old:
+        return print("No film planned for today.")
+    user, platforms = find_profile()
+    if "tiktok" not in platforms:
+        return print("No film planned for today.")
+    ep = json.loads((ROOT / "fertig" / f"{old['name']}.json").read_text("utf-8"))
+    when = max(today.replace(hour=19, minute=0, second=0, microsecond=0), today + dt.timedelta(minutes=15))
+    if send(ep, build(ep, user, ["tiktok"]) + [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]).ok:
+        old["tiktok"] = today.date().isoformat()
+        DONE.write_text(json.dumps(done, indent=1), "utf-8")
+        print(f"TikTok catches up: {ep['title']}")
+
+
 def main(now, dry):
     done, zone = json.loads(DONE.read_text("utf-8")), ZoneInfo(CFG["timezone"])
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
     ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names), key=lambda i: i["nr"])
     if not ready:
         return print("No finished episode waiting.")
-    if not now and done and (today.date() - dt.date.fromisoformat(done[-1]["date"])).days < CFG["every_days"]:
-        return print(f"Last episode went out on {done[-1]['date']}, so nothing today.")
-    ep = ready[0]
-    hour, minute = map(int, CFG["post_time"].split(":"))
+    slot = CFG["calendar"].get(today.strftime("%a"))
+    if not now and not slot:
+        return catch_up(done, today, dry)
+    if not now and done and done[-1]["date"] == today.date().isoformat():
+        return print("Today's film is already out.")  # never two on one day
+    kind, clock = slot or ("story", "20:00")
+    ep = next((i for i in ready if i.get("kind", "story") == kind), ready[0])
+    hour, minute = map(int, clock.split(":"))
     when = today.replace(hour=hour, minute=minute, second=0, microsecond=0)
     late = when < today + dt.timedelta(minutes=10)
-    text = f"{ep['caption']}\n\n{CFG['hashtags']}"
     print(f"{ep['title']}:", "now" if now or late else f"{when:%d.%m.%Y %H:%M}")
     if dry:
         return
     user, platforms = find_profile()
-    data = [("user", user), ("title", text), ("youtube_title", f"{ep['title']} | Yesterday Was Better #shorts"), ("youtube_description", text),
-            ("media_type", "REELS"), ("is_ai_generated", "true"), ("async_upload", "true")] + [("platform[]", p) for p in platforms]
+    data = build(ep, user, platforms)
     if not (now or late):
         data += [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]
-    with (ROOT / "fertig" / f"{ep['name']}.mp4").open("rb") as f:
-        r = requests.post(f"{API}/upload", headers=KEY, data=data, files={"video": (f"{ep['name']}.mp4", f, "video/mp4")}, timeout=900)
-    print("Upload-Post answered:", r.status_code, r.text[:800])  # shows how many free uploads are used
-    if r.status_code == 429:
-        return print("The free uploads for this month are used up. Trying again tomorrow.")
+    r = send(ep, data)
     if not r.ok:
-        sys.exit("Not posted.")
+        return
     request_id = r.json().get("request_id")
-    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id}], indent=1), "utf-8")
+    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms}], indent=1), "utf-8")
     if request_id and (now or late):
         status(request_id)
-    if len(ready) == 3 and os.environ.get("GITHUB_REPOSITORY"):
-        subprocess.run(["gh", "issue", "create", "--repo", os.environ["GITHUB_REPOSITORY"], "--title", "Only 2 episodes left", "--body", "Ask Claude for new episodes."])
+    if len(ready) == 4 and os.environ.get("GITHUB_REPOSITORY"):
+        subprocess.run(["gh", "issue", "create", "--repo", os.environ["GITHUB_REPOSITORY"], "--title", "Only 3 films left", "--body", "Ask Claude for new episodes."])
 
 
 if __name__ == "__main__":
