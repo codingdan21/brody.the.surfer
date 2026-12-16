@@ -1,0 +1,284 @@
+"""Makes a finished vertical video from an episode file.
+
+    python make.py ransom            -> out/ransom.mp4
+    python make.py ransom --voices   -> only the sound, for a quick listen
+    python make.py --new                -> films everything in episodes/ that is not in fertig/ yet
+"""
+import base64, functools, http.server, json, subprocess, sys, threading, urllib.request
+from pathlib import Path
+
+import numpy as np
+from scipy.signal import butter, fftconvolve, lfilter, resample_poly, sosfilt
+
+ROOT = Path(__file__).parent
+OUT, VOICES = ROOT / "out", ROOT / "voices"
+FPS, SR = 30, 44100
+KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"  # Apache 2.0, free for commercial use
+CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05)}  # Brody, Gary, gull, crab, shark, Linda, the kid
+rng = np.random.default_rng(4)
+
+
+# ---------- voices ----------
+@functools.cache
+def kokoro():
+    from kokoro_onnx import Kokoro
+    VOICES.mkdir(exist_ok=True)
+    for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        if not (VOICES / f).exists(): urllib.request.urlretrieve(KOKORO + f, VOICES / f)
+    return Kokoro(str(VOICES / "kokoro-v1.0.onnx"), str(VOICES / "voices-v1.0.bin"))
+
+
+def speak(line):
+    if line["who"] == "X":  # a whole crowd
+        parts = [speak({**line, "who": w, "voice": v, "speed": sp}) for w, v, sp in (("G", "bm_lewis", 1), ("L", "bf_emma", .95), ("G", "am_michael", 1.05), ("L", "af_bella", 1), ("G", "am_echo", .92), ("L", "bf_isabella", 1.08))]
+        out = np.zeros(max(map(len, parts)) + 9000)
+        for i, p in enumerate(parts): out[i * 1300:i * 1300 + len(p)] += p * .42
+        return room(out, .6, .3)
+    name, speed = CAST[line["who"]]
+    x, sr = kokoro().create(line.get("say", line["text"]), voice=line.get("voice", name), speed=speed * line.get("speed", 1), lang="en-gb" if name[0] == "b" else "en-us")
+    x = resample_poly(x, SR, int(sr * (1.16 if line["who"] == "C" else 1)))
+    loud = np.flatnonzero(np.abs(x) > .012)
+    x = x[max(0, loud[0] - 600):loud[-1] + 3000]
+    x = sosfilt(butter(2, 85, "highpass", fs=SR, output="sos"), x)
+    x = x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .19
+    over = np.abs(x) > .45; x[over] = np.sign(x[over]) * (.45 + np.tanh((np.abs(x[over]) - .45) * 1.5) * .25)  # gentle limiter, like a real mic chain
+    if line.get("muffle"): x = sosfilt(butter(2, 900 if line["muffle"] >= 1 else 2600, fs=SR, output="sos"), x)
+    if 0 < line.get("muffle", 0) < 1: x = x + .5 * band(x, 250, 900)  # talking inside a paper bag
+    return room(x, .35, .07 if line.get("far") is None else .22)
+
+
+def room(x, sec, wet):  # a little air around every sound
+    n = int(sec * SR); ir = np.random.default_rng(1).standard_normal(n) * np.exp(-np.arange(n) / SR * 7 / sec); ir = sosfilt(butter(1, [250, 5000], "bandpass", fs=SR, output="sos"), ir)
+    tail = fftconvolve(x, ir / np.sqrt(np.sum(ir ** 2)))
+    out = tail * wet; out[:len(x)] += x; return out
+
+
+def envelope(x):
+    n = SR // FPS
+    e = np.array([np.sqrt(np.mean(x[i:i + n] ** 2)) for i in range(0, len(x), n)])
+    return np.clip(e / (np.percentile(e, 92) + 1e-6), 0, 1.1)
+
+
+# ---------- sound effects, all made from noise and sine waves ----------
+def noise(sec): return rng.standard_normal(int(sec * SR))
+def band(x, lo, hi): return sosfilt(butter(2, [lo, hi], "bandpass", fs=SR, output="sos"), x)
+def fade(sec, power=1.0): return np.linspace(1, 0, int(sec * SR)) ** power
+def tone(f, sec): return np.sin(2 * np.pi * np.cumsum(np.broadcast_to(f, int(sec * SR))) / SR)
+
+
+def pluck(f, sec=1.2, bright=.5):
+    n = int(SR / f); buf = rng.uniform(-1, 1, n); x = np.zeros(int(sec * SR)); x[:n] = buf
+    return lfilter([1], np.r_[1, np.zeros(n - 1), -.994 * bright, -.994 * (1 - bright)], x)
+
+
+def fx(name):
+    if name == "flap": return band(noise(.12), 250, 1900) * fade(.12, 3) * .5 + tone(120, .12) * fade(.12, 4) * .35
+    if name == "splash": return band(noise(.4), 500, 5000) * fade(.4, 2.5) * .22
+    if name == "big_splash": return band(noise(1.1), 250, 5000) * fade(1.1, 2) * .7
+    if name == "plop": return tone(np.linspace(300, 900, int(.12 * SR)), .12) * fade(.12, 1.5) * .5
+    if name == "boing": t = np.arange(int(.7 * SR)) / SR; return np.sin(2 * np.pi * (170 * t + 5 * np.sin(2 * np.pi * 9 * t) * np.exp(-4 * t))) * fade(.7, 2) * .5
+    if name == "crack": return np.concatenate([band(noise(.04), 900, 6000) * fade(.04, 1), np.zeros(int(.03 * SR)), band(noise(.07), 500, 5000) * fade(.07, 2)]) * .9
+    if name == "click": return band(noise(.03), 1500, 7000) * fade(.03, 2) * .6
+    if name == "munch": return np.concatenate([np.r_[band(noise(.09), 700, 4500) * fade(.09, 2), np.zeros(int(.1 * SR))] for _ in range(3)]) * .5
+    if name == "whoosh": x = band(noise(.4), 300, 2500); return x * np.sin(np.linspace(0, np.pi, len(x))) * .45
+    if name == "gull":
+        a = [tone(np.r_[np.linspace(900, 1500, int(.07 * SR)), np.linspace(1500, 950, int(.2 * SR))], .27) * np.sin(np.linspace(0, np.pi, int(.27 * SR))) for _ in range(3)]
+        x = np.concatenate([np.r_[k, np.zeros(int(.07 * SR))] for k in a]); return np.tanh(x * 2.2) * .16
+    if name == "engine": t = np.arange(int(2.4 * SR)) / SR; return band(np.sign(np.sin(2 * np.pi * 31 * t + np.sin(40 * t))) + .3 * noise(2.4)[:len(t)], 50, 600) * .3 * np.minimum(1, (2.4 - t) * 2)
+    if name == "hair": t = np.arange(int(2.5 * SR)) / SR; return (band(noise(2.5), 700, 4000) * .16 + np.sin(2 * np.pi * 215 * t) * .05) * np.minimum(1, t * 6)
+    if name == "sting":  # signature ending: wobbly surf guitar
+        x = np.zeros(int(2 * SR))
+        for i, f in enumerate([164.8, 207.7, 246.9, 329.6]):
+            p = pluck(f, 1.6, .6); a = int(i * .085 * SR); x[a:a + len(p)] += p * .5
+        t = np.arange(len(x)) / SR; x *= 1 + .35 * np.sin(2 * np.pi * 7 * t)
+        for d, g in [(.031, .4), (.047, .3), (.071, .22)]: x[int(d * SR):] += g * x[:-int(d * SR)]
+        return x * fade(2, .7) * .42
+    if name == "hit":
+        x = pluck(164.8, .9, .6) * .6; b = pluck(246.9, .8, .6) * .5; a = int(.04 * SR); x[a:a + len(b)] += b; return x * fade(.9) * .5
+    if name == "boom": t = np.arange(int(1.8 * SR)) / SR; return np.sin(2 * np.pi * (38 * t + 14 * (1 - np.exp(-t * 9)))) * np.exp(-t * 2.4) * .95 + band(noise(1.8), 60, 400) * np.exp(-t * 6) * .3
+    if name == "clunk": return tone(95, .25) * fade(.25, 3) * .7 + band(noise(.25), 300, 2500) * fade(.25, 7) * .5
+    if name == "tink": t = np.arange(int(.5 * SR)) / SR; return sum(np.sin(2 * np.pi * f * t) for f in (2630, 3910, 5270)) * np.exp(-t * 14) * .09
+    if name == "splat": return band(noise(.22), 200, 1800) * fade(.22, 2) * .8 + tone(np.linspace(260, 90, int(.22 * SR)), .22) * fade(.22, 2) * .5
+    if name == "slide": return band(noise(.8), 900, 5000) * np.sin(np.linspace(0, np.pi, int(.8 * SR))) * .14
+    if name == "rustle": return np.concatenate([band(noise(.1), 2000, 9000) * fade(.1, 1.5) * rng.uniform(.4, 1) for _ in range(6)]) * .3
+    if name == "squeal": t = np.arange(int(.7 * SR)) / SR; return band(np.sign(np.sin(2 * np.pi * (760 * t + 8 * np.sin(33 * t)))), 600, 3000) * fade(.7, 1) * .12
+    if name == "bonk": t = np.arange(int(.4 * SR)) / SR; return (np.sin(2 * np.pi * (210 * t + 6 * (1 - np.exp(-t * 30)))) * np.exp(-t * 11) + band(noise(.4), 500, 3000) * np.exp(-t * 40) * .8) * .8
+    if name == "thud": t = np.arange(int(.5 * SR)) / SR; return np.sin(2 * np.pi * (55 * t + 4 * (1 - np.exp(-t * 20)))) * np.exp(-t * 9) * .9 + band(noise(.5), 100, 900) * np.exp(-t * 14) * .5
+    if name == "rumble": t = np.arange(int(3 * SR)) / SR; return band(noise(3), 30, 260) * np.sin(np.pi * t / 3) ** .7 * .9
+    if name == "crash": t = np.arange(int(2.6 * SR)) / SR; return (band(noise(2.6), 80, 900) * .8 + band(noise(2.6), 900, 7000) * .35) * np.exp(-t * 1.6) * np.minimum(1, t * 25)
+    if name == "bell": t = np.arange(int(1.6 * SR)) / SR; return sum(np.sin(2 * np.pi * f * t) * a for f, a in ((880, .5), (1760, .25), (2637, .16))) * np.exp(-t * 3) * .3
+    if name == "ding": t = np.arange(int(.5 * SR)) / SR; return (np.sin(2 * np.pi * 1320 * t) + .6 * np.sin(2 * np.pi * 1980 * t)) * np.exp(-t * 9) * .22
+    raise KeyError(name)
+
+
+# ---------- music: a tiny surf band ----------
+def note(n): return 440 * 2 ** ((n - 69) / 12)
+
+
+@functools.cache
+def twang(n, sec=1.4):  # spring-reverb guitar
+    x = np.tanh((pluck(note(n), sec, .55) + .6 * pluck(note(n) * 1.003, sec, .5)) * 1.3)
+    t = np.arange(len(x)) / SR; x = x * (1 + .3 * np.sin(2 * np.pi * 6.5 * t)) * np.minimum(1, (sec - t) * 8)
+    return room(x, .9, .5) * .3
+
+
+def bass(n, sec): t = np.arange(int(sec * SR)) / SR; return (np.sin(2 * np.pi * note(n) * t) + .35 * np.sin(4 * np.pi * note(n) * t)) * np.exp(-t * 3) * .3
+def kick(): t = np.arange(int(.22 * SR)) / SR; return np.sin(2 * np.pi * (48 * t + 5 * (1 - np.exp(-t * 40)))) * np.exp(-t * 14) * .6
+def snare(): return band(noise(.16), 900, 7000) * fade(.16, 3) * .28
+def hat(): return band(noise(.04), 6000, 15000) * fade(.04, 3) * .13
+
+
+def music(style, sec):
+    x = np.zeros(int((sec + 4) * SR))
+    def put(at, s, g=1):
+        a = int(at * SR)
+        if at < sec: x[a:a + len(s)] += s[:len(x) - a] * g
+    if style == "tense":  # ticking clock and a slow, worried bass
+        for i in range(int(sec / .42) + 1):
+            put(i * .42, hat(), .9 if i % 2 else 1.5)
+            if i % 4 == 0: put(i * .42, bass([40, 40, 41, 39][i // 4 % 4], 1.3), 1.0)
+            if i % 8 == 6: put(i * .42, twang([64, 63][i // 8 % 2], 1.1), .5)
+    if style == "western":  # high noon
+        for i, (b, n) in enumerate([(0, 52), (.9, 59), (1.2, 57), (1.5, 59), (2.4, 55), (3.6, 52), (4.5, 59), (4.8, 57), (5.1, 60), (6.0, 59), (7.2, 52), (8.1, 59), (8.4, 57), (8.7, 59), (9.6, 54)]): put(b, twang(n, 2.0), 1.1)
+        for i in range(int(sec / 1.2) + 1): put(i * 1.2, bass(28 if i % 2 else 40, 1.1), .9); put(i * 1.2 + .6, hat(), 1.2)
+    if style == "chase":  # something is coming
+        at, gap, i = 0, .62, 0
+        while at < sec: put(at, bass(40 + i % 2, .5), 1.5); put(at, kick(), .8); put(at + gap / 2, hat(), 1.3); at += gap; gap = max(.16, gap * .9); i += 1
+    if style == "sweet":  # ukulele, a little sad
+        ch = [[67, 72, 76, 72], [67, 71, 74, 71], [64, 69, 72, 69], [65, 69, 72, 69]]
+        for i in range(int(sec / .3) + 1):
+            c = ch[i // 8 % 4]; put(i * .3, room(pluck(note(c[i % 4]), .9, .5) * fade(.9, .6), .5, .3) * .3)
+            if i % 8 == 0: put(i * .3, bass([48, 43, 45, 41][i // 8 % 4], 2.0), .9)
+    if style == "surf":  # full band
+        b = .19; riff = [52, 52, 55, 52, 57, 52, 55, 52, 50, 50, 54, 50, 55, 54, 50, 47]
+        for i in range(int(sec / b) + 1):
+            put(i * b, twang(riff[i % 16] + 12, .5), .75); put(i * b, hat(), 1)
+            if i % 4 == 0: put(i * b, kick()); put(i * b, bass(riff[i // 8 * 8 % 16] - 12, .5), 1.1)
+            if i % 8 in (4, 7): put(i * b, snare())
+    n = int(sec * SR); x = x[:n]; e = min(n, int(.12 * SR)); x[-e:] *= np.linspace(1, 0, e); return x
+
+
+def ambience(n, level):
+    t = np.arange(n) / SR
+    swell = .55 + .3 * np.sin(2 * np.pi * t / 5.3) + .15 * np.sin(2 * np.pi * t / 3.1 + 1)
+    return (band(rng.standard_normal(n), 120, 900) * swell * .06 + band(rng.standard_normal(n), 900, 4500) * swell ** 3 * .022) * level
+
+
+# ---------- one episode ----------
+def plan_audio(ep):
+    plan, track, t0 = [], [], 0
+    for s in ep["shots"]:
+        t, lines = s.get("pre", .2), []
+        for l in s["lines"]:
+            x = speak(l)
+            lines.append({"who": l["who"], "text": l["text"], "start": t, "end": t + len(x) / SR - .3, "env": envelope(x).round(3).tolist()})
+            track.append((t0 + t, x * l.get("vol", 1)))
+            t += len(x) / SR - .3 + l.get("gap", .22)
+        if lines: t = lines[-1]["end"]
+        frames = round(max(t + s.get("post", .4), s.get("min", 0)) * FPS)
+        dur = frames / FPS
+        for f in s.get("sfx", []):
+            at = f.get("at", 0) + (lines[f["after"]]["end"] if "after" in f else 0)
+            stop = min(f.get("to", dur), dur) if "every" in f else at + .01
+            while at < stop:
+                track.append((t0 + at, fx(f["n"]) * f.get("vol", 1))); at += f.get("every", 99)
+        plan.append({"frames": frames, "lines": lines}); t0 += dur
+    last = t0 - plan[-1]["frames"] / FPS + max([l["end"] for l in plan[-1]["lines"]], default=0)
+    track.append((max(t0 - .85, last + .05), fx("sting")))  # never over the punchline; track.append((0, fx("hit")))
+    n = int(t0 * SR); mix = np.zeros(n + 4 * SR); score = np.zeros(n + 4 * SR); pos = 0
+    k = 0  # one piece of music runs on until a shot asks for another
+    while k < len(plan):
+        j = k + 1
+        while j < len(plan) and ep["shots"][j].get("music") is None: j += 1
+        style = ep["shots"][k].get("music"); sec = sum(p["frames"] for p in plan[k:j]) / FPS; at = int(sum(p["frames"] for p in plan[:k]) / FPS * SR)
+        if style and style != "none": m = music(style, sec); score[at:at + len(m)] += m
+        k = j
+    for s, p in zip(ep["shots"], plan):
+        k = p["frames"] * SR // FPS; mix[pos:pos + k] += ambience(k, s.get("sea", 1)); pos += k
+    duck = np.ones(len(score)); p0 = 0  # the band steps back when someone talks
+    for p in plan:
+        for l in p["lines"]: duck[int((p0 / FPS + l["start"] - .12) * SR):int((p0 / FPS + l["end"] + .1) * SR)] = .38
+        p0 += p["frames"]
+    w = int(.09 * SR); duck = np.convolve(duck, np.ones(w) / w, "same")
+    for at, x in track:
+        a = int(at * SR); x = x[:len(mix) - a]; mix[a:a + len(x)] += x
+    return plan, np.tanh((mix + score * duck * .62)[:n] * 1.15) * .9
+
+
+def browser(p):
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(ROOT)))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    page = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]).new_page()
+    page.on("pageerror", lambda e: print("Page error:", e))
+    page.goto(f"http://127.0.0.1:{srv.server_port}/web/index.html")
+    page.wait_for_function("!!window.frame")
+    return page
+
+
+def make(name, only_voices=False):
+    from playwright.sync_api import sync_playwright
+    from scipy.io import wavfile
+    OUT.mkdir(exist_ok=True)
+    with sync_playwright() as p:
+        page = browser(p)
+        ep = page.evaluate("n => load(n)", name)
+        plan, sound = plan_audio(ep)
+        wav = OUT / f"{name}.wav"
+        wavfile.write(wav, SR, (sound * 32767).astype(np.int16))
+        (OUT / f"{name}.json").write_text(json.dumps({"nr": ep["nr"], "title": ep["title"], "caption": ep["caption"], "plan": plan}, ensure_ascii=False))
+        if only_voices: return wav
+        total = page.evaluate("p => start(p)", plan)
+        tmp, final = OUT / f"{name}.tmp.mp4", OUT / f"{name}.mp4"
+        ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-", "-i", str(wav),
+                               "-vf", "scale=out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "48000",
+                               "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp)], stdin=subprocess.PIPE)
+        for i in range(total):
+            ff.stdin.write(base64.b64decode(page.evaluate("i => frame(i)", i).split(",", 1)[1]))
+        ff.stdin.close()
+        if ff.wait(): sys.exit("ffmpeg failed")
+        tmp.rename(final); wav.unlink()
+        print(f"{final} ({total / FPS:.1f} s)")
+        return final
+
+
+def retake(name, shots):
+    """Films single shots again and cuts them into the finished video. The sound stays as it is."""
+    from playwright.sync_api import sync_playwright
+    plan = json.loads((OUT / f"{name}.json").read_text("utf-8"))["plan"]
+    starts = np.cumsum([0] + [s["frames"] for s in plan]); old = OUT / f"{name}.mp4"; parts = []
+    with sync_playwright() as p:
+        page = browser(p); page.evaluate("n => load(n)", name); page.evaluate("p => start(p)", plan)
+        for k in shots:
+            f = OUT / f"{name}.{k}.mp4"; parts.append(f)
+            ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-", "-vf", "scale=out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "12", "-preset", "veryfast", str(f)], stdin=subprocess.PIPE)
+            for i in range(starts[k], starts[k + 1]): ff.stdin.write(base64.b64decode(page.evaluate("i => frame(i)", int(i)).split(",", 1)[1]))
+            ff.stdin.close(); ff.wait()
+    chain, last = "", "0:v"
+    for n, k in enumerate(shots, 1):
+        a, b = starts[k] / FPS, starts[k + 1] / FPS
+        chain += f"[{n}:v]setpts=PTS+{a}/TB[s{n}];[{last}][s{n}]overlay=enable='between(t,{a - .01:.3f},{b - .02:.3f})':eof_action=pass[o{n}];"; last = f"o{n}"
+    new = OUT / f"{name}.new.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(old), *sum([["-i", str(f)] for f in parts], []), "-filter_complex", chain.rstrip(";"), "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(new)], check=True)
+    new.replace(old); [f.unlink() for f in parts]
+
+
+def finish(name):
+    """Puts a filmed episode on the shelf that post.py takes from."""
+    shelf = ROOT / "fertig"; shelf.mkdir(exist_ok=True)
+    info = json.loads((OUT / f"{name}.json").read_text("utf-8"))
+    # small channel name at the top, so shared clips lead back to the account
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / f"{name}.mp4"), "-vf",
+                    f"drawtext=fontfile={ROOT / 'fonts' / 'Poppins-Bold.ttf'}:text='@brody.the.surfer':fontsize=34:fontcolor=white@0.72:borderw=3:bordercolor=0x10212e@0.45:x=(w-tw)/2:y=212",
+                    "-c:v", "libx264", "-crf", "21", "-maxrate", "3600k", "-bufsize", "7200k", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(shelf / f"{name}.mp4")], check=True)
+    (shelf / f"{name}.json").write_text(json.dumps({"name": name, "nr": info["nr"], "title": info["title"], "caption": info["caption"]}, ensure_ascii=False, indent=1), "utf-8")
+
+
+if __name__ == "__main__":
+    names = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--new" in sys.argv:
+        names = [p.stem for p in sorted((ROOT / "episodes").glob("*.js")) if not (ROOT / "fertig" / f"{p.stem}.mp4").exists()]
+    for n in names:
+        make(n, "--voices" in sys.argv)
+        if "--new" in sys.argv: finish(n)

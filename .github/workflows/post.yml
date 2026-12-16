@@ -1,0 +1,23 @@
+name: Post next episode
+on:
+  schedule:
+    - cron: "17 8 * * *" # looks every morning; post.py only posts every second day, at 18:00
+  push: { paths: ["post-now.txt"] } # changing this file posts the next episode immediately
+  workflow_dispatch:
+    inputs:
+      now: { description: "Post the next episode immediately", type: boolean, default: true }
+permissions: { contents: write, issues: write }
+concurrency: studio
+jobs:
+  post:
+    if: github.event_name != 'schedule' || vars.AUTOPILOT == 'on'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests && python post.py ${{ (github.event_name == 'push' || inputs.now) && '--now' || '' }}
+        env: { UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}", GH_TOKEN: "${{ github.token }}" }
+      - run: |
+          git config user.name studio && git config user.email studio@users.noreply.github.com
+          git add posted.json && (git diff --cached --quiet || (git commit -m "Posted" && git pull --rebase && git push))
