@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:Lilita;src:url(/fonts/lilita.woff2)}body{margin:0}</style>
+<script type=module>
+import { World, props, T, ball, mix, reseed } from './world.js'
+import './more.js'
+await document.fonts.load('80px Lilita')
+const settle = (w, f) => { for (let i = 0; i < 25; i++) { w.T.update(5 + i * .04, .04, w.talkT || 0); w.G.update(8 + i * .04, .04, w.talkG || 0); Object.values(w.say).forEach(g => g.talk(w.talkM || 0)); w.update(5 + i * .04, .04); f?.(5 + i * .04) } w.T.blinkAt = w.G.blinkAt = 1e9 }
+const don = (w, s) => { const g = props.gull(); g.scale.setScalar(s); const h = props.fedora(); h.position.set(0, .085, -.005); h.rotation.x = -.12; g.head.add(h); return g }
+const flat = (w, a, b) => { const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d'), r = g.createRadialGradient(256, 230, 40, 256, 256, 400); r.addColorStop(0, a); r.addColorStop(1, b); g.fillStyle = r; g.fillRect(0, 0, 512, 512); g.save(); g.translate(256, 256); g.globalAlpha = .16; g.fillStyle = '#fff'; for (let i = 0; i < 14; i++) { g.rotate(Math.PI / 7); g.beginPath(); g.moveTo(0, 0); g.lineTo(-38, -500); g.lineTo(38, -500); g.fill() } g.restore(); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; w.scene.background = t; w.scene.fog = null }
+window.avatar = mode => {
+  reseed(3); const w = new World(1600, 1600); w.reset(); w.time('tag'); w.set('none'); w.clouds.visible = false; flat(w, '#4fd8cd', '#0e8f9c')
+  w.T.at(0, 0, 0, .12).pose('stand', true).mood(mode === 2 ? 'shock' : 'proud'); w.T.blinkAt = 1e9; w.talkT = mode === 2 ? 1 : .0
+  if (mode === 1) { const g = don(w, .5); w.wear(w.T, g, .0, .4, -.1); g.rotation.y = -.35; g.talk(0) }
+  mode === 2 ? w.view([.14, 1.98, 3.3], [0, 1.955, 0], 16.5) : w.view([.14, 2.1, 3.3], [0, 2.14, 0], 22); settle(w); w.T.hR = [0, .12, 0, 0]; w.render(); return w.r.domElement.toDataURL('image/png')
+}
+window.banner = () => {
+  reseed(5); const W = 2560, H = 1440, w = new World(W, H); w.reset(); w.time('tag'); w.set('strand'); w.shadow = 9; w.swell = .12
+  const v = w.add(props.wave(4.6, 60), 0, 0, -13.5); v.tick(1)
+  const x = -3.35, y = .5; const b = w.add(props.shortboard(), x, y, -12.1); b.rotation.set(-1.35, 1.35, 0, 'YXZ'); w.T.at(x, y + .03, -12.1, .25).pose('surf', true).mood('shock'); w.T.sink = .2; w.talkT = .95
+  const bb = w.add(props.bodyboard()); w.G.pose({ aL: [1.5, .5, 1.2], aR: [1.5, .5, 1.2], h: [-1.2, 0, 0], lL: [.05, .1, .2], lR: [0, .1, .3] }, true).mood('dry')
+  const g = don(w, 1.35); w.scene.add(g); g.position.set(3.95, 1.28, -11.3); g.rotation.y = -.5; const p = props.post(1.3); w.scene.add(p); p.position.set(3.95, 0, -11.3)
+  w.view([0, 1.75, -1.6], [0, 1.55, -12], 45); settle(w, t => { w.prone(w.G, 2.75, -10.9, 1, -.3, bb); bb.position.y += .34; w.G.root.position.y += .34 })
+  for (let i = 0; i < 60; i++) { const a = i / 60; ball(.03 + (i % 5) * .012, '#f4fbfb', x - .9 - a * 1.5, y - .25 + Math.sin(i * 2.7) * .45 * a + .15, -12 + Math.cos(i * 1.9) * .35, w.scene) }
+  w.view([0, 1.75, -1.6], [0, 1.55, -12], 45); w.update(6, .01); w.render()
+  const c = document.createElement('canvas'); c.width = W; c.height = H; const q = c.getContext('2d'); q.drawImage(w.r.domElement, 0, 0)
+  q.textAlign = 'center'; q.textBaseline = 'middle'; q.lineJoin = 'round'; q.translate(W / 2 + 30, H / 2 - 40); q.rotate(-.035)
+  const put = (t, y, s, f) => { q.font = `${s}px Lilita`; q.lineWidth = s * .24; q.strokeStyle = '#10212e'; q.strokeText(t, 0, y + s * .035); q.fillStyle = f; q.fillText(t, 0, y) }
+  put('YESTERDAY', -78, 150, '#7df3e6'); put('WAS BETTER', 62, 150, '#ffffff'); put('BAD SURFING. GOOD FRIENDS. ONE ANGRY GULL.', 172, 38, '#ffe14d'); return c.toDataURL('image/png')
+}
+window.ready = true
+</script>

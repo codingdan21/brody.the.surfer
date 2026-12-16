@@ -45,7 +45,10 @@ def status(request_id, wait=420):
         if not r.ok or d.get("status") in ("completed", "failed") or time.time() > end:
             break
         time.sleep(15)
-    print("Status:", r.status_code, json.dumps(d, ensure_ascii=False)[:2500] or r.text[:500])
+    if not d.get("results"):
+        print("Status:", r.status_code, d.get("status"), d.get("message", ""))
+    for x in d.get("results", []):
+        print(f"{x['platform']}:", x.get("post_url") if x.get("success") else f"failed, {x.get('error_message')}")
 
 
 def main(now, dry):
