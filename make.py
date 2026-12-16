@@ -4,7 +4,7 @@
     python make.py ransom --voices   -> only the sound, for a quick listen
     python make.py --new                -> films everything in episodes/ that is not in fertig/ yet
 """
-import base64, functools, http.server, json, subprocess, sys, threading, urllib.request
+import base64, functools, http.server, json, subprocess, sys, threading, time, urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -268,8 +268,10 @@ def make(name, only_voices=False):
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-", "-i", str(wav),
                                "-vf", "scale=out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "48000",
                                "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp)], stdin=subprocess.PIPE)
+        began = time.time()
         for i in range(total):
             ff.stdin.write(base64.b64decode(page.evaluate("i => frame(i)", i).split(",", 1)[1]))
+            if i % 150 == 149: print(f"{name}: {i + 1}/{total} frames, {(time.time() - began) / (i + 1):.2f} s each", flush=True)
         ff.stdin.close()
         if ff.wait(): sys.exit("ffmpeg failed")
         tmp.rename(final); wav.unlink()
