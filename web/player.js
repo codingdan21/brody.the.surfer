@@ -33,6 +33,12 @@ function wash(g, k) { // k 0..1 covers the picture, 1..2 uncovers it
   const blob = (c, d) => { g.fillStyle = c; g.beginPath(); g.moveTo(-400, -50); if (k <= 1) { g.lineTo(1080 + d, -50); for (let y = 0; y <= 1970; y += 110) g.quadraticCurveTo(1230 + d + (y / 110 % 2 ? 70 : 0), y - 55, 1100 + d + Math.sin(y * .02) * 50, y); g.lineTo(-400, 1970) } else { g.lineTo(1500, -50); g.lineTo(1500, 1970); for (let y = 1970; y >= 0; y -= 110) g.quadraticCurveTo(-190 - d + (y / 110 % 2 ? 60 : 0), y - 55, -60 - d + Math.sin(y * .02) * 50, y) } g.fill() }
   blob('#ffffff', 60); blob('#7df3e6', 0); blob('#1b98a6', -70); g.restore()
 }
+// the line on top that makes it a meme: stays the whole time (or per shot)
+function banner(text, t) {
+  g.save(); g.font = '700 62px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; const L = text.split('\n').flatMap(l => wrap(l, 820)), h = 80, y0 = 290, k = Math.min(1, .86 + t * 1.6)
+  g.translate(W / 2, y0 + L.length * h / 2); g.scale(k, k); g.translate(-W / 2, -y0 - L.length * h / 2)
+  g.fillStyle = '#ffffff'; L.forEach((l, i) => { const w = g.measureText(l).width + 64; g.beginPath(); g.roundRect(W / 2 - w / 2, y0 + i * h - 6, w, h + 12, 24); g.fill() }); g.fillStyle = '#10212e'; L.forEach((l, i) => g.fillText(l, W / 2, y0 + i * h + h / 2 + 3)); g.restore()
+}
 window.frame = i => {
   let n = starts.findLastIndex(a => a <= i); const s = ep.shots[n], p = plan[n], f = i - starts[n], t = f / FPS, dt = 1 / FPS, T = i / FPS
   const info = { dur: p.frames / FPS, L: p.lines, k: t / (p.frames / FPS), go: (a, b) => ease((t - a) / (b - a)) }
@@ -49,9 +55,10 @@ window.frame = i => {
   s.over?.(g, t, info, w)
   // a foam wave washes one place away and the next one in
   if (s.wipe && f < 10) wash(g, 1 + f / 10); else if (ep.shots[n + 1]?.wipe && p.frames - f <= 9) wash(g, 1 - (p.frames - f) / 9)
-  if (T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
+  const bn = s.meme ?? ep.meme; if (bn) banner(bn, s.meme && n ? t : T)
+  else if (ep.kind !== 'meme' && T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
   else if (s.big && t < 1.7) words(s.big.split('\n'), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
   for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390)
-  if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false) { g.globalAlpha = .9; words([ep.tag || 'YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }
+  if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false && ep.kind !== 'meme') { g.globalAlpha = .9; words([ep.tag || 'YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }
   return out.toDataURL('image/jpeg', .93)
 }
