@@ -3,6 +3,7 @@
 python post.py          every other day: schedules it for tonight at the posting time
 python post.py --now    posts immediately
 python post.py --dry    only shows what would happen
+python post.py --status what became of the last post
 """
 import datetime as dt, json, os, subprocess, sys
 from pathlib import Path
@@ -34,6 +35,19 @@ def find_profile():
     sys.exit(f"The Instagram account {CFG['instagram']} is not connected in Upload-Post yet (Manage Users).")
 
 
+def status(request_id, wait=420):
+    """Waits until every platform has answered and prints the links."""
+    import time
+    end = time.time() + wait
+    while True:
+        r = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": request_id}, timeout=60)
+        d = r.json() if r.ok else {}
+        if not r.ok or d.get("status") in ("completed", "failed") or time.time() > end:
+            break
+        time.sleep(15)
+    print("Status:", r.status_code, json.dumps(d, ensure_ascii=False)[:2500] or r.text[:500])
+
+
 def main(now, dry):
     done, zone = json.loads(DONE.read_text("utf-8")), ZoneInfo(CFG["timezone"])
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
@@ -62,10 +76,16 @@ def main(now, dry):
         return print("The free uploads for this month are used up. Trying again tomorrow.")
     if not r.ok:
         sys.exit("Not posted.")
-    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat()}], indent=1), "utf-8")
+    request_id = r.json().get("request_id")
+    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id}], indent=1), "utf-8")
+    if request_id and (now or late):
+        status(request_id)
     if len(ready) == 3 and os.environ.get("GITHUB_REPOSITORY"):
         subprocess.run(["gh", "issue", "create", "--repo", os.environ["GITHUB_REPOSITORY"], "--title", "Only 2 episodes left", "--body", "Ask Claude for new episodes."])
 
 
 if __name__ == "__main__":
-    main("--now" in sys.argv, "--dry" in sys.argv)
+    if "--status" in sys.argv:
+        status(json.loads(DONE.read_text("utf-8"))[-1]["request_id"])
+    else:
+        main("--now" in sys.argv, "--dry" in sys.argv)

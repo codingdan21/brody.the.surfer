@@ -1,0 +1,11 @@
+name: Check last post
+on:
+  push: { paths: ["check.txt"] }
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python3 post.py --status
+        env: { UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
