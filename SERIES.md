@@ -75,8 +75,15 @@ The trip is over, the money is gone. Each film puts the friendship under a small
 ### Things the viewer now knows
 Gary was a dentist ("You never asked"). Linda was world champion. The check-in clerk loves Kevin and reports from the press room (her memes: *So you fell off*, *That one was always there*). "You can talk now" is Gary's way of saying I love you.
 
-## Season 4, ideas
-Steve runs for mayor of the beach. Brody's mother visits and surfs nothing but cleans everything. The clerk finally meets Kevin and is told the truth. The shark wants to learn to surf. A film crew wants Brody, but only as a stunt double for a tree. Gary loses the notebook and Brody fills in the missing pages from memory, wrongly. The van dies: one night, one hill, one push. Brody is 70: one more.
+## Season 4: Family (started)
+| Nr | Title | The wish | What really happens |
+|---|---|---|---|
+| 20 | **Mama** | Hide from his mother that he is not a doctor | She has known since he was six. "Your father is a doctor. He has not laughed since ninety-two" |
+| 21 | **The Van** | Save the van, or say goodbye | Nobody was in the van. She surfs the best wave of the season |
+
+Ideas: Steve runs for mayor of the beach. The clerk finally meets Kevin and is told the truth. The shark wants to learn to surf. A film crew wants Brody, but only as a stunt double for a tree. Gary loses the notebook and Brody fills in the missing pages from memory, wrongly. Brody is 70: one more.
+
+**Before writing more: read `STATS.md`.** There are films until the end of January. The next ones should look like the ones people send to each other.
 
 ## Tone
 Dry, kind, a little melancholy under the silliness. Nobody is stupid, they are only proud. No real people, brands or clubs. Nobody is humiliated without getting something back.
