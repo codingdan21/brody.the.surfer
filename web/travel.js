@@ -93,6 +93,12 @@ Object.assign(World.prototype, {
     this.flat = 0; box(40, .1, 30, '#d9e0e3', 0, -.05, 0, this.add(new T.Group())); const g = this.add(new T.Group()); for (let i = -9; i < 10; i++) { const l = box(.03, .012, 30, '#c3ccd0', i * 1.6, 0, 0, g); l.castShadow = false } box(40, 6, .2, '#eef3f5', 0, 3, -5.2, g)
     for (let i = -3; i < 4; i++) { const w = box(2.9, 2.7, .05, new T.MeshBasicMaterial({ color: '#9fdcf5' }), i * 3.3, 2.1, -5.05, g); w.castShadow = false; box(.12, 2.8, .12, '#a9b5ba', i * 3.3 + 1.55, 2.1, -5, g) } box(3.6, .62, .12, sign(text, 3.6, .62, '#10212e', '#ffd21f', 150), -.2, 4.05, -4.6, g); return g
   },
+  pool(text = 'WAVE WORLD') { // a beach for people who like schedules
+    const tex = canvasTex(256, 256, (q, W, H) => { q.fillStyle = '#f4fafb'; q.fillRect(0, 0, W, H); q.strokeStyle = '#b9d3da'; q.lineWidth = 7; q.strokeRect(0, 0, W, H) }, 44, 26); const f = box(40, .04, 24, new T.MeshStandardMaterial({ map: tex, roughness: .5 }), 0, .04, 12, this.add(new T.Group())); f.rotation.x = -.06; f.position.y = .06 * 12 + .03; f.castShadow = false
+    const g = this.add(new T.Group()); const wl = box(90, 13, .4, '#cfeaf0', 0, 6.4, -27, g); wl.castShadow = false; for (let i = -9; i < 10; i++) { const p = box(1.6, 5.2, .1, new T.MeshBasicMaterial({ color: '#f3fcff' }), i * 4.6, 8.6, -26.7, g); p.castShadow = false } const st = box(90, .7, .1, '#1b98a6', 0, 4.9, -26.7, g); st.castShadow = false
+    const s = box(10.5, 2.2, .12, sign(text, 10.5, 2.2, '#1b98a6', '#ffffff', 170), 0, 9.3, -26.5, g); s.castShadow = false
+    for (let i = -4; i < 5; i++) ball(.15, i % 2 ? '#e8483f' : '#ffffff', i * .75, .1, -1.4, g); return g
+  },
   cabin() { this.flat = 0; const g = this.add(new T.Group()); box(20, .1, 12, '#57656e', 0, -.05, 0, g); return g },
   place(p) { // recolours the beach and puts up scenery
     const sand = this.sandM ??= this.beach.children.find(o => o.isMesh && o !== this.sea).material, tint = { iceland: '#4c5157', portugal: '#fff1da', island: '#fff6e0' }[p] || '#ffffff'; sand.color.set(tint)
