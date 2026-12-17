@@ -40,7 +40,7 @@ Short films, 9 to 15 seconds. Numbers from 101 up, file names start with `m-`.
 - Seasonal ones have to get the number of the right Wednesday or Friday (`config.json`).
 
 ## New fields
-`comment` (first comment under the post, a real question), `kind` (`story` or `meme`). Stories: at least 62 seconds.
+`comment` (first comment under the post, a real question), `kind` (`story` or `meme`). Lengths: see the length test in `WEEKLY.md`.
 
 ## New people and things (web/travel.js)
 `dude({ base, skin, lid, hair, suit, bun, goatee, bald, beard, scale, name })` makes a new person. `w.wetsuit()`, `w.frost(f, n)`, `w.pool(text)`.

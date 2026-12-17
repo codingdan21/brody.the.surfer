@@ -57,7 +57,7 @@ window.frame = i => {
   if (s.wipe && f < 10) wash(g, 1 + f / 10); else if (ep.shots[n + 1]?.wipe && p.frames - f <= 9) wash(g, 1 - (p.frames - f) / 9)
   const bn = s.meme ?? ep.meme; if (bn) banner(bn, s.meme && n ? t : T)
   else if (ep.kind !== 'meme' && T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
-  else if (s.big && t < 1.7) words(s.big.split('\n'), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
+  else if (s.big && t < 1.7) words((g.font = '112px Lilita', s.big.split('\n').flatMap(l => wrap(l, 930))), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
   for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390)
   if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false && ep.kind !== 'meme') { g.globalAlpha = .9; words([ep.tag || 'YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }
   return out.toDataURL('image/jpeg', .93)

@@ -1,25 +1,65 @@
-"""Asks how every film is doing and writes STATS.md. Claude reads it to decide what to make more of."""
-import datetime as dt, json, os
+"""Asks every day how every film is doing. STATS.md is for reading, stats.json keeps everything (also the numbers after 7 days, so films of different age can be compared)."""
+import datetime as dt, json, statistics
 from pathlib import Path
 
 import requests
-from post import API, CFG, KEY, find_profile
+from post import API, KEY, find_profile
 
 ROOT = Path(__file__).parent
-user, _ = find_profile()
-ask = lambda path, **q: (lambda r: r.json() if r.ok else {})(requests.get(f"{API}/{path}", headers=KEY, params=q, timeout=120))
-kinds = {i["name"]: i.get("kind", "story") for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json"))}
-L = [f"# How the films are doing ({dt.date.today():%d %b %Y})", ""]
-acc = ask(f"analytics/{user}", platforms="instagram,youtube")
-for p in ("instagram", "youtube"):
-    a = acc.get(p) or {}
-    L.append(f"**{p}**: " + ", ".join(f"{k} {a[k]}" for k in ("followers", "views", "reach", "shares", "saves", "average_view_duration_seconds") if a.get(k) is not None))
-L += ["", "| Film | Kind | Posted | Platform | Views | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped |", "|---|---|---|---|---|---|---|---|---|---|---|"]
-for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
-    r = ask(f"uploadposts/post-analytics/{d['request_id']}") if d.get("request_id") else {}
-    for p, x in (r.get("platforms") or {}).items():
-        m = x.get("post_metrics") or {}; v = m.get("views") or 0; g = lambda k: m.get(k) if m.get(k) is not None else ""
-        rate = f"{1000 * (m.get('shares') or 0) / v:.1f}" if v else ""
-        L.append(f"| {d['name']} | {kinds.get(d['name'], '')} | {d['date']} | {p} | {v} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} |")
-(ROOT / "STATS.md").write_text("\n".join(L) + "\n", "utf-8")
-print("\n".join(L))
+GROUPS = {"story": [("up to 32 s", 0, 32), ("33 to 54 s", 33, 54), ("55 to 78 s", 55, 78), ("over 78 s", 79, 9999)],
+          "meme": [("up to 10 s", 0, 10), ("11 to 18 s", 11, 18), ("over 18 s", 19, 9999)]}
+
+
+def ask(path, **q):
+    r = requests.get(f"{API}/{path}", headers=KEY, params=q, timeout=120)
+    return r.json() if r.ok else {}
+
+
+def main(today=None):
+    today = today or dt.date.today()
+    user, _ = find_profile()
+    card = {i["name"]: i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json"))}
+    store = ROOT / "stats.json"
+    S = json.loads(store.read_text("utf-8")) if store.exists() else {}
+    acc = ask(f"analytics/{user}", platforms="instagram,youtube,tiktok")
+    L = [f"# How the films are doing ({today:%d %b %Y})", ""]
+    for p in ("instagram", "youtube", "tiktok"):
+        a = acc.get(p) or {}
+        got = [f"{k} {a[k]}" for k in ("followers", "views", "reach", "shares", "saves", "average_view_duration_seconds") if a.get(k) is not None]
+        if got:
+            L.append(f"**{p}**: " + ", ".join(got) + "  ")
+    L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped |", "|" + "---|" * 13]
+    week = {}
+    for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
+        c = card.get(d["name"], {}); age = (today - dt.date.fromisoformat(d["date"])).days
+        r = ask(f"uploadposts/post-analytics/{d['request_id']}") if d.get("request_id") else {}
+        for p, x in (r.get("platforms") or {}).items():
+            m = x.get("post_metrics") or {}
+            e = S.setdefault(d["name"], {}).setdefault(p, {})
+            if m:
+                e["now"] = m
+                if 7 <= age <= 9 and "day7" not in e:
+                    e["day7"] = m
+            m = e.get("now") or {}; v = m.get("views") or 0; g = lambda k: m.get(k) if m.get(k) is not None else ""
+            rate = f"{1000 * (m.get('shares') or 0) / v:.1f}" if v else ""
+            d7 = (e.get("day7") or {}).get("views")
+            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {d['date']} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} |")
+            if e.get("day7") and c.get("seconds"):
+                name = next(n for n, a, b in GROUPS[c.get("kind", "story")] if a <= c["seconds"] <= b)
+                week.setdefault((p, c.get("kind", "story"), name), []).append(e["day7"])
+    L += ["", "## Which length works?", "Numbers after 7 days, always the middle film of the group (so one lucky hit does not decide). Compare only inside one platform and one kind. Fewer than 4 films: too early to say.", "",
+          "| Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Enough? |", "|" + "---|" * 7]
+    for p in ("instagram", "youtube", "tiktok"):
+        for k in ("story", "meme"):
+            for n, _, _ in GROUPS[k]:
+                M = week.get((p, k, n))
+                if M:
+                    sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]
+                    L.append(f"| {p} | {k} | {n} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {'yes' if len(M) >= 4 else 'too early'} |")
+    store.write_text(json.dumps(S, indent=1), "utf-8")
+    (ROOT / "STATS.md").write_text("\n".join(L) + "\n", "utf-8")
+    print("\n".join(L))
+
+
+if __name__ == "__main__":
+    main()

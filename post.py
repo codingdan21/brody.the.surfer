@@ -104,6 +104,8 @@ def main(now, dry):
     if not now and done and done[-1]["date"] == today.date().isoformat():
         return print("Today's film is already out.")  # never two on one day
     kind, clock = slot or ("story", "20:00")
+    first = CFG.get("next", [])  # films that jump the queue, for example length tests
+    ready.sort(key=lambda i: (first.index(i["name"]) if i["name"] in first else len(first), i["nr"]))
     ep = next((i for i in ready if i.get("kind", "story") == kind), ready[0])
     hour, minute = map(int, clock.split(":"))
     when = today.replace(hour=hour, minute=minute, second=0, microsecond=0)

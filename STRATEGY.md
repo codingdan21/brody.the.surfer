@@ -12,11 +12,11 @@ Five films a week, never two on one day.
 | Sun | Story | 17:00 | 16:00 | 11:00 |
 
 - **Why five:** studies see the biggest jump in reach per post at 3 to 5 a week. More still grows an account, with less per film.
-- **Why these hours:** evening in Europe, lunch to afternoon on the US east coast. This is a starting guess. `STATS.md` (every Monday) decides after four weeks.
+- **Why these hours:** evening in Europe, lunch to afternoon on the US east coast. This is a starting guess. `STATS.md` (new every morning) decides after four weeks.
 
 ## Two kinds of film
-- **Story** (from season 3 on: 62 to 75 seconds, because TikTok only pays above one minute). Characters, places, a reason to follow.
-- **Meme** (10 to 20 seconds, one joke everybody knows, ends where it starts so it loops). Reason to send it to a friend.
+- **Story** (20 to 95 seconds, different lengths on purpose until we know what works; TikTok only pays above one minute). Characters, places, a reason to follow.
+- **Meme** (6 to 28 seconds, also tested, one joke everybody knows, ends where it starts so it loops). Reason to send it to a friend.
 
 ## What every film must do
 1. First second: something is already wrong.

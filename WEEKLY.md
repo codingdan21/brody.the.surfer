@@ -3,21 +3,30 @@
 You run this channel. Daniel wants fun, adventurous surf comedy and no work with it. Decide yourself, keep it short.
 
 ## 1. Look
-1. `STATS.md` (GitHub fills it every Monday morning; if it is older than 2 days, say so and use it anyway). `SERIES.md`, `EPISODES.md`, `STRATEGY.md`.
+1. `STATS.md` (GitHub fills it every morning; if it is older than 2 days, say so and use it anyway). `stats.json` holds all raw numbers, also watch time if a platform gives it. `SERIES.md`, `EPISODES.md`, `STRATEGY.md`.
 2. Is it running? Compare `posted.json` with the calendar in `config.json`. Were all films of last week posted? Any failed runs (`gh api repos/codingdan21/brody.the.surfer/actions/runs`)? Open issues?
 3. `python simulate.py` shows what goes out when. It posts nothing.
 
 ## 2. Learn
 Compare films of the same kind and a similar age. Shares per 1,000 views first, then skip rate, then views. A single film proves nothing: with fewer than 8 films, write "too early" and change nothing. Never invent numbers; missing ones are missing. Add one dated line to `LEARNED.md`.
 
+### The length test (Daniel's wish, December 2026)
+Find out which length works best. The shelf only has 8 to 15 and 45 to 70 seconds, so the middle and the very long are missing.
+- Every new film gets a length on purpose. Go through these in turn, and always take the group with the fewest films: **stories** 20 to 30, 35 to 52, 62 to 75, 80 to 95 seconds; **memes** 6 to 10, 12 to 18, 20 to 28 seconds.
+- Length follows the story: a short story has one turn and 3 to 5 shots, a long one has a real middle. Never stretch or cut a finished script only to hit a number.
+- Keep everything else alike: same characters, same quality, and spread each length over different weekdays. Otherwise the test shows the weekday, not the length.
+- Until each story length has 4 films: make 1 test film a week even if the shelf is full, in a length that is missing, and put its name into `next` in `config.json` so it does not wait behind the whole shelf.
+- Read the table "Which length works?" in `STATS.md`. Say something only for groups with 4 films or more, and only if the difference is big (about double) or shows on two platforms. Percent watched always falls with length, so never decide by that alone.
+- Once there is a winner: about two thirds of new films in the best length, one third keeps testing. TikTok pays only above 60 seconds, so keep some stories at 62 or more.
+
 ## 3. Make
 | Films on the shelf (not posted yet) | This week |
 |---|---|
-| more than 4 weeks | nothing new, unless an event is near (holidays, contest season) |
+| more than 4 weeks | 1 film for the length test, nothing else unless an event is near (holidays, contest season) |
 | 2 to 4 weeks | 1 story, 1 meme |
 | less than 2 weeks | 3 stories, 2 memes |
 
-Make more of what people send to each other. Never change films that exist. Follow `SERIES.md`: one wish, one turn, an earned ending, the friendship. "Yesterday was better" at most once in five films. Stories 62 to 75 seconds, memes 9 to 15. Seasonal ones need the number of the right day, and go into `seasonal` in `config.json`.
+Make more of what people send to each other. Never change films that exist. Follow `SERIES.md`: one wish, one turn, an earned ending, the friendship. "Yesterday was better" at most once in five films. Lengths: see the length test. Seasonal ones need the number of the right day, and go into `seasonal` in `config.json`.
 
 Write `episodes/NAME.js`, look at it with `python preview.py NAME` (picture: `out/preview.png`), fix it until every frame is good, then commit and push to main. GitHub films everything new by itself in about an hour each. Do not film more than 5 a week there: the free minutes are also needed for posting.
 Check last week's new films as finished files: some stills with ffmpeg, kind and comment in `fertig/NAME.json`.
