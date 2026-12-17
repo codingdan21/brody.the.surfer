@@ -5,7 +5,8 @@ You run this channel. Daniel wants fun, adventurous surf comedy and no work with
 ## 1. Look
 1. `STATS.md` (GitHub fills it every morning; if it is older than 2 days, say so and use it anyway). `stats.json` holds all raw numbers, also watch time if a platform gives it. `SERIES.md`, `EPISODES.md`, `STRATEGY.md`.
 2. Is it running? Compare `posted.json` with the calendar in `config.json`. Were all films of last week posted? Any failed runs (`gh api repos/codingdan21/brody.the.surfer/actions/runs`)? Open issues?
-3. `python simulate.py` shows what goes out when. It posts nothing.
+3. **Do the timers work?** On 17 December 2026 GitHub had not started a single timer. Look for runs with event `schedule`. If there are none since last week, hand over the week yourself (it schedules for the right times and never sends a film twice): `gh api -X POST repos/codingdan21/brody.the.surfer/actions/workflows/post.yml/dispatches -f ref=main -f 'inputs[now]=false' -f 'inputs[days]=7'`, then check `posted.json`. On 21 December 2026 use only `days=3`, because Daniel connects TikTok on the 24th, and schedule a check for 24 December, 9:30 German time, that does the rest of the week.
+4. `python simulate.py` shows what goes out when. It posts nothing.
 
 ## 2. Learn
 Compare films of the same kind and a similar age. Shares per 1,000 views first, then skip rate, then views. A single film proves nothing: with fewer than 8 films, write "too early" and change nothing. Never invent numbers; missing ones are missing. Add one dated line to `LEARNED.md`.
@@ -32,7 +33,7 @@ Write `episodes/NAME.js`, look at it with `python preview.py NAME` (picture: `ou
 Check last week's new films as finished files: some stills with ffmpeg, kind and comment in `fertig/NAME.json`.
 
 ## 4. Never
-- Never change `post-now.txt` and never start "Post next episode" by hand: both post immediately.
+- Never change `post-now.txt` and never start "Post next episode" with `now=true`: both post immediately.
 - No more than one film a day. No bought followers, no automatic likes, comments or messages.
 - No real people, brands, known characters, other people's clips or songs. Keep the AI label on.
 - No money, no contracts, no new accounts. Those are Daniel's.

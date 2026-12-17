@@ -92,17 +92,20 @@ def catch_up(done, today, dry):
         print(f"TikTok catches up: {ep['title']}")
 
 
-def main(now, dry):
+def main(now, dry, ahead=0):
+    """ahead: hand over the film of a later day (0 = today)."""
     done, zone = json.loads(DONE.read_text("utf-8")), ZoneInfo(CFG["timezone"])
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
+    if ahead:
+        today = (today + dt.timedelta(days=ahead)).replace(hour=0, minute=0, second=0, microsecond=0)
     ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names), key=lambda i: i["nr"])
     if not ready:
         return print("No finished episode waiting.")
     slot = CFG["calendar"].get(today.strftime("%a"))
     if not now and not slot:
         return catch_up(done, today, dry)
-    if not now and done and done[-1]["date"] == today.date().isoformat():
-        return print("Today's film is already out.")  # never two on one day
+    if not now and any(d["date"] == today.date().isoformat() for d in done):
+        return print(f"The film for {today:%d.%m.} is already handed over.")  # never two on one day
     kind, clock = slot or ("story", "20:00")
     first = CFG.get("next", [])  # films that jump the queue, for example length tests
     ready.sort(key=lambda i: (first.index(i["name"]) if i["name"] in first else len(first), i["nr"]))
@@ -131,5 +134,8 @@ def main(now, dry):
 if __name__ == "__main__":
     if "--status" in sys.argv:
         status(json.loads(DONE.read_text("utf-8"))[-1]["request_id"])
+    elif "--days" in sys.argv:  # reserve for the timers: today and the next days in one go
+        for n in range(min(7, int(sys.argv[sys.argv.index("--days") + 1]))):
+            main(False, "--dry" in sys.argv, n)
     else:
         main("--now" in sys.argv, "--dry" in sys.argv)
