@@ -38,7 +38,7 @@ def main(today=None):
             e = S.setdefault(d["name"], {}).setdefault(p, {})
             if m:
                 e["now"] = m
-                if 7 <= age <= 9 and "day7" not in e:
+                if 7 <= age <= 13 and "day7" not in e:
                     e["day7"] = m
             m = e.get("now") or {}; v = m.get("views") or 0; g = lambda k: m.get(k) if m.get(k) is not None else ""
             rate = f"{1000 * (m.get('shares') or 0) / v:.1f}" if v else ""
