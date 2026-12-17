@@ -9,5 +9,7 @@
     "Fri": ["meme", "21:00"],
     "Sun": ["story", "17:00"]
   },
+  "tiktok_calm_days": 14,
+  "seasonal": ["m-dear-santa", "m-new-year"],
   "hashtags": "#surfing #surfhumor #bodyboarding #animation #comedy"
 }

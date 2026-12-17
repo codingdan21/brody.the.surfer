@@ -74,8 +74,12 @@ def send(ep, data):
 
 def catch_up(done, today, dry):
     """A day without a new film: TikTok, if it was connected later, gets the oldest film it has not seen."""
-    old = next((d for d in done if "tiktok" not in d.get("platforms", []) and not d.get("tiktok")), None)
-    if dry or not old:
+    old = next((d for d in done if "tiktok" not in d.get("platforms", []) and not d.get("tiktok") and d["name"] not in CFG.get("seasonal", [])), None)
+    first = next((d["date"] for d in done if "tiktok" in d.get("platforms", [])), None)
+    calm = not first or (today.date() - dt.date.fromisoformat(first)).days < CFG.get("tiktok_calm_days", 14)
+    if any(d.get("tiktok") == today.date().isoformat() for d in done):
+        return print("TikTok already caught up today.")
+    if dry or not old or calm:  # a young TikTok account only gets the new films at first
         return print("No film planned for today.")
     user, platforms = find_profile()
     if "tiktok" not in platforms:
