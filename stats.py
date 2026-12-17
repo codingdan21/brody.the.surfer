@@ -28,7 +28,7 @@ def main(today=None):
         got = [f"{k} {a[k]}" for k in ("followers", "views", "reach", "shares", "saves", "average_view_duration_seconds") if a.get(k) is not None]
         if got:
             L.append(f"**{p}**: " + ", ".join(got) + "  ")
-    L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped |", "|" + "---|" * 13]
+    L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched |", "|" + "---|" * 14]
     week = {}
     for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
         c = card.get(d["name"], {}); age = (today - dt.date.fromisoformat(d["date"])).days
@@ -42,20 +42,21 @@ def main(today=None):
                     e["day7"] = m
             m = e.get("now") or {}; v = m.get("views") or 0; g = lambda k: m.get(k) if m.get(k) is not None else ""
             rate = f"{1000 * (m.get('shares') or 0) / v:.1f}" if v else ""
+            w = m.get("avg_watch_seconds"); w = f"{w:.0f} s ({100 * w / c['seconds']:.0f} %)" if w and c.get("seconds") else ""
             d7 = (e.get("day7") or {}).get("views")
-            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {d['date']} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} |")
+            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {d['date']} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} | {w} |")
             if e.get("day7") and c.get("seconds"):
                 name = next(n for n, a, b in GROUPS[c.get("kind", "story")] if a <= c["seconds"] <= b)
                 week.setdefault((p, c.get("kind", "story"), name), []).append(e["day7"])
     L += ["", "## Which length works?", "Numbers after 7 days, always the middle film of the group (so one lucky hit does not decide). Compare only inside one platform and one kind. Fewer than 4 films: too early to say.", "",
-          "| Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Enough? |", "|" + "---|" * 7]
+          "| Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Seconds watched (middle) | Enough? |", "|" + "---|" * 8]
     for p in ("instagram", "youtube", "tiktok"):
         for k in ("story", "meme"):
             for n, _, _ in GROUPS[k]:
                 M = week.get((p, k, n))
                 if M:
                     sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]
-                    L.append(f"| {p} | {k} | {n} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {'yes' if len(M) >= 4 else 'too early'} |")
+                    L.append(f"| {p} | {k} | {n} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {statistics.median(m.get('avg_watch_seconds') or 0 for m in M):.0f} | {'yes' if len(M) >= 4 else 'too early'} |")
     store.write_text(json.dumps(S, indent=1), "utf-8")
     (ROOT / "STATS.md").write_text("\n".join(L) + "\n", "utf-8")
     print("\n".join(L))
