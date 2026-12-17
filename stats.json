@@ -2,8 +2,8 @@
  "ransom": {
   "youtube": {
    "now": {
-    "views": 704,
-    "likes": 6,
+    "views": 974,
+    "likes": 7,
     "comments": 0,
     "favorites": 0,
     "watch_time_minutes": 0,
@@ -21,21 +21,21 @@
     "likes": 38,
     "comments": 0,
     "media_product_type": "REELS",
-    "views": 1995,
-    "impressions": 1995,
-    "reach": 1464,
+    "views": 2003,
+    "impressions": 2003,
+    "reach": 1466,
     "saves": 2,
     "shares": 0,
     "likes_insight": 38,
     "comments_insight": 0,
     "total_interactions": 40,
-    "ig_reels_avg_watch_time": 26438,
-    "ig_reels_video_view_total_time": 39366434,
+    "ig_reels_avg_watch_time": 26394,
+    "ig_reels_video_view_total_time": 39486268,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 26.2,
-    "avg_watch_seconds": 26.438,
-    "watch_time_seconds": 39366.434
+    "reels_skip_rate": 26.3,
+    "avg_watch_seconds": 26.394,
+    "watch_time_seconds": 39486.268
    }
   }
  }
