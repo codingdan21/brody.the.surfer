@@ -1,7 +1,7 @@
 import { props, T, ball, mix, ease, clamp } from '../web/world.js'
 import { linda } from '../web/more.js'
 import { kevin } from '../web/travel.js'
-// Brody explains the sea to somebody.
+// Brody explains the sea to somebody. (filmed again: long title now fits)
 const V = (x, y, z) => new T.Vector3(x, y, z)
 const C = [[0, 2.0, 12.8], [.02, 1.48, 4.5], 32]
 const PINK = '#d43d8f'

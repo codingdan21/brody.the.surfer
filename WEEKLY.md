@@ -26,7 +26,7 @@ Find out which length works best. The shelf only has 8 to 15 and 45 to 70 second
 | 2 to 4 weeks | 1 story, 1 meme |
 | less than 2 weeks | 3 stories, 2 memes |
 
-Make more of what people send to each other. Never change films that exist. Follow `SERIES.md`: one wish, one turn, an earned ending, the friendship. "Yesterday was better" at most once in five films. Lengths: see the length test. Seasonal ones need the number of the right day, and go into `seasonal` in `config.json`.
+Make more of what people send to each other. Never change the story, length or jokes of films that exist. But always repair real flaws (cut-off text, wrong sound, broken picture) in films that are not posted yet, without asking: Daniel said "yes fix always" (17 December 2026). To film one again, delete `fertig/NAME.mp4` and `fertig/NAME.json`, change the script and push. Tell him in the report. Follow `SERIES.md`: one wish, one turn, an earned ending, the friendship. "Yesterday was better" at most once in five films. Lengths: see the length test. Seasonal ones need the number of the right day, and go into `seasonal` in `config.json`.
 
 Write `episodes/NAME.js`, look at it with `python preview.py NAME` (picture: `out/preview.png`), fix it until every frame is good, then commit and push to main. GitHub films everything new by itself in about an hour each. Do not film more than 5 a week there: the free minutes are also needed for posting.
 Check last week's new films as finished files: some stills with ffmpeg, kind and comment in `fertig/NAME.json`.

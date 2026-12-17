@@ -1,6 +1,6 @@
 import { props, T, ball, mix, ease, clamp } from '../web/world.js'
 import { cast, dude, kevin } from '../web/travel.js'
-// Somebody finally noticed Gary.
+// Somebody finally noticed Gary. (filmed again: long title now fits)
 const V = (x, y, z) => new T.Vector3(x, y, z)
 const C = [[0, 2.05, 12.8], [.02, 1.5, 4.5], 32]
 const boss = (w, x, z, yaw) => { const f = w.p = w.actor(dude({ skin: '#e9b792', lid: '#cf9b74', hair: '#22272b', suit: '#2c3440', name: 'P' }), x, z, yaw); const sh = new T.Group(); f.torso.add(sh); const m = new T.MeshStandardMaterial({ color: '#2c3440', roughness: .7 }); f.torso.children[0].material = m; for (const k of ['aL', 'aR', 'eL', 'eR']) f.j[k].children.forEach(o => { if (o.isMesh) o.material = m }); f.torso.children.forEach(o => { if (o.material && ['b5654f', '5b3a26', 'ffffff'].includes(o.material.color?.getHexString())) o.visible = false }); const t = new T.Mesh(new T.BoxGeometry(.05, .3, .012), new T.MeshStandardMaterial({ color: '#e8483f' })); t.position.set(0, .38, .135); f.torso.add(t); const s = props.shades(); s.scale.setScalar(1.15); s.position.set(0, .075, .25); f.head.add(s); f.mood('normal'); return f }
