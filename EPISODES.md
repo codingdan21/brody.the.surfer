@@ -30,3 +30,21 @@ Read `SERIES.md` first. Places and travel props are in `web/travel.js`.
 - `tag` is the small line at the very end.
 - Figures gesture by themselves while they talk, as long as their hands are free.
 - Two people next to each other need about 2.5 m of picture width. Check with `python preview.py NAME`.
+
+## Memes (kind: 'meme')
+Short films, 9 to 15 seconds. Numbers from 101 up, file names start with `m-`.
+- `meme: 'text'` on the episode (stays all the time) or on a shot (changes). No title, no end line.
+- Heads must stay below the banner: aim the camera at y 1.7 (`[[0, 2.05, 12.9], [.02, 1.7, 4.5], 32]`).
+- One joke, two or three shots, the last line at most three words. End in silence for about 1.3 seconds, so it loops.
+- Formats that work: "How I think / how I actually", "Things every X has heard", "POV: ...", a list that gets worse, an interview with one wrong answer.
+- Seasonal ones have to get the number of the right Wednesday or Friday (`config.json`).
+
+## New fields
+`comment` (first comment under the post, a real question), `kind` (`story` or `meme`). Stories: at least 62 seconds.
+
+## New people and things (web/travel.js)
+`dude({ base, skin, lid, hair, suit, bun, goatee, bald, beard, scale, name })` makes a new person. `w.wetsuit()`, `w.frost(f, n)`, `w.pool(text)`.
+Props: signpost(text), page(lines), monument, bush, bucket, card(text), mike, contract, podium, trophy, aurora (tick), steam (tick), icicle, barrel (tick).
+
+## Filming without using GitHub minutes
+`film.sh` (in the repo) films on the computer where Claude works and puts the finished film on the shelf. About 0.55 seconds per frame there, about 1.7 on GitHub. A private repository has a monthly limit of free minutes, and posting needs them too. So: film there whenever possible, GitHub is the reserve.

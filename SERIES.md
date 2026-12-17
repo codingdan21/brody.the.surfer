@@ -60,8 +60,23 @@ One bet, one van, seven stops. Each film works alone. Together they are one stor
 - **Kevin:** the board. Broken in 7, taped in 8, still in one piece (just) in 13. He is the third friend.
 - **"Yesterday was better":** Brody says it in 6 as an excuse. Then hardly at all. In 13 he starts the sentence and cannot finish it.
 
-## Season 3, ideas
-Brody has to teach a surf school class. Steve runs for mayor. Linda surfs better than both. Gary is asked to turn professional. A wave pool in a German industrial estate. The contest where they have to surf against each other. Brody's mother visits. The flat spell: 40 days, no waves, one van.
+## Season 3: Home
+The trip is over, the money is gone. Each film puts the friendship under a small, everyday weight. At the end they have to surf against each other.
+
+| Nr | Title | The wish | What really happens |
+|---|---|---|---|
+| 14 | **Surf School** | Earn money with talking | He teaches one man to stand for one second, and cries |
+| 15 | **Flat** | A wave. Any wave | Forty days without one. It would be boring with anyone else |
+| 16 | **Linda** | Explain the sea to a beginner | World champion, ninety-four. She and Gary surf at five, that is where he goes |
+| 17 | **Perfect Waves** | Perfect waves every eight seconds | Nothing to complain about. Unbearable |
+| 18 | **The Offer** | Be happy for Gary | Gary would have to talk. "Then you want half" |
+| 19 | **The Final** | Let the other one win | They share a board. Grandma wins with fourteen waves |
+
+### Things the viewer now knows
+Gary was a dentist ("You never asked"). Linda was world champion. The check-in clerk loves Kevin and reports from the press room (her memes: *So you fell off*, *That one was always there*). "You can talk now" is Gary's way of saying I love you.
+
+## Season 4, ideas
+Steve runs for mayor of the beach. Brody's mother visits and surfs nothing but cleans everything. The clerk finally meets Kevin and is told the truth. The shark wants to learn to surf. A film crew wants Brody, but only as a stunt double for a tree. Gary loses the notebook and Brody fills in the missing pages from memory, wrongly. The van dies: one night, one hill, one push. Brody is 70: one more.
 
 ## Tone
 Dry, kind, a little melancholy under the silliness. Nobody is stupid, they are only proud. No real people, brands or clubs. Nobody is humiliated without getting something back.
