@@ -1,5 +1,5 @@
 """python remove.py NAME : takes a posted film down where Upload-Post can (YouTube yes, Instagram and TikTok no: those by hand in the app)."""
-import json, sys
+import json, re, sys
 from pathlib import Path
 
 import requests
@@ -16,6 +16,14 @@ for p in ("youtube", "facebook", "x", "bluesky", "linkedin"):
         continue
     r = requests.get(f"{API}/uploadposts/post-analytics/cached", headers=KEY, params={"user": user, "platform": p, "limit": 50}, timeout=120)
     ids = [x["post_id"] for x in (r.json().get("posts") or []) if x.get("request_id") == entry["request_id"]] if r.ok else []
+    if not ids:  # too new for the cache: read the id from the upload status
+        st = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": entry["request_id"]}, timeout=60)
+        print("status:", st.status_code, st.text[:1500])
+        for m in re.finditer(r'"' + p + r'".{0,600}?(?:post_id|platform_post_id|video_id)"\s*:\s*"([^"]+)"', st.text, re.S):
+            ids.append(m.group(1))
+        if p == "youtube":
+            ids += re.findall(r"(?:youtu\.be/|watch\?v=|shorts/)([A-Za-z0-9_-]{11})", st.text)
+        ids = list(dict.fromkeys(ids))
     for i in ids:
         q = requests.post(f"{API}/uploadposts/posts/unpublish", headers=KEY, json={"platform": p, "user": user, "post_id": i}, timeout=120)
         print(p, i, q.status_code, q.text[:300])
