@@ -10,7 +10,7 @@ let w, ep, plan, cur = -1, starts
 window.load = async name => {
   await document.fonts.load('80px Lilita'); await document.fonts.load('700 60px Fredoka')
   ep = (await import(`/episodes/${name}.js`)).default
-  return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', angle: ep.angle || '', hook: ep.hook || '', shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
+  return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', angle: ep.angle || '', hook: ep.hook || '', tags: ep.tags || [], shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
 }
 window.start = p => { plan = p; reseed(ep.nr); w = new World(W, H); let t = 0; starts = plan.map(s => { const a = t; t += s.frames; return a }); cur = -1; return t }
 

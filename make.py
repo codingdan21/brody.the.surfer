@@ -275,7 +275,7 @@ def make(name, only_voices=False):
         plan, sound = plan_audio(ep)
         wav = OUT / f"{name}.wav"
         wavfile.write(wav, SR, (sound * 32767).astype(np.int16))
-        (OUT / f"{name}.json").write_text(json.dumps({"nr": ep["nr"], "title": ep["title"], "caption": ep["caption"], "kind": ep.get("kind", "story"), "comment": ep.get("comment", ""), "angle": ep.get("angle", ""), "hook": ep.get("hook", ""), "plan": plan}, ensure_ascii=False))
+        (OUT / f"{name}.json").write_text(json.dumps({"nr": ep["nr"], "title": ep["title"], "caption": ep["caption"], "kind": ep.get("kind", "story"), "comment": ep.get("comment", ""), "angle": ep.get("angle", ""), "hook": ep.get("hook", ""), "tags": ep.get("tags", []), "plan": plan}, ensure_ascii=False))
         if only_voices: return wav
         total = page.evaluate("p => start(p)", plan)
         tmp, final = OUT / f"{name}.tmp.mp4", OUT / f"{name}.mp4"
@@ -322,7 +322,7 @@ def finish(name):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / f"{name}.mp4"), "-vf",
                     f"drawtext=fontfile={ROOT / 'fonts' / 'Poppins-Bold.ttf'}:text='@brody.the.surfer':fontsize=34:fontcolor=white@0.72:borderw=3:bordercolor=0x10212e@0.45:x=(w-tw)/2:y=212",
                     "-c:v", "libx264", "-crf", "21", "-maxrate", "3600k", "-bufsize", "7200k", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(shelf / f"{name}.mp4")], check=True)
-    (shelf / f"{name}.json").write_text(json.dumps({"name": name, "nr": info["nr"], "title": info["title"], "caption": info["caption"], "kind": info.get("kind", "story"), "comment": info.get("comment", ""), "angle": info.get("angle", ""), "hook": info.get("hook", ""), "seconds": round(sum(s["frames"] for s in info["plan"]) / 30)}, ensure_ascii=False, indent=1), "utf-8")
+    (shelf / f"{name}.json").write_text(json.dumps({"name": name, "nr": info["nr"], "title": info["title"], "caption": info["caption"], "kind": info.get("kind", "story"), "comment": info.get("comment", ""), "angle": info.get("angle", ""), "hook": info.get("hook", ""), "tags": info.get("tags", []), "seconds": round(sum(s["frames"] for s in info["plan"]) / 30)}, ensure_ascii=False, indent=1), "utf-8")
 
 
 if __name__ == "__main__":

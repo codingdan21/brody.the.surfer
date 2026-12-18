@@ -5,5 +5,9 @@
  "caption": "Day 40. We talk to the sea now.",
  "kind": "story",
  "comment": "Longest flat spell you survived? And who did you become?",
- "seconds": 62
+ "seconds": 62,
+ "tags": [
+  "#flatspell",
+  "#nowaves"
+ ]
 }

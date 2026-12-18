@@ -5,5 +5,9 @@
  "caption": "Send this to the friend who went to surf camp. Once. 🟦",
  "kind": "meme",
  "comment": "What was your first board? Blue counts.",
- "seconds": 9
+ "seconds": 9,
+ "tags": [
+  "#surfcamp",
+  "#beginnersurfer"
+ ]
 }

@@ -5,5 +5,9 @@
  "caption": "Tag the friend who is still out there.",
  "comment": "Be honest. What is your record for 'just one more'?",
  "kind": "story",
- "seconds": 49
+ "seconds": 49,
+ "tags": [
+  "#onemorewave",
+  "#surfaddict"
+ ]
 }

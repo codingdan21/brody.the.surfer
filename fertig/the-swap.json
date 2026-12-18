@@ -5,5 +5,9 @@
  "caption": "This never happened.",
  "kind": "story",
  "comment": "Surfers: have you ever secretly loved a bodyboard? We will not tell.",
- "seconds": 67
+ "seconds": 67,
+ "tags": [
+  "#bodyboarding",
+  "#surfboard"
+ ]
 }

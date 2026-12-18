@@ -71,6 +71,9 @@ If one answer is weak, change the idea, not the wording.
 
 Routes that work (`angle`, any short word): **relatable** (a real surf moment, only the reaction exaggerated), **absurd** (a normal situation followed to an impossible end, played straight), **format** (a repeatable template: "Things every X hears", "Forecast vs reality", a list that gets worse), **character** (a running bit people come back for: Kevin, Steve's prices, Gary's one-word answers), **trend** (a current meme shape done our way, only formats and sounds we make ourselves). `STATS.md` compares them.
 
+## Hashtags
+Every episode: `tags: ['#topic', '#topic']`, two specific tags about what happens (`#wetsuit #surfvan`, `#duckdive #surfstruggles`). The post adds `#brodythesurfer #surfmemes #surferproblems`. Never generic ones like #comedy, #funny, #animation, #surfing.
+
 ## Built for sharing
 - One line a viewer would quote in the comments.
 - A tag reason in the caption ("Send this to the friend who...").

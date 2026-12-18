@@ -47,10 +47,11 @@
     "25:30"
   ],
   "slots_note": "Time test: films rotate through these German times. 19:00 = evening in Europe, 22:30 = UK late evening and US afternoon, 25:30 = 01:30 next night = US evening (19:30 New York, 16:30 Los Angeles). STATS.md compares them; the weekly round sets one time once it is clear.",
-  "hashtags": "#surfing #surfhumor #bodyboarding #animation #comedy",
+  "hashtags": "#brodythesurfer #surfmemes #surferproblems",
   "dates": {
     "m-dear-santa": "2026-12-23",
     "m-new-year": "2027-01-01"
   },
-  "note_length": "18 Dec 2026, Daniel: the very short meme felt weird, he likes the longer stories. Mostly stories of 45-90 s; one meme a week (Friday), memes at least 15 s with a small story."
+  "note_length": "18 Dec 2026, Daniel: the very short meme felt weird, he likes the longer stories. Mostly stories of 45-90 s; one meme a week (Friday), memes at least 15 s with a small story.",
+  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation."
 }

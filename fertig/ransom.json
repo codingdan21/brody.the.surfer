@@ -4,5 +4,9 @@
  "title": "The Ransom",
  "caption": "Never negotiate with a seagull. Tag someone who would.",
  "kind": "story",
- "seconds": 59
+ "seconds": 59,
+ "tags": [
+  "#seagulls",
+  "#surfboard"
+ ]
 }

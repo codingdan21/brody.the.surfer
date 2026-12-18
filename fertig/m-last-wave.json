@@ -7,5 +7,9 @@
  "comment": "What is your record? Wrong answers only.",
  "angle": "relatable",
  "hook": "",
- "seconds": 8
+ "seconds": 8,
+ "tags": [
+  "#lastwave",
+  "#surfaddict"
+ ]
 }

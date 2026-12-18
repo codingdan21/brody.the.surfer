@@ -57,13 +57,27 @@ def status(request_id, wait=420):
             print(f"{x['platform']}: {x.get('status')}, {x.get('error') or x.get('error_message') or ''}"[:400], json.dumps({k: v for k, v in x.items() if k not in ('prevalidation_metadata', 'changes')})[:300])
 
 
+def hashtags(ep):
+    """Channel tag, two niche tags, and the film's own two. At most 5 (Instagram's limit)."""
+    out = []
+    for t in CFG["hashtags"].split()[:1] + ep.get("tags", [])[:2] + CFG["hashtags"].split()[1:]:
+        if t.lower() not in [o.lower() for o in out]:
+            out.append(t)
+    return out[:5]
+
+
+def yt_tags(ep):
+    return list(dict.fromkeys([t.lstrip("#") for t in hashtags(ep)] + ["brody the surfer", "surf meme", "surf comedy", "surf cartoon", ep["title"].lower()]))
+
+
 def build(ep, user, platforms):
     """Everything the platforms want to know about a film."""
-    text = f"{ep['caption']}\n\n{CFG['hashtags']}"
-    data = [("user", user), ("title", text), ("youtube_title", f"{ep['title']} 🏄 {ep['caption']}"[:88] + " #shorts"), ("youtube_description", text),
+    tags = hashtags(ep)
+    text = f"{ep['caption']}\n\n{' '.join(tags)}"
+    data = [("user", user), ("title", text), ("youtube_title", f"{ep['title']} 🏄 {ep['caption']}"[:88] + " #shorts"), ("youtube_description", f"{ep['caption']}\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episodes every week.\n\n{' '.join(tags)}"),
             ("media_type", "REELS"), ("thumb_offset", "1100"), ("cover_timestamp", "1100"), ("is_ai_generated", "true"),
             ("categoryId", "23"), ("defaultLanguage", "en"), ("defaultAudioLanguage", "en"), ("async_upload", "true")]
-    data += [("tags[]", t) for t in ("surfing", "surf comedy", "bodyboarding", "animation", "funny")] + [("platform[]", p) for p in platforms]
+    data += [("tags[]", t) for t in yt_tags(ep)] + [("platform[]", p) for p in platforms]
     return data + ([("first_comment", ep["comment"])] if ep.get("comment") else [])
 
 

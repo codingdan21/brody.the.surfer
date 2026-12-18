@@ -7,5 +7,9 @@
  "comment": "Which forecast app lies the most? (No names. Just vibes.)",
  "angle": "absurd",
  "hook": "",
- "seconds": 6
+ "seconds": 6,
+ "tags": [
+  "#surfforecast",
+  "#surfreport"
+ ]
 }
