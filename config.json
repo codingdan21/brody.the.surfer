@@ -1,18 +1,58 @@
 {
   "instagram": "brody.the.surfer",
-  "platforms": ["instagram", "youtube", "tiktok", "facebook", "threads", "x", "bluesky", "linkedin"],
+  "platforms": [
+    "instagram",
+    "youtube",
+    "tiktok",
+    "facebook",
+    "threads",
+    "x",
+    "bluesky",
+    "linkedin"
+  ],
   "timezone": "Europe/Berlin",
   "calendar": {
-    "Tue": ["story", "20:00"],
-    "Wed": ["meme", "20:00"],
-    "Thu": ["story", "20:00"],
-    "Fri": ["meme", "21:00"],
-    "Sun": ["story", "17:00"]
+    "Tue": [
+      "story",
+      "20:00"
+    ],
+    "Wed": [
+      "meme",
+      "20:00"
+    ],
+    "Thu": [
+      "story",
+      "20:00"
+    ],
+    "Fri": [
+      "meme",
+      "21:00"
+    ],
+    "Sun": [
+      "story",
+      "17:00"
+    ]
   },
   "tiktok_calm_days": 14,
-  "seasonal": ["m-dear-santa", "m-new-year"],
-  "next": [],
-  "slots": ["19:00", "22:30", "25:30"],
+  "seasonal": [
+    "m-dear-santa",
+    "m-new-year"
+  ],
+  "next": [
+    "shark-lessons",
+    "m-last-wave",
+    "car-park",
+    "m-forecast"
+  ],
+  "slots": [
+    "19:00",
+    "22:30",
+    "25:30"
+  ],
   "slots_note": "Time test: films rotate through these German times. 19:00 = evening in Europe, 22:30 = UK late evening and US afternoon, 25:30 = 01:30 next night = US evening (19:30 New York, 16:30 Los Angeles). STATS.md compares them; the weekly round sets one time once it is clear.",
-  "hashtags": "#surfing #surfhumor #bodyboarding #animation #comedy"
+  "hashtags": "#surfing #surfhumor #bodyboarding #animation #comedy",
+  "dates": {
+    "m-dear-santa": "2026-12-23",
+    "m-new-year": "2027-01-01"
+  }
 }

@@ -107,10 +107,18 @@ def main(now, dry, ahead=0):
     if not now and any(d["date"] == today.date().isoformat() for d in done):
         return print(f"The film for {today:%d.%m.} is already handed over.")  # never two on one day
     kind, clock = slot or ("story", "20:00")
+    fixed = CFG.get("dates", {})  # films that belong to one day (Christmas, New Year)
+    ready = [i for i in ready if i["name"] not in fixed or fixed[i["name"]] >= today.date().isoformat()]
+    due = [i for i in ready if fixed.get(i["name"]) == today.date().isoformat()]
+    ready = due + [i for i in ready if i["name"] not in fixed]
+    if not ready:
+        return print("No finished episode waiting.")
     first = CFG.get("next", [])  # films that jump the queue, for example length tests
     ready.sort(key=lambda i: (first.index(i["name"]) if i["name"] in first else len(first), i["nr"]))
-    ep = next((i for i in ready if i.get("kind", "story") == kind), ready[0])
+    ep = due[0] if due else next((i for i in ready if i.get("kind", "story") == kind), ready[0])
     slots = CFG.get("slots") or []
+    if due:
+        slots = []  # a holiday film goes out that evening and stays out of the time test
     if slots and not now:  # time test: rotate through the slots, so every time gets every kind of film
         clock = slots[sum(1 for d in done if d.get("slot")) % len(slots)]
     hour, minute = map(int, clock.split(":"))
