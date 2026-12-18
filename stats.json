@@ -2,7 +2,7 @@
  "ransom": {
   "youtube": {
    "now": {
-    "views": 1297,
+    "views": 1301,
     "likes": 10,
     "comments": 0,
     "favorites": 0,
@@ -16,28 +16,28 @@
     "likes": 38,
     "comments": 0,
     "media_product_type": "REELS",
-    "views": 2011,
-    "impressions": 2011,
+    "views": 2013,
+    "impressions": 2013,
     "reach": 1466,
     "saves": 2,
     "shares": 0,
     "likes_insight": 38,
     "comments_insight": 0,
     "total_interactions": 40,
-    "ig_reels_avg_watch_time": 26308,
-    "ig_reels_video_view_total_time": 39541489,
+    "ig_reels_avg_watch_time": 26283,
+    "ig_reels_video_view_total_time": 39582334,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 26.3,
-    "avg_watch_seconds": 26.308,
-    "watch_time_seconds": 39541.489
+    "reels_skip_rate": 26.4,
+    "avg_watch_seconds": 26.283,
+    "watch_time_seconds": 39582.334
    }
   }
  },
  "shark": {
   "youtube": {
    "now": {
-    "views": 1115,
+    "views": 1118,
     "likes": 6,
     "comments": 1,
     "favorites": 0,
@@ -48,24 +48,24 @@
   },
   "instagram": {
    "now": {
-    "likes": 38,
+    "likes": 39,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 1907,
-    "impressions": 1907,
-    "reach": 1339,
+    "views": 1931,
+    "impressions": 1931,
+    "reach": 1351,
     "saves": 0,
     "shares": 2,
-    "likes_insight": 38,
+    "likes_insight": 39,
     "comments_insight": 1,
-    "total_interactions": 41,
-    "ig_reels_avg_watch_time": 23630,
-    "ig_reels_video_view_total_time": 32208061,
+    "total_interactions": 42,
+    "ig_reels_avg_watch_time": 23558,
+    "ig_reels_video_view_total_time": 32628669,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 23.4,
-    "avg_watch_seconds": 23.63,
-    "watch_time_seconds": 32208.061
+    "reels_skip_rate": 23.6,
+    "avg_watch_seconds": 23.558,
+    "watch_time_seconds": 32628.669
    }
   }
  }
