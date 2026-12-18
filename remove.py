@@ -29,6 +29,14 @@ for p in ("youtube", "facebook", "x", "bluesky", "linkedin"):
         print(p, i, q.status_code, q.text[:300])
         if q.ok:
             gone.append(p)
+st = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": entry["request_id"]}, timeout=60).json()
+if st.get("job_id") and st.get("status") not in ("completed", "failed"):  # parts still waiting (scheduled or retrying): cancel them
+    c = requests.delete(f"{API}/uploadposts/schedule/{st['job_id']}", headers=KEY, timeout=60)
+    print("cancel waiting parts:", c.status_code, c.text[:300])
+    if c.ok:
+        gone += [x["platform"] for x in st.get("results", []) if x.get("status") != "completed"]
+        st2 = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": entry["request_id"]}, timeout=60)
+        print("after:", st2.text[:600])
 entry["removed"] = sorted(set(entry.get("removed", []) + gone))
 (ROOT / "posted.json").write_text(json.dumps(done, indent=1), "utf-8")
 left = [p for p in entry.get("platforms", []) if p not in gone]
