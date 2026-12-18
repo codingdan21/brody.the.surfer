@@ -1,0 +1,22 @@
+"""python repost.py NAME PLATFORMS [YYYY-MM-DDTHH:MM] : puts an already posted film on more platforms (for example YouTube only), at a German time or now."""
+import json, sys
+from pathlib import Path
+
+from post import CFG, ROOT, DONE, build, find_profile, send
+
+name, want = sys.argv[1], sys.argv[2].split(",")
+at = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else None
+ep = json.loads((ROOT / "fertig" / f"{name}.json").read_text("utf-8"))
+user, have = find_profile()
+targets = [p for p in want if p in have]
+if not targets:
+    sys.exit(f"None of {want} is connected.")
+data = build(ep, user, targets) + ([("scheduled_date", at + ":00"), ("timezone", CFG["timezone"])] if at else [])
+r = send(ep, data)
+if r.ok:
+    done = json.loads(DONE.read_text("utf-8"))
+    e = next(d for d in reversed(done) if d["name"] == name)
+    e.setdefault("reposts", []).append({"request_id": r.json().get("request_id"), "platforms": targets, "at": at or "now"})
+    e["removed"] = [p for p in e.get("removed", []) if p not in targets]
+    DONE.write_text(json.dumps(done, indent=1), "utf-8")
+    print(f"{ep['title']} -> {targets} at {at or 'now'}")

@@ -1,0 +1,22 @@
+name: Put a film on more platforms
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Name of the film", type: string, required: true }
+      platforms: { description: "Comma separated, for example youtube", type: string, default: "youtube" }
+      at: { description: "German time YYYY-MM-DDTHH:MM, empty = now", type: string, default: "" }
+permissions: { contents: write }
+concurrency: post
+jobs:
+  repost:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests && python repost.py "$FILM" "$PLATFORMS" "$AT"
+        env: { FILM: "${{ inputs.film }}", PLATFORMS: "${{ inputs.platforms }}", AT: "${{ inputs.at }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
+      - run: |
+          git config user.name studio && git config user.email studio@users.noreply.github.com
+          git add posted.json && (git diff --cached --quiet || (git commit -m "Reposted ${{ inputs.film }}" && git pull --rebase && git push))
