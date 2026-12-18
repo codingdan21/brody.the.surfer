@@ -17,8 +17,8 @@
    "20:00"
   ],
   "Wed": [
-   "story",
-   "20:00"
+   "meme",
+   "21:00"
   ],
   "Thu": [
    "story",
@@ -54,7 +54,7 @@
   "kevin-missing-1": "2026-12-21",
   "kevin-missing-2": "2026-12-22"
  },
- "note_length": "18 Dec 2026, Daniel: the very short meme felt weird, he likes the longer stories. Mostly stories of 45-90 s; one meme a week (Friday), memes at least 15 s with a small story.",
+ "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide.",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
  "dates_note": "Films bound to a day: holidays, and both parts of a two-part story on back-to-back evenings (Part 1 says 'Part 2 tomorrow')."
 }

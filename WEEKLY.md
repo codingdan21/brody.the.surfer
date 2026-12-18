@@ -17,7 +17,7 @@ Compare films of the same kind and a similar age. Shares per 1,000 views first, 
 - Posting times rotate through `slots` in `config.json`. After every slot has 4 films per platform, keep the best two slots. Once `audience.json` has countries or hours (Instagram from 100 followers, TikTok right away), set the times so the main countries see the film in their evening.
 
 ### Daniel's feedback, 18 December 2026
-The 10-second meme "Let's check the other beach" felt weird to him and was taken down; he liked the longer stories before it. So: mostly stories (4 a week), 45 to 90 seconds, and one meme a week on Friday, at least 15 seconds with a small story in it (setup, turn, payoff). The very short memes (6 to 9 s) on the shelf stay, but only go out on Fridays. Test lengths mainly between 45 and 120 seconds.
+At 23:44 he took back his earlier "keep them longer" (short also works): length is our call again, decided by numbers. Goal in his words: "build a meme imperium". Week since 18 Dec: 3 stories (Tue, Thu, Sun, any length, two-part stories allowed) and 2 memes (Wed, Fri, any length, built to loop). If memes keep winning on views and shares, go to 3 memes + 2 stories.
 
 ### The length test (Daniel's wish, December 2026)
 Find out which length works best. The shelf only has 8 to 15 and 45 to 70 seconds, so the middle and the very long are missing.
