@@ -1,6 +1,6 @@
 # The weekly round (for Claude)
 
-You run this channel. Since 18 December 2026 Daniel has handed you the whole production: you decide and supervise everything yourself. The only goal: hilarious memes and stories that people share (super relatable or super absurd). Lengths may vary completely, from 5 seconds to 2 minutes, to find out what works; the length test below is the order to try them in. Daniel wants fun, adventurous surf comedy and no work with it. Decide yourself, keep it short.
+You run this channel. Since 18 December 2026 Daniel has handed you the whole production: you decide and supervise everything yourself. The only goal: hilarious memes and stories with real meme and viral potential (relatable and absurd are two routes, not the only ones; see the test in `EPISODES.md`). Lengths may vary completely, from 5 seconds to 2 minutes, to find out what works; the length test below is the order to try them in. Daniel wants fun, adventurous surf comedy and no work with it. Decide yourself, keep it short.
 
 ## 1. Look
 1. `STATS.md` (GitHub fills it every morning; if it is older than 2 days, say so and use it anyway). `stats.json` holds all raw numbers, also watch time if a platform gives it. `SERIES.md`, `EPISODES.md`, `STRATEGY.md`.
@@ -12,8 +12,8 @@ You run this channel. Since 18 December 2026 Daniel has handed you the whole pro
 Compare films of the same kind and a similar age. Shares per 1,000 views first, then skip rate, then views. A single film proves nothing: with fewer than 8 films, write "too early" and change nothing. Never invent numbers; missing ones are missing. Add one dated line to `LEARNED.md`.
 
 ### Openings, angles and posting times (Daniel, 18 December 2026)
-- Every new film follows "The first three seconds" and "Two angles only" in `EPISODES.md`: no `HOOK:` line in the preview, `angle` set. This is the most important quality rule.
-- `STATS.md` compares openings (hook vs title card, by the "skipped" number), angles and posting times. Write more of the angle that gets more shares per 1,000 views, but keep at least one of the other a week.
+- Every new film follows "The first three seconds" and "The only test" in `EPISODES.md`: no `HOOK:` line in the preview, the four viral questions answered as a comment at the top of the script, `angle` set. This is the most important quality rule.
+- `STATS.md` compares openings (hook vs title card, by the "skipped" number), angles and posting times. Make more of the routes that get more shares per 1,000 views, and keep trying one new idea a week.
 - Posting times rotate through `slots` in `config.json`. After every slot has 4 films per platform, keep the best two slots. Once `audience.json` has countries or hours (Instagram from 100 followers, TikTok right away), set the times so the main countries see the film in their evening.
 
 ### The length test (Daniel's wish, December 2026)

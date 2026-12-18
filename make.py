@@ -203,7 +203,7 @@ def hook_check(ep, plan):
     P, s0 = [], ep["shots"][0]
     first = plan[0]["lines"][0]["start"] if plan[0]["lines"] else 99
     if ep.get("kind") != "meme" and not ep.get("hook"): P.append("no hook text on screen (hook: '...')")
-    if ep.get("angle") not in ("relatable", "absurd"): P.append("angle must be 'relatable' or 'absurd'")
+    if not ep.get("angle"): P.append("angle missing: name the idea that makes it spread (relatable, absurd, format, trend, character...)")
     if first > .35: P.append(f"first word only at {first:.2f} s (at most 0.35 s)")
     if not any(f.get("at", 0) <= .1 and "after" not in f for f in s0.get("sfx", [])) and first > .1: P.append("no sound hit at 0 s (sfx at 0)")
     if plan[0]["frames"] / FPS > 3.2: P.append(f"first shot is {plan[0]['frames'] / FPS:.1f} s long (cut by 3 s)")

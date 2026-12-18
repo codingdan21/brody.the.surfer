@@ -61,11 +61,15 @@ The first two films lost about one viewer in four in the first seconds (Instagra
 5. **First cut by 3 s.** Short first shot, then the story.
 6. **The hook must be paid off.** If the text promises a shark lesson, the film is a shark lesson. A broken promise makes people leave and not come back.
 
-## Two angles only: relatable or absurd
-Every film has `angle: 'relatable'` or `angle: 'absurd'`. Not a mix, not "nice".
-- **Relatable**: a real surf moment the viewer has lived and wants to send to the person who did it (the friend who says "last wave", the car park wetsuit dance, the forecast that lied). Test: could a viewer comment "this is literally me" or tag a friend? Keep it grounded; exaggerate only the reaction.
-- **Absurd**: a normal surf situation followed to an impossible end, played completely straight (the van surfs, the crab owns the beach, the shark wants lessons). Test: is there one picture nobody has seen before? Escalate at least twice, and the characters never wink.
-Both need the friendship somewhere, and a line people want to repeat.
+## The only test: could this become a meme and spread?
+Relatable and absurd are two strong routes, not the only ones. Any idea is allowed if it passes this test (Daniel, 18 December 2026). Before writing, answer all four in one line each:
+1. **Why would someone send it?** To whom, with which words ("this is you", "remember when", "what is this").
+2. **What is the meme?** One picture, one line or one format people could copy, quote or remake ("He's on Kevin", "Last wave", "Wrong moon").
+3. **Why stay to the end?** What does the viewer wait for after the first second.
+4. **Why watch it twice?** A detail in the background, a loop, a line that is funnier the second time.
+If one answer is weak, change the idea, not the wording.
+
+Routes that work (`angle`, any short word): **relatable** (a real surf moment, only the reaction exaggerated), **absurd** (a normal situation followed to an impossible end, played straight), **format** (a repeatable template: "Things every X hears", "Forecast vs reality", a list that gets worse), **character** (a running bit people come back for: Kevin, Steve's prices, Gary's one-word answers), **trend** (a current meme shape done our way, only formats and sounds we make ourselves). `STATS.md` compares them.
 
 ## Built for sharing
 - One line a viewer would quote in the comments.
