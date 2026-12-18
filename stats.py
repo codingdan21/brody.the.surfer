@@ -28,7 +28,7 @@ def main(today=None):
         got = [f"{k} {a[k]}" for k in ("followers", "views", "reach", "shares", "saves", "average_view_duration_seconds") if a.get(k) is not None]
         if got:
             L.append(f"**{p}**: " + ", ".join(got) + "  ")
-    L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched |", "|" + "---|" * 14]
+    L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched | Plays per person |", "|" + "---|" * 15]
     week, other = {}, {}
     for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
         c = card.get(d["name"], {}); age = (today - dt.date.fromisoformat(d["date"])).days
@@ -44,13 +44,13 @@ def main(today=None):
             rate = f"{1000 * (m.get('shares') or 0) / v:.1f}" if v else ""
             w = m.get("avg_watch_seconds"); w = f"{w:.0f} s ({100 * w / c['seconds']:.0f} %)" if w and c.get("seconds") else ""
             d7 = (e.get("day7") or {}).get("views")
-            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {d['date']} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} | {w} |")
+            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {d['date']} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} | {w} | {f"{v / m['reach']:.2f}" if m.get("reach") else ""} |")
             if e.get("day7") and c.get("seconds"):
                 name = next(n for n, a, b in GROUPS[c.get("kind", "story")] if a <= c["seconds"] <= b)
                 week.setdefault((p, c.get("kind", "story"), name), []).append(e["day7"])
-                for label, key in (("angle", c.get("angle") or "before angles"), ("time", d.get("slot") or "fixed time"), ("opening", "hook" if c.get("hook") else "title card")):
+                for label, key in (("angle", c.get("angle") or "before angles"), ("time", d.get("slot") or "fixed time"), ("opening", "hook" if c.get("hook") else "title card"), ("series", "two-part story" if "(Part" in c.get("title", "") else "single film")):
                     other.setdefault((label, p, c.get("kind", "story"), key), []).append(e["day7"])
-    L += ["", "## Which length works?", "Numbers after 7 days, always the middle film of the group (so one lucky hit does not decide). Compare only inside one platform and one kind. Fewer than 4 films: too early to say.", "",
+    L += ["", "Plays per person above 1 = people watch it again or let it loop.", "", "## Which length works?", "Numbers after 7 days, always the middle film of the group (so one lucky hit does not decide). Compare only inside one platform and one kind. Fewer than 4 films: too early to say.", "",
           "| Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Seconds watched (middle) | Enough? |", "|" + "---|" * 8]
     for p in ("instagram", "youtube", "tiktok"):
         for k in ("story", "meme"):
@@ -59,7 +59,7 @@ def main(today=None):
                 if M:
                     sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]
                     L.append(f"| {p} | {k} | {n} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {statistics.median(m.get('avg_watch_seconds') or 0 for m in M):.0f} | {'yes' if len(M) >= 4 else 'too early'} |")
-    for label, title in (("opening", "Which opening works? (skipped = swiped away in the first seconds, lower is better)"), ("angle", "Relatable or absurd?"), ("time", "Which posting time works? (German time; 25:30 = 01:30 next night)")):
+    for label, title in (("opening", "Which opening works? (skipped = swiped away in the first seconds, lower is better)"), ("angle", "Relatable or absurd?"), ("time", "Which posting time works? (German time; 25:30 = 01:30 next night)"), ("series", "Do two-part stories work? (Part 1 + Part 2 against single films)")):
         rows = [(k, M) for k, M in other.items() if k[0] == label]
         if rows:
             L += ["", f"## {title}", "", "| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |", "|" + "---|" * 8]

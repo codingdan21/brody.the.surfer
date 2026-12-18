@@ -52,3 +52,8 @@ At most 8 lines: best film and why, what was posted, what is new, until when the
 
 ## Setting up the studio in a new session
 `pip install --break-system-packages -r requirements.txt` · ffmpeg · a Chromium for Playwright (often already there; otherwise `playwright install chromium`). `make.py` downloads the voices on first use (350 MB).
+
+## From 18 Dec: what the weekly round looks at first
+1. Shares per 1000 views and new followers (our bottleneck), then plays per person, then skipped %.
+2. Did the two-part story bring followers or more views on Part 2 than on single films? If yes: one two-part story every week.
+3. Where do people leave? If watched seconds stay at ~24 s, move the turn earlier.

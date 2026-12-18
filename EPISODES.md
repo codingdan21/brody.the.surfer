@@ -79,3 +79,10 @@ Every episode: `tags: ['#topic', '#topic']`, two specific tags about what happen
 - A tag reason in the caption ("Send this to the friend who...").
 - The last second leads back into the first (loop) for memes, a clean button line for stories.
 - First comment asks something people can answer in three words.
+
+## Lessons from research and our numbers (18 Dec, see RESEARCH.md)
+- People leave around second 24. Every story has a turn, reveal or new place at about 20 s.
+- Our weak spot is sharing and following, not the opening. Each film needs a reason to send it: a side to pick, a type everyone knows, or a quotable line. The pinned comment asks for one word ("Team Brody or Team Brady?").
+- Two-part stories: Part 1 ends on a cliffhanger, caption "Part 2 tomorrow", both parts get dates in config.json on back-to-back days. Title ends "(Part 1)" / "(Part 2)" so the stats can compare.
+- Running gags are the meme: Steve's prices go up, the crab IS the beach, Kevin is Brody's true love. Use them again and again.
+- Memes: built to loop (last frame leads back into the first), few words.
