@@ -275,7 +275,7 @@ def make(name, only_voices=False):
         plan, sound = plan_audio(ep)
         wav = OUT / f"{name}.wav"
         wavfile.write(wav, SR, (sound * 32767).astype(np.int16))
-        (OUT / f"{name}.json").write_text(json.dumps({"nr": ep["nr"], "title": ep["title"], "caption": ep["caption"], "kind": ep.get("kind", "story"), "comment": ep.get("comment", ""), "plan": plan}, ensure_ascii=False))
+        (OUT / f"{name}.json").write_text(json.dumps({"nr": ep["nr"], "title": ep["title"], "caption": ep["caption"], "kind": ep.get("kind", "story"), "comment": ep.get("comment", ""), "angle": ep.get("angle", ""), "hook": ep.get("hook", ""), "plan": plan}, ensure_ascii=False))
         if only_voices: return wav
         total = page.evaluate("p => start(p)", plan)
         tmp, final = OUT / f"{name}.tmp.mp4", OUT / f"{name}.mp4"
