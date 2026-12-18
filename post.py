@@ -122,6 +122,8 @@ def main(now, dry, ahead=0, film=None):
     if not ready:
         return print("No finished episode waiting.")
     slot = CFG["calendar"].get(today.strftime("%a"))
+    if not slot and today.date().isoformat() in CFG.get("dates", {}).values():
+        slot = ("story", "20:00")  # a film with its own date (Part 2 of a series) goes out even on a free day
     if not now and not slot:
         return catch_up(done, today, dry)
     if not now and any(d["date"] == today.date().isoformat() for d in done):
