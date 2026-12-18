@@ -48,7 +48,13 @@ def status(request_id, wait=420):
     if not d.get("results"):
         print("Status:", r.status_code, d.get("status"), d.get("message", ""))
     for x in d.get("results", []):
-        print(f"{x['platform']}:", x.get("post_url") if x.get("success") else f"failed, {x.get('error_message')}")
+        link = x.get("post_url") or x.get("url")
+        if x.get("success") and link:
+            print(f"{x['platform']}: online {link}")
+        elif x.get("retryable") or x.get("status") in ("retryable", "pending", "processing", "in_progress", "queued"):
+            print(f"{x['platform']}: waiting ({x.get('status')}), {x.get('error') or x.get('error_message') or ''} retry at {x.get('retry_at') or x.get('retry_after') or '?'}"[:400])
+        else:
+            print(f"{x['platform']}: {x.get('status')}, {x.get('error') or x.get('error_message') or ''}"[:400], json.dumps({k: v for k, v in x.items() if k not in ('prevalidation_metadata', 'changes')})[:300])
 
 
 def build(ep, user, platforms):
