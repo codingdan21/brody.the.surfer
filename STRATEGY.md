@@ -1,7 +1,7 @@
 # How brody.the.surfer grows, and earns
 
 ## Rhythm
-Five films a week, never two on one day.
+Five films a week, never two on one day: four stories and one meme (Friday). Daniel prefers the longer stories (18 December 2026).
 
 | Day | Film | German time | UK | New York |
 |---|---|---|---|---|

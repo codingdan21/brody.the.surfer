@@ -92,7 +92,7 @@ def catch_up(done, today, dry):
         print(f"TikTok catches up: {ep['title']}")
 
 
-def main(now, dry, ahead=0):
+def main(now, dry, ahead=0, film=None):
     """ahead: hand over the film of a later day (0 = today)."""
     done, zone = json.loads(DONE.read_text("utf-8")), ZoneInfo(CFG["timezone"])
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
@@ -107,6 +107,10 @@ def main(now, dry, ahead=0):
     if not now and any(d["date"] == today.date().isoformat() for d in done):
         return print(f"The film for {today:%d.%m.} is already handed over.")  # never two on one day
     kind, clock = slot or ("story", "20:00")
+    if film:  # one particular film, for example to replace a weak one
+        ready = [i for i in ready if i["name"] == film]
+        if not ready:
+            return print(f"{film} is not on the shelf or already posted.")
     fixed = CFG.get("dates", {})  # films that belong to one day (Christmas, New Year)
     ready = [i for i in ready if i["name"] not in fixed or fixed[i["name"]] >= today.date().isoformat()]
     due = [i for i in ready if fixed.get(i["name"]) == today.date().isoformat()]
@@ -115,7 +119,7 @@ def main(now, dry, ahead=0):
         return print("No finished episode waiting.")
     first = CFG.get("next", [])  # films that jump the queue, for example length tests
     ready.sort(key=lambda i: (first.index(i["name"]) if i["name"] in first else len(first), i["nr"]))
-    ep = due[0] if due else next((i for i in ready if i.get("kind", "story") == kind), ready[0])
+    ep = ready[0] if film else due[0] if due else next((i for i in ready if i.get("kind", "story") == kind), ready[0])
     slots = CFG.get("slots") or []
     if due:
         slots = []  # a holiday film goes out that evening and stays out of the time test
@@ -149,4 +153,4 @@ if __name__ == "__main__":
         for n in range(min(7, int(sys.argv[sys.argv.index("--days") + 1]))):
             main(False, "--dry" in sys.argv, n)
     else:
-        main("--now" in sys.argv, "--dry" in sys.argv)
+        main("--now" in sys.argv, "--dry" in sys.argv, film=sys.argv[sys.argv.index("--film") + 1] if "--film" in sys.argv else None)

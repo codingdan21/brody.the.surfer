@@ -17,7 +17,7 @@
       "20:00"
     ],
     "Wed": [
-      "meme",
+      "story",
       "20:00"
     ],
     "Thu": [
@@ -39,12 +39,7 @@
     "m-new-year"
   ],
   "next": [
-    "shark-lessons",
-    "m-last-wave",
-    "car-park",
-    "m-forecast",
-    "m-drop-in",
-    "m-duck-dive"
+    "shark-lessons"
   ],
   "slots": [
     "19:00",
@@ -56,5 +51,6 @@
   "dates": {
     "m-dear-santa": "2026-12-23",
     "m-new-year": "2027-01-01"
-  }
+  },
+  "note_length": "18 Dec 2026, Daniel: the very short meme felt weird, he likes the longer stories. Mostly stories of 45-90 s; one meme a week (Friday), memes at least 15 s with a small story."
 }

@@ -1,0 +1,20 @@
+name: Take a film down
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Name of the film, for example m-other-beach", type: string, required: true }
+permissions: { contents: write }
+concurrency: post
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests && python remove.py "$FILM"
+        env: { FILM: "${{ inputs.film }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
+      - run: |
+          git config user.name studio && git config user.email studio@users.noreply.github.com
+          git add posted.json && (git diff --cached --quiet || (git commit -m "Took down ${{ inputs.film }}" && git pull --rebase && git push))

@@ -16,6 +16,9 @@ Compare films of the same kind and a similar age. Shares per 1,000 views first, 
 - `STATS.md` compares openings (hook vs title card, by the "skipped" number), angles and posting times. Make more of the routes that get more shares per 1,000 views, and keep trying one new idea a week.
 - Posting times rotate through `slots` in `config.json`. After every slot has 4 films per platform, keep the best two slots. Once `audience.json` has countries or hours (Instagram from 100 followers, TikTok right away), set the times so the main countries see the film in their evening.
 
+### Daniel's feedback, 18 December 2026
+The 10-second meme "Let's check the other beach" felt weird to him and was taken down; he liked the longer stories before it. So: mostly stories (4 a week), 45 to 90 seconds, and one meme a week on Friday, at least 15 seconds with a small story in it (setup, turn, payoff). The very short memes (6 to 9 s) on the shelf stay, but only go out on Fridays. Test lengths mainly between 45 and 120 seconds.
+
 ### The length test (Daniel's wish, December 2026)
 Find out which length works best. The shelf only has 8 to 15 and 45 to 70 seconds, so the middle and the very long are missing.
 - Every new film gets a length on purpose. Go through these in turn, and always take the group with the fewest films: **stories** 20 to 30, 35 to 52, 62 to 75, 80 to 95 seconds; **memes** 6 to 10, 12 to 18, 20 to 28 seconds.

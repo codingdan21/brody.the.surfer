@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       now: { description: "Post the next episode immediately", type: boolean, default: false }
+      film: { description: "Only with now: post exactly this film (name), for example to replace one", type: string, default: "" }
       days: { description: "Hand over the films of so many days (1 = only today, at most 7)", type: string, default: "1" }
 permissions: { contents: write, issues: write }
 concurrency: studio
@@ -19,8 +20,8 @@ jobs:
         with: { ref: main } # always the newest posted.json, so nothing goes out twice
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q requests && python post.py ${{ (github.event_name == 'push' || inputs.now) && '--now' || '--days "$DAYS"' }}
-        env: { DAYS: "${{ inputs.days || '1' }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}", GH_TOKEN: "${{ github.token }}" }
+      - run: pip install -q requests && python post.py ${{ (github.event_name == 'push' || inputs.now) && '--now' || '--days "$DAYS"' }} ${{ inputs.film && '--film "$FILM"' || '' }}
+        env: { FILM: "${{ inputs.film }}", DAYS: "${{ inputs.days || '1' }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}", GH_TOKEN: "${{ github.token }}" }
       - run: |
           git config user.name studio && git config user.email studio@users.noreply.github.com
           git add posted.json && (git diff --cached --quiet || (git commit -m "Posted" && for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1))
