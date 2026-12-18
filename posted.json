@@ -21,7 +21,9 @@
    "instagram",
    "youtube"
   ],
-  "removed": []
+  "removed": [
+   "youtube"
+  ]
  },
  {
   "name": "one-more",
