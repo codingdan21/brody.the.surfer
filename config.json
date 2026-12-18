@@ -42,7 +42,9 @@
     "shark-lessons",
     "m-last-wave",
     "car-park",
-    "m-forecast"
+    "m-forecast",
+    "m-drop-in",
+    "m-duck-dive"
   ],
   "slots": [
     "19:00",
