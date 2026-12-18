@@ -11,6 +11,11 @@ You run this channel. Daniel wants fun, adventurous surf comedy and no work with
 ## 2. Learn
 Compare films of the same kind and a similar age. Shares per 1,000 views first, then skip rate, then views. A single film proves nothing: with fewer than 8 films, write "too early" and change nothing. Never invent numbers; missing ones are missing. Add one dated line to `LEARNED.md`.
 
+### Openings, angles and posting times (Daniel, 18 December 2026)
+- Every new film follows "The first three seconds" and "Two angles only" in `EPISODES.md`: no `HOOK:` line in the preview, `angle` set. This is the most important quality rule.
+- `STATS.md` compares openings (hook vs title card, by the "skipped" number), angles and posting times. Write more of the angle that gets more shares per 1,000 views, but keep at least one of the other a week.
+- Posting times rotate through `slots` in `config.json`. After every slot has 4 films per platform, keep the best two slots. Once `audience.json` has countries or hours (Instagram from 100 followers, TikTok right away), set the times so the main countries see the film in their evening.
+
 ### The length test (Daniel's wish, December 2026)
 Find out which length works best. The shelf only has 8 to 15 and 45 to 70 seconds, so the middle and the very long are missing.
 - Every new film gets a length on purpose. Go through these in turn, and always take the group with the fewest films: **stories** 20 to 30, 35 to 52, 62 to 75, 80 to 95 seconds; **memes** 6 to 10, 12 to 18, 20 to 28 seconds.

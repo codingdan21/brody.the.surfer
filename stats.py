@@ -29,7 +29,7 @@ def main(today=None):
         if got:
             L.append(f"**{p}**: " + ", ".join(got) + "  ")
     L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched |", "|" + "---|" * 14]
-    week = {}
+    week, other = {}, {}
     for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
         c = card.get(d["name"], {}); age = (today - dt.date.fromisoformat(d["date"])).days
         r = ask(f"uploadposts/post-analytics/{d['request_id']}") if d.get("request_id") else {}
@@ -48,6 +48,8 @@ def main(today=None):
             if e.get("day7") and c.get("seconds"):
                 name = next(n for n, a, b in GROUPS[c.get("kind", "story")] if a <= c["seconds"] <= b)
                 week.setdefault((p, c.get("kind", "story"), name), []).append(e["day7"])
+                for label, key in (("angle", c.get("angle") or "before angles"), ("time", d.get("slot") or "fixed time"), ("opening", "hook" if c.get("hook") else "title card")):
+                    other.setdefault((label, p, c.get("kind", "story"), key), []).append(e["day7"])
     L += ["", "## Which length works?", "Numbers after 7 days, always the middle film of the group (so one lucky hit does not decide). Compare only inside one platform and one kind. Fewer than 4 films: too early to say.", "",
           "| Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Seconds watched (middle) | Enough? |", "|" + "---|" * 8]
     for p in ("instagram", "youtube", "tiktok"):
@@ -57,6 +59,13 @@ def main(today=None):
                 if M:
                     sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]
                     L.append(f"| {p} | {k} | {n} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {statistics.median(m.get('avg_watch_seconds') or 0 for m in M):.0f} | {'yes' if len(M) >= 4 else 'too early'} |")
+    for label, title in (("opening", "Which opening works? (skipped = swiped away in the first seconds, lower is better)"), ("angle", "Relatable or absurd?"), ("time", "Which posting time works? (German time; 25:30 = 01:30 next night)")):
+        rows = [(k, M) for k, M in other.items() if k[0] == label]
+        if rows:
+            L += ["", f"## {title}", "", "| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |", "|" + "---|" * 8]
+            for (_, p, k, key), M in sorted(rows):
+                sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]; sk = [m["reels_skip_rate"] for m in M if m.get("reels_skip_rate") is not None]
+                L.append(f"| {p} | {k} | {key} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {f'{statistics.median(sk):.1f}' if sk else ''} | {'yes' if len(M) >= 4 else 'too early'} |")
     store.write_text(json.dumps(S, indent=1), "utf-8")
     (ROOT / "STATS.md").write_text("\n".join(L) + "\n", "utf-8")
     print("\n".join(L))

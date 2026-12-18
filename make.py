@@ -197,6 +197,20 @@ def ambience(n, level):
     return (band(rng.standard_normal(n), 120, 900) * swell * .06 + band(rng.standard_normal(n), 900, 4500) * swell ** 3 * .022) * level
 
 
+# ---------- the first three seconds ----------
+def hook_check(ep, plan):
+    """Problems with the opening. New films must have none (see EPISODES.md, 'The first three seconds')."""
+    P, s0 = [], ep["shots"][0]
+    first = plan[0]["lines"][0]["start"] if plan[0]["lines"] else 99
+    if ep.get("kind") != "meme" and not ep.get("hook"): P.append("no hook text on screen (hook: '...')")
+    if ep.get("angle") not in ("relatable", "absurd"): P.append("angle must be 'relatable' or 'absurd'")
+    if first > .35: P.append(f"first word only at {first:.2f} s (at most 0.35 s)")
+    if not any(f.get("at", 0) <= .1 and "after" not in f for f in s0.get("sfx", [])) and first > .1: P.append("no sound hit at 0 s (sfx at 0)")
+    if plan[0]["frames"] / FPS > 3.2: P.append(f"first shot is {plan[0]['frames'] / FPS:.1f} s long (cut by 3 s)")
+    if s0.get("wipe") or s0.get("big"): P.append("first shot opens with a wipe or a big title")
+    return P
+
+
 # ---------- one episode ----------
 def plan_audio(ep):
     plan, track, t0 = [], [], 0
@@ -308,7 +322,7 @@ def finish(name):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / f"{name}.mp4"), "-vf",
                     f"drawtext=fontfile={ROOT / 'fonts' / 'Poppins-Bold.ttf'}:text='@brody.the.surfer':fontsize=34:fontcolor=white@0.72:borderw=3:bordercolor=0x10212e@0.45:x=(w-tw)/2:y=212",
                     "-c:v", "libx264", "-crf", "21", "-maxrate", "3600k", "-bufsize", "7200k", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(shelf / f"{name}.mp4")], check=True)
-    (shelf / f"{name}.json").write_text(json.dumps({"name": name, "nr": info["nr"], "title": info["title"], "caption": info["caption"], "kind": info.get("kind", "story"), "comment": info.get("comment", ""), "seconds": round(sum(s["frames"] for s in info["plan"]) / 30)}, ensure_ascii=False, indent=1), "utf-8")
+    (shelf / f"{name}.json").write_text(json.dumps({"name": name, "nr": info["nr"], "title": info["title"], "caption": info["caption"], "kind": info.get("kind", "story"), "comment": info.get("comment", ""), "angle": info.get("angle", ""), "hook": info.get("hook", ""), "seconds": round(sum(s["frames"] for s in info["plan"]) / 30)}, ensure_ascii=False, indent=1), "utf-8")
 
 
 if __name__ == "__main__":

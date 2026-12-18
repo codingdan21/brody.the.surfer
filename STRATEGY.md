@@ -12,7 +12,8 @@ Five films a week, never two on one day.
 | Sun | Story | 17:00 | 16:00 | 11:00 |
 
 - **Why five:** studies see the biggest jump in reach per post at 3 to 5 a week. More still grows an account, with less per film.
-- **Why these hours:** evening in Europe, lunch to afternoon on the US east coast. This is a starting guess. `STATS.md` (new every morning) decides after four weeks.
+- **Hours:** a test. Films rotate through 19:00, 22:30 and 01:30 German time (European evening, overlap, US evening). The platforms only tell us where viewers are from 100 followers on, so the numbers decide.
+- **Only two kinds of joke:** super relatable or super absurd. Every film opens with a hook in the first second.
 
 ## Two kinds of film
 - **Story** (20 to 95 seconds, different lengths on purpose until we know what works; TikTok only pays above one minute). Characters, places, a reason to follow.

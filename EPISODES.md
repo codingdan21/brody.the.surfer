@@ -48,3 +48,27 @@ Props: signpost(text), page(lines), monument, bush, bucket, card(text), mike, co
 
 ## Filming without using GitHub minutes
 `film.sh` (in the repo) films on the computer where Claude works and puts the finished film on the shelf. About 0.55 seconds per frame there, about 1.7 on GitHub. A private repository has a monthly limit of free minutes, and posting needs them too. So: film there whenever possible, GitHub is the reserve.
+
+## The first three seconds (most important part of every film, December 2026)
+The first two films lost about one viewer in four in the first seconds (Instagram "skipped": 26 % and 24 %). Both opened with a calm wide shot, the title, and 1.5 s of silence. From film 22 on, `preview.py` checks the opening and prints `HOOK:` lines. A film with any `HOOK:` line is not finished.
+
+1. **Frame 1 is already funny or already wrong.** No establishing shot. Whatever is the strangest picture of the film, show it first (cold open), then `big: 'EARLIER'` or just carry on. Frame 1 is also the thumbnail.
+2. **Hook text** on screen from frame 1 for 3 s: `hook: '...'`. White box, at most about 8 words. It replaces the title card. Two kinds:
+   - relatable: names a situation the viewer has lived. "Every surfer after one okay wave:" "POV: you said 'last wave'"
+   - absurd: promises something impossible. "I taught a shark to surf. Mistake." "Our van got barrelled."
+3. **First word by 0.35 s.** First shot `pre: .1` or less. The first line is a complete joke-setup or a shout, never "So..." or a greeting.
+4. **A sound at 0 s** (`sfx: [{ n: 'boom', at: 0 }]` or similar) unless the line starts at 0.
+5. **First cut by 3 s.** Short first shot, then the story.
+6. **The hook must be paid off.** If the text promises a shark lesson, the film is a shark lesson. A broken promise makes people leave and not come back.
+
+## Two angles only: relatable or absurd
+Every film has `angle: 'relatable'` or `angle: 'absurd'`. Not a mix, not "nice".
+- **Relatable**: a real surf moment the viewer has lived and wants to send to the person who did it (the friend who says "last wave", the car park wetsuit dance, the forecast that lied). Test: could a viewer comment "this is literally me" or tag a friend? Keep it grounded; exaggerate only the reaction.
+- **Absurd**: a normal surf situation followed to an impossible end, played completely straight (the van surfs, the crab owns the beach, the shark wants lessons). Test: is there one picture nobody has seen before? Escalate at least twice, and the characters never wink.
+Both need the friendship somewhere, and a line people want to repeat.
+
+## Built for sharing
+- One line a viewer would quote in the comments.
+- A tag reason in the caption ("Send this to the friend who...").
+- The last second leads back into the first (loop) for memes, a clean button line for stories.
+- First comment asks something people can answer in three words.

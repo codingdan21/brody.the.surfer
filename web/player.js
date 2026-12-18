@@ -10,7 +10,7 @@ let w, ep, plan, cur = -1, starts
 window.load = async name => {
   await document.fonts.load('80px Lilita'); await document.fonts.load('700 60px Fredoka')
   ep = (await import(`/episodes/${name}.js`)).default
-  return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
+  return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', angle: ep.angle || '', hook: ep.hook || '', shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
 }
 window.start = p => { plan = p; reseed(ep.nr); w = new World(W, H); let t = 0; starts = plan.map(s => { const a = t; t += s.frames; return a }); cur = -1; return t }
 
@@ -34,8 +34,8 @@ function wash(g, k) { // k 0..1 covers the picture, 1..2 uncovers it
   blob('#ffffff', 60); blob('#7df3e6', 0); blob('#1b98a6', -70); g.restore()
 }
 // the line on top that makes it a meme: stays the whole time (or per shot)
-function banner(text, t) {
-  g.save(); g.font = '700 62px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; const L = text.split('\n').flatMap(l => wrap(l, 820)), h = 80, y0 = 290, k = Math.min(1, .86 + t * 1.6)
+function banner(text, t, alpha = 1) {
+  g.save(); g.globalAlpha = alpha; g.font = '700 62px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; const L = text.split('\n').flatMap(l => wrap(l, 820)), h = 80, y0 = 290, k = Math.min(1, .86 + t * 1.6)
   g.translate(W / 2, y0 + L.length * h / 2); g.scale(k, k); g.translate(-W / 2, -y0 - L.length * h / 2)
   g.fillStyle = '#ffffff'; L.forEach((l, i) => { const w = g.measureText(l).width + 64; g.beginPath(); g.roundRect(W / 2 - w / 2, y0 + i * h - 6, w, h + 12, 24); g.fill() }); g.fillStyle = '#10212e'; L.forEach((l, i) => g.fillText(l, W / 2, y0 + i * h + h / 2 + 3)); g.restore()
 }
@@ -56,7 +56,8 @@ window.frame = i => {
   // a foam wave washes one place away and the next one in
   if (s.wipe && f < 10) wash(g, 1 + f / 10); else if (ep.shots[n + 1]?.wipe && p.frames - f <= 9) wash(g, 1 - (p.frames - f) / 9)
   const bn = s.meme ?? ep.meme; if (bn) banner(bn, s.meme && n ? t : T)
-  else if (ep.kind !== 'meme' && T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
+  else if (ep.hook && T < 3.4) banner(ep.hook, T, T > 3.1 ? (3.4 - T) / .3 : 1) // the opening promise, from the very first frame
+  else if (ep.kind !== 'meme' && !ep.hook && T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
   else if (s.big && t < 1.7) words((g.font = '112px Lilita', s.big.split('\n').flatMap(l => wrap(l, 930))), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
   for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390)
   if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false && ep.kind !== 'meme') { g.globalAlpha = .9; words([ep.tag || 'YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }

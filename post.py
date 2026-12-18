@@ -110,10 +110,13 @@ def main(now, dry, ahead=0):
     first = CFG.get("next", [])  # films that jump the queue, for example length tests
     ready.sort(key=lambda i: (first.index(i["name"]) if i["name"] in first else len(first), i["nr"]))
     ep = next((i for i in ready if i.get("kind", "story") == kind), ready[0])
+    slots = CFG.get("slots") or []
+    if slots and not now:  # time test: rotate through the slots, so every time gets every kind of film
+        clock = slots[sum(1 for d in done if d.get("slot")) % len(slots)]
     hour, minute = map(int, clock.split(":"))
-    when = today.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    when = today.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(hours=hour, minutes=minute)  # 25:30 = 01:30 the next night
     late = when < today + dt.timedelta(minutes=10)
-    print(f"{ep['title']}:", "now" if now or late else f"{when:%d.%m.%Y %H:%M}")
+    print(f"{ep['title']}:", "now" if now or late else f"{when:%d.%m.%Y %H:%M}" + (f" (time test {clock})" if slots and not now else ""))
     if dry:
         return
     user, platforms = find_profile()
@@ -124,7 +127,7 @@ def main(now, dry, ahead=0):
     if not r.ok:
         return
     request_id = r.json().get("request_id")
-    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms}], indent=1), "utf-8")
+    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, **({"slot": clock} if slots and not now else {})}], indent=1), "utf-8")
     if request_id and (now or late):
         status(request_id)
     if len(ready) == 4 and os.environ.get("GITHUB_REPOSITORY"):
