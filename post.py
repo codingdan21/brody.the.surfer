@@ -170,7 +170,10 @@ def main(now, dry, ahead=0, film=None):
 
 if __name__ == "__main__":
     if "--status" in sys.argv:
-        status(json.loads(DONE.read_text("utf-8"))[-1]["request_id"])
+        for d in json.loads(DONE.read_text("utf-8"))[-3:]:  # the last three films, with their reposts
+            for rid in [d["request_id"]] + [r["request_id"] for r in d.get("reposts", [])]:
+                print(f"== {d['name']} {d['date']} ({rid[:8]})")
+                status(rid, wait=30)
     elif "--days" in sys.argv:  # reserve for the timers: today and the next days in one go
         for n in range(min(7, int(sys.argv[sys.argv.index("--days") + 1]))):
             main(False, "--dry" in sys.argv, n)
