@@ -5,7 +5,7 @@ python post.py --now    posts immediately
 python post.py --dry    only shows what would happen
 python post.py --status what became of the last post
 """
-import datetime as dt, json, os, subprocess, sys
+import datetime as dt, json, os, re, subprocess, sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -112,13 +112,21 @@ def catch_up(done, today, dry):
         print(f"TikTok catches up: {ep['title']}")
 
 
+def blocked(name):
+    """The independent reviewer (REVIEWER.md) said FIX FIRST or DROP, and nobody has answered with 'Fixed:' or 'Post anyway:' in the review."""
+    r = ROOT / "review" / f"{name}.md"
+    if not r.exists(): return False
+    t = r.read_text("utf-8")
+    return bool(re.search(r"Verdict:\s*\**\s*(FIX FIRST|DROP)", t)) and not re.search(r"^(Fixed|Post anyway):", t, re.M)
+
+
 def main(now, dry, ahead=0, film=None):
     """ahead: hand over the film of a later day (0 = today)."""
     done, zone = json.loads(DONE.read_text("utf-8")), ZoneInfo(CFG["timezone"])
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
     if ahead:
         today = (today + dt.timedelta(days=ahead)).replace(hour=0, minute=0, second=0, microsecond=0)
-    ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names), key=lambda i: i["nr"])
+    ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names and not blocked(i["name"])), key=lambda i: i["nr"])
     if not ready:
         return print("No finished episode waiting.")
     slot = CFG["calendar"].get(today.strftime("%a"))

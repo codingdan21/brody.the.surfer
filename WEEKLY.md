@@ -66,3 +66,8 @@ At most 8 lines: best film and why, what was posted, what is new, until when the
 
 ## Always analyse and optimise (Daniel, 19 Dec)
 Every weekly round compares the posted films by how they were built (CONCEPT.md: seconds per shot, words per second, speakers, opening as picture or talk, feel) against their numbers (skip %, watched seconds, plays per person, shares, follows). Rules that the numbers contradict get changed in CONCEPT.md/EPISODES.md the same day; the result goes to Daniel in a few lines.
+
+## The independent reviewer (from 19 Dec, REVIEWER.md)
+- Every new film, once filmed: `python3 review/pack.py NAME`, then start a separate agent with REVIEWER.md (it must not read CONCEPT/EPISODES/WEEKLY or the makers' notes). It writes review/NAME.md.
+- Verdict FIX FIRST or DROP blocks posting automatically (post.py). To release a film: fix and refilm it and add a line `Fixed: what changed` to the review, or add `Post anyway: why` if you disagree (tell Daniel when you do).
+- Weekly round: reviewer runs a batch review of the week's posted films with their numbers (review/SUMMARY-date.md); compare his predictions with the numbers and keep only lessons the numbers support.
