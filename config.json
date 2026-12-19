@@ -28,6 +28,10 @@
    "meme",
    "21:00"
   ],
+  "Sat": [
+   "meme",
+   "19:00"
+  ],
   "Sun": [
    "story",
    "17:00"
@@ -54,7 +58,7 @@
   "kevin-missing-1": "2026-12-21",
   "kevin-missing-2": "2026-12-22"
  },
- "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide.",
+ "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide. From 19 Dec also a Saturday meme: 6 posts a week (Monday free, except Part 1 of a two-part story).",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
  "dates_note": "Films bound to a day: holidays, and both parts of a two-part story on back-to-back evenings (Part 1 says 'Part 2 tomorrow')."
 }
