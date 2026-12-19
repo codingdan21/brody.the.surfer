@@ -47,7 +47,11 @@
   "m-new-year"
  ],
  "next": [
-  "shark-lessons"
+  "shark-lessons",
+  "m-drop-in",
+  "m-new-board",
+  "m-nobody-saw",
+  "m-how-i-surf"
  ],
  "slots": [
   "19:00",
@@ -65,5 +69,6 @@
  "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide. From 19 Dec also a Saturday meme: 6 posts a week (Monday free, except Part 1 of a two-part story).",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
  "dates_note": "Films bound to a day: holidays, and both parts of a two-part story on back-to-back evenings (Part 1 says 'Part 2 tomorrow').",
- "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks."
+ "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks.",
+ "next_note": "19 Dec: memes whose first frame already shows the joke go first. Memes that only make sense after reading the banner (five-am, i-also-surf, last-wave, no-waves-here, one-good-wave, types, wrong-moon, you-fell-off, duck-dive, forecast) get a visual opening before they are due."
 }

@@ -86,3 +86,12 @@ Every episode: `tags: ['#topic', '#topic']`, two specific tags about what happen
 - Two-part stories: Part 1 ends on a cliffhanger, caption "Part 2 tomorrow", both parts get dates in config.json on back-to-back days. Title ends "(Part 1)" / "(Part 2)" so the stats can compare.
 - Running gags are the meme: Steve's prices go up, the crab IS the beach, Kevin is Brody's true love. Use them again and again.
 - Memes: built to loop (last frame leads back into the first), few words.
+
+## The first second must be understood without reading (Daniel, 19 Dec)
+Daniel: with a banner alone you first read, and the film is already half over. So:
+- **The first frame shows the joke as a picture.** Someone is laughed at, someone is in the wrong place, something is absurdly big/small. A viewer with the sound off and no time to read must get the situation in one second.
+- **The banner confirms, it does not explain.** At most 5 words, and the picture must already say it.
+- **Start with the conflict, not the set-up.** No two people standing and talking at 0 s. Begin with the action: pointing, falling, laughing, the duck.
+- **Decide what the viewer should feel** and write it in the comment line at the top: seen (that is me), vindicated (finally someone says it), caught (that is my friend), shocked-then-laughing. Feeling makes people send it.
+- Check: take the still at 0.8 s. If you have to read to understand it, rework the opening.
+- Model: m-what-surfers-think (mocked in ankle-deep water next to a duck → barrel → the mocker's face).
