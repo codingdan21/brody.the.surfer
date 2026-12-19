@@ -20,7 +20,7 @@ He is right. Diagnosis and the new way of writing below. Nothing here changes fi
 **Gary is the underdog everyone laughs at, and secretly a legend. Brody is his best friend: loud, jealous, loyal to the end.**
 Every episode has one feeling at its centre: injustice that gets paid back, loyalty tested, a loss, a humiliation turned into triumph.
 
-New regular: **Chad**, a sponsored influencer surfer with a drone, perfect hair and a team. Everyone knows a Chad. He mocks, cheats and takes. He always loses in the end, and that payoff is the release viewers share. Every story needs somebody to root against.
+Every story needs somebody or something to root against, and it changes from episode to episode (Daniel, 19 Dec): a sponsored influencer surfer with a drone, an arrogant surf instructor, a tourist family, airport staff, a seagull mafia, the sea itself, Linda, even Brody. One recurring kind is useful (everyone knows a show-off surfer), but never the same villain every time. What matters: the audience knows within 2 seconds whom to root against, and that one gets exactly what they deserve.
 
 ## How every story is built (30–60 s)
 1. **0–2 s, the wound, as a picture:** someone is humiliated, something is taken, a threat appears. No reading needed.
