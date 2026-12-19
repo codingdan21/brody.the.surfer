@@ -13,7 +13,7 @@ with sync_playwright() as p:
     ep=pg.evaluate("n=>load(n)",sys.argv[1]);plan=[];tot=0
     import make
     plan,_=make.plan_audio(ep);tot=sum(x['frames'] for x in plan)/30
-    n=pg.evaluate("p=>start(p)",plan);[print("HOOK:",x) for x in make.hook_check(ep,plan)] if ep.get("nr",0)>21 else 0;print("len",n/30,[(round(sum(y["frames"] for y in plan[:i])/30,1)) for i,x in enumerate(plan)])
+    n=pg.evaluate("p=>start(p)",plan);[print("HOOK:",x) for x in make.hook_check(ep,plan)] if ep.get("nr",0)>21 else 0;[print("CRAFT:",x) for x in make.craft_check(ep,plan)];print("len",n/30,[(round(sum(y["frames"] for y in plan[:i])/30,1)) for i,x in enumerate(plan)])
     (ROOT/"out").mkdir(exist_ok=True);ims=[];want=[float(x) for x in sys.argv[2:]] or [(sum(y['frames'] for y in plan[:i])+x['frames']*.72)/30 for i,x in enumerate(plan)]
     t0=time.time();k=0
     for t in want:

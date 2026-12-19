@@ -211,6 +211,18 @@ def hook_check(ep, plan):
     return P
 
 
+def craft_check(ep, plan):
+    """How the film is built (CONCEPT.md, 19 Dec): the first season cut every ~3 s and talked little; later films got slow and talky."""
+    P, secs = [], sum(p["frames"] for p in plan) / FPS
+    L = [l for p in plan for l in p["lines"]]
+    words = sum(len(l["text"].split()) for l in L)
+    if secs / len(plan) > 4.5: P.append(f"slow cutting: {secs / len(plan):.1f} s per shot (aim for 3-4 s)")
+    if secs and words / secs > 1.4: P.append(f"talky: {words / secs:.1f} words per second (aim for 1.2 or less, let pictures carry it)")
+    if len({l["who"] for l in L}) > 4: P.append(f"{len({l['who'] for l in L})} speakers (keep it to 2-4 people we care about)")
+    if ep.get("kind") != "meme" and not ep.get("feel"): P.append("no feel: '...' (what the viewer feels at 1 s, ~20 s and the end)")
+    return P
+
+
 # ---------- one episode ----------
 def plan_audio(ep):
     plan, track, t0 = [], [], 0

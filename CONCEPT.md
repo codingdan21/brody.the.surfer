@@ -44,3 +44,20 @@ Tests before anything is filmed:
 
 ## What stays
 The cast, the look, the pipeline, the posting plan. Existing films go out as planned until the new ones replace them.
+
+## Comparison of all 44 films, how they are built (19 Dec)
+| | First films (Ransom, Shark, Secret Spot, Big One) | Later stories (The Offer, Wave Pool, Mama, Surf School, The Final...) | Memes |
+|---|---|---|---|
+| Seconds per shot | **3–3.5** | **6.5–8** | 3–5 |
+| Words per second | 0.8–1.2 | 1.4–1.7 | 0.5–1.9 |
+| People who speak | 3–4 | 5–7 | 2 |
+| Opening | action (kidnapping, shark, chase) | mostly two people talking | mostly talking under a banner |
+
+What this shows: Daniel's feeling that the films "get worse" is measurable. The first films cut every ~3 seconds and let pictures carry the story. Later ones became filmed conversations: twice as long per shot, more talking, more people, less action. The only films with real numbers (Ransom, Shark, Secret Spot: ~2,000 views each, 24–26 % skipped) are all from the visual early style.
+
+### Rules from this comparison (checked automatically in every preview, "CRAFT:" lines)
+- 3–4 seconds per shot on average; every shot shows something happen, not just people standing.
+- At most ~1.2 words per second; if a line can be a look or an action, cut the line.
+- 2–4 speaking characters; one hero, one antagonist, one friend.
+- Every story writes down `feel:` (what the viewer feels at 1 s, ~20 s and the end) before it is built.
+- Pilot of the new core: *The Influencer* (35 s, 9 shots, 3.9 s per shot, 1.5 words/s: still a bit talky, so the next one talks less).
