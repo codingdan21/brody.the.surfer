@@ -63,3 +63,6 @@ At most 8 lines: best film and why, what was posted, what is new, until when the
 - Every film must look different from the last: new situation, new place or new character, not the same template with new words (YouTube's "inauthentic content" rule; also kills monetisation).
 - Never the same film twice on one platform, never two films within 12 hours, no engagement automation, AI label stays on.
 - Stock check every Monday: if fewer than 3 weeks of films are ready, produce first.
+
+## Always analyse and optimise (Daniel, 19 Dec)
+Every weekly round compares the posted films by how they were built (CONCEPT.md: seconds per shot, words per second, speakers, opening as picture or talk, feel) against their numbers (skip %, watched seconds, plays per person, shares, follows). Rules that the numbers contradict get changed in CONCEPT.md/EPISODES.md the same day; the result goes to Daniel in a few lines.
