@@ -4,7 +4,7 @@
     python make.py ransom --voices   -> only the sound, for a quick listen
     python make.py --new                -> films everything in episodes/ that is not in fertig/ yet
 """
-import base64, functools, http.server, json, subprocess, sys, threading, time, urllib.request
+import base64, functools, http.server, json, re, subprocess, sys, threading, time, urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -219,6 +219,8 @@ def craft_check(ep, plan):
     if secs / len(plan) > 4.5: P.append(f"slow cutting: {secs / len(plan):.1f} s per shot (aim for 3-4 s)")
     if secs and words / secs > 1.4: P.append(f"talky: {words / secs:.1f} words per second (aim for 1.2 or less, let pictures carry it)")
     if len({l["who"] for l in L}) > 4: P.append(f"{len({l['who'] for l in L})} speakers (keep it to 2-4 people we care about)")
+    noise = [l["text"] for l in L if re.fullmatch(r"[.\u2026\s]*(m+|hm+|mhm|ha(ha)*h?|heh|uh+|ah+|oh+|pfff*|hmph)[.!?\s]*", l["text"].lower())]
+    if noise: P.append(f"sounds instead of words (they sound weird from the voices, use a silent face instead): {noise}")
     if ep.get("kind") != "meme" and not ep.get("feel"): P.append("no feel: '...' (what the viewer feels at 1 s, ~20 s and the end)")
     return P
 
@@ -228,13 +230,19 @@ def plan_audio(ep):
     plan, track, t0 = [], [], 0
     for s in ep["shots"]:
         t, lines = s.get("pre", .2), []
+        prev = None
         for l in s["lines"]:
+            # timing (Daniel 19 Dec: "jokes are all about timing", the thinking pause was far too short):
+            # a beat before every reply, a real pause before a "..." line, or an explicit beat
+            want = l.get("beat", 1.1 if l["text"].lstrip().startswith(("...", "…")) else .38 if prev and prev["who"] != l["who"] else 0)
+            if lines and want: t = max(t, lines[-1]["end"] + want)
+            prev = l
             x = speak(l)
             lines.append({"who": l["who"], "text": l["text"], "start": t, "end": t + len(x) / SR - .3, "env": envelope(x).round(3).tolist()})
             track.append((t0 + t, x * l.get("vol", 1)))
             t += len(x) / SR - .3 + l.get("gap", .22)
         if lines: t = lines[-1]["end"]
-        frames = round(max(t + s.get("post", .4), s.get("min", 0)) * FPS)
+        frames = round(max(t + max(s.get("post", .4), .75 if lines else 0), s.get("min", 0)) * FPS)  # room to laugh after the last line
         dur = frames / FPS
         for f in s.get("sfx", []):
             at = f.get("at", 0) + (lines[f["after"]]["end"] if "after" in f else 0)
