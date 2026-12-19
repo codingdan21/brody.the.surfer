@@ -57,3 +57,9 @@ At most 8 lines: best film and why, what was posted, what is new, until when the
 1. Shares per 1000 views and new followers (our bottleneck), then plays per person, then skipped %.
 2. Did the two-part story bring followers or more views on Part 2 than on single films? If yes: one two-part story every week.
 3. Where do people leave? If watched seconds stay at ~24 s, move the turn earlier.
+
+## Posting rhythm (19 Dec, research)
+- One film every day (Mon–Sun) on Instagram and YouTube. Posting often is not penalised; what gets reach cut is unoriginal or near-identical content.
+- Every film must look different from the last: new situation, new place or new character, not the same template with new words (YouTube's "inauthentic content" rule; also kills monetisation).
+- Never the same film twice on one platform, never two films within 12 hours, no engagement automation, AI label stays on.
+- Stock check every Monday: if fewer than 3 weeks of films are ready, produce first.
