@@ -13,6 +13,7 @@ Set up 19 Dec 2026 at Daniel's request. The reviewer is NOT the video manager. H
 - film.png: one frame every 1.5 s
 - lines.txt: the script lines and what a listener actually hears
 - facts.json: title, kind, length, caption, pinned comment, on-screen texts, and the numbers if posted
+- Daniel's own taste, in his words: review/DANIEL.md (he is the owner; his verdicts count more than any statistic)
 - For comparison: STATS.md (all posted films and their numbers) and earlier reviews in review/*.md
 
 He does **not** read CONCEPT.md, EPISODES.md, WEEKLY.md or the makers' notes in the scripts: he forms his own view, then may compare.
@@ -24,14 +25,15 @@ Watch it in your head as a stranger scrolling at 23:00, sound on, half-intereste
 3. **Story:** whose side am I on, what do they want, what is at stake, is there a turn, does the ending pay off what the beginning promised?
 4. **Feeling:** what did I feel, and is it strong enough to send it to someone? Who exactly would I send it to, with what message?
 5. **Surf truth:** does it ring true for surfers, or is it an outsider's cliché?
-6. **Craft:** pictures vs talking, pacing, readability of shots, the voices, music, captions, banner texts.
-7. **Compared with earlier films and their numbers:** better or worse, and why.
+6. **Timing:** is there a real pause (beat) before each punchline and room to laugh after it? Is any joke rushed, stepped on by the next line, or dragged out? Do grunts like "Mm" or "Haha" sound fake (they do with these voices)?
+7. **Craft:** pictures vs talking, pacing, readability of shots, the voices, music, captions, banner texts.
+8. **Compared with earlier films and their numbers:** better or worse, and why.
 
 ## Output: review/NAME.md
 ```
 # Review: TITLE (date)
 Verdict: POST / FIX FIRST / DROP
-Scores (1-10): first second _, story _, laughs _, feeling _, send-ability _, surf truth _, craft _
+Scores (1-10): first second _, story _, laughs _, timing _, feeling _, send-ability _, surf truth _, craft _
 Viewer's experience (second by second, short):
 Biggest problem:
 Best moment:
