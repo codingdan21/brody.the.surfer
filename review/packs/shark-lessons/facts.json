@@ -3,16 +3,12 @@
  "kind": "story",
  "caption": "Every teacher has that one student. 🦈",
  "comment": "Worst student you ever taught to surf? Describe them in 3 words.",
- "hook": "I taught a shark to surf. Big mistake.",
+ "hook": "A shark asked me for surf lessons.",
  "angle": "absurd",
- "tags": [
-  "#sharks",
-  "#surfschool"
- ],
- "seconds": 35.1,
+ "tags": [],
+ "seconds": 35.9,
  "on_screen_texts": [
-  "I taught a shark to surf. Big mistake.",
-  "THAT MORNING"
+  "A shark asked me for surf lessons."
  ],
  "posted": null,
  "numbers": {}

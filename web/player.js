@@ -60,6 +60,6 @@ window.frame = i => {
   else if (ep.kind !== 'meme' && !ep.hook && T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
   else if (s.big && t < 1.7) words((g.font = '112px Lilita', s.big.split('\n').flatMap(l => wrap(l, 930))), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
   for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390)
-  if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.end !== false && ep.kind !== 'meme') { g.globalAlpha = .9; words([ep.tag || 'YESTERDAY WAS BETTER'], 1640, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }
+  if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.tag && ep.end !== false && ep.kind !== 'meme') { g.globalAlpha = .9; words([ep.tag], 560, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }  // upper third: the bottom is under Instagram's caption
   return out.toDataURL('image/jpeg', .93)
 }

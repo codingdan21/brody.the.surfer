@@ -24,3 +24,5 @@ Concrete fixes:
 5. Continuity with "Kevin Is Missing": "I do not have arms" (here, 20 s) is the same joke as the shark's alibi in Part 1, and this film says the shark kept Kevin while Part 1 clears the shark. Pick one: either the shark took Kevin, or the shark has a different alibi. Also check that this premise does not overlap the shark film posted on 17 Dec.
 
 For future films (one lesson): Never show your payoff in the hook; show the question in the hook and the answer at the end.
+
+Fixed: question hook instead of payoff, shark close-up, cut-ins, ends on Brody's pride, Kevin stays with Brody. Re-reviewed POST on 2026-12-20 (review/shark-lessons-v2.md).

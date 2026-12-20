@@ -51,3 +51,9 @@ What every surfer suffers (where the jokes live):
 5. The payoff and the button.
 6. Mark every beat. Read it aloud with the pauses. Cut every word that isn't needed.
 7. First frame: does it show the situation without reading?
+
+## Lessons from the reviewer (20 Dec)
+- Every payoff needs a reaction from the person it hurts (a silent face or one line), and the film ends on a laugh, not on a sweet line. Shark Lessons: the shark surfs, nobody reacts, it ends soft.
+- Nothing important in the bottom fifth of the picture: Instagram's caption and buttons cover it (the end tag now sits in the upper third and only appears if a film sets `tag`).
+- The bridge from the low point to the payoff is one picture, not a conversation.
+- Never show the payoff in the hook: the hook asks the question, the end answers it.
