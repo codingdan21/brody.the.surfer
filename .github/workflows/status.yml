@@ -2,10 +2,14 @@ name: Check last post
 on:
   push: { paths: ["check.txt"] }
   workflow_dispatch:
+permissions: { contents: write }
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests && python3 post.py --status
+      - run: pip install -q requests && python3 post.py --status | tee status.txt
         env: { UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
+      - run: |  # keep the answer in the repo too: GitHub's own logs are sometimes not readable
+          git config user.name "studio"; git config user.email "studio@users.noreply.github.com"
+          git add status.txt && (git diff --cached --quiet || (git commit -m "Status" && git pull --rebase && git push))
