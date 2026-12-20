@@ -1,0 +1,19 @@
+SCRIPT (in order):
+Brody: This? A baby could do this.
+Gary: Go on then.
+Gary: Lie DOWN.
+Brody: ...Lie down?
+Gary: Not bad. For a baby.
+Gary: My first year, I cried every day.
+Brody: Best wave of my life.
+Brody: ...Kevin.
+Brody: It meant nothing.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: This a baby could do this. Go on then.
+   5-10 s: Lie down. Lie down.
+  10-15 s: Not bad for a baby.
+  15-20 s: My first year I cried every day.
+  20-25 s: (upbeat music)
+  25-30 s: Best wave of my life.
+  30-35 s: I haven't even nothing.

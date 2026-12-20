@@ -1,0 +1,13 @@
+SCRIPT (in order):
+Brody: Too windy.
+Brody: Too small.
+Brody: Too crowded.
+Gary: That's a duck.
+Brody: We should have stayed at the first one.
+Gary: This IS the first one.
+Brody: ...Too dark.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: too windy too small too crowded that's a
+   5-10 s: We should have stayed at the first one.
+  10-15 s: Just one. Too dark.

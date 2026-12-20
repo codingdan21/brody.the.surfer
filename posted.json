@@ -33,19 +33,6 @@
   ]
  },
  {
-  "name": "one-more",
-  "date": "2026-12-20",
-  "request_id": "ef84ce221f904aa09bf50b0f2e860837",
-  "platforms": [
-   "instagram",
-   "youtube"
-  ],
-  "removed": [
-   "instagram",
-   "youtube"
-  ]
- },
- {
   "name": "secret-spot",
   "date": "2026-12-18",
   "request_id": "ba2c7fed14134551bdc2c76ce3c2cbe0",

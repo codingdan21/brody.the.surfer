@@ -1,0 +1,10 @@
+SCRIPT (in order):
+old woman: Did it break, dear?
+kid: My baby brother has that one!
+Brody: So when do you learn to stand up?
+Gary: Fine.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: Did it break dear? My baby brother has that one.
+   5-10 s: When do you learn to stand up? Vine
+  10-15 s: (bell rings)

@@ -24,3 +24,5 @@ Concrete fixes:
 5. Callback problem: if "Shark Lessons" is posted before this, the shark already says "I do not have arms" there, and ends with the shark keeping Kevin. Either make the shark's alibi a lie we saw (cut to a 0.5 s flash of the shark surfing Kevin from "Shark Lessons" with "...Fair.") or give the shark a different alibi. Do not repeat the same arm joke two days apart.
 
 For future films (one lesson): Show the loss before you mention it; the viewer must feel what is missing in frame one.
+
+Fixed: MISSING sign, exact double in a red wetsuit, dentist alibi, no music gap. Re-reviewed POST on 2026-12-20 (review/kevin-missing-1-v2.md).

@@ -1,0 +1,26 @@
+SCRIPT (in order):
+Brody: HE'S ON KEVIN!
+shark: Excuse me. Do you give lessons?
+Brody: I am the BEST teacher on this beach.
+Gary: He is the only one.
+Brody: Lesson one. Don't eat the students.
+shark: Define student.
+Gary: I am going to sit over here.
+Brody: Lesson two. Paddle!
+shark: I do not have arms.
+Brody: Then... BELIEVE!
+shark: I BELIEVE!
+shark: Thank you, teacher. Same time tomorrow.
+Brody: He called me teacher.
+Gary: He kept Kevin.
+Brody: KEVIN!
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: He's on Kevin. Excuse me, do you give lessons?
+   5-10 s: I am the best teacher on this beach. He is the only one.
+  10-15 s: Don't eat the students. Define student. I am going to...
+  15-20 s: to sit over here. Listen to me, Paddle. I do not have arms.
+  20-25 s: then believe I believe
+  25-30 s: Thank you teacher, same time tomorrow.
+  30-35 s: He called me teacher. He kept Kevin. Kevin.
+  35-40 s: [MUSIC

@@ -1,0 +1,24 @@
+SCRIPT (in order):
+man P: Surf-off. Winner keeps Kevin.
+Brody: Deal.
+clerk/judge: Ten.
+Brody: Watch this, Kevin!
+clerk/judge: Two.
+Brody: Go with him, Kevin. He is better.
+Brody: He never falls. He never sings.
+man P: ...He chose you?
+Brody: He LIKES the singing.
+man P: Then what do I ride?
+Gary: Lie down.
+Brody: Kevin, my Kevin, you came home to me...
+Gary: ...I miss Brady.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: Surf off when it keeps kebab. Deal.
+   5-10 s: Tell me. Watch this, Kevin.
+  10-15 s: Go with him, Kevin. He is better.
+  15-20 s: He never falls, he never sings.
+  20-25 s: He chose you. He likes the singing. Then what do I run?
+  25-30 s: Lie down.
+  30-35 s: Kevin my Kevin you came home to me
+  35-40 s: I miss Brady.

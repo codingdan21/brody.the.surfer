@@ -1,0 +1,25 @@
+SCRIPT (in order):
+man N: What's up, guys!
+man N: Two million followers! Say hi, grandpa!
+Brody: HEY! That was HIS wave!
+man N: Aww, a fan! Selfie?
+Brody: ...One selfie.
+Brody: Sorry. Two million.
+Brody: I deleted the selfie.
+Gary: Mm.
+man N: Guys! A MONSTER! Watch me— nope.
+Brody: You are still live.
+man N: How many are watching?
+Brody: All of them. Watching Gary.
+man N: ...Can you teach me?
+Gary: No.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: What's up guys? 2 million followers, say hi grandpa.
+   5-10 s: Hey, that was his wave. Or were a fan. Selfie. One selfie.
+  10-15 s: Sorry 2 million. I deleted the video.
+  15-20 s: He needed the selfie.
+  20-25 s: [MUSIC PLAYING]
+  25-30 s: You are still live. How many are watching? All of them watching Gary.
+  30-35 s: Can you teach me? No.
+  35-40 s: [MUSIC PLAYING

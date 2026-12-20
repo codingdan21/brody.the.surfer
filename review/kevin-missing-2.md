@@ -24,3 +24,5 @@ Concrete fixes:
 5. 0 s: first frame should restate Part 1 as a picture: the two doubles both holding the same board in a tug-of-war. That alone tells a new viewer the story.
 
 For future films (one lesson): The turn of a story must be an action we see, not a line someone says about it.
+
+Fixed: tug-of-war opening, visible wipeout before "Two.", Kevin slips back to Brody, singing ending, shorter bodyboard beat. Re-reviewed POST on 2026-12-20 (review/kevin-missing-2-v2.md).

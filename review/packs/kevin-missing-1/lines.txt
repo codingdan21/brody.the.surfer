@@ -1,0 +1,30 @@
+SCRIPT (in order):
+Brody: KEVIN! KEVIN IS GONE!
+Gary: Maybe he left you.
+Gary: You sing to him.
+Brody: He LOVES that.
+Brody: Where were YOU last night?
+shark: I was at the dentist. Look.
+Brody: ...Nice teeth.
+Steve (gull): Information costs ten euros.
+Brody: Five.
+Steve (gull): Fifteen.
+Brody: ...Ten.
+Steve (gull): Kevin was seen... at WAVE WORLD.
+Brody: KEVIN?!
+man P: Can I help you?
+Brody: That is MY board.
+man P: This is Kevin. MY Kevin.
+Gary: ...There are two of you.
+man P: There are two of YOU.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: Kevin, Kevin is gone. Maybe he left you. You son of a...
+   5-10 s: Sing to him. He loves that. Where were you last night?
+  10-15 s: I was at the dentist. Look. Nice teeth.
+  15-20 s: Information costs 10 euros.
+  20-25 s: 10.
+  25-30 s: scene at Wave World.
+  30-35 s: Can I help you? That is my board. This is Kevin.
+  35-40 s: My Kevin. There are two of you.
+  40-45 s: There are two of you.

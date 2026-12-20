@@ -1,0 +1,52 @@
+{
+ "title": "The Ransom",
+ "kind": "story",
+ "caption": "Never negotiate with a seagull. Tag someone who would.",
+ "comment": null,
+ "hook": null,
+ "angle": null,
+ "tags": [
+  "#seagulls",
+  "#surfboard"
+ ],
+ "seconds": 58.8,
+ "on_screen_texts": [
+  "MIDNIGHT"
+ ],
+ "posted": "2026-12-16",
+ "numbers": {
+  "youtube": {
+   "now": {
+    "views": 1312,
+    "likes": 10,
+    "comments": 0,
+    "favorites": 0,
+    "warnings": [
+     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+    ]
+   }
+  },
+  "instagram": {
+   "now": {
+    "likes": 38,
+    "comments": 0,
+    "media_product_type": "REELS",
+    "views": 2020,
+    "impressions": 2020,
+    "reach": 1472,
+    "saves": 2,
+    "shares": 0,
+    "likes_insight": 38,
+    "comments_insight": 0,
+    "total_interactions": 40,
+    "ig_reels_avg_watch_time": 26242,
+    "ig_reels_video_view_total_time": 39731779,
+    "crossposted_views": null,
+    "facebook_views": null,
+    "reels_skip_rate": 26.3,
+    "avg_watch_seconds": 26.242,
+    "watch_time_seconds": 39731.779
+   }
+  }
+ }
+}

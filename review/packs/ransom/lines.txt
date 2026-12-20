@@ -1,0 +1,38 @@
+SCRIPT (in order):
+Brody: Nobody. Move.
+Gary: Is that your car key?
+Brody: It's my ONLY car key!
+Brody: Hey, little buddy. What do you want?
+Steve (gull): Large fries.
+Gary: Told you. They\'re organised.
+Steve (gull): And mayo.
+Brody: Mayo is EXTRA!
+Steve (gull): Then the key goes swimming.
+Brody: OKAY! Okay. Mayo.
+Brody: Watch this. The bag's empty.
+Gary: You're scamming a seagull?
+Brody: I'm a businessman, Gary.
+Steve (gull): This bag is empty.
+Brody: It's... a light portion.
+Steve (gull): Do I look GULLIBLE to you?
+Steve (gull): Boys.
+Brody: Gary. Do something.
+Gary: Evening, Steve.
+Steve (gull): Evening, Gary.
+Steve (gull): Drives nice.
+Gary: They're dropping me home.
+Brody: Yesterday was better.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: Nobody move. Is that your car key? It's my only car key.
+   5-10 s: car key. Hey little buddy, what do you want? Large
+  10-15 s: told you they are organized and met
+  15-20 s: Mayo is extra. Then the key goes swimming. Okay.
+  20-25 s: Okay Mayo. Watch this the bags empty.
+  25-30 s: Gary, you're scamming a seagull. I'm a businessman, Gary.
+  30-35 s: This bag is empty. It's a light-porsed
+  35-40 s: Do I look gullible to you? BOR-
+  40-45 s: Gary do something
+  45-50 s: Evening Steve. Evening Gary.
+  50-55 s: Drive nice. They are dropping me home.
+  55-60 s: Yesterday was better.

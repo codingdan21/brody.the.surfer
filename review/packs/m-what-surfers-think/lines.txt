@@ -1,0 +1,10 @@
+SCRIPT (in order):
+Brody: HAHA! Boogie board!
+Brody: Careful! It is DEEP!
+Brody: ...Can you teach me?
+Gary: No.
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: A humbuggy board. Careful it is deep.
+   5-10 s: Can you teach me? No.
+  10-15 s: [Bell rings]
