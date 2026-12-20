@@ -14,7 +14,7 @@ ROOT = Path(__file__).parent
 OUT, VOICES = ROOT / "out", ROOT / "voices"
 FPS, SR = 30, 44100
 KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"  # Apache 2.0, free for commercial use
-CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05), "D": ("af_bella", 1.02), "B": ("am_fenrir", .95), "O": ("bf_isabella", .92), "P": ("am_michael", 1.0), "H": ("am_adam", .95), "N": ("bm_lewis", 1.0), "Q": ("af_sarah", .94)}  # Brody, Gary, gull, crab, shark, Linda, the kid
+CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05), "D": ("af_bella", 1.02), "B": ("am_fenrir", .95), "O": ("bf_isabella", .92), "P": ("am_michael", 1.0), "H": ("am_adam", .95), "N": ("bm_lewis", 1.0), "Q": ("af_sarah", .94), "U": ("af_heart", 1.06)}  # Brody, Gary, gull, crab, shark, Linda, the kid
 rng = np.random.default_rng(4)
 
 
