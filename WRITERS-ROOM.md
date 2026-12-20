@@ -9,7 +9,8 @@ Favourites so far: It Was This Big, Shark Vlog, Didn't See You, The Edit, What i
 4. **The joke is in the picture.** Nine locals on one wave, Brody sitting alone. Without the caption it should still be clear. If a reviewer or Daniel asks "what's the joke?", the picture isn't doing it: redo the picture, don't add words.
 5. **Few words, deadpan, at the end.** At most one or two short lines per shot ("...Best seat in the house.", "...The last one.", "It's knee high." "PUMPING!"). A silent beat before the punchline, a reaction face after it.
 6. **Short.** 15–22 s. Build up for awe (action, music), then flip to the laugh at the end.
-7. **Series that can be repeated.** What it's like to surf... (more spots: Teahupo'o, Hossegor, a wave pool, the Eisbach), My surf edit (bodyboard edit, Gary's edit), POV clips. Each one gets a new twist, not the same one.
+7. **Over the top in the 'felt' part.** Daniel on How it felt (backflip while the board kickflips five times under him): "that's the level we want". Moves are physically impossible but readable: an air drop from an 8 m lip, a 450° roundhouse with spray going 7 m high that knocks a gull out of the sky. Then a hard cut to the plain truth.
+8. **Series that can be repeated.** What it's like to surf... (more spots: Teahupo'o, Hossegor, a wave pool, the Eisbach), My surf edit (bodyboard edit, Gary's edit), POV clips. Each one gets a new twist, not the same one.
 
 # Writers' room: surf truth and joke timing (19 Dec 2026)
 

@@ -20,3 +20,4 @@
 - The Edit + What it's like to surf...: "the videos are strong!! that's the style we want. do this style for all future videos."
 - The Edit: Brody didn't really stand on the board. Physics must look right (fixed: surf stance, feet on deck, straight air with grab).
 - Pipeline (old version, the lineup turning to stare): joke not understood. Now nine locals on one wave, Brody watches: "...Best seat in the house."
+- 18:30 How it felt: "perfect", third move (backflip + spinning board) "looks sick!! that's the level we want"; first two moves made crazier (air drop from 8 m lip, 450° roundhouse, spray hits a gull).

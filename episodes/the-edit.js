@@ -5,7 +5,7 @@ import { kevin } from '../web/travel.js'
 // Physics: the board is locked to the soles of his feet every frame (stick), except in the air, where it spins on purpose.
 const V = (x, y, z) => new T.Vector3(x, y, z), Z = -12.6, SINK = .12, G = -9
 const slow = (t, a, b, r) => t < a ? t : t < b ? a + (t - a) * r : a + (b - a) * r + (t - b)   // slow motion between a and b (real time)
-const big = (w, h = 5.4) => { w.swell = .14; w.wv = w.add(props.wave(h, 62), 0, 0, -15.6); w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(1.1); w.T.mood('proud'); sprayInit(w) }
+const big = (w, h = 5.4, z = -15.6) => { w.swell = .14; w.wv = w.add(props.wave(h, 62), 0, 0, z); w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(1.1); w.T.mood('proud'); sprayInit(w) }
 // the board sits under both soles, its long axis along the line between the feet, nose towards travel
 const stick = (f, b, roll = 0, pitch = 0) => { const a = f.j.fL.getWorldPosition(V(0, 0, 0)), c = f.j.fR.getWorldPosition(V(0, 0, 0)), base = f.root.rotation.y + 1.8
   let th = Math.atan2(-(c.x - a.x), -(c.z - a.z)); const d = Math.atan2(Math.sin(th - base), Math.cos(th - base)); if (Math.abs(d) > Math.PI / 2) th += Math.PI
@@ -19,12 +19,19 @@ export default {
   nr: 30, angle: 'relatable', feel: 'awe -> AWE (slow-mo spray) -> absurd SICK (backflip + board spinning) -> awe (barrel) -> hard cut: knee high, plank fall -> laugh, Gary filmed all of it',
   hook: 'How it felt:', tags: ['#howitfelt', '#surfing', '#wipeout'], title: 'How it felt', caption: 'How it felt vs. how it looked 🏄‍♂️', comment: 'Tag the friend who films your "sick waves" 👇',
   shots: [
-    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[3.0, 1.2, -5.6], [.6, 2.9, Z], 60], pre: 2.4, post: 0, min: 2.4, lines: [], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .5 }],
-      init: w => big(w), tick: (w, t) => { w.wv.position.x = -t * 1.8; w.wv.tick(t); const k = ease(clamp(t / 2.2)), x = mix(1.9, .6, k), y = mix(3.6, 1.2, k); rider(w, x, y, -.55, -.15, t); if (Math.floor(t * 30) % 2) burst(w, x + .6, y, Z + .1, 6, 1.6, .6, .2, t); sprayDraw(w, t) } },
-    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[.4, 2.2, -5.8], [-.3, 2.6, Z], 64], pre: 3.6, post: 0, min: 3.6, lines: [], sfx: [{ n: 'whoosh', at: .8 }, { n: 'big_splash', at: .9, vol: .8 }, { n: 'boom', at: 1.0, vol: .5 }], rate: t => t > .9 && t < 2.9 ? .22 : 1,
-      init: w => big(w), tick: (w, t) => { const tt = slow(t, .9, 2.9, .22); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const turn = clamp((tt - .6) / .9), x = mix(.6, -1.0, clamp(tt / 1.0)) + turn * .7, y = 1.15 + Math.sin(turn * Math.PI) * .9, yaw = mix(-.6, 1.5, ease(turn)), lean = -Math.sin(turn * Math.PI) * .35
-        rider(w, x, y, yaw, lean, tt, Math.sin(turn * Math.PI) * .35); const tail = w.k.localToWorld(V(0, -.8, 0))
-        if (turn > .15 && turn < .9 && !w['_c' + Math.floor(tt * 60)]) { w['_c' + Math.floor(tt * 60)] = 1; burst(w, tail.x, tail.y, tail.z - .3, 24, 4.2, -Math.cos(yaw) * 1.1, -.8, tt) } sprayDraw(w, tt) } },
+    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[3.8, .9, -4.6], [.3, 4.0, Z], 68], pre: 3.4, post: 0, min: 3.4, lines: [], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .45 }, { n: 'boom', at: 2.5, vol: .7 }, { n: 'big_splash', at: 2.5 }], rate: t => t > .6 && t < 2.4 ? .3 : 1,
+      init: w => big(w, 8.5, -17.4), tick: (w, t) => { const tt = slow(t, .6, 2.4, .3), x = mix(2.4, -.4, clamp(tt / 1.6)); w.wv.position.x = -tt * 2.2; w.wv.tick(tt)   // air drop from the lip of an 8 m wave
+        const k = clamp((tt - .45) / .7), y = tt < .45 ? 6.9 : mix(6.9, 1.1, k * k); rider(w, x, y, -.55, -.1, tt); if (k > 0 && k < 1) { w.T.sink = .3; w.T.want.aL = [.2, 2.4, .2]; w.T.want.aR = [.2, 2.4, .2]; w.T.mood('shock') } else w.T.mood('proud')
+        if (tt < .45) burst(w, x + .5, y - .1, Z - .2, 4, 1.4, .5, -.3, tt); if (k >= 1 && !w._land) { w._land = 1; burst(w, x, 1.1, Z, 260, 4.5, .3, -.4, tt) } if (k >= 1) burst(w, x + .6, 1.1, Z, 5, 2, .7, -.3, tt); sprayDraw(w, tt) } },
+    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[.8, 2.9, -3.8], [-.4, 3.9, Z], 68], pre: 4.0, post: 0, min: 4.0, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: .8, vol: .8 }, { n: 'boom', at: .9, vol: .5 }, { n: 'gull', at: 2.6 }, { n: 'bonk', at: 2.65 }], rate: t => t > .8 && t < 3.6 ? .25 : 1,
+      init: w => { big(w); w.gull = w.add(props.gull(), 0, 0, 0); w.gull.scale.setScalar(2.4) }, tick: (w, t) => { const tt = slow(t, .8, 3.6, .25); w.wv.position.x = -tt * 1.8; w.wv.tick(tt)
+        // a 450-degree roundhouse, lying on his rail, hand in the water; the spray goes up 7 m and takes out a gull
+        const turn = clamp((tt - .65) / .9), e = ease(turn), R = 1.1, cx = mix(.9, -.6, clamp(tt / .65)), yaw = -.6 + e * Math.PI * 2.5, lean = -Math.sin(turn * Math.PI) * 1.05
+        const x = turn > 0 ? cx - R * Math.sin(e * Math.PI * 2.5) : cx, y = 1.3 + (turn > 0 ? R * .55 * (1 - Math.cos(e * Math.PI * 2.5)) : 0)
+        rider(w, x, y, yaw, lean, tt, lean * .7); if (turn > .1) { w.T.want.aL = [.2, .2, 1.2]; w.T.want.aR = [.3, 2.2, .2] }
+        if (turn > .08 && turn < .95) { const q = Math.floor(tt * 90); if (!w['_c' + q]) { w['_c' + q] = 1; const tail = w.k.localToWorld(V(0, -.8, 0)); burst(w, tail.x, tail.y, tail.z - .2, 30, 6.2, Math.cos(yaw + 1.8) * .7, -.5, tt) } }
+        const gt = tt - 1.38, g = w.gull; if (gt < 0) { g.position.set(-3.5 + tt * 2.6, 5.4, Z - .3); g.rotation.set(0, 1.57, Math.sin(tt * 20) * .15) } else { g.position.set(-3.5 + 1.38 * 2.6 + gt * .8, 5.4 + gt * 2 - gt * gt * 7, Z - .3); g.rotation.set(gt * 9, 1.57, gt * 13) }
+        sprayDraw(w, tt) } },
     { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[3.0, 4.6, -4.6], [-.3, 5.4, Z], 50], pre: 4.2, post: 0, min: 4.2, lines: [], sfx: [{ n: 'whoosh', at: .4 }, { n: 'whoosh', at: 1.2 }, { n: 'whoosh', at: 2.0 }, { n: 'big_splash', at: 3.4 }], rate: t => t > .6 && t < 2.9 ? .28 : 1,
       init: w => big(w), tick: (w, t) => { const tt = slow(t, .6, 2.9, .28); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const f = w.T, yaw = -.4, x = mix(1.4, -1.6, clamp(tt / 1.9))
         const a = clamp((tt - .4) / 1.1)
