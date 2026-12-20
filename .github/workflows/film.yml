@@ -1,6 +1,5 @@
 name: Film new episodes
-on:
-  push: { paths: ["episodes/**"] }
+on:  # films are made in the studio workspace now (GitHub minutes ran out on 20 Dec); start this only by hand as a fallback
   workflow_dispatch:
 permissions: { contents: write }
 concurrency: film

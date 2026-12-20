@@ -71,3 +71,9 @@ Every weekly round compares the posted films by how they were built (CONCEPT.md:
 - Every new film, once filmed: `python3 review/pack.py NAME`, then start a separate agent with REVIEWER.md (it must not read CONCEPT/EPISODES/WEEKLY or the makers' notes). It writes review/NAME.md.
 - Verdict FIX FIRST or DROP blocks posting automatically (post.py). To release a film: fix and refilm it and add a line `Fixed: what changed` to the review, or add `Post anyway: why` if you disagree (tell Daniel when you do).
 - Weekly round: reviewer runs a batch review of the week's posted films with their numbers (review/SUMMARY-date.md); compare his predictions with the numbers and keep only lessons the numbers support.
+
+## Filming happens in the studio, not on GitHub (from 20 Dec)
+GitHub stopped all workflows on 20 Dec: the private repo's free Actions minutes were used up (each film took up to 45 minutes there). Now:
+- Film in the workspace: `python3 make.py --finish NAME` (in the repo), check it, then commit the episode together with fertig/NAME.mp4 and fertig/NAME.json.
+- film.yml only runs when started by hand (fallback). GitHub keeps doing the posting, numbers and status checks (a few minutes a day).
+- Status checks write status.txt into the repo, because GitHub's own logs are sometimes unreadable.
