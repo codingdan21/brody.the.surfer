@@ -39,6 +39,10 @@
   "platforms": [
    "instagram",
    "youtube"
+  ],
+  "removed": [
+   "instagram",
+   "youtube"
   ]
  },
  {
