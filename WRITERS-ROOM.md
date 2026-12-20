@@ -57,3 +57,13 @@ What every surfer suffers (where the jokes live):
 - Nothing important in the bottom fifth of the picture: Instagram's caption and buttons cover it (the end tag now sits in the upper third and only appears if a film sets `tag`).
 - The bridge from the low point to the payoff is one picture, not a conversation.
 - Never show the payoff in the hook: the hook asks the question, the end answers it.
+
+## What bau.ronny does (looked up 20 Dec 2026, YouTube @bau_ronny: 22 shorts, every one 100K-320K views; TikTok 42.6K followers, 650K likes)
+Top shorts by views: "Material stellt der Kunde" 318K, "Wer billig kauft..." 284K, "Kunde will mithelfen, damit's günstiger wird" 274K, "Mein Schwager holt die Erde ab" 261K, "Samstag wird schwarz gemacht" 227K, "Die betriebliche Weihnachtsfeier" 219K, "Wer hat dit verbrochen?" 215K, "Der Nachbar weiß alles besser" 208K. Weakest: "Der tut nix" 106K, "Abjebunden" 114K.
+1. **Every hit is one well-known annoying type from the trade's daily life:** the customer who wants to help so it gets cheaper, the customer who supplies the material, the brother-in-law with a small trailer, the neighbour who knows better, the boss's cheap buys. Every tradesperson has met exactly this person, so they send it to colleagues ("this is our customer"). Nothing random, nothing fantasy.
+2. **A fixed duo with fixed roles:** Ronny (boss, excavator, cigarette) and Micha (coffee, questions). Micha asks the naive question, Ronny answers deadpan. The customer/neighbour is the antagonist of the day.
+3. **The title is the situation in plain words**, written big into the first frame ("WER BILLIG KAUFT...", "MEIN SCHWAGER HOLT DIE ERDE AB"). The thumbnail shows the punchline quote in quotation marks ("Meiner darf 750 Kilo.").
+4. **Dialect one-liners, dry and short.** Nobody explains the joke.
+5. **Numbered episodes and parts** ("Folge 7", "Eigenleistung Teil 2"), steady output, the same look every time.
+
+**For us (surf):** our hits should be the surf world's annoying types, seen by Brody (talker) and Gary (deadpan): the kook who explains surfing to you, the tourist asking about sharks, the guy who drops in and says "sorry, didn't see you", the friend who wants "just one easy wave", the dad who surfed in 1987, the surf-school instructor with 40 kids in the impact zone, the guy on a rental who asks for the "barrel board", the girlfriend "only 30 minutes", the exaggerator ("it was double overhead"). Title = the type in plain words in the first frame; one quotable dry line as the punchline.
