@@ -1,0 +1,13 @@
+import { T } from './world.js'
+// Shared action tools (20 Dec): slow motion, board locked to the soles, an instanced spray cloud on real parabolas,
+// and rolling a rider + board together around an axis (air rolls, tumbles).
+const V = (x, y, z) => new T.Vector3(x, y, z), N = 2600, G = -9
+export const slow = (t, a, b, r) => t < a ? t : t < b ? a + (t - a) * r : a + (b - a) * r + (t - b)
+export const stick = (f, b, roll = 0, pitch = 0) => { const a = f.j.fL.getWorldPosition(V(0, 0, 0)), c = f.j.fR.getWorldPosition(V(0, 0, 0)), base = f.root.rotation.y + 1.8
+  let th = Math.atan2(-(c.x - a.x), -(c.z - a.z)); const d = Math.atan2(Math.sin(th - base), Math.cos(th - base)); if (Math.abs(d) > Math.PI / 2) th += Math.PI
+  b.position.set((a.x + c.x) / 2, Math.min(a.y, c.y) - .075, (a.z + c.z) / 2); b.rotation.set(-1.5 + pitch, th, roll, 'YXZ') }
+export const sprayInit = (w, color = '#f4fbfb') => { const m = new T.InstancedMesh(new T.SphereGeometry(1, 8, 6), new T.MeshStandardMaterial({ color, roughness: .35 }), N); m.castShadow = false; m.frustumCulled = false; m.drops = []; m.n = 0; m.o = new T.Object3D(); w.add(m); w.sp = m; sprayDraw(w, 0); return m }
+export const burst = (w, x, y, z, n, pow, dx, dz, tt, size = 1) => { for (let i = 0; i < n; i++) { const s = pow * (.4 + Math.random()), sp = .55; w.sp.drops[w.sp.n++ % N] = { p: [x + (Math.random() - .5) * .7, y, z + (Math.random() - .5) * .5], v: [dx * s + (Math.random() - .5) * sp * pow, pow * (.6 + Math.random() * 1.1), dz * s + (Math.random() - .5) * sp * pow], t0: tt, life: .8 + Math.random() * .7, r: (.018 + Math.random() * .05) * size } } }
+export const ring = (w, x, y, z, n, pow, tt, size = 1) => { for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2, s = pow * (.7 + Math.random() * .6); w.sp.drops[w.sp.n++ % N] = { p: [x, y, z], v: [Math.cos(a) * s, s * (.5 + Math.random() * .6), Math.sin(a) * s * .6], t0: tt, life: .9 + Math.random() * .6, r: (.02 + Math.random() * .05) * size } } }
+export const sprayDraw = (w, tt) => { const m = w.sp, o = m.o; for (let i = 0; i < N; i++) { const d = m.drops[i], age = d ? tt - d.t0 : -1; if (!d || age < 0 || age > d.life) o.scale.setScalar(0); else { o.position.set(d.p[0] + d.v[0] * age, d.p[1] + d.v[1] * age + .5 * G * age * age, d.p[2] + d.v[2] * age); o.scale.setScalar(d.r * (1 - age / d.life * .6)) } o.updateMatrix(); m.setMatrixAt(i, o.matrix) } m.instanceMatrix.needsUpdate = true }
+export const spin = (objs, c, axis, ang) => { const q = new T.Quaternion().setFromAxisAngle(axis.clone().normalize(), ang); for (const o of objs) { o.position.sub(c).applyQuaternion(q).add(c); o.quaternion.premultiply(q) } }
