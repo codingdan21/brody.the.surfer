@@ -44,7 +44,7 @@ window.frame = i => {
   const info = { dur: p.frames / FPS, L: p.lines, k: t / (p.frames / FPS), go: (a, b) => ease((t - a) / (b - a)) }
   const step = (t, dt) => {
     const amp = { T: 0, G: 0 }; for (const l of p.lines) { const e = Math.floor((t - l.start) * FPS); if (e >= 0 && e < l.env.length) amp[l.who] = l.env[e] }
-    s.tick?.(w, t, info); w.T.update(T + t * 0, dt, amp.T); w.G.update(T + 3, dt, amp.G); w.extras.forEach((f, q) => f.update(T + q * 1.7, dt, amp[f.name] || 0)); for (const q in w.say) w.say[q].talk(amp[q] || 0); w.update(T, dt)
+    s.tick?.(w, t, info); w.T.update(T + t * 0, dt, amp.T); w.G.update(T + 3, dt, amp.G); w.extras.forEach((f, q) => f.update(T + q * 1.7, dt, amp[f.name] || 0)); for (const q in w.say) w.say[q].talk(amp[q] || 0); w.update(T, dt * (s.rate?.(t) ?? 1))  // s.rate: slow motion for spray and bits
   }
   if (n !== cur) { cur = n; reseed(ep.nr * 100 + n); w.reset(); w.T.lively = w.G.lively = ep.nr > 5; w.place(s.place || ep.place); w.set(s.set || 'strand'); w.time(s.time || 'tag'); w.shadow = s.shadow; s.init?.(w, info); const a = s.cam; w.view(a[0], a[1], a[2]); for (let q = 0; q < 12; q++) { w.T.update(T, .1, 0); w.G.update(T + 3, .1, 0) } }
   step(t, dt)
