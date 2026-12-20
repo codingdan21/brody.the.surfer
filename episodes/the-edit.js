@@ -1,33 +1,48 @@
 import { props, T, mix, ease, clamp } from '../web/world.js'
 import { kevin } from '../web/travel.js'
-// Action meme. Brody's surf edit: drop, slow-mo cutback with a wall of spray, aerial, barrel... and the nose dive.
-// Surf truth: the wipeout is always the clip that goes viral. Feel: "sick!" -> "sick!" -> "SICK!" -> laugh.
-const V = (x, y, z) => new T.Vector3(x, y, z), Z = -12.6
-const big = (w, h = 5.4) => { w.swell = .14; w.wv = w.add(props.wave(h, 62), 0, 0, -15.6); w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(1.1); w.T.mood('proud') }
-const slow = (t, a, b, r) => t < a ? t : t < b ? a + (t - a) * r : a + (b - a) * r + (t - b)   // slow motion between a and b
-const board = (w, x, y, yaw, pitch = 0, roll = 0) => { w.k.position.set(x, y, Z); w.k.rotation.set(-1.42 + pitch, yaw + 1.8, roll, 'YXZ') }
-const rider = (w, x, y, yaw, lean, t, roll = 0) => { w.T.pose('surf'); w.ride(w.T, w.k, x, y, Z, t, yaw, lean); w.T.sink = SINK; w.k.rotation.z += roll }  // feet on the deck, knees bent, board rolls onto the rail
-const SINK = .12
-const spray = (w, x, y, n = 16, p = 1.4) => w.splash(x, y, Z + .1, n, p)
+// "How it felt" vs "How it looked". Felt: a drop, a cutback with a tsunami of spray, a backflip while the board kickflips
+// five times under him, a barrel. Looked: knee high, he stands up, the nose catches, he falls in like a plank.
+// Physics: the board is locked to the soles of his feet every frame (stick), except in the air, where it spins on purpose.
+const V = (x, y, z) => new T.Vector3(x, y, z), Z = -12.6, SINK = .12, G = -9
+const slow = (t, a, b, r) => t < a ? t : t < b ? a + (t - a) * r : a + (b - a) * r + (t - b)   // slow motion between a and b (real time)
+const big = (w, h = 5.4) => { w.swell = .14; w.wv = w.add(props.wave(h, 62), 0, 0, -15.6); w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(1.1); w.T.mood('proud'); sprayInit(w) }
+// the board sits under both soles, its long axis along the line between the feet, nose towards travel
+const stick = (f, b, roll = 0, pitch = 0) => { const a = f.j.fL.getWorldPosition(V(0, 0, 0)), c = f.j.fR.getWorldPosition(V(0, 0, 0)), base = f.root.rotation.y + 1.8
+  let th = Math.atan2(-(c.x - a.x), -(c.z - a.z)); const d = Math.atan2(Math.sin(th - base), Math.cos(th - base)); if (Math.abs(d) > Math.PI / 2) th += Math.PI
+  b.position.set((a.x + c.x) / 2, Math.min(a.y, c.y) - .075, (a.z + c.z) / 2); b.rotation.set(-1.5 + pitch, th, roll, 'YXZ') }
+const rider = (w, x, y, yaw, lean, t, roll = 0) => { const f = w.T; f.pose('surf'); w.ride(f, w.k, x, y, Z, t, yaw, lean); f.sink = SINK; stick(f, w.k, roll) }
+// big spray: one instanced cloud, every drop flies on its own parabola, so slow motion slows it too
+const sprayInit = (w, N = 2600) => { const m = new T.InstancedMesh(new T.SphereGeometry(1, 8, 6), new T.MeshStandardMaterial({ color: '#f4fbfb', roughness: .35 }), N); m.castShadow = false; m.frustumCulled = false; m.drops = []; m.n = 0; m.o = new T.Object3D(); w.add(m); w.sp = m; sprayDraw(w, 0) }
+const burst = (w, x, y, z, n, pow, dx, dz, tt) => { for (let i = 0; i < n; i++) { const s = pow * (.4 + Math.random()), sp = .55; w.sp.drops[w.sp.n++ % 2600] = { p: [x + (Math.random() - .5) * .7, y, z + (Math.random() - .5) * .5], v: [dx * s + (Math.random() - .5) * sp * pow, pow * (.6 + Math.random() * 1.1), dz * s + (Math.random() - .5) * sp * pow], t0: tt, life: .8 + Math.random() * .7, r: .018 + Math.random() * .05 } } }
+const sprayDraw = (w, tt) => { const m = w.sp, o = m.o; for (let i = 0; i < 2600; i++) { const d = m.drops[i], age = d ? tt - d.t0 : -1; if (!d || age < 0 || age > d.life) o.scale.setScalar(0); else { o.position.set(d.p[0] + d.v[0] * age, d.p[1] + d.v[1] * age + .5 * G * age * age, d.p[2] + d.v[2] * age); o.scale.setScalar(d.r * (1 - age / d.life * .6)) } o.updateMatrix(); m.setMatrixAt(i, o.matrix) } m.instanceMatrix.needsUpdate = true }
 export default {
-  nr: 30, angle: 'relatable', feel: 'awe (sick drop) -> awe in slow motion -> SICK aerial -> laugh: the nose dive is the clip people want',
-  hook: 'My surf edit:', tags: ['#surfedit', '#wipeout'], title: 'The Edit', caption: 'Every surf edit. Every time. 🎬🌊', comment: 'Which clip would YOU post?',
+  nr: 30, angle: 'relatable', feel: 'awe -> AWE (slow-mo spray) -> absurd SICK (backflip + board spinning) -> awe (barrel) -> hard cut: knee high, plank fall -> laugh, Gary filmed all of it',
+  hook: 'How it felt:', tags: ['#howitfelt', '#surfing', '#wipeout'], title: 'How it felt', caption: 'How it felt vs. how it looked 🏄‍♂️', comment: 'Tag the friend who films your "sick waves" 👇',
   shots: [
-    { music: 'epic', time: 'gold', shadow: 13, cam: [[2.8, 1.6, -6.4], [.7, 2.6, Z], 54], pre: 2.4, post: 0, min: 2.4, lines: [], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .5 }],
-      init: w => big(w), tick: (w, t) => { w.wv.position.x = -t * 1.8; w.wv.tick(t); const k = ease(clamp(t / 2.2)), x = mix(1.9, .6, k), y = mix(3.6, 1.2, k); rider(w, x, y, -.55, -.15, t); w.trail(t, x + .7, y - .1, Z, 5) } },
-    { music: 'epic', time: 'gold', shadow: 13, cam: [[.4, 2.0, -6.6], [-.3, 2.1, Z], 56], pre: 3.4, post: 0, min: 3.4, lines: [], sfx: [{ n: 'whoosh', at: .9 }, { n: 'big_splash', at: 1.0, vol: .6 }], rate: t => t > .9 && t < 2.6 ? .25 : 1,
-      init: w => big(w), tick: (w, t) => { const tt = slow(t, .9, 2.6, .25); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const turn = clamp((tt - .6) / .9), x = mix(.6, -1.0, clamp(tt / 1.0)) + turn * .7, y = 1.15 + Math.sin(turn * Math.PI) * .9, yaw = mix(-.6, 1.5, ease(turn)), lean = -Math.sin(turn * Math.PI) * .3
-        rider(w, x, y, yaw, lean, tt, Math.sin(turn * Math.PI) * .3); if (turn > .2 && turn < .95) { spray(w, x - .35, y + .05, 26, 2.3); spray(w, x - .2, y + .2, 12, 1.2) }; w.trail(tt, x + .5, y - .1, Z, 3) } },
-    { music: 'epic', time: 'gold', shadow: 13, cam: [[1.6, 3.3, -6.6], [-.4, 3.0, Z], 56], pre: 3.4, post: 0, min: 3.4, lines: [], sfx: [{ n: 'whoosh', at: .5 }, { n: 'splash', at: 3.0 }], rate: t => t > .6 && t < 2.4 ? .3 : 1,
-      init: w => big(w), tick: (w, t) => { const tt = slow(t, .6, 2.4, .3); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const a = clamp((tt - .3) / 1.0), x = mix(1.2, -1.6, clamp(tt / 1.6)), y = 1.6 + Math.sin(a * Math.PI) * 2.4, spin = ease(a) * Math.PI * 2
-        rider(w, x, y, -.4, .1, tt); w.k.rotation.x += -.35 * Math.sin(a * Math.PI * 1.6) * (a < .62 ? 1 : 0); w.T.want.aL = [.4, 1.8, .2]; w.T.want.aR = a > .15 && a < .85 ? [1.4, .2, -.4] : [-.2, 1.4, .1]; w.T.want.lL = [1.3, .4, 1.7]; w.T.want.lR = [1.1, .4, 1.7]; w.T.sink = SINK + Math.sin(a * Math.PI) * .4; if (a < .08 || a > .95) spray(w, x, y - .1, 10, 1.2) } },
-    { music: 'epic', set: 'none', time: 'gold', sea: 0, cam: [[.25, .28, 3.4], [0, -.12, -3], 48], cam2: [[.1, .22, 2.8], [0, -.08, -3], 46], pre: 3.0, post: 0, min: 3.0, lines: [], sfx: [{ n: 'rumble', at: 0, vol: .8 }],
-      init: w => { w.bar = w.add(props.barrel()); w.kb = w.add(kevin(1), 0, 0, 0); w.kb.scale.setScalar(.75); w.T.mood('proud') }, tick: (w, t) => { w.bar.tick(t); const x = Math.sin(t * 1.1) * .15; w.kb.position.set(x, -.8, -.8); w.kb.rotation.set(-1.45, 1.8 + .1, 0, 'YXZ'); w.T.at(x, -.76, -.8, .1); w.T.sink = .6; w.T.body.rotation.z = .25; w.T.want.aL = [.9, 1.4, .1]; w.T.want.aR = [.3, 1.2, .5]; w.trail(t, x, -.85, -1.5, 5) } },
-    { meme: 'The last clip:', music: 'epic', time: 'gold', shadow: 13, cam: [[1.6, 1.9, -7.2], [.2, 2.1, Z], 56], pre: 3.6, post: 0, min: 3.6, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.5 }, { n: 'boing', at: 2.1 }], rate: t => t > .8 && t < 2.6 ? .3 : 1,
-      init: w => big(w, 4.2), tick: (w, t) => { const tt = slow(t, .8, 2.6, .3); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const k = tt - .75, x = mix(1.6, .5, clamp(tt / .75))
-        if (k < 0) { const y = mix(3.0, 1.6, ease(clamp(tt / .75))); rider(w, x, y, -.5, -.15, tt) }
-        else { board(w, .5 - k * .3, 1.4 - k * .2 + Math.max(0, k * 2.5 - k * k * 4), -.5, -1.2 - k * 3, k * 2); w.T.at(.5 - k * 1.2, 1.7 + k * 2.2 - k * k * 3.5, Z, -.5); w.T.body.rotation.z = -k * 4.5; w.T.body.rotation.x = k * 3; w.T.pose('cheer'); w.T.mood('shock'); if (k < .5) spray(w, .4, 1.3, 10, 1.3); if (k > .7 && k < 1.0) spray(w, .5 - k * 1.2, .9, 24, 1.8) } } },
-    { music: 'none', time: 'abend', cam: [[.05, 1.9, 10.6], [.05, 1.45, 4.5], 31], push: .1, pre: .3, post: 1.6, lines: [['T', 'Which clip do I post?', { speed: .95 }], ['G', '...The last one.', { say: 'The last one.', speed: .86, beat: 1.0 }]],
+    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[3.0, 1.2, -5.6], [.6, 2.9, Z], 60], pre: 2.4, post: 0, min: 2.4, lines: [], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .5 }],
+      init: w => big(w), tick: (w, t) => { w.wv.position.x = -t * 1.8; w.wv.tick(t); const k = ease(clamp(t / 2.2)), x = mix(1.9, .6, k), y = mix(3.6, 1.2, k); rider(w, x, y, -.55, -.15, t); if (Math.floor(t * 30) % 2) burst(w, x + .6, y, Z + .1, 6, 1.6, .6, .2, t); sprayDraw(w, t) } },
+    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[.4, 2.2, -5.8], [-.3, 2.6, Z], 64], pre: 3.6, post: 0, min: 3.6, lines: [], sfx: [{ n: 'whoosh', at: .8 }, { n: 'big_splash', at: .9, vol: .8 }, { n: 'boom', at: 1.0, vol: .5 }], rate: t => t > .9 && t < 2.9 ? .22 : 1,
+      init: w => big(w), tick: (w, t) => { const tt = slow(t, .9, 2.9, .22); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const turn = clamp((tt - .6) / .9), x = mix(.6, -1.0, clamp(tt / 1.0)) + turn * .7, y = 1.15 + Math.sin(turn * Math.PI) * .9, yaw = mix(-.6, 1.5, ease(turn)), lean = -Math.sin(turn * Math.PI) * .35
+        rider(w, x, y, yaw, lean, tt, Math.sin(turn * Math.PI) * .35); const tail = w.k.localToWorld(V(0, -.8, 0))
+        if (turn > .15 && turn < .9 && !w['_c' + Math.floor(tt * 60)]) { w['_c' + Math.floor(tt * 60)] = 1; burst(w, tail.x, tail.y, tail.z - .3, 24, 4.2, -Math.cos(yaw) * 1.1, -.8, tt) } sprayDraw(w, tt) } },
+    { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[3.0, 4.6, -4.6], [-.3, 5.4, Z], 50], pre: 4.2, post: 0, min: 4.2, lines: [], sfx: [{ n: 'whoosh', at: .4 }, { n: 'whoosh', at: 1.2 }, { n: 'whoosh', at: 2.0 }, { n: 'big_splash', at: 3.4 }], rate: t => t > .6 && t < 2.9 ? .28 : 1,
+      init: w => big(w), tick: (w, t) => { const tt = slow(t, .6, 2.9, .28); w.wv.position.x = -tt * 1.8; w.wv.tick(tt); const f = w.T, yaw = -.4, x = mix(1.4, -1.6, clamp(tt / 1.9))
+        const a = clamp((tt - .4) / 1.1)
+        if (tt < .4 || a >= 1) { const y = tt < .4 ? mix(1.6, 3.1, tt / .4) : mix(3.1, 1.6, clamp((tt - 1.5) / .35)); rider(w, x, y, yaw, .05, tt); if (a >= 1 && !w._land) { w._land = 1; burst(w, x, y, Z, 120, 2.6, .2, .4, tt) } }
+        else { const cy = 3.1 + 1.0 + Math.sin(a * Math.PI) * 3.4, flip = -ease(a) * Math.PI * 2   // backflip around his middle
+          f.pose({ aL: [.6, 1.9, .3], aR: [.6, 1.9, .3], lL: [1.6, .3, 2.2], lR: [1.4, .3, 2.2], t: [.4, 0, 0] }); f.mood('proud'); f.at(0, 0, 0, yaw); f.root.rotation.order = 'YXZ'; f.root.rotation.set(flip, yaw, 0); f.sink = SINK
+          const o = V(0, .95 * Math.cos(flip), .95 * Math.sin(flip)).applyAxisAngle(V(0, 1, 0), yaw); f.root.position.set(x - o.x, cy - o.y, Z - o.z)
+          w.k.position.set(x, cy - 1.05 - Math.sin(a * Math.PI) * .3, Z); w.k.rotation.set(-1.5, yaw + 1.8 + ease(a) * Math.PI * 2, a * Math.PI * 10, 'YXZ') }   // the board: a 360 and five kickflips
+        if (tt < .45 && tt > .3) burst(w, x, 3.0, Z, 25, 2.2, 0, .3, tt); sprayDraw(w, tt) } },
+    { meme: 'How it felt:', music: 'epic', set: 'none', time: 'gold', sea: 0, cam: [[.25, .28, 3.4], [0, -.12, -3], 48], cam2: [[.1, .22, 2.8], [0, -.08, -3], 46], pre: 2.8, post: 0, min: 2.8, lines: [], sfx: [{ n: 'rumble', at: 0, vol: .8 }],
+      init: w => { w.bar = w.add(props.barrel()); w.kb = w.add(kevin(1), 0, 0, 0); w.kb.scale.setScalar(.75); w.T.mood('proud') }, tick: (w, t) => { w.bar.tick(t); const x = Math.sin(t * 1.1) * .15, f = w.T; f.pose('surf'); f.at(x, -.76, -.8, .1); f.sink = .25; f.body.rotation.z = .2; f.want.aL = [.9, 1.4, .1]; f.want.aR = [.3, 1.2, .5]; stick(f, w.kb); w.trail(t, x, -.85, -1.5, 5) } },
+    { meme: 'How it looked:', music: 'none', time: 'grau', look: 'vlog', cam: [[3.6, 1.3, -3.0], [.1, .5, -11.6], 30], pre: 4.0, post: 0, min: 4.0, lines: [], sfx: [{ n: 'splash', at: .1, vol: .3 }, { n: 'splat', at: 2.35 }, { n: 'plop', at: 2.5 }],
+      init: w => { w.swell = .05; w.wv = w.add(props.wave(.5, 30), 0, 0, -12.2); w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(1.1); w.T.mood('proud') },
+      tick: (w, t) => { w.wv.position.x = -t * .3; w.wv.tick(t); const f = w.T, x = mix(1.0, .1, clamp(t / 1.7)), y = .2, yaw = -.6, k = clamp((t - 1.7) / .65)
+        if (k <= 0) { f.pose('surf'); w.ride(f, w.k, x, y, -11.6, t, yaw, Math.sin(t * 9) * .3); f.sink = SINK; f.want.aL = [.4, 1.5 + Math.sin(t * 11) * .9, .1]; f.want.aR = [-.2, 1.5 - Math.sin(t * 10) * .9, .1]; f.mood(t > 1.3 ? 'shock' : 'proud'); stick(f, w.k) }
+        else { f.pose('stand'); f.at(x - k * k * .5, y + .03 - k * k * .22, -11.6, yaw); f.root.rotation.order = 'YXZ'; f.root.rotation.set(0, yaw, -k * k * 1.55); f.mood('shock'); w.k.position.set(.1 - k * .05, y - k * .05, -11.6); w.k.rotation.set(-1.5 + k * .35, yaw + 1.8, 0, 'YXZ')   // the nose catches, he falls like a plank
+          if (k >= 1 && !w._sp) { w._sp = 1; w.splash(x - .9, y, -11.6, 30, 1.2) } } } },
+    { music: 'none', time: 'abend', cam: [[.05, 1.9, 10.6], [.05, 1.45, 4.5], 31], push: .1, pre: .3, post: 1.6, lines: [['T', 'Did you film it?', { speed: .95 }], ['G', '...Every second.', { say: 'Every second.', speed: .86, beat: 1.0 }]],
       init: w => { w.swell = .05; w.stand(w.T, -.55, 4.6, .4).mood('proud'); w.stand(w.G, .65, 4.5, -.4).mood('dry'); w.ph = w.G.hold(props.phone(), 'R'); w.ph.rotation.set(-1.9, 0, 0) }, tick: (w, t, s) => { w.G.want.aR = [1.5, -.2, .5]; w.G.look(V(.65, 1.2, 5.2)); w.T.look(t > s.L[1].end ? V(0, 1.8, 10) : w.G).mood(t > s.L[1].end ? 'tired' : 'proud') } },
   ],
 }

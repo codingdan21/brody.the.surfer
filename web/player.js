@@ -50,9 +50,9 @@ window.frame = i => {
   step(t, dt)
   const a = s.cam, b = s.cam2, k = ease(info.k), sh = s.shake?.(t) || 0
   const push = s.push ?? .07, punch = Math.exp(-t * 14) * (s.punch ?? .05); const pull = v => v.map((c, q) => c + (a[1][q] - c) * (push * k - punch))
-  if (!s.freecam) w.view((b ? a[0].map((v, q) => mix(v, b[0][q], k)) : pull(a[0]).map((v, q) => v + Math.sin(T * (1.1 + q * .3)) * .006 + Math.sin(T * 61 + q) * sh)).map((v, q) => ep.look === 'vlog' ? v + Math.sin(T * (1.7 + q * .6) + q) * .035 + Math.sin(T * (4.3 + q) + q * 2) * .012 : v), b ? a[1].map((v, q) => mix(v, b[1][q], k)) : a[1], b ? mix(a[2], b[2], k) : a[2])
+  if (!s.freecam) w.view((b ? a[0].map((v, q) => mix(v, b[0][q], k)) : pull(a[0]).map((v, q) => v + Math.sin(T * (1.1 + q * .3)) * .006 + Math.sin(T * 61 + q) * sh)).map((v, q) => (s.look || ep.look) === 'vlog' ? v + Math.sin(T * (1.7 + q * .6) + q) * .035 + Math.sin(T * (4.3 + q) + q * 2) * .012 : v), b ? a[1].map((v, q) => mix(v, b[1][q], k)) : a[1], b ? mix(a[2], b[2], k) : a[2])
   w.render(); g.drawImage(w.r.domElement, 0, 0)
-  if (ep.look === 'vlog') { // phone-camera look: warm grade, soft vignette
+  if ((s.look || ep.look) === 'vlog') { // phone-camera look: warm grade, soft vignette
     g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,190,120,.35)'; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over'
     const v = g.createRadialGradient(W / 2, H * .45, H * .25, W / 2, H * .5, H * .75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,5,0,.5)'); g.fillStyle = v; g.fillRect(0, 0, W, H); g.restore() }
   s.over?.(g, t, info, w)

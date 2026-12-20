@@ -1,15 +1,16 @@
 {
  "name": "the-edit",
  "nr": 30,
- "title": "The Edit",
- "caption": "Every surf edit. Every time. 🎬🌊",
+ "title": "How it felt",
+ "caption": "How it felt vs. how it looked 🏄‍♂️",
  "kind": "story",
- "comment": "Which clip would YOU post?",
+ "comment": "Tag the friend who films your \"sick waves\" 👇",
  "angle": "relatable",
- "hook": "My surf edit:",
+ "hook": "How it felt:",
  "tags": [
-  "#surfedit",
+  "#howitfelt",
+  "#surfing",
   "#wipeout"
  ],
- "seconds": 21
+ "seconds": 22
 }
