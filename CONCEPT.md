@@ -1,3 +1,5 @@
+> **20 Dec 2026: house style updated. See WRITERS-ROOM.md, section THE STYLE (action surfing, slow motion, picture memes, 15–22 s). It overrides older parts of this file where they differ.**
+
 # Brody & Gary, reboot of the concept (19 Dec 2026)
 
 Daniel: "The videos have no soul, no purpose. Besides the main idea they are trash."

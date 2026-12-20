@@ -46,3 +46,6 @@ For a batch, also write review/SUMMARY-YYYY-MM-DD.md: ranking of the films, the 
 - Every new film is reviewed before it is posted. FIX FIRST and DROP block posting until the video manager has fixed the film or explained in the review file why not.
 - The weekly round reads all reviews of the week next to the numbers: was the reviewer right? His lessons go into the making rules only if the numbers do not contradict them.
 - Daniel can read every review in the repo.
+
+## Owner's house style (20 Dec)
+Judge new films against WRITERS-ROOM.md, section THE STYLE: real surf action with correct physics, picture-first meme format, no puns, short. Flag any frame where the surfer doesn't stand on the board.

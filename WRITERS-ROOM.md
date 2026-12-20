@@ -1,3 +1,16 @@
+# THE STYLE (Daniel, 20 Dec 2026). This is the house style for every new film
+
+Daniel on The Edit and What it's like to surf...: "the videos are strong!! ... that's the style we want. Do this style for all future videos."
+Favourites so far: It Was This Big, Shark Vlog, Didn't See You, The Edit, What it's like to surf...
+
+1. **Surfing on screen, done for real.** Show real riding: drop, cutback with a wall of spray, air, barrel, nose dive, wipeout. Use slow motion (`rate:` on the shot) for the best moment. Physically right: feet on the deck, knees bent (`pose('surf')` + `w.ride`, `sink` about .12), the board rolls onto its rail in turns, spray comes off the tail, and the board stays under the feet in the air. Check the stills before filming: feet floating above the board or the board passing through a leg means fix it first.
+2. **A format the viewer knows in one second.** "My surf edit:", "What it's like to surf:", "It was this big", "think vs. reality". Banner text (`meme:`) carries the structure, and each shot is one picture-joke of 2–4 s.
+3. **Situations every surfer has lived through, no puns.** Too-big waves, cold water, a crowded lineup, the knee-high home break, the wipeout being the clip everyone wants. The viewer should think "that's me / send to my buddy".
+4. **The joke is in the picture.** Nine locals on one wave, Brody sitting alone. Without the caption it should still be clear. If a reviewer or Daniel asks "what's the joke?", the picture isn't doing it: redo the picture, don't add words.
+5. **Few words, deadpan, at the end.** At most one or two short lines per shot ("...Best seat in the house.", "...The last one.", "It's knee high." "PUMPING!"). A silent beat before the punchline, a reaction face after it.
+6. **Short.** 15–22 s. Build up for awe (action, music), then flip to the laugh at the end.
+7. **Series that can be repeated.** What it's like to surf... (more spots: Teahupo'o, Hossegor, a wave pool, the Eisbach), My surf edit (bodyboard edit, Gary's edit), POV clips. Each one gets a new twist, not the same one.
+
 # Writers' room: surf truth and joke timing (19 Dec 2026)
 
 Daniel's feedback on the first films, in his words, and what follows from it:

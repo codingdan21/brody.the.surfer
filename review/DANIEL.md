@@ -15,3 +15,8 @@
 - Didn't See You (drop-in guy says "Sorry! Didn't see you!" three times while Brody gets ever more visible; Gary pays him back with the same line): "love didn't see you, upload now".
 - Otto the Otter (new animal vlogger): "I don't like Otto, forget those tries and create stupid memes with the others."
 - Wants: stupid, relatable memes with the existing cast (Brody, Gary, Steve, the shark...), the kind you repost or send to friends.
+
+## 20 Dec, evening
+- The Edit + What it's like to surf...: "the videos are strong!! that's the style we want. do this style for all future videos."
+- The Edit: Brody didn't really stand on the board. Physics must look right (fixed: surf stance, feet on deck, straight air with grab).
+- Pipeline (old version, the lineup turning to stare): joke not understood. Now nine locals on one wave, Brody watches: "...Best seat in the house."

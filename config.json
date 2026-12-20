@@ -47,6 +47,7 @@
   "m-new-year"
  ],
  "next": [
+  "m-spots",
   "m-i-also-surf",
   "car-park",
   "m-one-good-wave",
@@ -93,7 +94,7 @@
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
  "dates_note": "20 Dec (Daniel): never more than one film a day again (3 films on 19 Dec cost The Influencer its reach). Just Lie Down Mon, It Was This Big Tue, Shark Vlog Wed, Dear Santa Christmas Eve, Kevin parts Fri/Sat back to back, New Year's meme on 1 Jan.",
  "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks.",
- "next_note": "20 Dec: order from the plan review, best first. Fixed dates (dates) go before this.",
+ "next_note": "20 Dec: films in THE STYLE (WRITERS-ROOM.md) go first, then the order from the plan review. The Edit goes out tonight 22:00 by hand.",
  "parked": [
   "flat",
   "mama",
@@ -104,9 +105,7 @@
   "the-offer",
   "the-swap",
   "the-van",
-  "where-gary-goes",
-  "the-edit",
-  "m-spots"
+  "where-gary-goes"
  ],
- "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful. the-edit and m-spots wait for Daniel's OK (he wants to watch first)."
+ "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful."
 }
