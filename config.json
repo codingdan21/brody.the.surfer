@@ -63,16 +63,17 @@
  "slots_note": "Time test: films rotate through these German times. 19:00 = evening in Europe, 22:30 = UK late evening and US afternoon, 25:30 = 01:30 next night = US evening (19:30 New York, 16:30 Los Angeles). STATS.md compares them; the weekly round sets one time once it is clear.",
  "hashtags": "#brodythesurfer #surfmemes #surferproblems",
  "dates": {
+  "just-lie-down": "2026-12-21",
+  "m-this-big": "2026-12-22",
+  "shark-vlog": "2026-12-23",
   "m-dear-santa": "2026-12-24",
-  "m-new-year": "2027-01-01",
-  "kevin-missing-1": "2026-12-22",
-  "kevin-missing-2": "2026-12-23",
-  "just-lie-down": "2026-12-20",
-  "shark-vlog": "2026-12-21"
+  "kevin-missing-1": "2026-12-25",
+  "kevin-missing-2": "2026-12-26",
+  "m-new-year": "2027-01-01"
  },
  "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide. From 19 Dec also a Saturday meme: 6 posts a week (Monday free, except Part 1 of a two-part story).",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
- "dates_note": "Films bound to a day: holidays, and both parts of a two-part story on back-to-back evenings (Part 1 says 'Part 2 tomorrow'). Just Lie Down goes before Kevin Part 2 so that 'Lie down.' there is a callback (reviewer, 20 Dec); One More went back into the queue. 20 Dec: Daniel wants It Was This Big tonight (posted by hand at 21:00) and Shark Vlog tomorrow; Kevin parts move to Tue/Wed, Dear Santa to Christmas Eve.",
+ "dates_note": "20 Dec (Daniel): never more than one film a day again (3 films on 19 Dec cost The Influencer its reach). Just Lie Down Mon, It Was This Big Tue, Shark Vlog Wed, Dear Santa Christmas Eve, Kevin parts Fri/Sat back to back, New Year's meme on 1 Jan.",
  "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks.",
  "next_note": "19 Dec: memes whose first frame already shows the joke go first. Memes that only make sense after reading the banner (five-am, i-also-surf, last-wave, no-waves-here, one-good-wave, types, wrong-moon, you-fell-off, duck-dive, forecast) get a visual opening before they are due."
 }
