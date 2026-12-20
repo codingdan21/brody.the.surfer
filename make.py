@@ -116,6 +116,11 @@ def fx(name):
     if name == "crash": t = np.arange(int(2.6 * SR)) / SR; return (band(noise(2.6), 80, 900) * .8 + band(noise(2.6), 900, 7000) * .35) * np.exp(-t * 1.6) * np.minimum(1, t * 25)
     if name == "bell": t = np.arange(int(1.6 * SR)) / SR; return sum(np.sin(2 * np.pi * f * t) * a for f, a in ((880, .5), (1760, .25), (2637, .16))) * np.exp(-t * 3) * .3
     if name == "ding": t = np.arange(int(.5 * SR)) / SR; return (np.sin(2 * np.pi * 1320 * t) + .6 * np.sin(2 * np.pi * 1980 * t)) * np.exp(-t * 9) * .22
+    if name == "quack":  # a duck: nasal sawtooth with a falling pitch, twice
+        def q(d):
+            t = np.arange(int(d * SR)) / SR; f0 = 520 - 220 * t / d; ph = np.cumsum(f0) / SR
+            return band(((ph % 1) * 2 - 1) * np.sin(np.pi * t / d) ** .5, 700, 2600) * 1.6
+        return np.concatenate([q(.2), np.zeros(int(.07 * SR)), q(.26)]) * .5
     raise KeyError(name)
 
 
