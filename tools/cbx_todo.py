@@ -9,6 +9,7 @@ import make
 REF = "Well, look at that. The waves are coming in, the sun is out, and honestly? This is going to be a really good day."
 REFS = {"T": "Duuude. Brah, it is pumping out there. Like, totally firing. I am so stoked right now, it is gnarly, bro.",   # laid-back surf bro
         "G": "Right then, mate. Yesterday was better. Today is a bit rubbish, if I am honest. Fair enough.",   # dry, slow, deadpan
+        "M": "Hello, my friend. Very good price for you. Ten euros. Today only. Special offer. You will not find better.",   # Steve, the salesman
         "H": "Oh my gosh, bro-dude! Cowabunga! I am totally a surfer now, this is the best day of my whole entire life!"}   # the over-excited kook
 make.TODO = []
 for name in sys.argv[1:]:
