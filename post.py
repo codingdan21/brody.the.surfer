@@ -132,6 +132,8 @@ def main(now, dry, ahead=0, film=None):
     slot = CFG["calendar"].get(today.strftime("%a"))
     if not slot and today.date().isoformat() in CFG.get("dates", {}).values():
         slot = ("story", "20:00")  # a film with its own date (Part 2 of a series) goes out even on a free day
+    if not film and today.date().isoformat() in CFG.get("pause", []):
+        return print(f"{today:%d.%m.} is paused: the films go out by hand that day.")  # Daniel picks the films himself
     if not now and not slot:
         return catch_up(done, today, dry)
     if not now and any(d["date"] == today.date().isoformat() for d in done):

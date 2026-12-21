@@ -86,10 +86,8 @@
  "slots_note": "20 Dec: the 01:30 night slot is gone, it could land 3 hours after the previous evening's film. Times still rotate to test 18:30 / 20:30 / 22:00 German time.",
  "hashtags": "#brodythesurfer #surfmemes #surferproblems",
  "dates": {
-  "just-lie-down": "2026-12-21",
-  "m-this-big": "2026-12-22",
+  "just-lie-down": "2026-12-22",
   "shark-vlog": "2026-12-23",
-  "m-dear-santa": "2026-12-24",
   "kevin-missing-1": "2026-12-25",
   "kevin-missing-2": "2026-12-26",
   "m-new-year": "2027-01-01",
@@ -110,7 +108,15 @@
   "the-offer",
   "the-swap",
   "the-van",
-  "where-gary-goes"
+  "where-gary-goes",
+  "m-this-big",
+  "m-dear-santa",
+  "m-spots-2",
+  "m-paddle-out"
  ],
- "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful."
+ "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful. 21 Dec: m-this-big and m-dear-santa are being reworked and go out by hand today; m-spots-2 is split into three memes; m-paddle-out is being rebuilt as a story.",
+ "pause": [
+  "2026-12-21"
+ ],
+ "pause_note": "Days on which the automatic post does nothing, because films go out by hand (21 Dec: It Was This Big ~18:30 and Dear Santa ~21:30, both reworked that day, Daniel's wish)."
 }
