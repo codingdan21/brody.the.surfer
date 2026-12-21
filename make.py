@@ -72,6 +72,14 @@ def pluck(f, sec=1.2, bright=.5):
 
 
 def fx(name):
+    if name == "airhorn":  # the meme horn: three brassy blasts
+        out = np.zeros(int(1.0 * SR))
+        for k, (at, d) in enumerate([(0, .14), (.18, .14), (.36, .5)]):
+            t = np.arange(int(d * SR)) / SR; w = sum(np.sign(np.sin(2 * np.pi * f * t + .5 * np.sin(2 * np.pi * 6 * t))) for f in (415, 523, 622)) / 3
+            a0 = int(at * SR); out[a0:a0 + len(t)] += band(w, 300, 4000) * (1 - np.exp(-t * 60)) * np.exp(-t * (1 if d > .2 else 4)) * .35
+        return out
+    if name == "scratch":  # vinyl scratch
+        t = np.arange(int(.35 * SR)) / SR; return band(noise(.35), 300, 3000) * np.abs(np.sin(2 * np.pi * 9 * t)) * fade(.35, 2) * .5
     if name == "flap": return band(noise(.12), 250, 1900) * fade(.12, 3) * .5 + tone(120, .12) * fade(.12, 4) * .35
     if name == "splash": return band(noise(.4), 500, 5000) * fade(.4, 2.5) * .22
     if name == "big_splash": return band(noise(1.1), 250, 5000) * fade(1.1, 2) * .7
@@ -193,6 +201,22 @@ def music(style, sec):
             put(i * b, twang(riff[i % 16] + 12, .5), .75); put(i * b, hat(), 1)
             if i % 4 == 0: put(i * b, kick()); put(i * b, bass(riff[i // 8 * 8 % 16] - 12, .5), 1.1)
             if i % 8 in (4, 7): put(i * b, snare())
+    if style == "phonk":  # drift-phonk: cowbell riff, sliding 808, clap on 2 and 4, hi-hat rolls
+        b = .115  # sixteenth at 130 bpm
+        def bell(n, d=.22):
+            t = np.arange(int(d * SR)) / SR; f = note(n); w = np.sign(np.sin(2 * np.pi * f * t)) + np.sign(np.sin(2 * np.pi * f * 1.48 * t))
+            return band(w, 500, 6000) * np.exp(-t * 11) * .12
+        def b808(n, d=.9):
+            t = np.arange(int(d * SR)) / SR; f = note(n) * (1 + .5 * np.exp(-t * 30)); return np.tanh(2.2 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * np.exp(-t * 2.2) * .5
+        riff = [64, 0, 64, 67, 0, 64, 0, 62, 64, 0, 64, 67, 0, 69, 67, 0]
+        for i in range(int(sec / b) + 1):
+            r = riff[i % 16]
+            if r: put(i * b, bell(r + 12 * (i // 64 % 2)), 1.0)
+            if i % 16 in (0, 10): put(i * b, b808([40, 40, 43, 38][i // 32 % 4], 1.0), 1.2); put(i * b, kick(), 1.0)
+            if i % 8 == 4: put(i * b, snare(), 1.3); put(i * b, band(noise(.12), 1200, 9000) * fade(.12, 3) * .3, 1)
+            put(i * b, hat(), 1.0 if i % 2 == 0 else .55)
+            if i % 16 == 14: [put(i * b + q * b / 4, hat(), .8) for q in range(4)]
+        x *= .68
     n = int(sec * SR); x = x[:n]; e = min(n, int(.12 * SR)); x[-e:] *= np.linspace(1, 0, e); return x
 
 
