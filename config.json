@@ -119,5 +119,12 @@
  "pause": [
   "2026-12-21"
  ],
- "pause_note": "Days on which the automatic post does nothing, because films go out by hand (21 Dec: It Was This Big ~18:30 and Dear Santa ~21:30, both reworked that day, Daniel's wish)."
+ "pause_note": "Days on which the automatic post does nothing, because films go out by hand (21 Dec: It Was This Big ~18:30 and Dear Santa ~21:30, both reworked that day, Daniel's wish).",
+ "tiktok": {
+  "mode": "best_first",
+  "time": "19:00",
+  "min_age_days": 2,
+  "season_end": "2026-12-26"
+ },
+ "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec."
 }

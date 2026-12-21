@@ -93,23 +93,55 @@ def send(ep, data):
 
 
 def catch_up(done, today, dry):
-    """A day without a new film: TikTok, if it was connected later, gets the oldest film it has not seen."""
-    old = next((d for d in done if "tiktok" not in d.get("platforms", []) and not d.get("tiktok") and d["name"] not in CFG.get("seasonal", [])), None)
-    first = next((d["date"] for d in done if "tiktok" in d.get("platforms", [])), None)
-    calm = not first or (today.date() - dt.date.fromisoformat(first)).days < CFG.get("tiktok_calm_days", 14)
+    """A day without a new film on Instagram/YouTube: nothing else to do (TikTok has its own daily queue)."""
+    return print("No film planned for today.")
+
+
+def tiktok_views(name):
+    """How well a film did on Instagram: views, then shares + saves as a tie-break."""
+    try:
+        ig = json.loads((ROOT / "stats.json").read_text("utf-8")).get(name, {}).get("instagram", {}).get("now", {})
+        return (ig.get("views") or 0, (ig.get("shares") or 0) + (ig.get("saves") or 0))
+    except Exception:
+        return (0, 0)
+
+
+def tiktok_day(done, today, dry):
+    """Daniel, 21 Dec: TikTok gets one film a day, the best Instagram performers first.
+    Only films that have been on Instagram for a few days (so their numbers mean something), never twice."""
+    tk = CFG.get("tiktok", {})
+    if tk.get("mode") != "best_first":
+        return
     if any(d.get("tiktok") == today.date().isoformat() for d in done):
-        return print("TikTok already caught up today.")
-    if dry or not old or calm:  # a young TikTok account only gets the new films at first
-        return print("No film planned for today.")
+        return print("TikTok: today's film is already handed over.")
+    seen, pool = set(), []
+    for d in done:
+        n = d["name"]
+        if n in seen or d.get("removed") or CFG.get("seasonal", []).count(n) and today.date().isoformat() > tk.get("season_end", "2026-12-26"):
+            continue
+        seen.add(n)
+        if any(e["name"] == n and (e.get("tiktok") or "tiktok" in e.get("platforms", [])) for e in done):
+            continue
+        if (today.date() - dt.date.fromisoformat(d["date"])).days < tk.get("min_age_days", 2) or not (ROOT / "fertig" / f"{n}.json").exists():
+            continue
+        pool.append(d)
+    if not pool:
+        return print("TikTok: no proven film waiting.")
+    pool.sort(key=lambda d: tiktok_views(d["name"]), reverse=True)
+    best = pool[0]
+    h, m = map(int, tk.get("time", "19:00").split(":"))
+    when = max(today.replace(hour=h, minute=m, second=0, microsecond=0), today + dt.timedelta(minutes=15))
+    print(f"TikTok {when:%d.%m. %H:%M}: {best['name']} ({tiktok_views(best['name'])[0]} Instagram views)")
+    if dry:
+        return
     user, platforms = find_profile()
     if "tiktok" not in platforms:
-        return print("No film planned for today.")
-    ep = json.loads((ROOT / "fertig" / f"{old['name']}.json").read_text("utf-8"))
-    when = max(today.replace(hour=19, minute=0, second=0, microsecond=0), today + dt.timedelta(minutes=15))
-    if send(ep, build(ep, user, ["tiktok"]) + [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]).ok:
-        old["tiktok"] = today.date().isoformat()
+        return print("TikTok is not connected at Upload-Post yet.")
+    ep = json.loads((ROOT / "fertig" / f"{best['name']}.json").read_text("utf-8"))
+    r = send(ep, build(ep, user, ["tiktok"]) + [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])])
+    if r.ok:
+        best["tiktok"] = today.date().isoformat(); best["tiktok_request"] = r.json().get("request_id")
         DONE.write_text(json.dumps(done, indent=1), "utf-8")
-        print(f"TikTok catches up: {ep['title']}")
 
 
 def blocked(name):
@@ -132,6 +164,8 @@ def main(now, dry, ahead=0, film=None):
     slot = CFG["calendar"].get(today.strftime("%a"))
     if not slot and today.date().isoformat() in CFG.get("dates", {}).values():
         slot = ("story", "20:00")  # a film with its own date (Part 2 of a series) goes out even on a free day
+    if not now and not film and not ahead:
+        tiktok_day(done, today, dry)  # its own queue, one a day, independent of the new films
     if not film and today.date().isoformat() in CFG.get("pause", []):
         return print(f"{today:%d.%m.} is paused: the films go out by hand that day.")  # Daniel picks the films himself
     if not now and not slot:
@@ -164,6 +198,8 @@ def main(now, dry, ahead=0, film=None):
     if dry:
         return
     user, platforms = find_profile()
+    if CFG.get("tiktok", {}).get("mode") == "best_first":
+        platforms = [p for p in platforms if p != "tiktok"]  # TikTok only gets films that already proved themselves
     data = build(ep, user, platforms)
     if not (now or late):
         data += [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]
