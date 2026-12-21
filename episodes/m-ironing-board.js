@@ -24,14 +24,14 @@ export default {
   nr: 39, angle: 'relatable', feel: 'situation in one line -> fast roast ping-pong -> the kook fights back -> twist: the cheap board wins -> the pros secretly want one',
   hook: 'He shaped his own board. To save money.', tags: ['#kook', '#surfboard', '#surfers'], title: 'He shaped his own board', caption: 'Forty euros. Wave of the day. 🏄‍♂️🧺', comment: 'What\'s the cheapest board you ever rode? 👇',
   shots: [
-    { meme: 'He shaped his own board.', music: 'none', time: 'tag', cam: [[-.35, 2.05, 9.6], [-.35, 1.7, 4.5], 30], pre: .3, post: .3, lines: [['G', 'He shaped his own board.', { speed: .95, gap: .2 }], ['T', '...To save money.', { say: 'To save money.', speed: .95, beat: .4 }]],
+    { meme: 'He shaped his own board.', music: 'none', time: 'tag', cam: [[-.35, 2.05, 9.6], [-.35, 1.7, 4.5], 30], pre: .3, post: .3, lines: [['G', 'He shaped his own board, mate.', { speed: .95, gap: .2 }], ['T', '...To save money, brah.', { say: 'To save money, brah.', speed: .95, beat: .4 }]],
       init: w => beach(w, false), tick: w => looks(w, V(3, 1.6, 4)) },
-    { music: 'none', time: 'tag', cam: cu('T'), pre: .1, post: .25, lines: [['T', 'Where is it?', { speed: 1.0 }]], init: w => beach(w, false), tick: w => { looks(w, V(3, 1.6, 4)); toCam(w.T, 'T') } },
-    { music: 'none', time: 'tag', cam: [[1.6, 1.9, 9.2], [1.35, 1.5, 4.3], 30], pre: .5, post: .6, lines: [['H', 'HERE!', { say: 'Here!', speed: 1.1 }]], sfx: [{ n: 'boing', at: .3 }],
+    { music: 'none', time: 'tag', cam: cu('T'), pre: .1, post: .25, lines: [['T', 'Dude. Where is it?', { speed: 1.0 }]], init: w => beach(w, false), tick: w => { looks(w, V(3, 1.6, 4)); toCam(w.T, 'T') } },
+    { music: 'none', time: 'tag', cam: [[1.6, 1.9, 9.2], [1.35, 1.5, 4.3], 30], pre: .5, post: .6, lines: [['H', 'HERE! Cowabunga!', { say: 'Here! Cowabunga!', speed: 1.1 }]], sfx: [{ n: 'boing', at: .3 }],
       init: w => { beach(w); w.h.pose('cheer') }, tick: (w, t) => { w.h.want.aL = [2.7, .3, .2]; w.h.look(V(1.6, 1.6, 8)); looks(w) } },
-    { music: 'none', time: 'tag', cam: cu('G'), pre: .2, post: .3, lines: [['G', 'That\'s an ironing board.', { speed: .9 }]], init: w => beach(w), tick: w => { looks(w); toCam(w.G, 'G') } },
-    { music: 'none', time: 'tag', cam: cu('H', -.15), pre: .1, post: .25, lines: [['H', 'Forty euros! Yours cost six hundred!', { speed: 1.08 }]], init: w => beach(w), tick: (w, t) => { toCam(w.h, 'H'); w.h.want.aL = [1.4, .2, .4] } },
-    { music: 'none', time: 'tag', cam: cu('T'), pre: .1, post: .3, lines: [['T', 'Did you cut your hair yourself too?', { speed: 1.0 }], ['T', 'To save money?', { speed: .95, gap: .1 }]], init: w => beach(w), tick: w => { looks(w); toCam(w.T, 'T') } },
+    { music: 'none', time: 'tag', cam: cu('G'), pre: .2, post: .3, lines: [['G', 'That\'s an ironing board, mate.', { speed: .9 }]], init: w => beach(w), tick: w => { looks(w); toCam(w.G, 'G') } },
+    { music: 'none', time: 'tag', cam: cu('H', -.15), pre: .1, post: .25, lines: [['H', 'Forty euros, bro-dude! Yours cost six hundred!', { speed: 1.08 }]], init: w => beach(w), tick: (w, t) => { toCam(w.h, 'H'); w.h.want.aL = [1.4, .2, .4] } },
+    { music: 'none', time: 'tag', cam: cu('T'), pre: .1, post: .3, lines: [['T', 'Brah. Did you cut your hair yourself too?', { speed: 1.0 }], ['T', 'To save money?', { speed: .95, gap: .1 }]], init: w => beach(w), tick: w => { looks(w); toCam(w.T, 'T') } },
     { music: 'none', time: 'tag', cam: cu('H', -.15), pre: .5, post: .7, lines: [['H', '...Yes.', { say: 'Yes.', speed: .9 }]], init: w => beach(w), tick: (w, t) => { toCam(w.h, 'H'); w.h.mood(t > 1.0 ? 'proud' : 'normal') } },
     { music: 'island', time: 'tag', cam: [[1.4, 1.1, -5.2], [.3, .5, -8.8], 40], pre: 1.2, post: .4, lines: [['G', 'He paddles like a cat in a bathtub.', { speed: .9 }]], sfx: [{ n: 'splash', every: .3, to: 3.6, vol: .35 }],
       init: w => { w.swell = .06; w.h = kook(w); w.ib = w.add(ironing(), 0, 0, 0); sprayInit(w) },
@@ -44,7 +44,7 @@ export default {
       tick: (w, t) => { const tt = t < 1.6 ? t : t < 2.6 ? 1.6 + (t - 1.6) * .3 : 1.9 + (t - 2.6); w.wv.position.x = -tt * 1.5; w.wv.tick(tt); const x = mix(2.2, -1.8, clamp(tt / 3.0)), y = 1.0 + Math.sin(tt * 2.4) * .4, yaw = -.55 + Math.sin(tt * 2.4) * .45, f = w.h
         f.pose('surf'); w.ride(f, w.ib, x, y + (tt > 1.6 ? .55 : 0), -12.1, tt, yaw, -Math.sin(tt * 2.4) * .3); f.sink = .12; stick(f, w.ib); f.mood('proud'); w.ib.legs.visible = true; w.ib.legs.rotation.x = tt > 1.6 ? -1.57 * clamp((tt - 1.6) / .2) : 0; w.ib.legs.position.y = 0
         if (Math.floor(tt * 30) % 2) burst(w, x + .5, y, -12.2, 7, 2.0, .6, -.3, tt); sprayDraw(w, tt) } },
-    { music: 'none', time: 'gold', cam: [[-.3, 2.15, 9.2], [-.4, 1.85, 4.6], 38], push: .08, pre: .9, post: 1.5, lines: [['G', '...How much was the ironing board?', { say: 'How much was the ironing board?', speed: .88 }], ['T', 'Asking for a friend.', { speed: .9, beat: .6 }]],
+    { music: 'none', time: 'gold', cam: [[-.3, 2.15, 9.2], [-.4, 1.85, 4.6], 38], push: .08, pre: .9, post: 1.5, lines: [['G', '...How much was the ironing board?', { say: 'How much was the ironing board?', speed: .88 }], ['T', 'Asking for a friend, brah.', { speed: .9, beat: .6 }]],
       init: w => beach(w, false), tick: (w, t, s) => { looks(w, V(1, 1.2, -8)); if (t > s.L[1].start) w.T.look(w.G.head.getWorldPosition(V(0, 0, 0))) } },
   ],
 }

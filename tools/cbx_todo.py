@@ -7,6 +7,9 @@ from scipy.io import wavfile
 sys.path.insert(0, str(Path(__file__).parent.parent))
 import make
 REF = "Well, look at that. The waves are coming in, the sun is out, and honestly? This is going to be a really good day."
+REFS = {"T": "Duuude. Brah, it is pumping out there. Like, totally firing. I am so stoked right now, it is gnarly, bro.",   # laid-back surf bro
+        "G": "Right then, mate. Yesterday was better. Today is a bit rubbish, if I am honest. Fair enough.",   # dry, slow, deadpan
+        "H": "Oh my gosh, bro-dude! Cowabunga! I am totally a surfer now, this is the best day of my whole entire life!"}   # the over-excited kook
 make.TODO = []
 for name in sys.argv[1:]:
     make.make(name, True)
@@ -15,7 +18,7 @@ for who in {t["who"] for t in todo.values()}:
     ref = make.CBX / "ref" / f"{who}.wav"
     if not ref.exists():
         name, speed = make.CAST[who]
-        x, sr = make.kokoro().create(REF, voice=name, speed=speed, lang="en-gb" if name[0] == "b" else "en-us")
+        x, sr = make.kokoro().create(REFS.get(who, REF), voice=name, speed=speed, lang="en-gb" if name[0] == "b" else "en-us")
         wavfile.write(ref, sr, (np.clip(x, -1, 1) * 32767).astype(np.int16))
 old = json.loads((make.CBX / "todo.json").read_text()) if (make.CBX / "todo.json").exists() else []
 old_keys = {t["key"] for t in old}
