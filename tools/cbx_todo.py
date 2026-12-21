@@ -13,7 +13,7 @@ REFS = {"T": "Duuude. Brah, it is pumping out there. Like, totally firing. I am 
 make.TODO = []
 for name in sys.argv[1:]:
     make.make(name, True)
-todo = {t["key"]: {**t, "feel": make.CBX_FEEL.get(t["who"], .5)} for t in make.TODO if not (make.CBX / f"{t['key']}.wav").exists()}
+todo = {t["key"]: {**t, "feel": t.get("feel", make.CBX_FEEL.get(t["who"], .5))} for t in make.TODO if not (make.CBX / f"{t['key']}.wav").exists()}
 for who in {t["who"] for t in todo.values()}:
     ref = make.CBX / "ref" / f"{who}.wav"
     if not ref.exists():

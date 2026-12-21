@@ -1,1 +1,79 @@
-[]
+[
+ {
+  "key": "5a1b0ddbb9338888",
+  "who": "T",
+  "text": "Dude. Where is it?",
+  "speed": 1.0,
+  "feel": 0.5
+ },
+ {
+  "key": "b9496c87d85f12d0",
+  "who": "H",
+  "text": "Here! Cowabunga!",
+  "speed": 1.045,
+  "feel": 0.95
+ },
+ {
+  "key": "a1be0c35718bd340",
+  "who": "G",
+  "text": "That's an ironing board, mate.",
+  "speed": 0.9,
+  "feel": 0.2
+ },
+ {
+  "key": "71ff9352b74aeb4e",
+  "who": "H",
+  "text": "Forty euros, bro-dude! Yours cost six hundred!",
+  "speed": 1.026,
+  "feel": 0.9
+ },
+ {
+  "key": "70a8596ff56fffd0",
+  "who": "T",
+  "text": "To save money?",
+  "speed": 0.95,
+  "feel": 0.7
+ },
+ {
+  "key": "9c8f51b1de69f6ee",
+  "who": "H",
+  "text": "Yes.",
+  "speed": 0.855,
+  "feel": 0.15
+ },
+ {
+  "key": "f4e494ce180dc94d",
+  "who": "G",
+  "text": "He paddles like a cat in a bathtub.",
+  "speed": 0.9,
+  "feel": 0.25
+ },
+ {
+  "key": "db6804ecefa399a3",
+  "who": "H",
+  "text": "Shut up, you jellyfish in a bucket hat!",
+  "speed": 1.045,
+  "feel": 1
+ },
+ {
+  "key": "2a273a8e19429d1a",
+  "who": "G",
+  "text": "Fair.",
+  "speed": 0.85,
+  "feel": 0.1
+ },
+ {
+  "key": "405f46bdf4769662",
+  "who": "G",
+  "text": "How much was the ironing board?",
+  "speed": 0.88,
+  "feel": 0.2
+ },
+ {
+  "key": "9437f0d79686c8fb",
+  "who": "T",
+  "text": "Asking for a friend, brah.",
+  "speed": 0.9,
+  "feel": 0.3
+ }
+]

@@ -23,7 +23,9 @@ CBX_FEEL = {"T": .6, "G": .3, "M": .45, "K": .5, "S": .35, "L": .6, "C": .75, "D
 def cbx_key(line):
     import hashlib
     name, speed = CAST[line["who"]]
-    return hashlib.sha1(json.dumps([line["who"], line.get("voice", name), line.get("say", line["text"]), round(speed * line.get("speed", 1), 3)]).encode()).hexdigest()[:16]
+    k = [line["who"], line.get("voice", name), line.get("say", line["text"]), round(speed * line.get("speed", 1), 3)]
+    if line.get("feel") is not None: k.append(line["feel"])  # a line with its own emotion gets its own take
+    return hashlib.sha1(json.dumps(k).encode()).hexdigest()[:16]
 
 
 # ---------- voices ----------
@@ -50,15 +52,16 @@ def speak(line):
         x = resample_poly(x, SR, sr)
         loud = np.flatnonzero(np.abs(x) > .012); x = x[max(0, loud[0] - 600):loud[-1] + 3000]
         x = sosfilt(butter(2, 85, "highpass", fs=SR, output="sos"), x); x = x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .19
+        x = x * line.get("loud", 1)  # loudness per line: shout 1.3-1.5, mumble .6-.8
         over = np.abs(x) > .45; x[over] = np.sign(x[over]) * (.45 + np.tanh((np.abs(x[over]) - .45) * 1.5) * .25)
         return room(x, .35, .07 if line.get("far") is None else .22)
-    if TODO is not None: TODO.append({"key": key, "who": line["who"], "text": line.get("say", line["text"]), "speed": speed * line.get("speed", 1)})
+    if TODO is not None: TODO.append({"key": key, "who": line["who"], "text": line.get("say", line["text"]), "speed": speed * line.get("speed", 1), **({"feel": line["feel"]} if line.get("feel") is not None else {})})
     x, sr = kokoro().create(line.get("say", line["text"]), voice=line.get("voice", name), speed=speed * line.get("speed", 1), lang="en-gb" if name[0] == "b" else "en-us")
     x = resample_poly(x, SR, int(sr * (1.16 if line["who"] == "C" else 1)))
     loud = np.flatnonzero(np.abs(x) > .012)
     x = x[max(0, loud[0] - 600):loud[-1] + 3000]
     x = sosfilt(butter(2, 85, "highpass", fs=SR, output="sos"), x)
-    x = x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .19
+    x = x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .19 * line.get("loud", 1)
     over = np.abs(x) > .45; x[over] = np.sign(x[over]) * (.45 + np.tanh((np.abs(x[over]) - .45) * 1.5) * .25)  # gentle limiter, like a real mic chain
     if line.get("muffle"): x = sosfilt(butter(2, 900 if line["muffle"] >= 1 else 2600, fs=SR, output="sos"), x)
     if 0 < line.get("muffle", 0) < 1: x = x + .5 * band(x, 250, 900)  # talking inside a paper bag
@@ -90,6 +93,43 @@ def pluck(f, sec=1.2, bright=.5):
 
 
 def fx(name):
+    # ---- meme soundboard (all synthesized here, no samples) ----
+    t_ = lambda d: np.arange(int(d * SR)) / SR
+    if name == "vineboom":  # the deep dramatic boom
+        t = t_(1.6); f = 62 * np.exp(-t * 1.2) + 32
+        x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 2.6) + band(noise(1.6), 40, 400) * np.exp(-t * 9) * .6
+        return np.tanh(x * 2.2) * .55
+    if name == "rimshot":  # ba-dum-tss
+        out = np.zeros(int(1.4 * SR))
+        for at, s in ((0, snare()), (.16, snare()), (.34, band(noise(1.0), 4000, 15000) * fade(1.0, 1.5) * .35)):
+            a0 = int(at * SR); out[a0:a0 + len(s)] += s * .75
+        out[:int(.12 * SR)] += kick()[:int(.12 * SR)] * .6; return out
+    if name == "trombone":  # sad wah wah wah waaah
+        out = np.zeros(int(2.6 * SR))
+        for k, (n, d) in enumerate([(58, .32), (57, .32), (56, .32), (55, 1.4)]):
+            t = t_(d); f = note(n) * (1 + (.025 * np.sin(2 * np.pi * 6 * t) if k == 3 else 0)); w = sum(np.sin(2 * np.pi * np.cumsum(f * h) / SR) / h for h in range(1, 7))
+            a0 = int(sum(x for _, x in [(0, .32)] * k) * SR); out[a0:a0 + len(t)] += band(w, 150, 3000) * np.minimum(1, t * 30) * np.exp(-t * (1.2 if k == 3 else 3)) * .3
+        return out
+    if name == "slide_up" or name == "slide_down":  # slide whistle
+        t = t_(.7); f = np.linspace(500, 1800, len(t)) if name == "slide_up" else np.linspace(1700, 380, len(t))
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t * 20) * fade(.7, .8) * .28
+    if name == "crickets":  # awkward silence
+        out = np.zeros(int(2.0 * SR))
+        for i in range(7):
+            t = t_(.09); c = np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 55 * t) > 0) * np.exp(-t * 18) * .12
+            a0 = int((.05 + i * .27 + (i % 2) * .06) * SR); out[a0:a0 + len(c)] += c
+        return out
+    if name == "dun":  # dun dun DUNNN
+        out = np.zeros(int(2.4 * SR))
+        for at, ch, d in ((0, (40, 47, 52), .3), (.42, (39, 46, 51), .3), (.84, (38, 45, 50), 1.4)):
+            t = t_(d); w = sum(np.sign(np.sin(2 * np.pi * note(n) * t)) for n in ch) / 3
+            a0 = int(at * SR); out[a0:a0 + len(t)] += band(w, 80, 2500) * np.minimum(1, t * 40) * np.exp(-t * (1.0 if d > 1 else 4)) * .35
+        return out
+    if name == "kaching":  # cash register
+        t = t_(.9); bell = (np.sin(2 * np.pi * 2093 * t) + .6 * np.sin(2 * np.pi * 3136 * t)) * np.exp(-t * 5) * .25
+        out = np.zeros(len(t)); out[:int(.12 * SR)] += band(noise(.12), 2000, 9000) * fade(.12) * .4; out[int(.08 * SR):] += bell[:len(out) - int(.08 * SR)]; return out
+    if name == "zoom":  # dramatic zoom whoosh
+        t = t_(.6); return band(noise(.6), 300, 6000) * np.sin(np.pi * t / .6) ** 2 * .45
     if name == "airhorn":  # the meme horn: three brassy blasts
         out = np.zeros(int(1.0 * SR))
         for k, (at, d) in enumerate([(0, .14), (.18, .14), (.36, .5)]):
