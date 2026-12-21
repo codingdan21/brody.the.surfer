@@ -24,10 +24,10 @@ export default {
       init: w => { w.swell = .05; w.G.mood('dry'); w.bb = w.add(props.bodyboard(), 0, 0, 0) }, tick: (w, t) => { const y = w.seaY(0, -8.6, t); w.spongeride(w.G, w.bb, 0, y + .02, -8.6, t, 0); w.G.body.rotation.x = .9; w.G.look(V(0, .6, -5.6)) } },
     { meme: 'The polite one', music: 'none', time: 'tag', cam: POV, cam2: POV2, pre: .8, post: 1.0, lines: [['S', 'After you.', { speed: .9 }]], sfx: [{ n: 'plop', at: .1 }],
       init: w => { w.swell = .08; w.sh = w.say.S = w.add(props.shark(), 0, -1.6, -9.2) }, tick: (w, t) => { w.sh.position.y = mix(-1.6, -.85, ease(clamp(t / .6))) + Math.sin(t * 1.5) * .04; w.sh.rotation.y = Math.sin(t * .9) * .1 } },
-    { meme: 'The set', music: 'epic', time: 'tag', shadow: 13, cam: [[1.0, 1.4, -7.0], [-.3, 1.3, -12], 56], pre: 2.8, post: 1.3, lines: [['T', '...Fair.', { say: 'Fair.', speed: .85 }]], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .9 }, { n: 'cheer', at: 1.0, vol: .4 }],
+    { meme: 'The set', music: 'epic', time: 'tag', shadow: 13, cam: [[.7, 1.5, -5.2], [-.1, 1.95, -12], 54], pre: 2.8, post: 1.3, lines: [['T', '...Fair.', { say: 'Fair.', speed: .85 }]], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .9 }, { n: 'cheer', at: 1.0, vol: .4 }],
       init: w => { w.swell = .12; w.wv = w.add(props.wave(3.0, 60), 0, 0, -14.6); w.sb = w.add(kevin(1), 0, 0, 0); w.sb.scale.setScalar(1.3); w.sh = w.say.S = w.add(props.shark(), 0, 0, 0); w.sh.scale.setScalar(1.0); w.T.mood('proud'); sprayInit(w) },
-      tick: (w, t) => { w.wv.position.x = -t * 1.6; w.wv.tick(t); const k = clamp((t - .7) / 2.4), x = mix(2.6, -2.6, k), y = .9 + Math.sin(k * Math.PI * 2) * .5   // the shark rides it, standing, fin up
-        w.sb.position.set(x, y, -12.2); w.sb.rotation.set(-1.45, 1.2, Math.sin(t * 3) * .1, 'YXZ'); w.sh.position.set(x, y + .05, -12.2); w.sh.rotation.set(0, -.9 + Math.sin(t * 3) * .2, Math.sin(t * 3) * .15); if (Math.floor(t * 30) % 2) burst(w, x + .5, y, -12.3, 6, 1.8, .7, -.3, t)
+      tick: (w, t) => { w.wv.position.x = -t * 1.6; w.wv.tick(t); const k = clamp((t - .7) / 2.4), x = mix(1.7, -.85, k), y = .9 + Math.sin(k * Math.PI * 2) * .5   // the shark rides it, standing, fin up
+        w.sb.position.set(x, y, -12.2); w.sb.rotation.set(-1.45, 1.2, Math.sin(t * 3) * .1, 'YXZ'); w.sh.position.set(x, y + .52, -12.2); w.sh.rotation.set(0, -.9 + Math.sin(t * 3) * .2, Math.sin(t * 3) * .15); if (Math.floor(t * 30) % 2) burst(w, x + .5, y, -12.3, 6, 1.8, .7, -.3, t)
         sprayDraw(w, t) } },
   ],
 }

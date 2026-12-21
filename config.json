@@ -53,6 +53,7 @@
   "felt-gary",
   "m-nobody-saw",
   "m-spots-2",
+  "felt-hold-down",
   "m-you-fell-off",
   "m-i-also-surf",
   "car-park",
@@ -91,11 +92,12 @@
   "m-dear-santa": "2026-12-24",
   "kevin-missing-1": "2026-12-25",
   "kevin-missing-2": "2026-12-26",
-  "m-new-year": "2027-01-01"
+  "m-new-year": "2027-01-01",
+  "m-at-work": "2027-01-04"
  },
  "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide. From 19 Dec also a Saturday meme: 6 posts a week (Monday free, except Part 1 of a two-part story).",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
- "dates_note": "20 Dec (Daniel): never more than one film a day again (3 films on 19 Dec cost The Influencer its reach). Just Lie Down Mon, It Was This Big Tue, Shark Vlog Wed, Dear Santa Christmas Eve, Kevin parts Fri/Sat back to back, New Year's meme on 1 Jan.",
+ "dates_note": "20 Dec (Daniel): never more than one film a day again (3 films on 19 Dec cost The Influencer its reach). Just Lie Down Mon, It Was This Big Tue, Shark Vlog Wed, Dear Santa Christmas Eve, Kevin parts Fri/Sat back to back, New Year's meme on 1 Jan. 21 Dec: While I was at work goes out Mon 4 Jan, the first working day for most people.",
  "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks.",
  "next_note": "20 Dec evening: films in THE STYLE (How it felt, What it's like to surf, POV) go first and every other day, then the plan-review order. Same-topic films kept apart: m-types two weeks after POV paddle out, wave-pool and surf-school after What it's like to surf part 2.",
  "parked": [

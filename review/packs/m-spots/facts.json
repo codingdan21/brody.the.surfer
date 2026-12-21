@@ -1,0 +1,58 @@
+{
+ "title": "What it's like to surf...",
+ "kind": "story",
+ "caption": "Every spot is different. Except yours. 🌊",
+ "comment": "What is YOUR home break like? 👇",
+ "hook": "What it's like to surf:",
+ "angle": "relatable",
+ "tags": [
+  "#nazare",
+  "#mavericks",
+  "#pipeline",
+  "#homebreak"
+ ],
+ "seconds": 18.8,
+ "on_screen_texts": [
+  "What it\\'s like to surf:",
+  "Nazaré",
+  "Mavericks",
+  "Pipeline",
+  "Your home break"
+ ],
+ "posted": "2026-12-20",
+ "numbers": {
+  "instagram": {
+   "now": {
+    "likes": 49,
+    "comments": 1,
+    "media_product_type": "REELS",
+    "views": 3486,
+    "impressions": 3486,
+    "reach": 2229,
+    "saves": 0,
+    "shares": 0,
+    "likes_insight": 49,
+    "comments_insight": 1,
+    "total_interactions": 51,
+    "ig_reels_avg_watch_time": 14331,
+    "ig_reels_video_view_total_time": 31586075,
+    "crossposted_views": null,
+    "facebook_views": null,
+    "reels_skip_rate": 20.9,
+    "avg_watch_seconds": 14.331,
+    "watch_time_seconds": 31586.075
+   }
+  },
+  "youtube": {
+   "now": {
+    "views": 798,
+    "likes": 6,
+    "comments": 1,
+    "favorites": 0,
+    "warnings": [
+     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+    ]
+   }
+  }
+ }
+}

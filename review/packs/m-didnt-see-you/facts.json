@@ -1,0 +1,59 @@
+{
+ "title": "Didn't see you",
+ "kind": "meme",
+ "caption": "Every lineup has this guy. 🙄🌊",
+ "comment": "Tag the guy who never sees you.",
+ "hook": "",
+ "angle": "relatable",
+ "tags": [
+  "#dropin",
+  "#surfetiquette"
+ ],
+ "seconds": 22.6,
+ "on_screen_texts": [
+  "Every drop-in ever:",
+  "Every drop-in ever:",
+  "Next wave:",
+  "Next wave:",
+  "Next wave:",
+  "Next wave:",
+  "Then Gary:",
+  "Then Gary:"
+ ],
+ "posted": "2026-12-20",
+ "numbers": {
+  "youtube": {
+   "now": {
+    "views": 1218,
+    "likes": 3,
+    "comments": 1,
+    "favorites": 0,
+    "warnings": [
+     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
+    ]
+   }
+  },
+  "instagram": {
+   "now": {
+    "likes": 36,
+    "comments": 1,
+    "media_product_type": "REELS",
+    "views": 3495,
+    "impressions": 3495,
+    "reach": 2093,
+    "saves": 0,
+    "shares": 0,
+    "likes_insight": 36,
+    "comments_insight": 1,
+    "total_interactions": 37,
+    "ig_reels_avg_watch_time": 15558,
+    "ig_reels_video_view_total_time": 34805265,
+    "crossposted_views": null,
+    "facebook_views": null,
+    "reels_skip_rate": 22.4,
+    "avg_watch_seconds": 15.558,
+    "watch_time_seconds": 34805.265
+   }
+  }
+ }
+}

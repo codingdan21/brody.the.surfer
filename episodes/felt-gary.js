@@ -24,13 +24,13 @@ export default {
       init: w => { big(w, 5.4, -15.6); w.hat = null }, tick: (w, t) => { const tt = slow(t, .3, 1.6, .35); w.wv.position.x = -tt * 1.8; w.wv.tick(tt)   // the barrel spits: Gary leaves it like a cannonball
         if (tt > .2 && !w._b) { w._b = 1; burst(w, -2.6, 1.6, Z + .6, 600, 5.5, 1.2, .3, tt, 1.6) } const k = Math.max(0, tt - .2), x = -2.6 + k * 6.5, y = 1.6 + k * 2.4 - k * k * 1.6
         w.spongeride(w.G, w.bb, x, y, Z + .6, tt, -1.57); spin([w.G.root, w.bb], V(x, y, Z + .6), V(1, 0, 0), -k * 16); w.G.mood(k > .1 ? 'shock' : 'dry'); sprayDraw(w, tt) } },
-    { meme: 'How it looked:', music: 'none', time: 'grau', look: 'vlog', cam: [[1.4, 1.5, 9.4], [0, .3, 1.8], 34], pre: 4.0, post: 0, min: 4.0, lines: [], sfx: [{ n: 'wash', at: .3, vol: .7 }, { n: 'wash', at: 1.2, vol: .6 }, { n: 'thud', at: 2.6 }, { n: 'plop', at: 3.0 }],
+    { meme: 'How it looked:', music: 'none', time: 'grau', look: 'vlog', cam: [[1.0, 1.5, 10.2], [-.3, .4, 1.8], 38], pre: 4.0, post: 0, min: 4.0, lines: [], sfx: [{ n: 'wash', at: .3, vol: .7 }, { n: 'wash', at: 1.2, vol: .6 }, { n: 'thud', at: 2.6 }, { n: 'plop', at: 3.0 }],
       init: w => { w.swell = .05; w.wv = w.add(props.wave(.45, 30), 0, 0, -2.4); w.bb = w.add(props.bodyboard(), 0, 0, 0); w.G.mood('dry'); sprayInit(w) },
       tick: (w, t) => { w.wv.position.z = -2.4 + t * 1.2; w.wv.tick(t); const k = clamp(t / 2.6), z = mix(-1.6, 3.2, k), x = .1 + Math.sin(t * 2) * .1   // the whitewater rolls him up the beach like a sausage
         if (t < .5) w.spongeride(w.G, w.bb, x, .05, z, t, 0); else { w.spongeride(w.G, w.bb, x, .05 + Math.max(0, .25 * Math.sin(k * Math.PI)), z, t, 0); spin([w.G.root, w.bb], V(x, .25, z), V(0, 0, 1), -(t - .5) * 6 * (1 - k * .7)) }
         if (k >= 1) { w.stand(w.G, x, 3.35, Math.PI / 2); w.G.sink = w.G.d.leg * 2 + w.G.d.foot - .14; w.G.body.rotation.x = -1.5; w.bb.position.set(x + .1, .32, 3.2); w.bb.rotation.set(-1.3, .4, .2) }
         if (t < 2.6 && Math.floor(t * 10) % 2) burst(w, x, .1, z + .2, 6, 1.0, 0, .4, t); sprayDraw(w, t) } },
-    { music: 'none', time: 'grau', cam: [[-.2, 2.0, 9.8], [-.1, 1.0, 3.6], 36], push: .08, pre: .9, post: 1.7, lines: [['T', '...Sick.', { say: 'Sick.', speed: .9 }], ['G', 'I know.', { speed: .85, beat: 1.1 }]],
-      init: w => { w.swell = .04; w.bb = w.add(props.bodyboard(), .5, .32, 3.3); w.bb.rotation.set(-1.3, .4, .2); w.stand(w.T, -.75, 3.9, .7).mood('dry') }, tick: (w, t) => { w.stand(w.G, .25, 3.35, Math.PI / 2); w.G.sink = w.G.d.leg * 2 + w.G.d.foot - .14; w.G.body.rotation.x = -1.5; w.G.want.aL = [0, 0, .2]; w.G.want.aR = [0, 0, -.2]; w.T.look(V(.25, .2, 3.4)) } },
+    { music: 'none', time: 'grau', cam: [[-.38, 2.0, 11.2], [-.38, 1.05, 3.6], 39], push: .08, pre: .9, post: 1.7, lines: [['T', '...Sick.', { say: 'Sick.', speed: .9 }], ['G', 'I know.', { speed: .85, beat: 1.1 }]],
+      init: w => { w.swell = .04; w.bb = w.add(props.bodyboard(), .5, .32, 3.3); w.bb.rotation.set(-1.3, .4, .2); w.stand(w.T, -1.32, 3.4, .9).mood('dry') }, tick: (w, t) => { w.stand(w.G, .25, 3.35, Math.PI / 2); w.G.sink = w.G.d.leg * 2 + w.G.d.foot - .14; w.G.body.rotation.x = -1.5; w.G.want.aL = [0, 0, .2]; w.G.want.aR = [0, 0, -.2]; w.T.look(V(.25, .2, 3.4)) } },
   ],
 }
