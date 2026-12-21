@@ -1,0 +1,32 @@
+import { props, T, mix, ease, clamp } from '../web/world.js'
+import { kevin } from '../web/travel.js'
+import { sprayInit, burst, ring, sprayDraw, spin } from '../web/fx.js'
+import { bw, flash } from '../web/edit.js'
+// Teahupo'o: Brody paddles out like a tourist ("Hello, reef!"). The sea drains, the reef stands up, the crab owns it.
+// Steve floats by in a dinghy selling photos. "NOT NOW!" The wave lands. Later: Brody in bandages on the dinghy.
+// "Photo?" "...Yes." Click: the photo (black & white, white frame) is the last image.
+const V = (x, y, z) => new T.Vector3(x, y, z)
+const dark = wv => wv.traverse(o => { const c = o.geometry?.attributes?.color; if (!c) return; for (let i = 0; i < c.count; i++) c.setXYZ(i, c.getX(i) * .45, c.getY(i) * .55, c.getZ(i) * .62); c.needsUpdate = true })
+const reef = w => { w.reef = []; for (let i = 0; i < 26; i++) { const r = new T.Mesh(new T.DodecahedronGeometry(.35 + Math.random() * .5, 0), new T.MeshStandardMaterial({ color: ['#7a5a3a', '#8e6b45', '#5f4a36', '#b08a5a'][i % 4], roughness: 1, flatShading: true })); r.scale.y = .5; w.add(r, -3.2 + (i % 9) * .8 + Math.random() * .4, -.6, -8.9 - Math.floor(i / 9) * .8 - Math.random() * .3); w.reef.push(r) } }
+const dinghy = w => { const g = new T.Group(), M = c => new T.MeshStandardMaterial({ color: c, roughness: .6 }); const hull = new T.Mesh(new T.BoxGeometry(2.0, .35, .95), M('#e8483f')); hull.position.y = .1; g.add(hull); const rim = new T.Mesh(new T.BoxGeometry(2.1, .12, 1.05), M('#22272b')); rim.position.y = .32; g.add(rim); const s = props.gull(); s.scale.setScalar(1.3); s.position.set(.6, .38, 0); const h = props.fedora(); h.position.set(0, .085, -.005); h.rotation.x = -.12; s.head.add(h); g.add(s); const cam = props.camera(); cam.scale.setScalar(1.6); cam.position.set(.35, .75, .2); g.add(cam); g.gull = s; return g }
+const wrap = (w, f) => { if (!f.bandage) { f.bandage = new T.Mesh(new T.CylinderGeometry(.215, .215, .12, 20), new T.MeshStandardMaterial({ color: '#fbfbf6', roughness: .9 })); f.bandage.position.set(0, .11, -.01); f.bandage.scale.set(1.45, 1.6, 1.45); f.bandage.rotation.set(.1, 0, .15); f.head.add(f.bandage) } f.bandage.visible = true }
+export default {
+  nr: 37, angle: 'relatable', feel: 'naive joy -> dread (the reef stands up, the crab) -> panic (Steve sells photos) -> the wave -> pathetic and proud: he buys the photo',
+  hook: 'Teahupo\'o:', tags: ['#teahupoo', '#surfing', '#wipeout'], title: 'Teahupo\'o', caption: 'Worth it. 📸🌊', comment: 'Would you buy the photo? 👇',
+  shots: [
+    { meme: 'Teahupo\'o:', music: 'epic', time: 'grau', cam: [[4.2, 1.9, -2.6], [-.4, 1.4, -11], 56], push: .04, pre: .3, post: 1.2, lines: [['T', 'Hello, reef! I am Brody!', { speed: 1.05 }], ['K', '...I AM the reef.', { say: 'I am the reef.', speed: .82, beat: 1.4 }]], sfx: [{ n: 'rumble', after: 0, at: .1 }, { n: 'slide', after: 0, at: .2, vol: .6 }],
+      init: w => { w.swell = .12; w.wv = w.add(props.wave(5.2, 70), 0, 0, -17.2); w.wv.scale.z = 1.9; dark(w.wv); reef(w); w.c = w.say.K = w.add(props.crab(), .2, -.4, -9.2); w.c.scale.setScalar(2.8); w.T.mood('proud') },
+      tick: (w, t, s) => { const k = ease(clamp((t - s.L[0].end) / 1.0)); w.wv.position.z = -17.2 + t * .25; w.wv.tick(t); w.reef.forEach(r => r.position.y = mix(-.6, .28, k)); w.c.position.y = mix(-.4, .3, k); w.c.rotation.y = .7 + Math.sin(t * 1.4) * .2; w.float(w.T, 2.5, -7.6, t, -1.9); if (t < s.L[0].end) w.T.want.aR = [2.6 + Math.sin(t * 9) * .3, -.3, -.3]; w.T.look(w.c.position).mood(k > .3 ? 'shock' : 'proud') } },
+    { music: 'tense', time: 'grau', cam: [[3.4, 1.5, -4.0], [-1.0, 2.2, -12], 58], pre: .3, post: .4, lines: [['M', 'Photo? Ten euros.', { speed: .9 }], ['T', 'NOT NOW!', { say: 'Not now!', speed: 1.1, beat: .3 }]], sfx: [{ n: 'rumble', at: 0, vol: .8 }],
+      init: w => { w.swell = .14; w.wv = w.add(props.wave(5.6, 70), 0, 0, -15.6); w.wv.scale.z = 1.9; dark(w.wv); w.d = w.add(dinghy(w), -1.3, 0, -8.6); w.say.M = w.d.gull; w.T.mood('shock') },
+      tick: (w, t) => { w.wv.position.z = -15.6 + t * .6; w.wv.tick(t); w.d.position.y = w.seaY(-1.3, -8.6, t) - .05; w.d.rotation.set(Math.sin(t * 1.3) * .05, .3, Math.sin(t * 1.1) * .06); w.float(w.T, 1.4, -7.4, t, -1.6); w.T.look(w.d.position.clone().setY(1)) } },
+    { music: 'epic', time: 'grau', cam: [[3.8, 1.8, -3.2], [0, 1.6, -9], 62], pre: 2.2, post: 0, min: 2.2, lines: [], sfx: [{ n: 'boom', at: .2 }, { n: 'big_splash', at: .25 }, { n: 'wash', at: .6 }], rate: t => t > .3 && t < 1.6 ? .4 : 1,
+      init: w => { w.swell = .2; w.wv = w.add(props.wave(5.6, 70), 0, 0, -12.6); w.wv.scale.z = 1.9; dark(w.wv); w.k = w.add(kevin(1), 0, 0, 0); w.T.mood('shock'); sprayInit(w) },   // the lip lands on him
+      tick: (w, t) => { const tt = t < .3 ? t : t < 1.6 ? .3 + (t - .3) * .4 : .82 + (t - 1.6); w.wv.position.z = -12.6 + tt * 1.6; w.wv.tick(tt); if (tt > .2 && !w._b) { w._b = 1; burst(w, .4, 1.0, -8.2, 500, 6.0, 0, .5, tt, 1.8); ring(w, .4, .6, -8.2, 200, 5, tt, 1.6) } if (tt > .2 && Math.floor(tt * 40) % 2) burst(w, .4, .4, -8.0, 20, 4, 0, .6, tt, 1.5)
+        const k = Math.max(0, tt - .2), x = .4, y = .2 + k * 4 - k * k * 3.5; w.T.at(x, y, -8.2, 0); w.T.pose('cheer'); spin([w.T.root], V(x, y + .9, -8.2), V(0, 0, 1), k * 9); w.k.position.set(x + k * 3, .3 + k * 5 - k * k * 4, -8.4); w.k.rotation.set(k * 11, k * 5, k * 7); sprayDraw(w, tt) } },
+    { meme: 'Later:', music: 'sweet', time: 'grau', cam: [[.25, 1.35, -4.4], [.1, .85, -8.4], 40], pre: .9, post: 1.9, lines: [['M', 'Photo?', { speed: .92 }], ['T', '...Yes.', { say: 'Yes.', speed: .85, beat: 1.0 }]], sfx: [{ n: 'tink', after: 1, at: .8 }],
+      over: (g, t, i) => { const at = i?.L?.[1]?.end + .7; if (!at || t < at) return; flash(g, t, at, .2); bw(g, .4); const W = g.canvas.width, H = g.canvas.height, b = W * .05; g.save(); g.strokeStyle = '#ffffff'; g.lineWidth = b * 2; g.strokeRect(0, 0, W, H); g.restore() },
+      init: w => { w.swell = .05; w.d = w.add(dinghy(w), .3, 0, -8.4); w.say.M = w.d.gull; w.d.gull.rotation.y = -1.6; w.T.mood('tired') },
+      tick: (w, t, s) => { const y = w.seaY(.3, -8.4, t) - .05; w.d.position.y = y; w.d.rotation.set(Math.sin(t * 1.3) * .03, 0, Math.sin(t * 1.1) * .04); w.T.at(-.35, y + .2, -8.4, .3); w.T.sink = w.T.d.leg * 2 + w.T.d.foot - .2; w.T.want.lL = [1.5, .2, 1.6]; w.T.want.lR = [1.5, -.2, 1.6]; w.T.want.aL = [.6, .4, 1.2]; if (t > s.L[1].start) { w.T.want.aR = [2.0, -.6, .2]; w.T.mood('proud') } wrap(w, w.T); w.T.look(V(.25, 1.3, -4.4)) } },
+  ],
+}
