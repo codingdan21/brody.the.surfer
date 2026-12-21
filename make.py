@@ -16,6 +16,14 @@ FPS, SR = 30, 44100
 KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"  # Apache 2.0, free for commercial use
 CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05), "D": ("af_bella", 1.02), "B": ("am_fenrir", .95), "O": ("bf_isabella", .92), "P": ("am_michael", 1.0), "H": ("am_adam", .95), "N": ("bm_lewis", 1.0), "Q": ("af_sarah", .94), "U": ("af_heart", 1.06)}  # Brody, Gary, gull, crab, shark, Linda, the kid
 rng = np.random.default_rng(4)
+CBX, TODO = ROOT / "cbx", None  # Chatterbox takes, and the list of lines still waiting for one
+CBX_FEEL = {"T": .6, "G": .3, "M": .45, "K": .5, "S": .35, "L": .6, "C": .75, "D": .55, "B": .5, "O": .5, "P": .45, "H": .8, "N": .35, "Q": .5, "U": .6}  # how much acting per character: Gary stays deadpan
+
+
+def cbx_key(line):
+    import hashlib
+    name, speed = CAST[line["who"]]
+    return hashlib.sha1(json.dumps([line["who"], line.get("voice", name), line.get("say", line["text"]), round(speed * line.get("speed", 1), 3)]).encode()).hexdigest()[:16]
 
 
 # ---------- voices ----------
@@ -35,6 +43,16 @@ def speak(line):
         for i, p in enumerate(parts): out[i * 1300:i * 1300 + len(p)] += p * .42
         return room(out, .6, .3)
     name, speed = CAST[line["who"]]
+    key = cbx_key(line)
+    if (CBX / f"{key}.wav").exists():  # the human-sounding take, rendered by Chatterbox on GitHub from the same voice (cbx.yml)
+        from scipy.io import wavfile
+        sr, x = wavfile.read(CBX / f"{key}.wav"); x = x.astype(np.float32) / (32768 if x.dtype == np.int16 else 1)
+        x = resample_poly(x, SR, sr)
+        loud = np.flatnonzero(np.abs(x) > .012); x = x[max(0, loud[0] - 600):loud[-1] + 3000]
+        x = sosfilt(butter(2, 85, "highpass", fs=SR, output="sos"), x); x = x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .19
+        over = np.abs(x) > .45; x[over] = np.sign(x[over]) * (.45 + np.tanh((np.abs(x[over]) - .45) * 1.5) * .25)
+        return room(x, .35, .07 if line.get("far") is None else .22)
+    if TODO is not None: TODO.append({"key": key, "who": line["who"], "text": line.get("say", line["text"]), "speed": speed * line.get("speed", 1)})
     x, sr = kokoro().create(line.get("say", line["text"]), voice=line.get("voice", name), speed=speed * line.get("speed", 1), lang="en-gb" if name[0] == "b" else "en-us")
     x = resample_poly(x, SR, int(sr * (1.16 if line["who"] == "C" else 1)))
     loud = np.flatnonzero(np.abs(x) > .012)

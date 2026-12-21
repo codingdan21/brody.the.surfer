@@ -1,0 +1,23 @@
+"""Lists every spoken line of the given films that has no Chatterbox take yet (cbx/todo.json),
+and makes a reference sample of each character's current voice (cbx/ref/WHO.wav), so the new takes keep the same voice."""
+import json, sys
+from pathlib import Path
+import numpy as np
+from scipy.io import wavfile
+sys.path.insert(0, str(Path(__file__).parent.parent))
+import make
+REF = "Well, look at that. The waves are coming in, the sun is out, and honestly? This is going to be a really good day."
+make.TODO = []
+for name in sys.argv[1:]:
+    make.make(name, True)
+todo = {t["key"]: {**t, "feel": make.CBX_FEEL.get(t["who"], .5)} for t in make.TODO if not (make.CBX / f"{t['key']}.wav").exists()}
+for who in {t["who"] for t in todo.values()}:
+    ref = make.CBX / "ref" / f"{who}.wav"
+    if not ref.exists():
+        name, speed = make.CAST[who]
+        x, sr = make.kokoro().create(REF, voice=name, speed=speed, lang="en-gb" if name[0] == "b" else "en-us")
+        wavfile.write(ref, sr, (np.clip(x, -1, 1) * 32767).astype(np.int16))
+old = json.loads((make.CBX / "todo.json").read_text()) if (make.CBX / "todo.json").exists() else []
+old_keys = {t["key"] for t in old}
+(make.CBX / "todo.json").write_text(json.dumps(old + [t for k, t in todo.items() if k not in old_keys], indent=1))
+print(len(todo), "lines to render")
