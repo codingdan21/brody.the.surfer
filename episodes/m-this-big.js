@@ -1,5 +1,6 @@
 import { props, T, mix, ease, clamp } from '../web/world.js'
 import { kevin } from '../web/travel.js'
+import { slow, stick, sprayInit, burst, sprayDraw } from '../web/fx.js'
 // Meme. Surf truth: every surfer's wave grows with every telling. Picture first: arms spread wide = the universal fish story.
 // Rule of three, each "reality" cut more pathetic; a duck overtakes him in the first one (set-up), the payoff names it.
 // Feel: caught (that's me / that's my friend). Why send: tag the friend whose waves are always "double overhead".
@@ -25,9 +26,16 @@ export default {
       tick: (w, t) => { w.lip.position.x = .9 - t * .5; w.lip.tick(t); w.ride(w.T, w.k, 0, .12, -3, t, -.1, 0); w.T.look(V(.5, 1.35, 1.2)); const k = clamp((t - .55) / .4); w.blob.position.set(-.05 + (1 - k) * .4, mix(2.9, 1.95, k * k), -3.0 + (1 - k) * -.4); w.blob.scale.set(1 + k * .5, 1 - k * .45, 1 + k * .5); w.blob.visible = t > .5 && t < 1.25; if (t > .93) { w.T.mood('shock'); w.trail(t * 3, 0, 1.95, -2.95, 6) } } },
     { meme: 'Surfers describing their wave:', music: 'epic', time: 'gold', cam: C, push: .06, pre: .1, post: .2, lines: [['T', 'Then a HUGE air.', { say: 'Then a huge air.', speed: 1.02 }]],
       init: w => story(w), tick: (w, t) => { w.T.want.aR = [2.9, -.3, .2]; w.T.want.aL = [.4, 1.2, .2]; w.T.body.position && 0; w.T.look(V(.1, 1.8, 10)); w.G.look(w.T) } },
-    { meme: 'The air:', music: 'epic', time: 'gold', cam: [[1.6, 1.0, 1.4], [0, .6, -3], 40], min: 2.2, pre: 2.2, post: 0, lines: [], sfx: [{ n: 'boing', at: .5 }, { n: 'splash', at: .95 }],
-      init: w => { w.swell = .03; w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(.9); w.T.mood('proud') },
-      tick: (w, t) => { const k = t - .5; if (k < 0) { w.ride(w.T, w.k, 0, .12, -3, t, -.3, 0) } else { w.k.position.set(.1, .1, -3); const y = .15 + Math.max(-.6, k * .9 - k * k * 5); w.T.at(-k * .3, y, -3, -.3); w.T.body.rotation.z = -Math.min(1.5, k * 3); w.T.pose('cheer'); if (k > .45) w.T.mood('shock') } } },
+    { meme: 'The air:', music: 'epic', time: 'gold', cam: [[1.0, .18, .7], [0, 1.15, -3], 50], pre: 2.4, post: 0, min: 2.4, lines: [], sfx: [{ n: 'whoosh', at: .45 }, { n: 'boom', at: .5, vol: .5 }], rate: t => t > .5 ? .25 : 1,
+      init: w => { w.swell = .03; w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(.9); w.T.mood('proud'); sprayInit(w) },   // from the worm's eye, in slow motion, it looks HUGE
+      tick: (w, t) => { const tt = slow(t, .5, 9, .25), f = w.T, k = Math.max(0, tt - .5); f.pose('surf'); w.ride(f, w.k, 0, .12 + Math.min(.06, k * .5), -3, tt, -.3, 0); f.sink = .12; stick(f, w.k); if (k > 0) { f.want.aL = [.2, 2.6, .2]; f.want.aR = [.2, 2.6, .2] } if (k > 0 && !w._b) { w._b = 1; burst(w, 0, .1, -3, 40, 1.6, 0, .2, tt) } sprayDraw(w, tt) } },
+    { meme: 'The air (side view):', music: 'none', time: 'gold', cam: [[6.6, 1.15, -2.5], [-.3, .65, -2.3], 42], pre: 3.4, post: .3, min: 3.4, lines: [], sfx: [{ n: 'splat', at: .95 }, { n: 'bonk', at: 1.5 }, { n: 'quack', at: 2.4 }], rate: t => t < .9 ? .3 : 1,
+      init: w => { w.swell = .02; w.k = w.add(kevin(1), 0, 0, 0); w.k.scale.setScalar(.9); w.du = w.add(props.duck(), 0, 0, 0); w.T.mood('proud'); sprayInit(w) },   // 4 cm. Belly flop. The board lands on his head. The duck moves in.
+      tick: (w, t) => { const f = w.T, tt = slow(t, 0, .9, .3), k = clamp((tt - .3) / .25)
+        if (tt < .3) { f.pose('surf'); w.ride(f, w.k, 0, .16, -3, tt, -.3, 0); f.sink = .12; stick(f, w.k); f.want.aL = [.2, 2.6, .2]; f.want.aR = [.2, 2.6, .2] }
+        else { f.pose('cheer'); f.at(-.25 * k, .1 - k * .25, -3, -.3); f.root.rotation.order = 'YXZ'; f.root.rotation.set(0, -.3, -k * 1.5); f.mood(k > .5 ? 'shock' : 'proud'); if (k >= 1 && !w._s) { w._s = 1; burst(w, -.6, .05, -3, 70, 1.8, 0, .2, tt) }
+          const q = clamp((tt - .6) / .45), hp = f.head.getWorldPosition(V(0, 0, 0)); w.hp = hp; w.k.position.set(mix(.2, hp.x, q), mix(.1, hp.y + .16, q) + Math.sin(q * Math.PI) * 1.0, mix(-3, hp.z, q)); w.k.rotation.set(-1.5 + q * Math.PI * 2, 1.4, 0, 'YXZ') }
+        const d = clamp((t - 1.7) / .9), hp = w.hp ?? V(-.75, .1, -3); w.du.position.set(hp.x, .05 + (d >= 1 ? hp.y + .2 : 0), mix(-5.2, hp.z, d)); w.du.rotation.y = 0; sprayDraw(w, tt) } },
     { music: 'none', time: 'gold', cam: [[.15, 1.85, 10.8], [.15, 1.4, 4.5], 31], push: .1, pre: .3, post: 1.6, lines: [['G', '...A duck passed you.', { say: 'A duck passed you.', speed: .84, beat: 1.0 }], ['T', '...The duck was also surfing.', { say: 'The duck was also surfing.', speed: .88, beat: 1.2 }]],
       init: w => story(w, 'proud'), tick: (w, t, s) => { w.T.pose(t < s.L[0].start ? WIDE : {}); w.G.look(t < s.L[0].end + .4 ? w.T : V(.4, 1.6, 10)); w.T.look(t > s.L[0].end ? w.G : V(.1, 1.8, 10)).mood(t > s.L[0].end ? 'worried' : 'proud') } },
   ],
