@@ -1,325 +1,257 @@
 [
  {
-  "who": "G",
-  "text": "He learned surf slang online.",
-  "own_voice": true,
-  "before": [
-   0.96,
-   "He learned surfslaying online.",
-   92,
-   2.62
-  ],
-  "after": [
-   0.96,
-   "He learned surfslaying online.",
-   81,
-   2.62
-  ]
- },
- {
   "who": "T",
-  "text": "How bad is it?",
+  "text": "That's not a wave. That's a building.",
   "own_voice": true,
   "before": [
    1.0,
-   "How bad is it?",
-   109,
-   0.96
+   "That's not a wave, that's a building.",
+   157,
+   4.86
   ],
   "after": [
    1.0,
-   "How bad is it?",
-   118,
-   0.96
-  ]
- },
- {
-  "who": "H",
-  "text": "Cowabunga, my salty noodles!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Cowabunga, my salty noodles!",
-   270,
-   1.89
-  ],
-  "after": [
-   0.957,
-   "Howabunga, my salty noodles!",
-   205,
-   1.89
-  ]
- },
- {
-  "who": "T",
-  "text": "What did he call me?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "What did he call me?",
-   142,
-   1.66
-  ],
-  "after": [
-   1.0,
-   "What did he call me?",
-   166,
-   1.6
+   "That's not a wave, that's a building.",
+   133,
+   4.83
   ]
  },
  {
   "who": "G",
-  "text": "A noodle.",
+  "text": "You said, the bigger, the better.",
   "own_voice": true,
   "before": [
    1.0,
-   "A noodle.",
-   107,
-   0.74
+   "You said, the bigger the better.",
+   87,
+   2.85
   ],
   "after": [
    1.0,
-   "A noodle.",
-   95,
-   0.74
-  ]
- },
- {
-  "who": "H",
-  "text": "I just surfed a totally flubbular wave!",
-  "own_voice": true,
-  "before": [
-   0.984,
-   "I just surfed a totally flubular wave.",
-   223,
-   2.75
-  ],
-  "after": [
-   0.984,
-   "I just surfed a totally flubular wave.",
-   229,
-   2.72
-  ]
- },
- {
-  "who": "T",
-  "text": "That's not a word.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That's not a word.",
-   199,
-   1.79
-  ],
-  "after": [
-   1.0,
-   "That's not a word.",
-   128,
-   1.79
-  ]
- },
- {
-  "who": "H",
-  "text": "Don't be such a soggy wax biscuit!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Don't be such a soggy wax biscuit!",
-   236,
-   2.37
-  ],
-  "after": [
-   1.0,
-   "Don't be such a soggy wax biscuit!",
-   234,
-   2.4
-  ]
- },
- {
-  "who": "G",
-  "text": "He sounds like a blender full of flip flops.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "He sounds like a blender full of flip-flops.",
-   89,
-   3.55
-  ],
-  "after": [
-   1.0,
-   "He sounds like a blender full of flip-flops.",
+   "You said the bigger, the better.",
    86,
-   3.52
+   2.85
   ]
  },
  {
   "who": "T",
-  "text": "Nobody talks like that!",
+  "text": "I would like to go home now.",
   "own_voice": true,
   "before": [
-   1.0,
-   "Nobody talks like that.",
-   194,
-   1.6
+   0.948,
+   "I would like to go home now.",
+   217,
+   1.38
   ],
   "after": [
    1.0,
-   "Nobody talks like that.",
-   126,
-   1.6
-  ]
- },
- {
-  "who": "L",
-  "text": "Cowabunga, noodles!",
-  "own_voice": true,
-  "before": [
-   0.873,
-   "Kowabunga Noodles!",
-   354,
-   2.34
-  ],
-  "after": [
-   0.866,
-   "Kawabunga Noodles!",
-   325,
-   2.4
+   "I would like to go home now.",
+   139,
+   1.38
   ]
  },
  {
   "who": "S",
-  "text": "Cowabunga, dear noodles.",
+  "text": "Good morning.",
   "own_voice": true,
   "before": [
-   0.872,
-   "Koabunga Deer Noodles",
-   141,
-   2.24
-  ],
-  "after": [
-   0.872,
-   "Koabunga Deer Noodles",
-   132,
-   2.24
-  ]
- },
- {
-  "who": "K",
-  "text": "I am the cowabunga.",
-  "own_voice": false,
-  "before": [
    1.0,
-   "I am the Cowabunga.",
-   197,
-   2.27
+   "Good morning.",
+   102,
+   0.7
   ],
   "after": [
-   0.8,
-   "I am the Kalabunga.",
-   211,
-   2.27
+   1.0,
+   "Good morning.",
+   109,
+   0.7
   ]
  },
  {
   "who": "T",
-  "text": "Gary?",
+  "text": "Mmm, morning.",
   "own_voice": true,
   "before": [
    1.0,
-   "Gary.",
-   111,
-   0.42
+   "Mmm morning",
+   108,
+   1.57
   ],
   "after": [
-   0.88,
-   "Gary.",
-   85,
-   0.42
+   1.0,
+   "Mmm morning",
+   113,
+   1.6
   ]
  },
  {
-  "who": "G",
-  "text": "Flubbular.",
+  "who": "S",
+  "text": "You are shaking. Is it the cold, or is it me?",
   "own_voice": true,
   "before": [
-   0.941,
-   "Flubular.",
-   84,
-   1.15
+   1.0,
+   "You are shaking. Is it the cold, or is it me?",
+   85,
+   3.58
   ],
   "after": [
-   0.941,
-   "...flubular.",
-   80,
+   1.0,
+   "You are shaking. Is it the cold or is it me?",
+   102,
+   3.58
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Buh, both.",
+  "own_voice": true,
+  "before": [
+   0.357,
+   "Bah, both.",
+   0,
+   0.86
+  ],
+  "after": [
+   0.857,
+   "Bah, both.",
+   119,
    0.86
   ]
  },
  {
   "who": "T",
-  "text": "Cowabunga?",
-  "own_voice": false,
+  "text": "This one is mine!",
+  "own_voice": true,
   "before": [
    1.0,
-   "Cowabunga?",
+   "This one is mine.",
+   176,
+   0.96
+  ],
+  "after": [
+   1.0,
+   "This one is mine.",
+   120,
+   0.96
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Best seat in the house.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Best seat in the house!",
+   181,
+   1.5
+  ],
+  "after": [
+   1.0,
+   "Best seat in the house.",
    129,
-   0.8
-  ],
-  "after": [
-   0.778,
-   "Kawabunga?",
-   122,
-   0.8
+   1.5
   ]
  },
  {
-  "who": "H",
-  "text": "Nobody says that any more.",
+  "who": "G",
+  "text": "He has been sitting there since Tuesday.",
   "own_voice": true,
   "before": [
-   0.953,
-   "Nobody says that anymore.",
-   124,
-   1.66
+   1.0,
+   "He has been sitting there since Tuesday.",
+   91,
+   2.5
   ],
   "after": [
    1.0,
-   "Nobody says that anymore.",
-   147,
-   1.66
+   "He has been sitting there since Tuesday.",
+   92,
+   2.5
   ]
  },
  {
-  "who": "H",
-  "text": "Cowabunga!",
+  "who": "T",
+  "text": "Pumping!",
   "own_voice": true,
   "before": [
-   0.81,
-   "KOWABUNGA!",
-   339,
-   0.83
+   0.857,
+   "PUPPING!",
+   113,
+   1.12
   ],
   "after": [
-   0.778,
-   "Cool Bunga.",
-   282,
-   0.83
+   0.769,
+   "Upping!",
+   118,
+   1.12
   ]
  },
  {
-  "who": "H",
-  "text": "Cowa, bunga. I can't feel my legs.",
+  "who": "G",
+  "text": "It's knee high.",
   "own_voice": true,
   "before": [
-   0.936,
-   "Koa, Bunga, I can't feel my legs!",
-   291,
-   2.75
+   1.0,
+   "It's knee-high.",
+   95,
+   2.08
   ],
   "after": [
-   0.894,
-   "Koa, Banga, I can't feel my legs!",
-   253,
-   2.78
+   1.0,
+   "It's knee-high.",
+   83,
+   2.05
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Pumping!",
+  "own_voice": true,
+  "before": [
+   0.769,
+   "Pompin'",
+   150,
+   0.61
+  ],
+  "after": [
+   0.769,
+   "Pumbin'",
+   106,
+   0.64
+  ]
+ },
+ {
+  "who": "G",
+  "text": "My bathtub has bigger waves.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "My bathtub has bigger waves.",
+   103,
+   2.46
+  ],
+  "after": [
+   0.933,
+   "My bathtub has bigger ways",
+   92,
+   2.46
+  ]
+ },
+ {
+  "who": "G",
+  "text": "It's pumping.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It's pumping.",
+   105,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "It's pumping.",
+   83,
+   1.06
   ]
  }
 ]
