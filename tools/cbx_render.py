@@ -1,17 +1,22 @@
-"""Runs on GitHub (cbx.yml): renders every line in cbx/todo.json with Chatterbox (MIT, open source),
-cloned from the character's own reference sample, with more or less acting per character."""
-import json, sys, time
+"""Runs on GitHub (cbx.yml), step 2: Chatterbox voice conversion (MIT) gives every acted line the character's own voice,
+so Brody is always the same Brody however he feels. Keeps the original take where the conversion hurts the words."""
+import json, sys
 from pathlib import Path
-import torchaudio as ta
-from chatterbox.tts import ChatterboxTTS
-D = Path(__file__).parent.parent / "cbx"
-todo = json.loads((D / "todo.json").read_text())
-model = ChatterboxTTS.from_pretrained(device="cpu")
-t0, left = time.time(), []
+import soundfile as sf, torchaudio as ta
+from chatterbox.vc import ChatterboxVC
+sys.path.insert(0, str(Path(__file__).parent))
+from cbx_check import score
+D = Path(__file__).parent.parent / "cbx"; RAW = Path("/tmp/raw")
+V = json.loads((D / "voices.json").read_text()); todo = json.loads((D / "todo.json").read_text())
+vc = ChatterboxVC.from_pretrained("cpu"); left, rep = [], []
 for t in todo:
-    out = D / f"{t['key']}.wav"
+    out, raw = D / f"{t['key']}.wav", RAW / f"{t['key']}.wav"
     if out.exists(): continue
-    if time.time() - t0 > 60 * float(sys.argv[1] if len(sys.argv) > 1 else 50): left.append(t); continue
-    wav = model.generate(t["text"], audio_prompt_path=str(D / "ref" / f"{t['who']}.wav"), exaggeration=t["feel"], cfg_weight=.5 if t["feel"] < .6 else .35)
-    ta.save(str(out), wav, model.sr); print("ok", t["who"], t["text"], flush=True)
-(D / "todo.json").write_text(json.dumps(left, indent=1))
+    if not raw.exists(): left.append(t); continue
+    f0 = V[t["who"]]["f0"]; x, sr = sf.read(raw); a = score(x, sr, t["text"], f0)
+    y = vc.generate(str(raw), target_voice_path=str(D / "ref" / f"{t['who']}.wav")); b = score(y.squeeze().cpu().numpy(), vc.sr, t["text"], f0)
+    conv = b[0] >= a[0] - .12
+    if conv: ta.save(str(out), y.cpu(), vc.sr)
+    else: sf.write(out, x, sr, subtype="PCM_16")
+    rep.append({"who": t["who"], "text": t["text"], "own_voice": conv, "before": a, "after": b}); print(rep[-1], flush=True)
+(D / "todo.json").write_text(json.dumps(left, indent=1)); (D / "report.json").write_text(json.dumps(rep, indent=1, ensure_ascii=False))

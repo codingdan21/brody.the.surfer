@@ -24,7 +24,8 @@ def cbx_key(line):
     import hashlib
     name, speed = CAST[line["who"]]
     k = [line["who"], line.get("voice", name), line.get("say", line["text"]), round(speed * line.get("speed", 1), 3)]
-    if line.get("feel") is not None: k.append(line["feel"])  # a line with its own emotion gets its own take
+    if line.get("act"): k = ["v3", line["who"], line.get("say", line["text"]), line["act"]]  # designed voice, acted from a stage direction
+    elif line.get("feel") is not None: k.append(line["feel"])  # a line with its own emotion gets its own take
     return hashlib.sha1(json.dumps(k).encode()).hexdigest()[:16]
 
 
@@ -55,7 +56,7 @@ def speak(line):
         x = x * line.get("loud", 1)  # loudness per line: shout 1.3-1.5, mumble .6-.8
         over = np.abs(x) > .45; x[over] = np.sign(x[over]) * (.45 + np.tanh((np.abs(x[over]) - .45) * 1.5) * .25)
         return room(x, .35, .07 if line.get("far") is None else .22)
-    if TODO is not None: TODO.append({"key": key, "who": line["who"], "text": line.get("say", line["text"]), "speed": speed * line.get("speed", 1), **({"feel": line["feel"]} if line.get("feel") is not None else {})})
+    if TODO is not None: TODO.append({"key": key, "who": line["who"], "text": line.get("say", line["text"]), "speed": speed * line.get("speed", 1), **({"feel": line["feel"]} if line.get("feel") is not None else {}), **({"act": line["act"]} if line.get("act") else {})})
     x, sr = kokoro().create(line.get("say", line["text"]), voice=line.get("voice", name), speed=speed * line.get("speed", 1), lang="en-gb" if name[0] == "b" else "en-us")
     x = resample_poly(x, SR, int(sr * (1.16 if line["who"] == "C" else 1)))
     loud = np.flatnonzero(np.abs(x) > .012)

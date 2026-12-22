@@ -1,86 +1,322 @@
 [
  {
-  "key": "b03a3053209f6ca6",
+  "key": "322658d01359b3d9",
   "who": "T",
   "text": "I lent him my board.",
   "speed": 1.0,
-  "feel": 0.5
+  "feel": 0.5,
+  "act": "happy and proud of his own generosity, relaxed"
  },
  {
-  "key": "09f062fe2d594959",
+  "key": "10a90b1b60cfa7ed",
   "who": "G",
   "text": "You did what?",
   "speed": 0.9,
-  "feel": 0.4
+  "feel": 0.4,
+  "act": "slow, flat disbelief, a small pause before the word what"
  },
  {
-  "key": "f13c4c02a167fa3b",
+  "key": "b151067155ebacc4",
   "who": "H",
   "text": "So, there is a tiny ding.",
   "speed": 0.9309999999999999,
-  "feel": 0.45
+  "feel": 0.45,
+  "act": "nervous and guilty, trying to sound casual, voice trembling a little"
  },
  {
-  "key": "44a2ce9ce83a367b",
+  "key": "d6035ddeb37e8545",
   "who": "T",
   "text": "How tiny?",
   "speed": 0.9,
-  "feel": 0.3
+  "feel": 0.3,
+  "act": "suspicious, quiet, slowly narrowing his eyes"
  },
  {
-  "key": "6493a2f9f30318ad",
+  "key": "0cd2bb94084560e6",
   "who": "T",
   "text": "Where is the rest of him?",
   "speed": 0.88,
-  "feel": 0.75
+  "feel": 0.75,
+  "act": "in shock, voice breaking, almost a whisper, fighting back tears"
  },
  {
-  "key": "9201bc27d267b597",
+  "key": "ed2fcaf840d5f3b4",
   "who": "H",
   "text": "Which part?",
   "speed": 0.9025,
-  "feel": 0.5
+  "feel": 0.5,
+  "act": "small, honest, confused and guilty"
  },
  {
-  "key": "bf2f0f70865714ef",
+  "key": "3f091644d359c015",
   "who": "M",
   "text": "Surfboard fin. Ten euros.",
   "speed": 0.9025,
-  "feel": 0.45
+  "feel": 0.45,
+  "act": "cheerful sales pitch, delighted with the goods"
  },
  {
-  "key": "616a7bb746b09fa2",
+  "key": "295effceddce597a",
   "who": "S",
   "text": "Terribly sorry. I thought he was a biscuit.",
   "speed": 0.92,
-  "feel": 0.35
+  "feel": 0.35,
+  "act": "genuinely embarrassed, very polite apology"
  },
  {
-  "key": "f7bed81d73f72207",
+  "key": "ecfcd74d5777fd30",
   "who": "G",
   "text": "I can fix him.",
   "speed": 0.88,
-  "feel": 0.2
+  "feel": 0.2,
+  "act": "low, calm, heroic like in an action movie trailer"
  },
  {
-  "key": "dc2158261624bc79",
+  "key": "bb04267b1ee0d1e7",
   "who": "T",
   "text": "He's beautiful.",
   "speed": 0.85,
-  "feel": 0.8
+  "feel": 0.8,
+  "act": "deeply moved, crying with happiness, soft and breathy"
  },
  {
-  "key": "97d1be332d612003",
+  "key": "a5b9360553750726",
   "who": "H",
   "text": "Can I borrow him tomorrow?",
   "speed": 0.9974999999999999,
-  "feel": 0.85
+  "feel": 0.85,
+  "act": "bright, cheerful, totally clueless, excited"
  },
  {
-  "key": "09599ff9a825b41f",
+  "key": "c05f893884a803de",
   "who": "G",
   "text": "Tiny ding.",
   "speed": 0.85,
-  "feel": 0.1
+  "feel": 0.1,
+  "act": "bone dry, bored, muttering to himself"
+ },
+ {
+  "key": "ee91a52fa11d40c0",
+  "who": "G",
+  "text": "He bought his wetsuit online.",
+  "speed": 0.95,
+  "feel": 0.2,
+  "act": "flat and dry, as if announcing a death"
+ },
+ {
+  "key": "261f0cf7168c27f6",
+  "who": "T",
+  "text": "Size S. To save money.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "gossiping, trying not to laugh"
+ },
+ {
+  "key": "a544139fd62a1650",
+  "who": "H",
+  "text": "It was on sale, bro dude!",
+  "speed": 1.026,
+  "feel": 0.95,
+  "act": "very proud and loud, but squeezed and short of breath because his suit is far too tight"
+ },
+ {
+  "key": "770bfb21e52df25a",
+  "who": "T",
+  "text": "You look like a sausage in cling film.",
+  "speed": 1.0,
+  "feel": 0.65,
+  "act": "laughing at him, mocking"
+ },
+ {
+  "key": "74b0012f597524cc",
+  "who": "H",
+  "text": "I can't feel my legs.",
+  "speed": 0.855,
+  "feel": 0.2,
+  "act": "squeezed, scared, quiet and high"
+ },
+ {
+  "key": "1d2e2774de151b2c",
+  "who": "G",
+  "text": "He walks like a penguin carrying shopping bags.",
+  "speed": 0.92,
+  "feel": 0.2,
+  "act": "dry sports commentator, bored"
+ },
+ {
+  "key": "1c213fa3f2cf11cc",
+  "who": "T",
+  "text": "On three! One, two.",
+  "speed": 1.05,
+  "feel": 0.8,
+  "act": "counting down loudly, straining before pulling hard"
+ },
+ {
+  "key": "052f93e785ee40ca",
+  "who": "G",
+  "text": "Three.",
+  "speed": 0.9,
+  "feel": 0.1,
+  "act": "flat, bored, one short word"
+ },
+ {
+  "key": "96a6258efae74aed",
+  "who": "M",
+  "text": "Wetsuit. Ten euros.",
+  "speed": 0.855,
+  "feel": 0.45,
+  "act": "cheerful sales pitch"
+ },
+ {
+  "key": "3d9261528b61e65d",
+  "who": "G",
+  "text": "What size?",
+  "speed": 0.9,
+  "feel": 0.2,
+  "act": "pretending not to be interested, quiet"
+ },
+ {
+  "key": "3f54a78dc32d54a2",
+  "who": "M",
+  "text": "S.",
+  "speed": 0.855,
+  "feel": 0.35,
+  "act": "smug, says only the letter S"
+ },
+ {
+  "key": "7fcec230c910888f",
+  "who": "G",
+  "text": "I'll take it.",
+  "speed": 0.88,
+  "feel": 0.15,
+  "act": "quiet and defeated, swallowing his pride"
+ },
+ {
+  "key": "fcca084894d9fcfa",
+  "who": "G",
+  "text": "It's fine.",
+  "speed": 0.85,
+  "feel": 0.1,
+  "act": "squeezed and in pain, pretending everything is all right"
+ },
+ {
+  "key": "91416eb23437feb7",
+  "who": "M",
+  "text": "Refunds: twenty euros.",
+  "speed": 0.874,
+  "feel": 0.45,
+  "act": "smug, very pleased with himself"
+ },
+ {
+  "key": "c794af3b8c4ff118",
+  "who": "G",
+  "text": "He shaped his own board.",
+  "speed": 0.95,
+  "act": "flat and dry, as if announcing a death",
+  "feel": 0.3
+ },
+ {
+  "key": "24777f2d6f3af5cf",
+  "who": "T",
+  "text": "To save money.",
+  "speed": 0.95,
+  "act": "gossiping, trying not to laugh",
+  "feel": 0.6
+ },
+ {
+  "key": "e233955b6e03b04f",
+  "who": "T",
+  "text": "Where is it?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "curious, a little suspicious"
+ },
+ {
+  "key": "7c743893e07037ed",
+  "who": "H",
+  "text": "Here! Cowabunga!",
+  "speed": 1.045,
+  "feel": 0.95,
+  "act": "screaming with joy, voice cracking with excitement"
+ },
+ {
+  "key": "2e1f4ff521abe7d8",
+  "who": "G",
+  "text": "That's an ironing board.",
+  "speed": 0.9,
+  "feel": 0.2,
+  "act": "extremely flat, stating a sad fact"
+ },
+ {
+  "key": "c9c8a400f05a6391",
+  "who": "H",
+  "text": "Forty euros, bro-dude! Yours cost six hundred!",
+  "speed": 1.026,
+  "feel": 0.9,
+  "act": "bragging loudly and proudly, very fast"
+ },
+ {
+  "key": "84f7813aa1f7bc8f",
+  "who": "T",
+  "text": "Did you cut your hair yourself too?",
+  "speed": 1.0,
+  "act": "mocking, teasing, with a grin",
+  "feel": 0.6
+ },
+ {
+  "key": "bd20bf00171734be",
+  "who": "T",
+  "text": "To save money?",
+  "speed": 0.95,
+  "feel": 0.7,
+  "act": "mocking, sing-song, trying not to laugh"
+ },
+ {
+  "key": "847738887269ca93",
+  "who": "H",
+  "text": "Yes.",
+  "speed": 0.855,
+  "feel": 0.15,
+  "act": "tiny, hurt, ashamed"
+ },
+ {
+  "key": "13da3b257fe0034d",
+  "who": "G",
+  "text": "He paddles like a cat in a bathtub.",
+  "speed": 0.9,
+  "feel": 0.25,
+  "act": "dry sports commentator, bored"
+ },
+ {
+  "key": "829e72030f812210",
+  "who": "H",
+  "text": "Shut up, you jellyfish in a bucket hat!",
+  "speed": 1.045,
+  "feel": 1,
+  "act": "shouting furiously from far away, voice cracking"
+ },
+ {
+  "key": "d7747177dba69699",
+  "who": "G",
+  "text": "Fair.",
+  "speed": 0.85,
+  "feel": 0.1,
+  "act": "quiet, reluctantly accepting it"
+ },
+ {
+  "key": "55994e24d372e971",
+  "who": "G",
+  "text": "How much was the ironing board?",
+  "speed": 0.88,
+  "feel": 0.2,
+  "act": "quiet and defeated, swallowing his pride"
+ },
+ {
+  "key": "f9f160fd8679ccff",
+  "who": "T",
+  "text": "Asking for a friend.",
+  "speed": 0.9,
+  "feel": 0.3,
+  "act": "mumbling, embarrassed, pretending not to care"
  }
 ]
