@@ -158,7 +158,7 @@ def main(now, dry, ahead=0, film=None):
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
     if ahead:
         today = (today + dt.timedelta(days=ahead)).replace(hour=0, minute=0, second=0, microsecond=0)
-    ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names and i["name"] not in CFG.get("parked", []) and not blocked(i["name"])), key=lambda i: i["nr"])
+    ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names and i["name"] not in CFG.get("parked", []) and not blocked(i["name"]) and (film or not CFG.get("lineup") or i["name"] in CFG["lineup"])), key=lambda i: i["nr"])
     if not ready:
         return print("No finished episode waiting.")
     slot = CFG["calendar"].get(today.strftime("%a"))

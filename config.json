@@ -89,13 +89,15 @@
  ],
  "slots_note": "20 Dec: the 01:30 night slot is gone, it could land 3 hours after the previous evening's film. Times still rotate to test 18:30 / 20:30 / 22:00 German time.",
  "hashtags": "#brodythesurfer #surfmemes #surferproblems",
+ "lineup": ["shark-vlog", "m-wetsuit-s", "the-edit", "m-ironing-board", "m-i-also-surf"],
+ "lineup_note": "22 Dec (Daniel): never more than 4-5 films in advance; the next ones are decided from the numbers and comments. Only films listed here (or posted by name) go out; everything else stays on the shelf until it is reworked to the new standard (review/STANDARD-2026-12-22.md).",
  "dates": {
   "m-tiny-ding": "2026-12-22",
   "shark-vlog": "2026-12-23",
-  "kevin-missing-1": "2026-12-25",
-  "kevin-missing-2": "2026-12-26",
-  "m-new-year": "2027-01-01",
-  "m-at-work": "2027-01-04"
+  "m-wetsuit-s": "2026-12-24",
+  "the-edit": "2026-12-25",
+  "m-ironing-board": "2026-12-26",
+  "m-i-also-surf": "2026-12-27"
  },
  "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide. From 19 Dec also a Saturday meme: 6 posts a week (Monday free, except Part 1 of a two-part story).",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
@@ -114,9 +116,7 @@
   "the-swap",
   "the-van",
   "where-gary-goes",
-  "m-spots-2",
-  "m-ironing-board",
-  "m-wetsuit-s"
+  "m-spots-2"
  ],
  "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful. 21 Dec: m-this-big and m-dear-santa are being reworked and go out by hand today; m-spots-2 is split into three memes; m-paddle-out is being rebuilt as a story. New memes (Teahupo'o, wave pool bill, surf camp, ONE wave, surf edit) wait for Daniel's OK.",
  "pause": [

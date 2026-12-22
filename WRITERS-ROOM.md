@@ -25,6 +25,8 @@ Daniel's feedback on the first films, in his words, and what follows from it:
 - **Bodyboard films:** "great, but maybe too short, you could have made more of it." → Good premises deserve a full story with escalation, not a 10-second sketch.
 - **"Haha" and "Mm" sound super weird. The thinking pause was way too short, there was no break. Jokes are all about timing."**
 
+- **Dry comparisons (Daniel, 22 Dec: "more dry puns like wetsuit and ironing board"):** Gary compares what we SEE with an everyday object, flat, once or twice per film (a sausage in cling film, a cat in a bathtub, a stolen fridge). One-word wrong answers work the same way ("What board is it?" "Blue.").
+
 ## 1. Think like a surfer
 What surfers live for (the dream, so we can break it):
 - freedom: nobody tells you what to do out there; the ocean doesn't care about your job
