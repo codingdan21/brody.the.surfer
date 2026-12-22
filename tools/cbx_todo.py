@@ -15,9 +15,10 @@ make.TODO = []
 for name in sys.argv[1:]:
     make.make(name, True)
 todo = {t["key"]: {**t, "feel": t.get("feel", make.CBX_FEEL.get(t["who"], .5))} for t in make.TODO if not (make.CBX / f"{t['key']}.wav").exists()}
+cast = json.loads((make.CBX / "voices.json").read_text())
 for who in {t["who"] for t in todo.values()}:
     ref = make.CBX / "ref" / f"{who}.wav"
-    if not ref.exists():
+    if not ref.exists() and who not in cast:  # characters without a description keep a sample of their old voice
         name, speed = make.CAST[who]
         x, sr = make.kokoro().create(REFS.get(who, REF), voice=name, speed=speed, lang="en-gb" if name[0] == "b" else "en-us")
         wavfile.write(ref, sr, (np.clip(x, -1, 1) * 32767).astype(np.int16))
