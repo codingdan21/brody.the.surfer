@@ -90,9 +90,8 @@
  "slots_note": "20 Dec: the 01:30 night slot is gone, it could land 3 hours after the previous evening's film. Times still rotate to test 18:30 / 20:30 / 22:00 German time.",
  "hashtags": "#brodythesurfer #surfmemes #surferproblems",
  "dates": {
-  "just-lie-down": "2026-12-22",
+  "m-tiny-ding": "2026-12-22",
   "shark-vlog": "2026-12-23",
-  "m-tiny-ding": "2026-12-24",
   "kevin-missing-1": "2026-12-25",
   "kevin-missing-2": "2026-12-26",
   "m-new-year": "2027-01-01",
@@ -104,6 +103,7 @@
  "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks.",
  "next_note": "21 Dec: Daniel approved the new memes. Order: How it felt, Teahupo'o, How it felt: Gary, ONE wave, Sesh, Wave pool, Surf camp, then the rest.",
  "parked": [
+  "just-lie-down",
   "flat",
   "mama",
   "one-more",
