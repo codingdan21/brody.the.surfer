@@ -112,6 +112,8 @@ def tiktok_day(done, today, dry):
     tk = CFG.get("tiktok", {})
     if tk.get("mode") != "best_first":
         return
+    if tk.get("hold"):
+        return print("TikTok: on hold (config.json).")
     if any(d.get("tiktok") == today.date().isoformat() for d in done):
         return print("TikTok: today's film is already handed over.")
     seen, pool = set(), []

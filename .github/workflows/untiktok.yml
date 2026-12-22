@@ -1,0 +1,18 @@
+name: Cancel a waiting TikTok
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "Name of the film", type: string, required: true }
+permissions: { contents: write }
+concurrency: post
+jobs:
+  cancel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q requests && python3 tools/untiktok.py "$FILM"
+        env: { FILM: "${{ inputs.film }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
+      - run: |
+          git config user.name studio && git config user.email studio@users.noreply.github.com
+          git add posted.json && (git diff --cached --quiet || (git commit -m "TikTok hand-over cancelled" && git pull --rebase && git push))
