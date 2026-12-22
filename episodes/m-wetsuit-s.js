@@ -29,7 +29,7 @@ export default {
       init: w => beach(w), tick: (w, t) => { const k = clamp(t / 1.6), x = mix(3.2, P.H[0], k); w.stand(w.h, x, P.H[1], -1.2).walk(k < 1 ? 1.1 : 0); stiff(w.h, t); if (k >= 1) { w.h.look(V(1.4, 1.9, 9.4)); w.h.mood('proud') } eyes(w) } },
     { music: 'none', time: 'tag', cam: cu('T'), pre: .1, post: .3, lines: [['T', 'You look like a sausage in cling film.', { act: 'laughing at him, mocking', speed: 1.0, feel: .65 }]], sfx: [{ n: 'vineboom', after: 0, at: .0, vol: .9 }],
       init: w => beach(w), tick: w => { eyes(w); toCam(w.T, 'T') } },
-    { music: 'none', time: 'tag', cam: cu('H', -.15), pre: .6, post: .5, lines: [['H', '...I can\'t feel my legs.', { act: 'squeezed, scared, quiet and high', say: 'I can\'t feel my legs.', speed: .9, feel: .2, loud: .65 }]], sfx: [{ n: 'crickets', after: 0, at: .05, vol: .8 }],
+    { music: 'none', time: 'tag', cam: cu('H', -.15), pre: .6, post: .5, lines: [['H', 'Cowa... bunga. I can\'t feel my legs.', { act: 'squeezed, almost no air left, a pathetic little cowabunga, then scared', say: 'Cowa, bunga. I can\'t feel my legs.', speed: .9, feel: .2, loud: .65 }]], sfx: [{ n: 'crickets', after: 0, at: .05, vol: .8 }],
       init: w => beach(w), tick: (w, t) => { toCam(w.h, 'H'); stiff(w.h, t, .3) } },
     { music: 'none', time: 'tag', cam: cu('G'), pre: .1, post: .3, lines: [['G', 'He walks like a penguin carrying shopping bags.', { act: 'dry sports commentator, bored', speed: .92, feel: .2 }]], sfx: [{ n: 'rimshot', after: 0, at: .05, vol: .8 }],
       init: w => beach(w), tick: w => { eyes(w); toCam(w.G, 'G') } },
