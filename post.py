@@ -219,7 +219,7 @@ def main(now, dry, ahead=0, film=None):
 if __name__ == "__main__":
     if "--status" in sys.argv:
         for d in json.loads(DONE.read_text("utf-8")):
-            if d.get("tiktok_request") and d.get("tiktok", "") >= str(datetime.date.today() - datetime.timedelta(days=3)):
+            if d.get("tiktok_request") and d.get("tiktok", "") >= str(dt.date.today() - dt.timedelta(days=3)):
                 print(f"== TikTok: {d['name']} {d['tiktok']} ({d['tiktok_request'][:8]})")
                 status(d["tiktok_request"], wait=60)
         for d in json.loads(DONE.read_text("utf-8"))[-4:]:  # the last films, with their reposts
