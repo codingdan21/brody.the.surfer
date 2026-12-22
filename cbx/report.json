@@ -1,444 +1,240 @@
 [
  {
   "who": "H",
-  "text": "I also surf!",
-  "own_voice": true,
-  "before": [
-   0.995,
-   "I also surf.",
-   302,
-   0.96
-  ],
-  "after": [
-   1.0,
-   "I also surf.",
-   236,
-   0.96
-  ]
- },
- {
-  "who": "T",
-  "text": "Where?",
+  "text": "Nice costume, bro dude!",
   "own_voice": true,
   "before": [
    1.0,
-   "Where?",
-   111,
-   0.48
-  ],
-  "after": [
-   1.0,
-   "Where?",
-   114,
-   0.45
-  ]
- },
- {
-  "who": "H",
-  "text": "On holiday. Once!",
-  "own_voice": false,
-  "before": [
-   0.941,
-   "on holiday once!",
-   330,
-   2.05
-  ],
-  "after": [
-   0.667,
-   "ON A HOLIDAY, WHAT?!",
-   253,
-   2.05
-  ]
- },
- {
-  "who": "G",
-  "text": "He holds that board like a stolen fridge.",
-  "own_voice": true,
-  "before": [
-   0.99,
-   "He holds that board like a stolen fridge.",
-   69,
-   3.17
-  ],
-  "after": [
-   1.0,
-   "He holds that board like a stolen fridge.",
-   78,
-   3.17
-  ]
- },
- {
-  "who": "T",
-  "text": "What board is it?",
-  "own_voice": true,
-  "before": [
-   0.966,
-   "What board is it?",
-   211,
-   1.31
-  ],
-  "after": [
-   1.0,
-   "What board is it?",
-   106,
-   1.31
-  ]
- },
- {
-  "who": "H",
-  "text": "Blue.",
-  "own_voice": true,
-  "before": [
-   0.937,
-   "Blue!",
-   332,
-   0.54
-  ],
-  "after": [
-   0.937,
-   "BLUE!",
-   332,
-   0.54
-  ]
- },
- {
-  "who": "T",
-  "text": "And how big was the wave?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "And how big was the wave?",
-   130,
-   1.57
-  ],
-  "after": [
-   1.0,
-   "And how big was the wave?",
-   135,
-   1.57
-  ]
- },
- {
-  "who": "H",
-  "text": "Warm.",
-  "own_voice": true,
-  "before": [
-   0.99,
-   "Warm!",
-   305,
-   0.58
-  ],
-  "after": [
-   1.0,
-   "Warm.",
-   264,
-   0.61
-  ]
- },
- {
-  "who": "G",
-  "text": "That was a bathtub.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That was a bathtub.",
-   85,
-   1.47
-  ],
-  "after": [
-   0.903,
-   "That was a bathtomb.",
-   83,
-   1.44
-  ]
- },
- {
-  "who": "T",
-  "text": "So what do you do when you do not surf?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "So what do you do when you do not surf?",
-   150,
-   1.79
-  ],
-  "after": [
-   0.915,
-   "So what do you do when you do not serve?",
-   130,
-   1.79
-  ]
- },
- {
-  "who": "H",
-  "text": "I am a dentist.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I am a dentist!",
+   "Nice costume bro, dude!",
    297,
+   1.89
+  ],
+  "after": [
+   1.0,
+   "Nice costume bro, dude!",
+   239,
+   1.89
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Thank you. I was born in it.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Thank you. I was born in it.",
+   85,
+   2.34
+  ],
+  "after": [
+   1.0,
+   "Thank you. I was born in it.",
+   93,
+   2.37
+  ]
+ },
+ {
+  "who": "G",
+  "text": "That's a real shark.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That's a real shark.",
+   78,
+   1.86
+  ],
+  "after": [
+   1.0,
+   "That's a real shark.",
+   82,
+   1.86
+  ]
+ },
+ {
+  "who": "H",
+  "text": "How real?",
+  "own_voice": true,
+  "before": [
+   0.948,
+   "How real!",
+   326,
+   0.83
+  ],
+  "after": [
+   0.981,
+   "How real.",
+   309,
+   0.86
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Quite real.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "quite real.",
+   88,
+   0.83
+  ],
+  "after": [
+   1.0,
+   "quite real.",
+   104,
+   0.83
+  ]
+ },
+ {
+  "who": "S",
+  "text": "He had to go.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He had to go.",
+   119,
    1.09
   ],
   "after": [
    1.0,
-   "I am a dentist.",
-   265,
-   1.12
-  ]
- },
- {
-  "who": "H",
-  "text": "That's my beach house.",
-  "own_voice": true,
-  "before": [
-   0.937,
-   "That's my beach house.",
-   332,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "That's my beach house!",
-   282,
+   "He had to go.",
+   104,
    1.28
   ]
  },
  {
-  "who": "G",
-  "text": "Brody lives in a van.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Brody lives in a van.",
-   94,
-   1.57
-  ],
-  "after": [
-   1.0,
-   "Brody lives in a van.",
-   85,
-   1.5
-  ]
- },
- {
-  "who": "T",
-  "text": "I also dentist.",
-  "own_voice": true,
-  "before": [
-   0.988,
-   "I also dentist.",
-   204,
-   1.12
-  ],
-  "after": [
-   1.0,
-   "I also dentist.",
-   128,
-   1.12
-  ]
- },
- {
-  "who": "H",
-  "text": "Where?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Where?",
-   220,
-   0.64
-  ],
-  "after": [
-   1.0,
-   "Where?",
-   186,
-   0.7
-  ]
- },
- {
-  "who": "T",
-  "text": "On holiday. Once.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "on holiday once.",
-   96,
-   2.11
-  ],
-  "after": [
-   1.0,
-   "on holiday... once.",
-   118,
-   2.11
-  ]
- },
- {
   "who": "S",
-  "text": "Good morning, friends! Shark here!",
+  "text": "You are not afraid?",
   "own_voice": true,
   "before": [
-   1.0,
-   "Good morning, friends.  Shark here.",
-   101,
-   2.85
+   0.966,
+   "You're not afraid?",
+   98,
+   1.02
   ],
   "after": [
-   1.0,
-   "Good morning, friends.  Shark here.",
-   107,
-   2.82
-  ]
- },
- {
-  "who": "S",
-  "text": "Today is a good day to make new friends!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Today is a good day to make new friends.",
-   141,
-   2.82
-  ],
-  "after": [
-   1.0,
-   "Today is a good day to make new friends.",
-   140,
-   2.82
-  ]
- },
- {
-  "who": "S",
-  "text": "They are shy.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "They are shy.",
-   99,
-   1.06
-  ],
-  "after": [
-   1.0,
-   "They are shy.",
-   104,
+   0.966,
+   "You're not afraid?",
+   110,
    0.99
   ]
  },
  {
-  "who": "S",
-  "text": "Oh! A brave one.",
+  "who": "G",
+  "text": "I surf with Brody.",
   "own_voice": true,
   "before": [
-   0.952,
-   "Oh, a brave one!",
-   162,
-   2.14
+   1.0,
+   "I surf with Brody.",
+   84,
+   1.82
   ],
   "after": [
    1.0,
-   "Oh, a brave one.",
-   132,
-   2.14
+   "I surf with Brody.",
+   80,
+   1.76
   ]
  },
  {
   "who": "S",
-  "text": "Say hi to my followers!",
-  "own_voice": true,
-  "before": [
-   0.907,
-   "Say hi to my followers!",
-   173,
-   1.41
-  ],
-  "after": [
-   1.0,
-   "Say hi to my followers.",
-   129,
-   1.44
-  ]
- },
- {
-  "who": "T",
-  "text": "Hi.",
-  "own_voice": true,
-  "before": [
-   0.932,
-   "Hi.",
-   223,
-   0.51
-  ],
-  "after": [
-   1.0,
-   "Hi.",
-   162,
-   0.48
-  ]
- },
- {
-  "who": "S",
-  "text": "Best day ever.",
+  "text": "So, are we friends?",
   "own_voice": true,
   "before": [
    1.0,
-   "Best day ever.",
-   123,
-   1.41
+   "So are we friends?",
+   89,
+   1.15
   ],
   "after": [
    1.0,
-   "Best day ever.",
-   123,
-   1.38
-  ]
- },
- {
-  "who": "S",
-  "text": "Tomorrow: the swimming pool!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Tomorrow, The Swimming Pool.",
-   129,
-   1.95
-  ],
-  "after": [
-   1.0,
-   "Tomorrow, the swimming pool�",
-   125,
-   1.95
-  ]
- },
- {
-  "who": "T",
-  "text": "Did you film it?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Did you film it?",
-   175,
-   2.21
-  ],
-  "after": [
-   1.0,
-   "Did you film it?",
-   139,
-   2.24
+   "So are we friends?",
+   95,
+   1.15
   ]
  },
  {
   "who": "G",
-  "text": "Every second.",
+  "text": "Don't make it weird.",
   "own_voice": true,
   "before": [
-   0.984,
-   "every second.",
-   69,
-   1.31
+   1.0,
+   "Don't make it weird.",
+   95,
+   1.22
   ],
   "after": [
    1.0,
-   "every second.",
-   71,
-   1.31
+   "Don't make it weird.",
+   83,
+   1.25
+  ]
+ },
+ {
+  "who": "T",
+  "text": "How did I look?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "How did I look?",
+   111,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "How did I look?",
+   97,
+   0.99
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Like a falling wardrobe.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "like a falling wardrobe.",
+   116,
+   1.86
+  ],
+  "after": [
+   1.0,
+   "like a falling wardrobe.",
+   93,
+   1.89
+  ]
+ },
+ {
+  "who": "T",
+  "text": "A sick wardrobe?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "A sick wardrobe.",
+   152,
+   1.38
+  ],
+  "after": [
+   1.0,
+   "A sick wardrobe.",
+   130,
+   1.41
+  ]
+ },
+ {
+  "who": "G",
+  "text": "A cheap one.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "A cheap one.",
+   101,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "A cheap one.",
+   74,
+   1.02
   ]
  }
 ]
