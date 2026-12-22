@@ -1,0 +1,682 @@
+[
+ {
+  "who": "T",
+  "text": "I lent him my board.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I lent him my board.",
+   144,
+   1.09
+  ],
+  "after": [
+   1.0,
+   "I lent him my board.",
+   112,
+   1.06
+  ]
+ },
+ {
+  "who": "G",
+  "text": "You did what?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You did? What?",
+   129,
+   1.66
+  ],
+  "after": [
+   1.0,
+   "You did? What?",
+   95,
+   1.63
+  ]
+ },
+ {
+  "who": "H",
+  "text": "So, there is a tiny ding.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "So, there is a tiny ding.",
+   193,
+   1.92
+  ],
+  "after": [
+   1.0,
+   "So, there is a tiny ding.",
+   187,
+   1.95
+  ]
+ },
+ {
+  "who": "T",
+  "text": "How tiny?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "How tiny?",
+   99,
+   1.02
+  ],
+  "after": [
+   1.0,
+   "How tiny?",
+   101,
+   0.99
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Where is the rest of him?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Where is the rest of him?",
+   149,
+   1.44
+  ],
+  "after": [
+   1.0,
+   "Where is the rest of him?",
+   114,
+   1.44
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Which part?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Which part?",
+   268,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "Which part?",
+   198,
+   0.86
+  ]
+ },
+ {
+  "who": "M",
+  "text": "Surfboard fin. Ten euros.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Surfboard fin, 10 euros.",
+   180,
+   2.46
+  ],
+  "after": [
+   1.0,
+   "Surfboard fin 10 euros",
+   116,
+   2.5
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Terribly sorry. I thought he was a biscuit.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Terribly sorry. I thought he was a biscuit.",
+   84,
+   2.82
+  ],
+  "after": [
+   1.0,
+   "Terribly sorry. I thought he was a biscuit.",
+   97,
+   2.82
+  ]
+ },
+ {
+  "who": "G",
+  "text": "I can fix him.",
+  "own_voice": true,
+  "before": [
+   0.973,
+   "I can fix him.",
+   146,
+   1.31
+  ],
+  "after": [
+   1.0,
+   "I can fix him.",
+   104,
+   1.28
+  ]
+ },
+ {
+  "who": "T",
+  "text": "He's beautiful.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He's beautiful.",
+   106,
+   1.6
+  ],
+  "after": [
+   1.0,
+   "He's beautiful.",
+   126,
+   1.63
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Can I borrow him tomorrow?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Can I borrow him tomorrow?",
+   265,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "Can I borrow him tomorrow?",
+   232,
+   1.15
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Tiny ding.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Tiny ding.",
+   135,
+   1.18
+  ],
+  "after": [
+   1.0,
+   "Tiny ding",
+   101,
+   1.12
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He bought his wetsuit online.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He bought his wetsuit online.",
+   98,
+   1.98
+  ],
+  "after": [
+   1.0,
+   "He bought his wetsuit online.",
+   89,
+   1.98
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Size S. To save money.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Size S to save money.",
+   107,
+   2.02
+  ],
+  "after": [
+   1.0,
+   "size S to save money.",
+   115,
+   2.02
+  ]
+ },
+ {
+  "who": "H",
+  "text": "It was on sale, bro dude!",
+  "own_voice": true,
+  "before": [
+   0.967,
+   "It was on sale, bro, dude!",
+   317,
+   1.73
+  ],
+  "after": [
+   1.0,
+   "It was on sale, bro, dude.",
+   258,
+   1.73
+  ]
+ },
+ {
+  "who": "T",
+  "text": "You look like a sausage in cling film.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You look like a sausage in cling film.",
+   156,
+   3.55
+  ],
+  "after": [
+   0.952,
+   "Heh, you look like a sausage in cling film.",
+   126,
+   3.58
+  ]
+ },
+ {
+  "who": "H",
+  "text": "I can't feel my legs.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I can't feel my legs!",
+   284,
+   1.6
+  ],
+  "after": [
+   1.0,
+   "I can't feel my legs!",
+   246,
+   1.6
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He walks like a penguin carrying shopping bags.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He walks like a penguin carrying shopping bags.",
+   97,
+   3.55
+  ],
+  "after": [
+   1.0,
+   "He walks like a penguin carrying shopping bags.",
+   88,
+   3.58
+  ]
+ },
+ {
+  "who": "T",
+  "text": "On three! One, two.",
+  "own_voice": true,
+  "before": [
+   0.955,
+   "On three.  One, two.",
+   215,
+   2.78
+  ],
+  "after": [
+   1.0,
+   "On three, one, two.",
+   178,
+   2.8
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Three.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "three",
+   86,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "Three",
+   81,
+   0.86
+  ]
+ },
+ {
+  "who": "M",
+  "text": "Wetsuit. Ten euros.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Wetsuit, 10 euros.",
+   175,
+   1.73
+  ],
+  "after": [
+   1.0,
+   "Wetsuit 10 euros",
+   111,
+   1.73
+  ]
+ },
+ {
+  "who": "G",
+  "text": "What size?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "What size?",
+   87,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "What size?",
+   81,
+   1.12
+  ]
+ },
+ {
+  "who": "M",
+  "text": "S.",
+  "own_voice": true,
+  "before": [
+   0.5,
+   "S",
+   0,
+   0.74
+  ],
+  "after": [
+   0.841,
+   "s",
+   82,
+   0.67
+  ]
+ },
+ {
+  "who": "G",
+  "text": "I'll take it.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'll take it.",
+   85,
+   0.83
+  ],
+  "after": [
+   1.0,
+   "I'll take it.",
+   77,
+   0.8
+  ]
+ },
+ {
+  "who": "G",
+  "text": "It's fine.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It's fine.",
+   81,
+   1.57
+  ],
+  "after": [
+   1.0,
+   "It's fine.",
+   78,
+   1.54
+  ]
+ },
+ {
+  "who": "M",
+  "text": "Refunds: twenty euros.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Refunds 20 euros",
+   122,
+   2.18
+  ],
+  "after": [
+   0.722,
+   "Refunds, €20.",
+   124,
+   2.18
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He shaped his own board.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He shaped his own board.",
+   94,
+   1.57
+  ],
+  "after": [
+   1.0,
+   "He shaped his own board.",
+   81,
+   1.5
+  ]
+ },
+ {
+  "who": "T",
+  "text": "To save money.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "to save money.",
+   145,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "to save money.",
+   107,
+   0.83
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Where is it?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Where is it?",
+   118,
+   0.48
+  ],
+  "after": [
+   1.0,
+   "Where is it?",
+   101,
+   0.48
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Here! Cowabunga!",
+  "own_voice": true,
+  "before": [
+   0.897,
+   "Here, cowabunga!",
+   351,
+   1.15
+  ],
+  "after": [
+   0.955,
+   "Here, cow-bunga!",
+   302,
+   1.18
+  ]
+ },
+ {
+  "who": "G",
+  "text": "That's an ironing board.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That's an ironing board.",
+   80,
+   1.41
+  ],
+  "after": [
+   1.0,
+   "That's an ironing board.",
+   81,
+   1.44
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Forty euros, bro-dude! Yours cost six hundred!",
+  "own_voice": true,
+  "before": [
+   0.885,
+   "40 euros, bro, dude!  Yours cost 600!",
+   357,
+   3.49
+  ],
+  "after": [
+   0.963,
+   "40 euros bro, dude! Yours cost 600!",
+   318,
+   3.52
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Did you cut your hair yourself too?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Did you cut your hair yourself too?",
+   124,
+   1.76
+  ],
+  "after": [
+   1.0,
+   "Did you cut your hair yourself too?",
+   121,
+   1.76
+  ]
+ },
+ {
+  "who": "T",
+  "text": "To save money?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "to save money?",
+   136,
+   1.02
+  ],
+  "after": [
+   1.0,
+   "to save money.",
+   121,
+   1.02
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Yes.",
+  "own_voice": false,
+  "before": [
+   0.978,
+   "Yes!",
+   311,
+   0.64
+  ],
+  "after": [
+   0.667,
+   "Yas.",
+   237,
+   0.64
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He paddles like a cat in a bathtub.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He paddles like a cat in a bathtub.",
+   76,
+   3.01
+  ],
+  "after": [
+   1.0,
+   "He paddles like a cat in a bathtub.",
+   85,
+   3.07
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Shut up, you jellyfish in a bucket hat!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Shut up, you jellyfish in a bucket hat!",
+   259,
+   2.69
+  ],
+  "after": [
+   1.0,
+   "Shut up, you jellyfish-in-a-bucket hat!",
+   230,
+   2.72
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Fair.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Fair",
+   94,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "fair",
+   88,
+   0.9
+  ]
+ },
+ {
+  "who": "G",
+  "text": "How much was the ironing board?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "How much was the ironing board?",
+   100,
+   2.21
+  ],
+  "after": [
+   1.0,
+   "How much was the ironing board?",
+   88,
+   2.21
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Asking for a friend.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Asking for a friend",
+   114,
+   1.63
+  ],
+  "after": [
+   1.0,
+   "Asking for a friend",
+   117,
+   1.63
+  ]
+ }
+]
