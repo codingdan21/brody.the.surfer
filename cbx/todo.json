@@ -1,1 +1,210 @@
-[]
+[
+ {
+  "key": "374b072dc3b4434a",
+  "who": "H",
+  "text": "I also surf!",
+  "speed": 0.9974999999999999,
+  "feel": 0.9,
+  "act": "loud, proud, bursting into the conversation"
+ },
+ {
+  "key": "9db891cbd0e086a3",
+  "who": "T",
+  "text": "Where?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "suspicious, short, like a police interview"
+ },
+ {
+  "key": "f3ce2f5346662bbf",
+  "who": "H",
+  "text": "On holiday. Once!",
+  "speed": 0.95,
+  "feel": 0.8,
+  "act": "extremely proud, bragging, as if it were a world title"
+ },
+ {
+  "key": "0a55bd4be5f023d5",
+  "who": "G",
+  "text": "He holds that board like a stolen fridge.",
+  "speed": 0.9,
+  "feel": 0.2,
+  "act": "dry sports commentator, bored"
+ },
+ {
+  "key": "5a2d12d95f3f7380",
+  "who": "T",
+  "text": "What board is it?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "testing him, slowly, like a trick question"
+ },
+ {
+  "key": "9828bb7156653259",
+  "who": "H",
+  "text": "Blue.",
+  "speed": 0.95,
+  "feel": 0.8,
+  "act": "completely confident, delighted that he knows the answer"
+ },
+ {
+  "key": "d4c4987cc9b08af4",
+  "who": "T",
+  "text": "And how big was the wave?",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "losing patience, sarcastic"
+ },
+ {
+  "key": "d66a3fa877d44849",
+  "who": "H",
+  "text": "Warm.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "dreamy, happy memory"
+ },
+ {
+  "key": "f08213c46af30c2c",
+  "who": "G",
+  "text": "That was a bathtub.",
+  "speed": 0.9,
+  "feel": 0.2,
+  "act": "bone dry, final verdict"
+ },
+ {
+  "key": "20d37a0eff0b7cbe",
+  "who": "T",
+  "text": "So what do you do when you do not surf?",
+  "speed": 0.95,
+  "feel": 0.7,
+  "act": "mocking, smug, sure he is about to win"
+ },
+ {
+  "key": "580a4b5fafa6ad10",
+  "who": "H",
+  "text": "I am a dentist.",
+  "speed": 0.95,
+  "feel": 0.4,
+  "act": "friendly, casual, modest"
+ },
+ {
+  "key": "e9563148ac129269",
+  "who": "H",
+  "text": "That's my beach house.",
+  "speed": 0.9309999999999999,
+  "feel": 0.4,
+  "act": "friendly, casual, pointing it out like nothing special"
+ },
+ {
+  "key": "49719d4af0a2488c",
+  "who": "G",
+  "text": "Brody lives in a van.",
+  "speed": 0.9,
+  "feel": 0.2,
+  "act": "flat, factual, betraying his friend without mercy"
+ },
+ {
+  "key": "4bd08146ec1ed361",
+  "who": "T",
+  "text": "I also dentist.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "small, desperate, trying to sound casual"
+ },
+ {
+  "key": "33d06eb9c449820c",
+  "who": "H",
+  "text": "Where?",
+  "speed": 0.95,
+  "feel": 0.4,
+  "act": "suspicious, short, like a police interview"
+ },
+ {
+  "key": "1e19ca330cb138f6",
+  "who": "T",
+  "text": "On holiday. Once.",
+  "speed": 0.95,
+  "feel": 0.3,
+  "act": "tiny, ashamed, looking away"
+ },
+ {
+  "key": "8c4e954d08436707",
+  "who": "S",
+  "text": "Good morning, friends! Shark here!",
+  "speed": 1.02,
+  "act": "cheerful vlogger, warm and excited, smiling",
+  "feel": 0.35
+ },
+ {
+  "key": "af7b89ddaaa60c5e",
+  "who": "S",
+  "text": "Today is a good day to make new friends!",
+  "speed": 1.0,
+  "act": "bright, hopeful, innocent",
+  "feel": 0.35
+ },
+ {
+  "key": "67d8b073394679ab",
+  "who": "S",
+  "text": "They are shy.",
+  "speed": 0.86,
+  "act": "a little hurt, but understanding",
+  "feel": 0.35
+ },
+ {
+  "key": "fe3f637c40940eae",
+  "who": "S",
+  "text": "Oh! A brave one.",
+  "speed": 0.92,
+  "act": "delighted, pleasantly surprised",
+  "feel": 0.35
+ },
+ {
+  "key": "fda94861e7c331ab",
+  "who": "S",
+  "text": "Say hi to my followers!",
+  "speed": 1.0,
+  "act": "friendly and excited, encouraging",
+  "feel": 0.35
+ },
+ {
+  "key": "eeaea85db10caab3",
+  "who": "T",
+  "text": "Hi.",
+  "speed": 0.85,
+  "act": "terrified, tiny frozen voice",
+  "feel": 0.6
+ },
+ {
+  "key": "f2d4534b236f5c18",
+  "who": "S",
+  "text": "Best day ever.",
+  "speed": 0.92,
+  "act": "moved, happy, almost crying",
+  "feel": 0.35
+ },
+ {
+  "key": "5e76668ffda2fa63",
+  "who": "S",
+  "text": "Tomorrow: the swimming pool!",
+  "speed": 0.98,
+  "act": "very excited announcement",
+  "feel": 0.35
+ },
+ {
+  "key": "a1259f9de81573a2",
+  "who": "T",
+  "text": "Did you film it?",
+  "speed": 0.95,
+  "act": "out of breath, proud, hopeful",
+  "feel": 0.6
+ },
+ {
+  "key": "98945d9d4975fbc9",
+  "who": "G",
+  "text": "Every second.",
+  "speed": 0.86,
+  "act": "bone dry, enjoying it quietly",
+  "feel": 0.3
+ }
+]

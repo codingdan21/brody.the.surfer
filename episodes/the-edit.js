@@ -49,7 +49,7 @@ export default {
         if (k <= 0) { f.pose('surf'); w.ride(f, w.k, x, y, -11.6, t, yaw, Math.sin(t * 9) * .3); f.sink = SINK; f.want.aL = [.4, 1.5 + Math.sin(t * 11) * .9, .1]; f.want.aR = [-.2, 1.5 - Math.sin(t * 10) * .9, .1]; f.mood(t > 1.3 ? 'shock' : 'proud'); stick(f, w.k) }
         else { f.pose('stand'); f.at(x - k * k * .5, y + .03 - k * k * .22, -11.6, yaw); f.root.rotation.order = 'YXZ'; f.root.rotation.set(0, yaw, -k * k * 1.55); f.mood('shock'); w.k.position.set(.1 - k * .05, y - k * .05, -11.6); w.k.rotation.set(-1.5 + k * .35, yaw + 1.8, 0, 'YXZ')   // the nose catches, he falls like a plank
           if (k >= 1 && !w._sp) { w._sp = 1; w.splash(x - .9, y, -11.6, 30, 1.2) } } } },
-    { music: 'none', time: 'abend', cam: [[.05, 1.9, 10.6], [.05, 1.45, 4.5], 31], push: .1, pre: .3, post: 1.6, lines: [['T', 'Did you film it?', { speed: .95 }], ['G', '...Every second.', { say: 'Every second.', speed: .86, beat: 1.0 }]],
+    { music: 'none', time: 'abend', cam: [[.05, 1.9, 10.6], [.05, 1.45, 4.5], 31], push: .1, pre: .3, post: 1.6, lines: [['T', 'Did you film it?', { act: 'out of breath, proud, hopeful', speed: .95 }], ['G', '...Every second.', { act: 'bone dry, enjoying it quietly', say: 'Every second.', speed: .86, beat: 1.0 }]],
       init: w => { w.swell = .05; w.stand(w.T, -.55, 4.6, .4).mood('proud'); w.stand(w.G, .65, 4.5, -.4).mood('dry'); w.ph = w.G.hold(props.phone(), 'R'); w.ph.rotation.set(-1.9, 0, 0) }, tick: (w, t, s) => { w.G.want.aR = [1.5, -.2, .5]; w.G.look(V(.65, 1.2, 5.2)); w.T.look(t > s.L[1].end ? V(0, 1.8, 10) : w.G).mood(t > s.L[1].end ? 'tired' : 'proud') } },
   ],
 }

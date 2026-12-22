@@ -1,8 +1,8 @@
 name: Film new episodes
-on:  # films are made in the studio workspace now (GitHub minutes ran out on 20 Dec); start this only by hand as a fallback
+on:  # films are made in the studio workspace now (GitHub minutes ran out on 20 Dec, but the repo is public since 21 Dec: free again); start by hand, several films at once
   workflow_dispatch:
+    inputs: { names: { description: "Films to (re)film, separated by spaces; empty = all without a film", type: string, default: "" } }
 permissions: { contents: write }
-concurrency: film
 jobs:
   list: # which episodes have no finished film yet?
     runs-on: ubuntu-latest
@@ -11,8 +11,9 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main }
       - id: n
+        env: { NAMES: "${{ inputs.names }}" }
         run: |
-          N=$(for f in episodes/*.js; do b=$(basename $f .js); [ -f fertig/$b.mp4 ] || echo $b; done | jq -R . | jq -sc .)
+          if [ -n "$NAMES" ]; then N=$(echo $NAMES | tr ' ' '\n' | jq -R . | jq -sc .); else N=$(for f in episodes/*.js; do b=$(basename $f .js); [ -f fertig/$b.mp4 ] || echo $b; done | jq -R . | jq -sc .); fi
           echo "names=$N" | tee -a $GITHUB_OUTPUT
   film: # several at the same time; each one is saved as soon as it is done
     needs: list
@@ -33,7 +34,8 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q -r requirements.txt && playwright install --with-deps chromium
-      - run: python make.py --finish ${{ matrix.name }}
+      - run: python make.py --finish "$FILM"
+        env: { FILM: "${{ matrix.name }}" }
       - run: |
           git config user.name studio && git config user.email studio@users.noreply.github.com
           git add fertig/${{ matrix.name }}.* && git commit -m "Filmed ${{ matrix.name }}"
