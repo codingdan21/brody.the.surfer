@@ -18,7 +18,7 @@ jobs:
         with: { path: ~/.cache/huggingface, key: chatterbox-v1 }
       - name: Character voices (Parler-TTS, own environment)
         run: |
-          python -m venv /tmp/parler && /tmp/parler/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu && /tmp/parler/bin/pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          python -m venv /tmp/parler && /tmp/parler/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && /tmp/parler/bin/pip install -q git+https://github.com/huggingface/parler-tts.git soundfile && /tmp/parler/bin/pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           /tmp/parler/bin/python tools/cbx_refs.py
       - run: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install chatterbox-tts
       - run: python tools/cbx_render.py 60
