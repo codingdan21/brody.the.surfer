@@ -2,12 +2,15 @@
  "name": "m-i-also-surf",
  "nr": 106,
  "title": "I also surf",
- "caption": "Send this to the friend who went to surf camp. Once. 🟦",
- "kind": "meme",
- "comment": "What was your first board? Blue counts.",
- "seconds": 9,
+ "caption": "Everybody also surfs. 🟦🏄‍♂️",
+ "kind": "story",
+ "comment": "What was YOUR first board? Blue counts 👇",
+ "angle": "relatable",
+ "hook": "He says he also surfs.",
  "tags": [
-  "#surfcamp",
-  "#beginnersurfer"
- ]
+  "#surfer",
+  "#kook",
+  "#surfhumor"
+ ],
+ "seconds": 42
 }
