@@ -1,1 +1,114 @@
-[]
+[
+ {
+  "key": "6201f2f3eac34784",
+  "who": "H",
+  "text": "Nice costume, bro dude!",
+  "speed": 0.9974999999999999,
+  "feel": 0.9,
+  "act": "loud, impressed, friendly, totally clueless"
+ },
+ {
+  "key": "7bb914e9ca2ee19e",
+  "who": "S",
+  "text": "Thank you. I was born in it.",
+  "speed": 0.95,
+  "feel": 0.4,
+  "act": "touched, modest, very polite"
+ },
+ {
+  "key": "54f9fccd5b7ff567",
+  "who": "G",
+  "text": "That's a real shark.",
+  "speed": 0.88,
+  "feel": 0.15,
+  "act": "bone dry, helpful, not interested"
+ },
+ {
+  "key": "b1874c53d920293a",
+  "who": "H",
+  "text": "How real?",
+  "speed": 0.855,
+  "feel": 0.5,
+  "act": "suddenly nervous, small voice, still smiling"
+ },
+ {
+  "key": "4f7315fcc92aed7a",
+  "who": "S",
+  "text": "Quite real.",
+  "speed": 0.85,
+  "feel": 0.3,
+  "act": "polite, gentle, slightly apologetic"
+ },
+ {
+  "key": "4490c1bf709bf149",
+  "who": "S",
+  "text": "He had to go.",
+  "speed": 0.88,
+  "feel": 0.4,
+  "act": "sad, understanding, making excuses for him"
+ },
+ {
+  "key": "d1a0ed84bc826163",
+  "who": "S",
+  "text": "You are not afraid?",
+  "speed": 0.92,
+  "feel": 0.4,
+  "act": "surprised, hopeful, careful"
+ },
+ {
+  "key": "db4d58f5c465c494",
+  "who": "G",
+  "text": "I surf with Brody.",
+  "speed": 0.86,
+  "feel": 0.15,
+  "act": "flat, tired, a man who has seen everything"
+ },
+ {
+  "key": "a385ec414e1ec08c",
+  "who": "S",
+  "text": "So, are we friends?",
+  "speed": 0.9,
+  "feel": 0.5,
+  "act": "shy, hopeful, almost whispering"
+ },
+ {
+  "key": "9349b0e1b9d9b4f7",
+  "who": "G",
+  "text": "Don't make it weird.",
+  "speed": 0.86,
+  "feel": 0.15,
+  "act": "dry, looking straight ahead, secretly fond of him"
+ },
+ {
+  "key": "44a7aa90afd61e2e",
+  "who": "T",
+  "text": "How did I look?",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "smug, sure of a compliment"
+ },
+ {
+  "key": "c25d6353b66c8f93",
+  "who": "G",
+  "text": "Like a falling wardrobe.",
+  "speed": 0.88,
+  "feel": 0.2,
+  "act": "dry, factual, choosing his words carefully"
+ },
+ {
+  "key": "fd7c9cd213c42d09",
+  "who": "T",
+  "text": "A sick wardrobe?",
+  "speed": 0.9,
+  "feel": 0.5,
+  "act": "hurt, but still hoping"
+ },
+ {
+  "key": "b6101039c7da0696",
+  "who": "G",
+  "text": "A cheap one.",
+  "speed": 0.86,
+  "feel": 0.1,
+  "act": "bone dry, final verdict"
+ }
+]
