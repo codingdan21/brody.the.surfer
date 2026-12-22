@@ -125,7 +125,6 @@
  ],
  "pause_note": "Days on which the automatic post does nothing, because films go out by hand (21 Dec: It Was This Big ~18:30 and Dear Santa ~21:30, both reworked that day, Daniel's wish).",
  "tiktok": {
-  "hold": true,
   "mode": "best_first",
   "time": "19:00",
   "min_age_days": 2,
