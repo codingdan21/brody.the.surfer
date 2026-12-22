@@ -25,7 +25,7 @@ Daniel's feedback on the first films, in his words, and what follows from it:
 - **Bodyboard films:** "great, but maybe too short, you could have made more of it." → Good premises deserve a full story with escalation, not a 10-second sketch.
 - **"Haha" and "Mm" sound super weird. The thinking pause was way too short, there was no break. Jokes are all about timing."**
 
-- **Dry comparisons (Daniel, 22 Dec: "more dry puns like wetsuit and ironing board"):** Gary compares what we SEE with an everyday object, flat, once or twice per film (a sausage in cling film, a cat in a bathtub, a stolen fridge). One-word wrong answers work the same way ("What board is it?" "Blue.").
+- **Dry comparisons (Daniel, 22 Dec: "more dry puns like wetsuit and ironing board"):** Gary compares what we SEE with an everyday object, flat, once or twice per film (a sausage in cling film, a cat in a bathtub, a stolen fridge). One-word wrong answers work the same way ("What board is it?" "Blue."). m-i-also-surf is the second benchmark (Daniel, 22 Dec: "i love it. thats how we want it!!!"): an interview the mocker wins round by round, one reveal turns it, and he ends by repeating the other one's own answers.
 
 ## 1. Think like a surfer
 What surfers live for (the dream, so we can break it):
