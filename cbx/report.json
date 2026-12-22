@@ -1,240 +1,325 @@
 [
  {
-  "who": "H",
-  "text": "Nice costume, bro dude!",
+  "who": "G",
+  "text": "He learned surf slang online.",
+  "own_voice": true,
+  "before": [
+   0.96,
+   "He learned surfslaying online.",
+   92,
+   2.62
+  ],
+  "after": [
+   0.96,
+   "He learned surfslaying online.",
+   81,
+   2.62
+  ]
+ },
+ {
+  "who": "T",
+  "text": "How bad is it?",
   "own_voice": true,
   "before": [
    1.0,
-   "Nice costume bro, dude!",
-   297,
-   1.89
+   "How bad is it?",
+   109,
+   0.96
   ],
   "after": [
    1.0,
-   "Nice costume bro, dude!",
-   239,
+   "How bad is it?",
+   118,
+   0.96
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Cowabunga, my salty noodles!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Cowabunga, my salty noodles!",
+   270,
+   1.89
+  ],
+  "after": [
+   0.957,
+   "Howabunga, my salty noodles!",
+   205,
    1.89
   ]
  },
  {
-  "who": "S",
-  "text": "Thank you. I was born in it.",
+  "who": "T",
+  "text": "What did he call me?",
   "own_voice": true,
   "before": [
    1.0,
-   "Thank you. I was born in it.",
-   85,
-   2.34
+   "What did he call me?",
+   142,
+   1.66
   ],
   "after": [
    1.0,
-   "Thank you. I was born in it.",
-   93,
-   2.37
+   "What did he call me?",
+   166,
+   1.6
   ]
  },
  {
   "who": "G",
-  "text": "That's a real shark.",
+  "text": "A noodle.",
   "own_voice": true,
   "before": [
    1.0,
-   "That's a real shark.",
-   78,
-   1.86
+   "A noodle.",
+   107,
+   0.74
   ],
   "after": [
    1.0,
-   "That's a real shark.",
-   82,
-   1.86
+   "A noodle.",
+   95,
+   0.74
   ]
  },
  {
   "who": "H",
-  "text": "How real?",
+  "text": "I just surfed a totally flubbular wave!",
   "own_voice": true,
   "before": [
-   0.948,
-   "How real!",
-   326,
-   0.83
+   0.984,
+   "I just surfed a totally flubular wave.",
+   223,
+   2.75
   ],
   "after": [
-   0.981,
-   "How real.",
-   309,
+   0.984,
+   "I just surfed a totally flubular wave.",
+   229,
+   2.72
+  ]
+ },
+ {
+  "who": "T",
+  "text": "That's not a word.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That's not a word.",
+   199,
+   1.79
+  ],
+  "after": [
+   1.0,
+   "That's not a word.",
+   128,
+   1.79
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Don't be such a soggy wax biscuit!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Don't be such a soggy wax biscuit!",
+   236,
+   2.37
+  ],
+  "after": [
+   1.0,
+   "Don't be such a soggy wax biscuit!",
+   234,
+   2.4
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He sounds like a blender full of flip flops.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He sounds like a blender full of flip-flops.",
+   89,
+   3.55
+  ],
+  "after": [
+   1.0,
+   "He sounds like a blender full of flip-flops.",
+   86,
+   3.52
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Nobody talks like that!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nobody talks like that.",
+   194,
+   1.6
+  ],
+  "after": [
+   1.0,
+   "Nobody talks like that.",
+   126,
+   1.6
+  ]
+ },
+ {
+  "who": "L",
+  "text": "Cowabunga, noodles!",
+  "own_voice": true,
+  "before": [
+   0.873,
+   "Kowabunga Noodles!",
+   354,
+   2.34
+  ],
+  "after": [
+   0.866,
+   "Kawabunga Noodles!",
+   325,
+   2.4
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Cowabunga, dear noodles.",
+  "own_voice": true,
+  "before": [
+   0.872,
+   "Koabunga Deer Noodles",
+   141,
+   2.24
+  ],
+  "after": [
+   0.872,
+   "Koabunga Deer Noodles",
+   132,
+   2.24
+  ]
+ },
+ {
+  "who": "K",
+  "text": "I am the cowabunga.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "I am the Cowabunga.",
+   197,
+   2.27
+  ],
+  "after": [
+   0.8,
+   "I am the Kalabunga.",
+   211,
+   2.27
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Gary?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Gary.",
+   111,
+   0.42
+  ],
+  "after": [
+   0.88,
+   "Gary.",
+   85,
+   0.42
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Flubbular.",
+  "own_voice": true,
+  "before": [
+   0.941,
+   "Flubular.",
+   84,
+   1.15
+  ],
+  "after": [
+   0.941,
+   "...flubular.",
+   80,
    0.86
   ]
  },
  {
-  "who": "S",
-  "text": "Quite real.",
-  "own_voice": true,
+  "who": "T",
+  "text": "Cowabunga?",
+  "own_voice": false,
   "before": [
    1.0,
-   "quite real.",
-   88,
+   "Cowabunga?",
+   129,
+   0.8
+  ],
+  "after": [
+   0.778,
+   "Kawabunga?",
+   122,
+   0.8
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Nobody says that any more.",
+  "own_voice": true,
+  "before": [
+   0.953,
+   "Nobody says that anymore.",
+   124,
+   1.66
+  ],
+  "after": [
+   1.0,
+   "Nobody says that anymore.",
+   147,
+   1.66
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Cowabunga!",
+  "own_voice": true,
+  "before": [
+   0.81,
+   "KOWABUNGA!",
+   339,
    0.83
   ],
   "after": [
-   1.0,
-   "quite real.",
-   104,
+   0.778,
+   "Cool Bunga.",
+   282,
    0.83
   ]
  },
  {
-  "who": "S",
-  "text": "He had to go.",
+  "who": "H",
+  "text": "Cowa, bunga. I can't feel my legs.",
   "own_voice": true,
   "before": [
-   1.0,
-   "He had to go.",
-   119,
-   1.09
+   0.936,
+   "Koa, Bunga, I can't feel my legs!",
+   291,
+   2.75
   ],
   "after": [
-   1.0,
-   "He had to go.",
-   104,
-   1.28
-  ]
- },
- {
-  "who": "S",
-  "text": "You are not afraid?",
-  "own_voice": true,
-  "before": [
-   0.966,
-   "You're not afraid?",
-   98,
-   1.02
-  ],
-  "after": [
-   0.966,
-   "You're not afraid?",
-   110,
-   0.99
-  ]
- },
- {
-  "who": "G",
-  "text": "I surf with Brody.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I surf with Brody.",
-   84,
-   1.82
-  ],
-  "after": [
-   1.0,
-   "I surf with Brody.",
-   80,
-   1.76
-  ]
- },
- {
-  "who": "S",
-  "text": "So, are we friends?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "So are we friends?",
-   89,
-   1.15
-  ],
-  "after": [
-   1.0,
-   "So are we friends?",
-   95,
-   1.15
-  ]
- },
- {
-  "who": "G",
-  "text": "Don't make it weird.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Don't make it weird.",
-   95,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "Don't make it weird.",
-   83,
-   1.25
-  ]
- },
- {
-  "who": "T",
-  "text": "How did I look?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "How did I look?",
-   111,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "How did I look?",
-   97,
-   0.99
-  ]
- },
- {
-  "who": "G",
-  "text": "Like a falling wardrobe.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "like a falling wardrobe.",
-   116,
-   1.86
-  ],
-  "after": [
-   1.0,
-   "like a falling wardrobe.",
-   93,
-   1.89
-  ]
- },
- {
-  "who": "T",
-  "text": "A sick wardrobe?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "A sick wardrobe.",
-   152,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "A sick wardrobe.",
-   130,
-   1.41
-  ]
- },
- {
-  "who": "G",
-  "text": "A cheap one.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "A cheap one.",
-   101,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "A cheap one.",
-   74,
-   1.02
+   0.894,
+   "Koa, Banga, I can't feel my legs!",
+   253,
+   2.78
   ]
  }
 ]
