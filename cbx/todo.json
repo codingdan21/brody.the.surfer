@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "key": "def68e3fabe699b4",
+  "who": "G",
+  "text": "All yours.",
+  "speed": 0.93,
+  "feel": 0.3,
+  "act": "slow and clear, quiet, for once almost kind"
+ },
+ {
+  "key": "day1a",
+  "who": "E",
+  "text": "Day one. They all say this.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "Austrian ski teacher, kind and patient, reassuring, clear words, he has heard it a thousand times"
+ },
+ {
+  "key": "day1b",
+  "who": "E",
+  "text": "On day one, they all say this.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "Austrian ski teacher, kind and patient, reassuring, clear words"
+ }
+]

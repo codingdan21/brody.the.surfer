@@ -47,7 +47,7 @@ export default {
     quiet('4,000', 'TG', 1.6),   // 7b placeholder: Gary bends down for the flowers, forty boards go over his hat, all of them into Brody
     ph('4,000', 'TG', [say('T', 'This is going south.', 'watching something fly away, dry, resigned, still proud of the joke', { speed: 1, feel: .45 }), say('G', 'Early this year.', 'bone dry, a bird watcher, mildly surprised', { speed: .95, feel: .2, loud: .92, beat: .35 })], { pre: .9, post: .45 }),   // 7c placeholder: the hedgehog honks, the boards take off in a V
     // ---- 8. the one wave
-    ph('0', 'G', [say('G', 'Yours.', 'slow and clear, quiet, for once almost kind', { speed: .93, feel: .3, loud: .85 })], { pre: .8, post: .35 }),   // 8a placeholder
+    ph('0', 'G', [say('G', 'All yours.', 'slow and clear, quiet, for once almost kind', { speed: .93, feel: .3, loud: .85 })], { pre: .8, post: .35 }),   // 8a placeholder
     quiet('0', 'T', 2.0),   // 8b placeholder: slow motion, the best picture of the film
     ph('0', 'T', [PIZZA()], { pre: .1, post: .2 }),   // 8c placeholder: his feet obey
     quiet('0', 'T', .9),   // 8d placeholder: PAUSE 2 (0.8): he is gone, the small one rides the same wave to the end

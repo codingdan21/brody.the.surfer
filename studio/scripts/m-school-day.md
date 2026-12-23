@@ -40,7 +40,7 @@
 | 7a | 40.6 | 4.7 | !! !! **The horizon stands up,** eight metres. On the lip beginners, shoulder to shoulder, looking down. Banner **4,000**. They tip over the edge like guests who arrive: plop. Plop, with a **cake**. Plop, with **flowers**. All three before Gary answers (0.8 s) | Brody: "They're dropping in." / Gary: "They could have called." | a **doorbell** from the wave, plop, plop, plop |
 | 7b | 45.3 | 1.6 | !! No words. Gary bends down and picks the flowers off the water. At this moment forty boards fly exactly over his hat, all of them into Brody. Drops on the lens | | forty times whoosh, one thud |
 | 7c | 46.9 | 4.6 | !! !! Brody with boards stuck round him like a hedgehog, chin up, proud. They honk, pull themselves out and leave in a V, past the sun. Gary, flowers in one hand, wipes the lens with his thumb while he talks | Brody: "This is going south." / Gary: "Early this year." | honking foam, further and further away |
-| 8a | 51.5 | 2.3 | No boards, no surfers. Golden, empty. Banner **0**. One perfect wave | Gary: "Yours." | silence, then the wave |
+| 8a | 51.5 | 2.3 | No boards, no surfers. Golden, empty. Banner **0**. One perfect wave | Gary: "All yours." | silence, then the wave |
 | 8b | 53.8 | 2.0 | Brody up, really surfing, slow motion, feet on the board, in his yellow vest. The best picture of the film | | the wave |
 | 8c | 55.8 | 2.1 | !! From the beach, tiny. His feet obey: toes in, the board stops dead, he flies on without it | Ski teacher: "Everybody, PIZZA!" (the same recording) | brakes squeal |
 | 8d | 57.9 | 0.9 | !! **Pause 2.** He is gone. The small one rides the same wave to the end, ten toes on the nose. Nobody looks | | a far plop |
