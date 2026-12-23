@@ -2,11 +2,15 @@
  "name": "m-dear-santa",
  "nr": 102,
  "title": "Dear Santa",
- "caption": "All I want for Christmas is offshore wind. 🎄🌊",
+ "caption": "“You got a beach last year.” “I finished it.” 🦀🎄",
  "kind": "meme",
- "comment": "One wave, anywhere on earth, as a present. Where?",
- "angle": "",
- "hook": "",
- "tags": [],
- "seconds": 38
+ "comment": "Look behind Santa. When did you notice? 👀🛢️",
+ "angle": "absurd",
+ "hook": "Surfers visit Santa:",
+ "tags": [
+  "#surfchristmas",
+  "#santa",
+  "#surfhumor"
+ ],
+ "seconds": 80
 }
