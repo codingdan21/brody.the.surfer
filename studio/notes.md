@@ -1,3 +1,7 @@
+## 2026-12-24, 00:05, new film in work (studio head)
+- **NOBODY HERE TODAY** (m-school-day), the owner's idea of 23:43: a camera follows Brody and Gary through one session on a surf-school day. Script: studio/scripts/m-school-day.md (74 s, clip of 13 s inside), brief: studio/brief-m-school-day.md. 28 voices are being recorded on GitHub since 00:05. Next: cbx/report.json, voice_match (Brody's lines first), one test picture each of 3a (four hundred beginners), 5b (police line-up) and 7a (the wave of beginners), consultant looks at them, then build.
+- **Order of building:** first NOT YOU (voices finished) or this one, whichever test pictures are stronger; one film at a time. No date yet: the old schedule stays until 1 January.
+
 ## 2026-12-23, m-school-day, "Nobody Here Today", brief (owner's wish, 23:43)
 Gut: "That's us, last August."
 Verdict: FILM IT, after one script round. Everything else is in `studio/brief-m-school-day.md`. No pictures tested yet.

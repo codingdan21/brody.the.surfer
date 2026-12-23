@@ -7,7 +7,7 @@ facts.json  : title, kind, length, caption, comment, hook, on-screen banner text
 import sys, json, re, io, subprocess, pathlib
 from PIL import Image, ImageDraw
 R = pathlib.Path(__file__).resolve().parent.parent
-NAMES = {'T': 'Brody', 'G': 'Gary', 'M': 'Steve (gull)', 'K': 'crab', 'S': 'shark', 'L': 'Linda', 'C': 'kid', 'D': 'clerk/judge', 'B': 'big guy', 'O': 'old woman', 'P': 'man P', 'H': 'man H', 'N': 'man N', 'Q': 'mother', 'A': 'lifeguard', 'F': 'farmer', 'R': 'French longboarder', 'X': 'crowd'}
+NAMES = {'T': 'Brody', 'G': 'Gary', 'M': 'Steve (gull)', 'K': 'crab', 'S': 'shark', 'L': 'Linda', 'C': 'kid', 'D': 'clerk/judge', 'B': 'big guy', 'O': 'old woman', 'P': 'man P', 'H': 'man H', 'N': 'man N', 'Q': 'mother', 'A': 'lifeguard', 'F': 'farmer', 'R': 'French longboarder', 'E': 'ski teacher', 'J': 'comedian', 'X': 'crowd'}
 
 def frame(f, t, w=270):
     j = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(f), "-frames:v", "1", "-vf", f"scale={w}:-1", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True).stdout

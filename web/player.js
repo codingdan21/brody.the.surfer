@@ -19,7 +19,7 @@ function words(lines, y, size, font, fill, tilt = 0, pop = 1, gap = 1.12, stroke
   g.save(); g.translate(W / 2, y); g.rotate(tilt); g.scale(pop, pop); g.font = font.replace('#', size); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'
   lines.forEach((l, i) => { const yy = (i - (lines.length - 1) / 2) * size * gap; g.lineWidth = size * stroke; g.strokeStyle = '#10212e'; g.strokeText(l, 0, yy + size * .03); g.fillStyle = fill; g.fillText(l, 0, yy) }); g.restore()
 }
-const INK = { T: '#7df3e6', G: '#ffe14d', M: '#ff9d7a', K: '#ffab91', S: '#9fd0ff', L: '#d7a6ff', C: '#ff9fd0', X: '#ffe14d', A: '#ff8fa3', F: '#b8e986', R: '#ffa63d' }
+const INK = { T: '#7df3e6', G: '#ffe14d', M: '#ff9d7a', K: '#ffab91', S: '#9fd0ff', L: '#d7a6ff', C: '#ff9fd0', X: '#ffe14d', A: '#ff8fa3', F: '#b8e986', R: '#ffa63d', E: '#ff7566', J: '#cdb8ff' }
 function caption(l, k, y) {
   const ws = l.text.split(' '), len = ws.map(x => x.length + 1.6 + (/[.,?!]$/.test(x) ? 3 : 0)), all = len.reduce((a, b) => a + b); let acc = 0, now = ws.length - 1
   for (let i = 0; i < ws.length; i++) { acc += len[i] / all; if (k < acc) { now = i; break } }

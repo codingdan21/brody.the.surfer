@@ -225,5 +225,22 @@
   ],
   "desc": "Male, 55, very strong French accent speaking English, retired longboarder from Biarritz, half asleep, extremely relaxed, slightly offended. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
   "text": "Good morning. The wave is small, the coffee is hot. Please, do not hurry."
+ },
+ "E": {
+  "f0": [
+   70,
+   330
+  ],
+  "desc": "Male, 50, very strong Austrian mountain accent speaking English, ski instructor, wide awake, loud, cheerful, gives orders like good news. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Good morning, everybody! Knees together, big smile, and we go down the mountain. Nobody is afraid. Perfect!"
+ },
+ "J": {
+  "same_as": "H1",
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 19, squeaky cracking voice, thick American hillbilly accent, slight lisp, wildly over-excited, goofy. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Cowabunga! I bought a surfboard! It came with an iron!"
  }
 }
