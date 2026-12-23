@@ -1,6 +1,7 @@
 import { props, T, mix, ease, clamp } from '../web/world.js'
 import { dude, kevin } from '../web/travel.js'
 // Meme. Surf truth: the drop-in guy who always says "Sorry! Didn't see you!". Rule of three, each time Brody is MORE visible.
+// 23 Dec, new standard: one line per cut, close-ups, a siren on the head ("Didn't HEAR you!"), Gary's last word.
 // Payoff: Gary drops in on him and gives the line back. Feel: everyone has met this guy -> revenge. Why send: tag your drop-in guy.
 const V = (x, y, z) => new T.Vector3(x, y, z), Z = -11.9
 const RIDE = [[.6, 2.4, -4.6], [.4, 1.6, Z], 40]
@@ -14,20 +15,40 @@ const crash = (w, t, rider = w.T, board = w.k, sponge = false) => {
 const SORRY = [[.15, 1.25, -6.6], [.05, .55, Z + .2], 36]
 const after = (w, extra) => { w.swell = .08; w.g = w.actor(guy(), 0, 0); w.g.mood('proud'); w.T.mood('tired'); extra?.(w) }
 const bob = (w, t) => { const y1 = w.seaY(-.45, Z, t), y2 = w.seaY(.5, Z + .2, t + 1); w.T.at(-.45, y1 - 1.05, Z, .3); w.g.at(.5, y2 - 1.05, Z + .2, -.3); w.T.look(w.g); w.g.look(V(.15, 1.25, -6.6)) }
-const line = ['P', 'Sorry! Didn\'t see you!', { speed: 1.08 }]
+const hide = f => { if (f.board) f.board.visible = false }, off = f => { f.root.visible = false; hide(f) }
+const cu = (x, y = 1.12, d = 2.7) => [[x + .15, y + .16, Z + d], [x, y, Z], 33]
+const SUIT = '#ff2fb3', PINK = w => w.wetsuit(w.T, SUIT)
+// one person alone in the water, close
+const solo = (w, who) => { w.swell = .06; if (who === 'P') { w.g = w.actor(guy(), 0, 0); w.g.mood('proud') } }
+const tT = m => (w, t) => { off(w.G); w.float(w.T, 0, Z, t, .12); hide(w.T); w.T.mood(m).look(V(.4, 1.3, Z + 4)); w.tk?.(t) }
+const tP = (w, t) => { off(w.G); off(w.T); w.float(w.g, 0, Z, t, .12); hide(w.g); w.g.mood('proud').look(V(.4, 1.3, Z + 4)) }
+const tG = (w, t) => { off(w.T); w.float(w.G, 0, Z, t, .1); w.bb ||= w.add(props.bodyboard(), 0, 0, 0); hide(w.G); w.bb.position.set(.02, w.seaY(0, Z, t) + .14, Z + .42); w.bb.rotation.set(-1.25, .1, 0); w.G.want.aL = w.G.want.aR = [.7, .35, .7]; w.G.mood('dry').look(V(.4, 1.1, Z + 4)) }
+// the siren: a blinking red light on his head
+const siren = w => { const g = new T.Group(), m = new T.MeshStandardMaterial({ color: '#ff2020', emissive: '#ff0000', emissiveIntensity: 1, roughness: .2 }), k = new T.MeshStandardMaterial({ color: '#22262b' }); const b = new T.Mesh(new T.CylinderGeometry(.2, .22, .08, 24), k), d = new T.Mesh(new T.SphereGeometry(.17, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), m); d.position.y = .04; d.scale.y = 1.25; g.add(b, d); const l = new T.PointLight('#ff2020', 8, 4); l.position.y = .3; g.add(l); w.si ||= null; w.T.head.add(g); g.position.set(0, .52, -.04); w.sr = g; w.blink = t => { const on = Math.sin(t * 16) > 0; m.emissiveIntensity = on ? 3 : .2; l.intensity = on ? 9 : 0 }; w.T.sirenObj = g; return g }
+const noSiren = w => { if (w.T.sirenObj) { w.T.sirenObj.visible = false } }
+const S = o => ({ music: 'none', time: 'tag', pre: .2, post: .3, ...o })
+const ride = (meme, extra, tk) => ({ meme, music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => { noSiren(w); set(w, extra) }, tick: (w, t) => { crash(w, t); tk?.(w, t) } })
+const says = (who, text, act, o = {}, x = {}) => S({ cam: who === 'G' ? cu(0, .92, 3) : cu(0), lines: [[who, text, { act, speed: 1, feel: .6, ...o }]], init: w => { noSiren(w); solo(w, who); if (who === 'T' && !x.bare) PINK(w) }, tick: who === 'T' ? tT(x.mood || 'tired') : who === 'P' ? tP : tG, ...x })
+const sorry = (meme, x = {}) => says('P', "Sorry! Didn't see you!", 'smug, cheerful, not sorry at all, smiling', { say: "Sorry! Didn't see you!", speed: 1.05, loud: 1.1 }, { meme, ...x })
 export default {
-  nr: 121, kind: 'meme', angle: 'relatable', place: 'portugal', tags: ['#dropin', '#surfetiquette'], title: "Didn't see you", caption: 'Every lineup has this guy. 🙄🌊', comment: 'Tag the guy who never sees you.',
+  nr: 121, kind: 'meme', angle: 'relatable', feel: 'everyone has met this guy -> each excuse more insane -> "Didn\'t HEAR you!" -> Gary -> revenge, bone dry',
+  hook: 'Every drop-in ever.', place: 'portugal', tags: ['#dropin', '#surfetiquette', '#surfhumor'], title: "Didn't see you", caption: '“I had a SIGN.” “I can\'t read.” 🙄🌊 Every line-up has this guy.', comment: 'Tag the guy who never sees you 👇',
   shots: [
-    { meme: 'Every drop-in ever:', music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => set(w), tick: (w, t) => crash(w, t) },
-    { meme: 'Every drop-in ever:', music: 'chase', time: 'tag', cam: SORRY, pre: .15, post: .5, lines: [line], init: w => after(w), tick: (w, t) => bob(w, t) },
-    { meme: 'Next wave:', music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => set(w, w => w.wetsuit(w.T, '#ff2fb3')), tick: (w, t) => { crash(w, t); if (t < 1.3) w.T.want.aL = w.T.want.aR = [2.8 + Math.sin(t * 14) * .3, .5, .3] } },
-    { meme: 'Next wave:', music: 'chase', time: 'tag', cam: SORRY, pre: .1, post: .5, lines: [line], init: w => after(w, w => w.wetsuit(w.T, '#ff2fb3')), tick: (w, t) => bob(w, t) },
-    { meme: 'Next wave:', music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => set(w, w => { w.wetsuit(w.T, '#ff2fb3'); w.sg = w.T.hold(props.card('HERE!'), 'R'); w.sg.scale.setScalar(1.6); w.sg.rotation.set(0, 1.9, 0); w.sg.scale.x *= -1 }), tick: (w, t) => { crash(w, t); if (t < 1.3) w.T.want.aR = [2.9, -.2, .1] } },
-    { meme: 'Next wave:', music: 'none', time: 'tag', cam: SORRY, pre: .1, post: 1.0, lines: [line, ['T', '...I had a SIGN.', { say: 'I had a sign.', speed: .88, beat: 1.3 }]], init: w => after(w, w => { w.wetsuit(w.T, '#ff2fb3'); w.sg = w.put(props.card('HERE!'), -.05, Z - .9, 0); w.sg.scale.setScalar(1.15) }), tick: (w, t) => { bob(w, t); w.sg.position.y = w.seaY(-.05, Z - .9, t) + 1.15 } },
-    { meme: 'Then Gary:', music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => { set(w); w.k.visible = false; w.b2 = w.add(props.bodyboard(), 0, 0, 0); w.G.pose({ aL: [2.2, .35, .9], aR: [2.2, .35, .9], h: [-1.25, 0, 0], lL: [.05, .1, .1], lR: [0, .1, .2] }, true).mood('dry'); w.T.root.visible = false },
+    ride('Every drop-in ever:'),
+    sorry('Every drop-in ever:'),
+    says('T', "We're the only two people here.", 'baffled, tired, stating the obvious', { feel: .45 }, { bare: true, post: .45, sfx: [{ n: 'crickets', after: 0, at: 0, vol: .5 }] }),
+    ride('Next wave: in pink', PINK, (w, t) => { if (t < 1.3) w.T.want.aL = w.T.want.aR = [2.8 + Math.sin(t * 14) * .3, .5, .3] }),
+    sorry('Next wave: in pink'),
+    says('G', 'You can see him from space.', 'dry sports commentator, bored', { speed: .95, feel: .15, loud: .9 }, { post: .45, sfx: [{ n: 'rimshot', after: 0, at: .1, vol: .7 }] }),
+    ride('Next wave: with a sign', w => { PINK(w); w.sg = w.T.hold(props.card('HERE!'), 'R'); w.sg.scale.setScalar(1.6); w.sg.rotation.set(0, 1.9, 0); w.sg.scale.x *= -1 }, (w, t) => { if (t < 1.3) w.T.want.aR = [2.9, -.2, .1] }),
+    says('T', 'I had a SIGN!', 'furious, desperate, voice cracking', { say: 'I had a sign!', feel: .85, loud: 1.2 }, { mood: 'angry', init: w => { noSiren(w); solo(w, 'T'); PINK(w); w.sg = w.add(props.card('HERE!'), .5, 1.3, Z - .4); w.sg.scale.setScalar(.8); w.tk = t => { w.sg.position.y = 1.2 + w.seaY(.5, Z, t) } } }),
+    says('P', "I can't read.", 'cheerful, shameless, proud of it', { speed: 1, feel: .6 }, { pre: .5, post: .45, sfx: [{ n: 'vineboom', after: 0, at: 0, vol: .8 }] }),
+    { ...ride('Next wave: with a siren', w => { PINK(w); siren(w) }, (w, t) => w.blink(t)), sfx: [{ n: 'airhorn', at: .05, vol: .5 }, { n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => { noSiren(w); set(w, w => { PINK(w); siren(w) }) } },
+    says('P', "Sorry! Didn't HEAR you!", 'smug, cheerful, not sorry at all, even happier than before', { say: "Sorry! Didn't hear you!", speed: 1.05, feel: .7, loud: 1.15 }, { post: .2 }),
+    S({ cam: cu(0, 1.22), push: .18, pre: 1.5, post: 0, min: 1.6, lines: [], sfx: [{ n: 'crickets', at: 0, vol: .8 }], init: w => { noSiren(w); solo(w, 'T'); PINK(w); siren(w) }, tick: (w, t) => { tT('shock')(w, t); w.blink(t * .4) } }),
+    { meme: 'Then Gary:', music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => { noSiren(w); set(w); w.k.visible = false; w.b2 = w.add(props.bodyboard(), 0, 0, 0); w.G.pose({ aL: [2.2, .35, .9], aR: [2.2, .35, .9], h: [-1.25, 0, 0], lL: [.05, .1, .1], lR: [0, .1, .2] }, true).mood('dry'); w.T.root.visible = false },
       tick: (w, t) => { w.wv.position.x = -t * 1.3; w.wv.tick(t); const k = t - 1.3, gx = mix(1.7, .5, clamp(t / 1.3)), px = mix(-1.0, .4, clamp(t / 1.3)); if (k < 0) { w.ride(w.g, w.gb, px, 1.0, Z, t, -.4); w.spongeride(w.G, w.b2, gx, .9, Z + .4, t + 1, -.4) } else { w.spongeride(w.G, w.b2, .5 - k * 1.2, .9, Z + .4, t + 1, -.4); w.g.at(.4 + k * .4, 1.0 + k * 1.5 - k * k * 6, Z, 0); w.g.body.rotation.z = -k * 5; w.g.pose('cheer'); w.g.mood('shock'); w.gb.position.set(.4 + k, .6 + Math.max(0, k * 2 - k * k * 5), Z); w.gb.rotation.z = -k * 6; w.trail(t, .4, .6, Z, 8) } } },
-    { meme: 'Then Gary:', music: 'none', time: 'tag', cam: [[.05, 1.3, -6.6], [-.05, .5, Z + .2], 38], pre: .1, post: 1.6, lines: [['P', 'HEY!', { say: 'Hey!', speed: 1.05 }], ['G', '...Sorry. Didn\'t see you.', { say: "Sorry. Didn't see you.", speed: .86, beat: 1.2 }]],
-      init: w => { w.swell = .08; w.g = w.actor(guy(), 0, 0); w.g.mood('angry'); w.b2 = w.add(props.bodyboard(), 0, 0, 0); w.G.pose({ aL: [2.2, .35, .9], aR: [2.2, .35, .9], h: [-1.25, 0, 0], lL: [.05, .1, .1], lR: [0, .1, .2] }, true).mood('dry') },
-      tick: (w, t) => { const y = w.seaY(.5, Z + .2, t + 1); w.g.at(.5, y - 1.05, Z + .2, -.3); w.spongeride(w.G, w.b2, -.45, w.seaY(-.45, Z, t), Z, t, .4); w.g.look(V(-.45, .4, Z)); w.G.look(V(.05, 1.3, -6.6)) } },
+    says('P', 'HEY! You looked right AT me!', 'outraged, for the first time not smiling', { say: 'Hey! You looked right at me!', feel: .8, loud: 1.2 }, { tick: (w, t) => { tP(w, t); w.g.mood('angry') } }),
+    says('G', '...I thought you were a buoy.', 'bone dry, not sorry at all, slow', { say: 'I thought you were a buoy.', speed: .92, feel: .1, loud: .9 }, { pre: .9, post: 1.5, sfx: [{ n: 'vineboom', after: 0, at: .1, vol: .9 }] }),
   ],
 }
