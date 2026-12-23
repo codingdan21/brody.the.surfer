@@ -18,7 +18,7 @@
 What this says:
 - **Openings are fine** (skip 22–26 %). Not our problem.
 - **People leave around second 24–26**, whether the story is 49 or 59 s long. A story needs a turn or reveal at about 20 s.
-- **Nobody shares and nobody follows** (3 shares and 0 followers from 6,300 views, 117 profile visits). This is the real bottleneck. Instagram pushes to strangers based on sends, and we give people no reason to send or to follow.
+- **Nobody shares and nobody follows** (3 shares and 0 followers from 6,300 views, 117 accounts that did something, wrongly called profile visits here until 23 Dec). This is the real bottleneck. Instagram pushes to strangers based on sends, and we give people no reason to send or to follow.
 - The 10 s meme spread fastest because it loops; Daniel prefers longer stories, so stories stay the main dish and the weekly meme is ≥15 s but built to loop (last frame leads into the first).
 
 ## What we change

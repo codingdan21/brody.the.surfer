@@ -1,0 +1,93 @@
+# Numbers, Wed 23 Dec 2026 (data from GitHub, today 20:13 German time, plus one vidIQ account call tonight; vidIQ credits used by me: 5, left: 95)
+
+**In one sentence:** It Was This Big is the only film that people clearly send around, no film clearly wins on YouTube likes, and real profile visits are 116 in 8 days (6.4 per 1,000 people reached), with 1 follower to show for it.
+
+Lengths below are the lengths that were posted (from git), not those in STATS.md. Sorted by what we play for. Brackets = the range the true value could lie in (95 %).
+
+| Film (posted length) | Platform | Age | Views | Skipped | Seconds watched | Shares per 1,000 | Profile visits | Likes per 1,000 |
+|---|---|---|---|---|---|---|---|---|
+| m-this-big (23 s) | Instagram | 2.1 d | 1,985 | 24.0 % | 12 | **3.0** (6 shares) [1.1-6.6] | not per film | 17.6 |
+| m-what-surfers-think (11 s) | Instagram | 4.0 d | 1,222 | 33.5 % | 10 | 1.6 (2) [0.2-5.9] | | 8.2 |
+| shark (49 s) | Instagram | 6.0 d | 1,978 | 23.7 % | 23 | 1.0 (2) [0.1-3.7] | | 21.2 |
+| m-spots (19 s) | Instagram | 2.9 d | **9,448** | **19.7 %** | 16 | 1.0 (9) [0.4-1.8] | | 21.0 |
+| m-dear-santa (38 s) | Instagram | 1.9 d | 2,689 | 24.9 % | 18 | 0.7 (2) [0.1-2.7] | | 14.1 |
+| m-other-beach (12 s) | Instagram | 5.0 d | 3,213 | 26.7 % | 11 | 0.6 (2) [0.1-2.2] | | 11.8 |
+| m-didnt-see-you (23 s) | Instagram | 3.2 d | 3,635 | 22.5 % | 16 | 0 [0-1.0] | | 11.0 |
+| m-tiny-ding (43 s) | Instagram | 1.0 d | 2,186 | 20.6 % | 20 | 0 [0-1.7] | | 9.6 |
+| ransom (59 s) | Instagram | 6.9 d | 2,027 | 26.3 % | 26 | 0 [0-1.8] | | 18.7 |
+| secret-spot (44 s) | Instagram | 4.9 d | 1,894 | 25.9 % | 20 | 0 [0-1.9] | | 15.8 |
+| the-influencer (35 s) | Instagram | 4.0 d | 250 | 31.5 % | 12 | 0 [0-14.8] | | 4.0 |
+| **All of Instagram, 16-23 Dec** | | | 29,904 | | | 0.8 (23) | **116 = 6.4 per 1,000 reached** [5.3-7.7] | |
+| ransom | YouTube | 6.9 d | 1,321 | | 32 | 0 | | **7.6** (10 likes) [3.6-13.9] |
+| m-dear-santa | YouTube | 1.5 d | 1,295 | | missing | 0 | | 6.9 (9) [3.2-13.2] |
+| shark | YouTube | 6.0 d | 1,391 | | 21 | 0 | | 6.5 (9) [3.0-12.3] |
+| m-spots | YouTube | 2.5 d | 1,350 | | missing | 0 | | 5.9 (8) [2.6-11.7] |
+| m-what-surfers-think | YouTube | 3.5 d | 1,235 | | 12 | 0 | | 4.9 (6) [1.8-10.6] |
+| m-this-big | YouTube | 1.5 d | 1,025 | | missing | 0 | | 3.9 (4) [1.1-10.0] |
+| secret-spot | YouTube | 4.4 d | 1,359 | | 24 | 0 | | 3.7 (5) [1.2-8.6] |
+| m-didnt-see-you | YouTube | 3.2 d | 1,314 | | 16 | 0 | | 2.3 (3) [0.5-6.7] |
+| the-influencer | YouTube | 3.5 d | 1,217 | | 15 | 0 | | 1.6 (2) [0.2-5.9] |
+
+Not judged: the two posts of tonight. TikTok: 283 views and 3 likes in total, nothing to say yet.
+
+## What is solid (with number of films)
+- **A film is finished after one day.** 10 of 11 films had 91 % or more of today's Instagram views within 16 to 21 hours; m-spots had 54 %. So age hardly spoils comparisons after day one.
+- **It Was This Big is ahead on shares** (11 films): if all were equally shareable, differences this big would come up about 2 times in 100. Without it, the other ten cannot be told apart. Still only 6 shares.
+- **On YouTube nobody is ahead** (9 films, 56 likes): chance alone gives differences like these about 1 time in 3. Views are nearly equal too (1,025 to 1,391).
+- **Visits do not become followers:** 116 visits, 1 follower. Our own visits may be among them.
+- **"Profile visits" in our files are wrong.** `audience.json` puts "accounts engaged" (499) into `profileViews`; the "117 profile visits" in RESEARCH.md are the same mistake.
+
+## What it could mean
+**1. What do the best have in common?**
+- *Shares:* the top four are about somebody you know or yourself (the friend who exaggerates, the "boogie board" surfer, your buddies, your home break). I sorted them after seeing the numbers, so it is an idea, not a finding; Tiny Ding (a friend, 0 shares) speaks against it.
+- *Asking is not the difference:* captions with "send" or "tag" 0.7 shares per 1,000 (4 films), without 0.8 (7 films).
+- *YouTube likes:* the top three are longer and have an animal or Santa in them. 38 s and longer: middle 6.7 (4 films), shorter: 3.9 (5 films). A hint, could be chance.
+- The best film for shares is only 6th of 9 for YouTube likes.
+
+**2. Does the owner's taste agree?** His four against the other seven, middle values, Instagram:
+
+| | His four | The others | Agree? |
+|---|---|---|---|
+| Skipped | 21.6 % | 26.3 % | **yes**, chance about 1 in 100 |
+| Views | 2,911 | 1,978 | same direction, not proven |
+| Shares per 1,000 | 0.5 | 0.6 | no difference |
+| Likes per 1,000 | 14.3 | 14.1 | no difference |
+| YouTube likes per 1,000 | 3.9 (3 films) | 5.7 (6 films) | too early, points the other way |
+
+He can tell which film stops the thumb, and he said so before they were posted. His taste does not predict shares or likes: two of his four have 0 shares. What spoils it: his four are also among the newest, so "we got better" fits as well.
+
+**3. Why does m-spots have so many views?** 2.6 times the second best, 4.7 times the middle of the others. It is the only film with a second day: 3,486 views at 13 h, 5,093 at 19 h, 9,193 at 42 h, then it stopped. The later viewers also liked it more (27 instead of 14 likes per 1,000).
+
+| Possible reason | What would have to be true | What we see |
+|---|---|---|
+| Few swipe away | other low-skip films get big | not enough alone: Tiny Ding 20.6 %, 2,186 views |
+| Watched again (1.62 plays) | other replayed films get big | partly: Didn't See You (1.66) and Other Beach (1.76) are no. 2 and 3 |
+| Liked more | other liked films get big | not alone: shark has the same rate, 1,978 views |
+| All three at once | the next film with all three gets a second day | the only one so far |
+| Famous places and their hashtags | the next such film gets a second day | only one of its kind, open |
+| Shares pushed it | shares come before views | **not the start:** 1 share at 5,093 views, 8 more came later |
+| Sunday, 21:56 | other Sunday evening films get big | one film, open |
+| Luck | the next of its kind lands at about 2,000 | cannot be ruled out |
+
+On YouTube it is ordinary (1,350), so it happened only on Instagram. **Free check:** m-spots-cold (28 Dec) has the same format. Above 3,635 views after 42 hours speaks for the format, about 2,000 for luck. One film proves nothing.
+
+## What nobody knows yet
+- Which film brings profile visits (the number exists only for the whole account), and where the views of m-spots came from.
+- Anything about length, time or opening: only ransom has 7-day numbers.
+- Tiny Ding and Other Beach have no YouTube numbers, Bodyboarders Hear has none anywhere and seems not to be on Instagram. Somebody should look whether they are online.
+- STATS.md uses the new lengths for Didn't See You (38, posted 23 s), m-spots (45, posted 19) and Santa (54, posted 38). Its "% watched" there is wrong, and from 27 Dec they land in the wrong length group.
+
+## Bets: who was right
+None on file (`bets.json` is empty). Consultant and ideas: one number each per film before it goes out.
+
+## The one test for next week: does a reason to visit the profile bring visits?
+- **Why this:** visits happen five times as often as shares (116 against 23). With 4 films a side, a doubling of shares would show only 1 time in 3.
+- **Changes:** Instagram only, films of 28-31 Dec (spots-cold, I also surf, slang, the edit): one line in character, on the last frame and in the caption, that gives a reason to open the profile. Producer writes it, consultant judges it.
+- **Stays the same:** films, length, posting time, hashtags, first comment. The films of 24-27 Dec go out as planned and are the comparison.
+- **We measure:** profile visits per 1,000 people reached, 24-27 Dec against 28-31 Dec (up to now 6.4). On the side: shares, followers.
+- **We know on Mon 4 Jan:** two vidIQ calls, 10 credits.
+- **Rule, fixed now:** 1.5 times or more and clearly outside chance = keep, otherwise "not proven". We would catch 1.75 times 8 times in 10, but 1.5 times only half the time.
+- **Spoils it:** Christmas against the days after, and our own visits: please open the profile as little as possible.
+
+## Questions people asked in the comments
+Not readable: vidIQ needs Instagram connected again with access to comments (only the owner can do that). Nearly every film has 1 comment, probably our own; m-spots has 4.

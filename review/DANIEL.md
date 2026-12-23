@@ -44,3 +44,5 @@
 - "Why 21:00? Why not now?" Waiting needs a reason.
 - "We want to maximize sharing the posts and going to the profile on Instagram. And on YouTube, get likes."
 - "All four agents should work for the set and regularly cooperate for production and management of the channels."
+- "Our content should be crazy and go completely wild, fast hilarious."
+- "It feels like you don't have an idea for great content."

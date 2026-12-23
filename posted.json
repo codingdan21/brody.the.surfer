@@ -2,7 +2,8 @@
  {
   "name": "ransom",
   "date": "2026-12-16",
-  "request_id": "82bdd41965bb4d1aa615a7cb9c6ad1bc"
+  "request_id": "82bdd41965bb4d1aa615a7cb9c6ad1bc",
+  "seconds": 59
  },
  {
   "name": "shark",
@@ -11,7 +12,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 49
  },
  {
   "name": "m-other-beach",
@@ -30,7 +32,8 @@
     ],
     "at": "2026-12-19T09:15"
    }
-  ]
+  ],
+  "seconds": 12
  },
  {
   "name": "secret-spot",
@@ -39,7 +42,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 44
  },
  {
   "name": "m-bodyboarders-hear",
@@ -51,7 +55,8 @@
   ],
   "removed": [
    "youtube"
-  ]
+  ],
+  "seconds": 11
  },
  {
   "name": "m-what-surfers-think",
@@ -60,7 +65,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 11
  },
  {
   "name": "the-influencer",
@@ -69,7 +75,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 35
  },
  {
   "name": "m-didnt-see-you",
@@ -85,7 +92,8 @@
    "post": "67b0ec8a-ccca-461a-a8e6-b2004a204d18",
    "id": "7722575696354102567",
    "at": "2026-12-23T19:58"
-  }
+  },
+  "seconds": 23
  },
  {
   "name": "m-spots",
@@ -97,7 +105,8 @@
   ],
   "tiktok_cancelled": "1070f75443d34c17acf06d4fcdf5ee4d",
   "tiktok": "2026-12-22",
-  "tiktok_request": "e8a43bb6958349b0ac8e4e5699c6c77c"
+  "tiktok_request": "e8a43bb6958349b0ac8e4e5699c6c77c",
+  "seconds": 19
  },
  {
   "name": "m-this-big",
@@ -106,7 +115,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 23
  },
  {
   "name": "m-dear-santa",
@@ -115,7 +125,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 38
  },
  {
   "name": "m-tiny-ding",
@@ -124,7 +135,8 @@
   "platforms": [
    "instagram",
    "youtube"
-  ]
+  ],
+  "seconds": 43
  },
  {
   "name": "m-tax",
@@ -140,6 +152,7 @@
    "instagram": "18666184786052394",
    "instagram_url": "https://www.instagram.com/reel/DhTVl9ahfTq/",
    "at": "2026-12-23T20:03"
-  }
+  },
+  "seconds": 74
  }
 ]

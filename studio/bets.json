@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "film": "m-wetsuit-s",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "instagram",
+  "shares_per_1000": 1.6,
+  "skipped": 23,
+  "likes_per_1000": null,
+  "why": "New cut (31 s): the man and his label are in the first frame, and the caption names one person (gets a wetsuit for Christmas). Above our middle film (0.6; skipped 24.9 %), far below It Was This Big (3.0), because the tight suit is told, not seen. If the old cut goes out instead: 0.7 and 26 %.",
+  "result": null
+ },
+ {
+  "film": "m-wetsuit-s",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 6.0,
+  "why": "New cut: ends on the best line and loops into the first one, Steve asks for likes in character. Usual so far about 5 (1.6 to 7.6). If the old cut goes out instead: 4.5.",
+  "result": null
+ },
+ {
+  "film": "m-not-you",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "instagram",
+  "shares_per_1000": 2.5,
+  "skipped": 21,
+  "likes_per_1000": null,
+  "why": "Idea stage, the film does not exist yet (studio/brief-2026-12-23.md); new bet when it is finished. Everybody has waved back at a stranger, so it can be sent with 'this is you'. Middle film so far 0.6 shares, 24.9 % skipped; best 3.0 (only 6 shares).",
+  "result": null
+ },
+ {
+  "film": "m-not-you",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.0,
+  "why": "Idea stage. Longer, with an animal, biggest laugh in the last second, and a thumb that belongs to the story. Middle film so far 4.9, best 7.6; differences there may be chance.",
+  "result": null
+ }
+]

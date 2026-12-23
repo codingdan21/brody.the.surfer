@@ -31,7 +31,7 @@ def main(today=None):
     L += ["", "| Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched | Plays per person |", "|" + "---|" * 15]
     week, other = {}, {}
     for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
-        c = card.get(d["name"], {}); age = (today - dt.date.fromisoformat(d["date"])).days
+        c = {**card.get(d["name"], {}), **({"seconds": d["seconds"]} if d.get("seconds") else {})}; age = (today - dt.date.fromisoformat(d["date"])).days
         r = ask(f"uploadposts/post-analytics/{d['request_id']}") if d.get("request_id") else {}
         for p, x in (r.get("platforms") or {q: {} for q in S.get(d["name"], {}) if d.get("vidiq")}).items():  # went out through vidIQ: the numbers agent writes them into stats.json
             m = x.get("post_metrics") or {}

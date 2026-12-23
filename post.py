@@ -211,7 +211,7 @@ def main(now, dry, ahead=0, film=None):
     if not r.ok:
         return
     request_id = r.json().get("request_id")
-    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, **({"slot": clock} if slots and not now else {})}], indent=1), "utf-8")
+    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, "seconds": ep.get("seconds"), **({"slot": clock} if slots and not now else {})}], indent=1), "utf-8")
     if request_id and (now or late):
         status(request_id)
     if len(ready) == 4 and os.environ.get("GITHUB_REPOSITORY"):
