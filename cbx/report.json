@@ -1,155 +1,223 @@
 [
  {
-  "who": "B",
-  "text": "You got a beach last year.",
+  "who": "T1",
+  "text": "Forty euros! That is, like, basically a career.",
   "own_voice": true,
   "before": [
    1.0,
-   "You got a beach last year.",
-   119,
-   1.57
+   "40 euros! That is, like, basically a career?",
+   237,
+   4.96
   ],
   "after": [
    1.0,
-   "You got a beach last year.",
-   119,
-   1.54
+   "40 Euros! That is, like, basically a career?",
+   251,
+   4.93
   ]
  },
  {
-  "who": "B",
-  "text": "You got a beach last year.",
-  "own_voice": true,
-  "before": [
-   0.966,
-   "You got a beach last year.",
-   180,
-   1.54
-  ],
-  "after": [
-   1.0,
-   "You got a beach last year.",
-   117,
-   1.54
-  ]
- },
- {
-  "who": "B",
-  "text": "You got a beach last year.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You got a beach last year.",
-   98,
-   1.34
-  ],
-  "after": [
-   1.0,
-   "You got a beach last year.",
-   109,
-   1.38
-  ]
- },
- {
-  "who": "H",
-  "text": "Yes.",
-  "own_voice": true,
-  "before": [
-   0.902,
-   "Yes!",
-   349,
-   0.56
-  ],
-  "after": [
-   1.0,
-   "Yes!",
-   228,
-   0.61
-  ]
- },
- {
-  "who": "H",
-  "text": "Yes.",
+  "who": "T2",
+  "text": "Forty euros! That is, like, basically a career.",
   "own_voice": false,
   "before": [
-   0.873,
-   "Yes!",
+   1.0,
+   "40 Euros! That is, like, basically a career.",
+   314,
+   3.74
+  ],
+  "after": [
+   0.815,
+   "That is, like, basically, a career.",
    364,
-   0.51
-  ],
-  "after": [
-   0.5,
-   "Yes.",
-   0,
-   0.54
+   3.68
   ]
  },
  {
-  "who": "H",
-  "text": "Yes.",
-  "own_voice": false,
+  "who": "T3",
+  "text": "Forty euros! That is, like, basically a career.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "40 Euros! That is like, basically a career.",
+   276,
+   2.85
+  ],
+  "after": [
+   1.0,
+   "40 euros, that is like basically a career.",
+   262,
+   2.86
+  ]
+ },
+ {
+  "who": "G1",
+  "text": "Nothing. Since May. We're understaffed.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nothing. Since May. We're understaffed.",
+   165,
+   3.04
+  ],
+  "after": [
+   1.0,
+   "Nothing. Since May. We're understaffed.",
+   121,
+   3.04
+  ]
+ },
+ {
+  "who": "G2",
+  "text": "Nothing. Since May. We're understaffed.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nothing! Since May, we're understaffed!",
+   242,
+   4.35
+  ],
+  "after": [
+   1.0,
+   "Nothing! Since May, we're understaffed!",
+   287,
+   4.1
+  ]
+ },
+ {
+  "who": "M1",
+  "text": "Ten euros! For you, my friend, twenty.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "10 euros for you, my friend, 20!",
+   333,
+   5.66
+  ],
+  "after": [
+   1.0,
+   "10 euros for you, my friend, 20!",
+   282,
+   5.68
+  ]
+ },
+ {
+  "who": "M2",
+  "text": "Ten euros! For you, my friend, twenty.",
+  "own_voice": true,
+  "before": [
+   0.934,
+   "10 Euros! For you, my friend. 20.",
+   389,
+   4.22
+  ],
+  "after": [
+   0.977,
+   "10 euros for you, my friend, 20.",
+   364,
+   4.19
+  ]
+ },
+ {
+  "who": "H1",
+  "text": "Cowabunga! I bought a surfboard! It came with an iron!",
+  "own_voice": true,
   "before": [
    0.952,
-   "Yes!",
-   324,
-   0.42
+   "Cool Bunga! I bought a surfboard! It came with an iron!",
+   297,
+   4.58
   ],
   "after": [
-   0.5,
-   "Yes!",
-   0,
-   0.48
+   0.848,
+   "Koopunga! I bought a surfboard! It came with an iron!",
+   390,
+   4.58
   ]
  },
  {
-  "who": "T",
-  "text": "Gary.",
+  "who": "K1",
+  "text": "This sand? Mine. That rock? Mine. You? Also mine.",
+  "own_voice": true,
+  "before": [
+   0.928,
+   "This sand? Mine! That rock? Mine! You? Also mine!",
+   392,
+   6.18
+  ],
+  "after": [
+   0.869,
+   "The sand? Mine! That rock? Mine? You? Also mine!",
+   401,
+   6.18
+  ]
+ },
+ {
+  "who": "K2",
+  "text": "This sand? Mine. That rock? Mine. You? Also mine.",
   "own_voice": true,
   "before": [
    1.0,
-   "Gary.",
-   157,
-   0.42
+   "This sand, mine! That rock, mine! You, also mine!",
+   300,
+   5.79
   ],
   "after": [
    1.0,
-   "Gary",
-   115,
-   0.45
+   "This sand, mine! That rock, mine! You, also mine!",
+   349,
+   5.7
   ]
  },
  {
-  "who": "T",
-  "text": "Gary.",
-  "own_voice": false,
-  "before": [
-   0.979,
-   "Gary.",
-   207,
-   0.42
-  ],
-  "after": [
-   0.75,
-   "Dary.",
-   147,
-   0.45
-  ]
- },
- {
-  "who": "T",
-  "text": "Gary.",
+  "who": "I1",
+  "text": "You have declared a surfboard. As a child. This is not correct.",
   "own_voice": true,
   "before": [
-   0.721,
-   "Gary!",
-   293,
-   0.48
+   1.0,
+   "You have declared a surfboard.  As a child, this is not correct.",
+   265,
+   7.07
   ],
   "after": [
-   0.647,
-   "Dairy",
-   206,
-   0.51
+   1.0,
+   "You have declared a surfboard.  As a child, this is not correct.",
+   302,
+   6.88
+  ]
+ },
+ {
+  "who": "O1",
+  "text": "He did not write one single word in the exam.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He did not write one single word in the exam.",
+   336,
+   3.04
+  ],
+  "after": [
+   1.0,
+   "He did not write one single word in the exam.",
+   301,
+   3.01
+  ]
+ },
+ {
+  "who": "B1",
+  "text": "Everybody asks for a barrel. I have a warehouse full of barrels.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Everybody asks for a barrel. I have a warehouse full of barrels.",
+   214,
+   5.22
+  ],
+  "after": [
+   1.0,
+   "Everybody asks for a barrel. I have a warehouse full of barrels.",
+   217,
+   5.22
   ]
  }
 ]
