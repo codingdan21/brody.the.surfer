@@ -1,3 +1,9 @@
+## 2026-12-23, 22:00, open work for the next round (studio head)
+- **Size S** is handed over for 24 Dec, 12:00, Instagram and YouTube, through Upload-Post (texts and first comments from studio/posts.json). The vidIQ draft of the same film (8f2e7981) must NOT be published.
+- **NOT YOU**: script finished (studio/scripts/m-not-you.md), voices are being recorded on GitHub since 21:57 (25 lines, new letters A = lifeguard, F = farmer). Next: read cbx/report.json, check the very short lines first ("Barely.", "Ankle.", "Both.", "Cheers.") with voice_match, build the props, film. The first 9 seconds (shots 1 to 6) are the short clip for Instagram, the whole film goes to YouTube. post.py still sends one file to both platforms: it needs a video per platform in studio/posts.json.
+- **Just a tiny ding** never reached YouTube: on 22 Dec Upload-Post's shared daily YouTube limit was used up. It can go to YouTube on a day without another film, or through vidIQ after the owner's yes.
+- Short clips are missing on the shelf: the consultant looks for clips inside films we already have.
+
 ## 2026-12-23, NOT YOU (m-not-you), script, first time on my desk
 Gut, picture alone: "He's waving at both of them." Gut, script: "Oh, that got better than my brief."
 Verdict: **AGAIN.** One round, 12 of 37 shots. The next draft is the last one: FILM IT or BURN IT.

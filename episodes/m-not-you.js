@@ -31,9 +31,9 @@ const FIG = {  // placeholder figures: only size and colour are right (cap, zinc
   T: (w, x) => w.stand(w.T, x, B0[1]).mood('normal'), G: (w, x) => w.stand(w.G, x, B0[1]).mood('dry'),
   S: w => { const s = w.say.S = w.add(props.shark(), S0[0], -.5, S0[1]); s.scale.setScalar(1.1) },
   A: (w, x) => { const f = w.actor(dude({ skin: '#e8b08c', lid: '#cf9674', hair: '#7a5a36', suit: '#ffd21f', name: 'A' }), x, B0[1]); w.wetsuit(f, '#ffd21f'); f.root.scale.set(.86, 1.16, .86) },
-  F: (w, x) => { const f = w.actor(dude({ base: 'G', skin: '#e9a58c', lid: '#cd8a72', hair: '#8d8883', suit: '#6b4a2c', name: 'F' }), x, B0[1]); w.wetsuit(f, '#6b4a2c'); f.root.scale.set(1.12, .86, 1.12) },
+  F: (w, x) => { const f = w.actor(dude({ skin: '#e9a58c', lid: '#cd8a72', hair: '#8d8883', suit: '#6b4a2c', name: 'F' }), x, B0[1]); w.wetsuit(f, '#6b4a2c'); f.root.scale.set(1.35, .8, 1.35) },
   P: (w, x) => { const f = w.actor(gent(w), x, B0[1]); suitP(w, f); f.mood('proud') } }
-const ph = (who, ...lines) => ({ music: 'none', time: 'tag', cam: [[.05, 1.9, 3.6], [.05, 1.35, B0[1]], 38], pre: .15, post: .2, lines, sfx: [], init: w => { w.swell = .03; [...who].forEach((k, i) => FIG[k](w, .05 + (i - (who.length - 1) / 2) * .85)) } })
+const ph = (who, ...lines) => ({ music: 'none', time: 'tag', cam: [[.05, 1.9, who.length > 2 ? 5.6 : 3.6], [.05, 1.35, B0[1]], 38], pre: .15, post: .2, lines, sfx: [], init: w => { w.swell = .03; [...who].forEach((k, i) => FIG[k](w, .05 + (i - (who.length - 1) / 2) * .85)) } })
 const say = (who, text, act, o) => [who, text, { act, ...o }]
 // Same words + same act = the SAME recording (make.py, cbx_key). Wanted twice: "Not you." (shots 2 and 29) and "Morning." (shots 1 and 30), the second time it has to sound exactly like the first.
 const NOT_YOU = 'bone dry, flat, final, not unkind, looking past him', MORNING = 'dry, but for once almost warm, greeting an old friend'
