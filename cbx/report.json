@@ -1,104 +1,53 @@
 [
  {
   "who": "T",
-  "text": "Is that snow?",
+  "text": "Nearly.",
   "own_voice": true,
   "before": [
    1.0,
-   "Is that snow?",
-   111,
-   1.22
+   "Nearly.",
+   139,
+   0.74
   ],
   "after": [
    1.0,
-   "Is that snow?",
-   116,
-   1.28
-  ]
- },
- {
-  "who": "G",
-  "text": "Only at the top.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "only at the top.",
-   86,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "only at the top.",
-   87,
-   1.18
-  ]
- },
- {
-  "who": "T",
-  "text": "Hey! My wave!",
-  "own_voice": true,
-  "before": [
-   0.61,
-   "Hey, my wave!",
-   330,
-   1.6
-  ],
-  "after": [
-   1.0,
-   "Hey, my wave!",
-   194,
-   1.6
-  ]
- },
- {
-  "who": "G",
-  "text": "He's a local.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "He's a local.",
-   74,
-   1.02
-  ],
-  "after": [
-   1.0,
-   "He's a local.",
-   78,
-   0.9
-  ]
- },
- {
-  "who": "G",
-  "text": "Are we there yet?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Are we there yet?",
-   114,
-   1.12
-  ],
-  "after": [
-   1.0,
-   "Are we there yet?",
-   98,
-   1.12
+   "nearly.",
+   134,
+   0.77
   ]
  },
  {
   "who": "T",
   "text": "Nearly.",
-  "own_voice": false,
+  "own_voice": true,
   "before": [
    1.0,
    "Nearly.",
-   120,
-   0.54
+   95,
+   0.64
   ],
   "after": [
-   0.5,
-   "nearly.",
-   0,
-   0.54
+   1.0,
+   "nearly",
+   131,
+   0.61
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Nearly there.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nearly there.",
+   123,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "Nearly there.",
+   118,
+   0.93
   ]
  },
  {
@@ -106,50 +55,50 @@
   "text": "It's huge!",
   "own_voice": false,
   "before": [
-   0.751,
-   "It's huge.",
-   283,
-   0.86
+   0.754,
+   "It's huge!",
+   282,
+   1.15
   ],
   "after": [
-   0.5,
-   "It's huge.",
-   177,
-   0.86
+   0.6,
+   "It's huge!",
+   376,
+   1.15
   ]
  },
  {
-  "who": "G",
-  "text": "My coffee has bigger waves.",
+  "who": "T",
+  "text": "It's huge!",
   "own_voice": true,
   "before": [
    1.0,
-   "My coffee has bigger waves.",
-   80,
-   2.43
+   "It's huge.",
+   187,
+   1.95
   ],
   "after": [
-   1.0,
-   "My coffee has bigger waves.",
-   79,
-   2.37
+   0.972,
+   "It's huge.",
+   209,
+   1.92
   ]
  },
  {
-  "who": "R",
-  "text": "Getting crowded.",
+  "who": "T",
+  "text": "It's huge! It's huge!",
   "own_voice": true,
   "before": [
-   1.0,
-   "Getting crowded.",
-   131,
-   1.25
+   0.97,
+   "It's huge! It's huge!",
+   210,
+   2.88
   ],
   "after": [
    1.0,
-   "Getting Crowded.",
-   137,
-   1.22
+   "It's huge.  It's huge.",
+   172,
+   2.88
   ]
  }
 ]
