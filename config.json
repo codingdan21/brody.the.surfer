@@ -94,7 +94,7 @@
  "lineup_note": "22 Dec (Daniel): never more than 4-5 films in advance; the next ones are decided from the numbers and comments. Only films listed here (or posted by name) go out; everything else stays on the shelf until it is reworked to the new standard (review/STANDARD-2026-12-22.md).",
  "dates": {
   "m-tiny-ding": "2026-12-22",
-  "m-work": "2026-12-23",
+  "m-tax": "2026-12-23",
   "m-wetsuit-s": "2026-12-24",
   "shark-vlog": "2026-12-25",
   "the-edit": "2026-12-30",
@@ -129,7 +129,7 @@
  "pause_note": "Days on which the automatic post does nothing, because films go out by hand (21 Dec: It Was This Big ~18:30 and Dear Santa ~21:30, both reworked that day, Daniel's wish).",
  "tiktok": {
   "hold": false,
-  "ready": ["m-didnt-see-you", "m-dear-santa", "m-tiny-ding", "m-work", "m-wetsuit-s", "shark-vlog", "m-ironing-board", "m-i-also-surf", "m-spots-cold", "m-slang", "the-edit"],
+  "ready": ["m-didnt-see-you", "m-dear-santa", "m-tiny-ding", "m-tax", "m-wetsuit-s", "shark-vlog", "m-ironing-board", "m-i-also-surf", "m-spots-cold", "m-slang", "the-edit"],
   "mode": "best_first",
   "time": "19:00",
   "min_age_days": 2,
