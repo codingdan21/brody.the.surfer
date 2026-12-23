@@ -330,7 +330,7 @@ def plan_audio(ep):
             track.append((t0 + t, x * l.get("vol", 1)))
             t += len(x) / SR - .3 + l.get("gap", .22)
         if lines: t = lines[-1]["end"]
-        frames = round(max(t + max(s.get("post", .4), .75 if lines else 0), s.get("min", 0)) * FPS)  # room to laugh after the last line
+        frames = round(max(t + max(s.get("post", .4), .75 if lines and not ep.get("tight") else 0), s.get("min", 0)) * FPS)  # room to laugh after the last line
         dur = frames / FPS
         for f in s.get("sfx", []):
             at = f.get("at", 0) + (lines[f["after"]]["end"] if "after" in f else 0)
