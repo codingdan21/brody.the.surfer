@@ -11,6 +11,8 @@ This page wins over everything older in this repository. Where WRITERS-ROOM.md, 
 | **Studio head** (the Claude the owner talks to) | starts the agents, carries results between them, decides ties, talks to the owner, posts after his yes | this page, `config.json`, `posted.json` | skip the consultant |
 | **Owner** (Daniel) | taste and the last word | `review/DANIEL.md`, in his own words | |
 
+**How they are started:** as agents with these names. If a chat does not offer the names (they load only when a chat starts inside this repository), start a general-purpose agent whose first line is: "Your job description is .claude/agents/NAME.md, read it first and follow it completely, and use only the kinds of tools listed in its header."
+
 They are independent on purpose: each starts fresh, reads only its own sources first, and is allowed to disagree. Nobody grades his own work.
 
 ## What we play for (owner, 23 Dec 2026)
