@@ -95,5 +95,109 @@
   ],
   "desc": "Female, 62 years old, strict Scottish primary school teacher shortly before retirement, dry, precise, tired low alto, says terrible things very calmly. Natural, realistic human voice, close studio microphone, no music, no background noise.",
   "text": "Good evening. Please sit down. I have taught at this school for forty years, and I have never written a report like this one."
+ },
+ "T1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 26, extremely exaggerated Californian surfer, lazy stretched vowels, goofy, half asleep, always amazed. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Forty euros! That is, like, basically a career."
+ },
+ "T2": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 27, very thick broad Australian bogan accent, nasal, loud, cheerful and not very clever. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Forty euros! That is, like, basically a career."
+ },
+ "T3": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 27, very strong German accent speaking English, enthusiastic tourist who learned English from surf films, rolling r, hard consonants. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Forty euros! That is, like, basically a career."
+ },
+ "G1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 60, very thick Yorkshire farmer accent from the north of England, low, slow, grumpy, unimpressed. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Nothing. Since May. We're understaffed."
+ },
+ "G2": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 60, very thick Glasgow Scottish accent, gravelly, grumpy, muttering. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Nothing. Since May. We're understaffed."
+ },
+ "M1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 50, very strong Italian accent speaking English, passionate street vendor, sing-song, dramatic. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Ten euros! For you, my friend, twenty."
+ },
+ "M2": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 50, thick old New York Brooklyn gangster accent, nasal, fast, shady. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Ten euros! For you, my friend, twenty."
+ },
+ "H1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 19, squeaky cracking voice, thick American hillbilly accent, slight lisp, wildly over-excited, goofy. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Cowabunga! I bought a surfboard! It came with an iron!"
+ },
+ "K1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 45, small furious man with a very thick Sicilian mafia accent, hoarse whispering godfather who suddenly shouts. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "This sand? Mine. That rock? Mine. You? Also mine."
+ },
+ "K2": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 45, small furious man with a very strong French accent, arrogant, offended, dramatic. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "This sand? Mine. That rock? Mine. You? Also mine."
+ },
+ "I1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 50, very strong German accent speaking English, pedantic tax officer, precise, nasal, joyless, hard consonants. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "You have declared a surfboard. As a child. This is not correct."
+ },
+ "O1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Female, 63, extremely thick Scottish Highland accent, strict old school teacher, rolling r, stern. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "He did not write one single word in the exam."
+ },
+ "B1": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 70, very thick Austrian mountain accent speaking English, tired Father Christmas, deep, cosy, grumbling. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Everybody asks for a barrel. I have a warehouse full of barrels."
  }
 }
