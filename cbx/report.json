@@ -1,257 +1,240 @@
 [
  {
   "who": "T",
-  "text": "That's not a wave. That's a building.",
+  "text": "I can't feel my face.",
   "own_voice": true,
   "before": [
    1.0,
-   "That's not a wave, that's a building.",
-   157,
-   4.86
-  ],
-  "after": [
-   1.0,
-   "That's not a wave, that's a building.",
-   133,
-   4.83
-  ]
- },
- {
-  "who": "G",
-  "text": "You said, the bigger, the better.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You said, the bigger the better.",
-   87,
-   2.85
-  ],
-  "after": [
-   1.0,
-   "You said the bigger, the better.",
-   86,
-   2.85
-  ]
- },
- {
-  "who": "T",
-  "text": "I would like to go home now.",
-  "own_voice": true,
-  "before": [
-   0.948,
-   "I would like to go home now.",
-   217,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "I would like to go home now.",
-   139,
-   1.38
-  ]
- },
- {
-  "who": "S",
-  "text": "Good morning.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Good morning.",
-   102,
-   0.7
-  ],
-  "after": [
-   1.0,
-   "Good morning.",
-   109,
-   0.7
-  ]
- },
- {
-  "who": "T",
-  "text": "Mmm, morning.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mmm morning",
-   108,
+   "I can't feel my face.",
+   104,
    1.57
   ],
   "after": [
    1.0,
-   "Mmm morning",
-   113,
-   1.6
+   "I can't feel my face.",
+   103,
+   1.57
   ]
  },
  {
-  "who": "S",
-  "text": "You are shaking. Is it the cold, or is it me?",
+  "who": "G",
+  "text": "It's an improvement.",
   "own_voice": true,
   "before": [
    1.0,
-   "You are shaking. Is it the cold, or is it me?",
-   85,
-   3.58
+   "It's an improvement.",
+   107,
+   1.86
   ],
   "after": [
    1.0,
-   "You are shaking. Is it the cold or is it me?",
-   102,
-   3.58
+   "It's an improvement.",
+   97,
+   1.86
   ]
  },
  {
-  "who": "T",
-  "text": "Buh, both.",
+  "who": "M",
+  "text": "Hot water bottle. Ten euros.",
   "own_voice": true,
   "before": [
-   0.357,
-   "Bah, both.",
-   0,
-   0.86
-  ],
-  "after": [
-   0.857,
-   "Bah, both.",
-   119,
-   0.86
-  ]
- },
- {
-  "who": "T",
-  "text": "This one is mine!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "This one is mine.",
-   176,
-   0.96
+   0.99,
+   "Hot water bottle, 10 euros.",
+   224,
+   1.76
   ],
   "after": [
    1.0,
-   "This one is mine.",
+   "Hot water bottle, 10 euros",
    120,
-   0.96
+   1.73
   ]
  },
  {
   "who": "T",
-  "text": "Best seat in the house.",
+  "text": "Why is the water brown?",
   "own_voice": true,
   "before": [
    1.0,
-   "Best seat in the house!",
-   181,
-   1.5
+   "Why is the water brown?",
+   114,
+   1.09
   ],
   "after": [
    1.0,
-   "Best seat in the house.",
-   129,
-   1.5
+   "Why is the water brown?",
+   105,
+   1.06
   ]
  },
  {
   "who": "G",
-  "text": "He has been sitting there since Tuesday.",
+  "text": "It's only peat. From the river.",
   "own_voice": true,
   "before": [
-   1.0,
-   "He has been sitting there since Tuesday.",
-   91,
-   2.5
+   0.957,
+   "It's only Pete from the river.",
+   87,
+   2.59
   ],
   "after": [
-   1.0,
-   "He has been sitting there since Tuesday.",
-   92,
-   2.5
+   0.957,
+   "It's only Pete from the river.",
+   77,
+   2.56
   ]
  },
  {
-  "who": "T",
-  "text": "Pumping!",
+  "who": "H",
+  "text": "Cowabunga! It tastes like tea!",
   "own_voice": true,
   "before": [
-   0.857,
-   "PUPPING!",
-   113,
-   1.12
+   0.899,
+   "Colabunga, it tastes like tea!",
+   330,
+   2.18
   ],
   "after": [
-   0.769,
-   "Upping!",
-   118,
-   1.12
+   0.875,
+   "Kalabunga, it tastes like tea!",
+   259,
+   2.14
   ]
  },
  {
   "who": "G",
-  "text": "It's knee high.",
+  "text": "Nobody tell him.",
   "own_voice": true,
   "before": [
    1.0,
-   "It's knee-high.",
-   95,
-   2.08
-  ],
-  "after": [
-   1.0,
-   "It's knee-high.",
+   "Nobody tell him.",
    83,
+   1.28
+  ],
+  "after": [
+   1.0,
+   "Nobody tell him.",
+   84,
+   1.28
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Where's the car?",
+  "own_voice": true,
+  "before": [
+   0.97,
+   "Where's the car?",
+   210,
+   2.05
+  ],
+  "after": [
+   1.0,
+   "Where's the car?",
+   132,
    2.05
   ]
  },
  {
+  "who": "G",
+  "text": "Up there.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Up there.",
+   75,
+   0.9
+  ],
+  "after": [
+   1.0,
+   "Up there.",
+   80,
+   0.86
+  ]
+ },
+ {
   "who": "T",
-  "text": "Pumping!",
+  "text": "One thousand steps. But we made it!",
   "own_voice": true,
   "before": [
-   0.769,
-   "Pompin'",
-   150,
-   0.61
-  ],
-  "after": [
-   0.769,
-   "Pumbin'",
+   1.0,
+   "One thousand steps, but we made it.",
    106,
+   2.94
+  ],
+  "after": [
+   1.0,
+   "One thousand steps, but we made it.",
+   133,
+   2.98
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Where is your board?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Where is your board?",
+   86,
+   1.5
+  ],
+  "after": [
+   1.0,
+   "Where is your board?",
+   90,
+   1.47
+  ]
+ },
+ {
+  "who": "T",
+  "text": "In the car.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "in the car.",
+   96,
    0.64
+  ],
+  "after": [
+   1.0,
+   "in the car.",
+   96,
+   0.61
   ]
  },
  {
   "who": "G",
-  "text": "My bathtub has bigger waves.",
+  "text": "That's not a wave. That's the crab.",
   "own_voice": true,
   "before": [
-   1.0,
-   "My bathtub has bigger waves.",
-   103,
-   2.46
+   0.962,
+   "Ah, that's not a wave. That's the crab.",
+   139,
+   3.23
   ],
   "after": [
-   0.933,
-   "My bathtub has bigger ways",
-   92,
-   2.46
+   0.962,
+   "Uh, that's not a wave. That's the crab.",
+   93,
+   3.23
   ]
  },
  {
-  "who": "G",
-  "text": "It's pumping.",
+  "who": "K",
+  "text": "I am the wave.",
   "own_voice": true,
   "before": [
    1.0,
-   "It's pumping.",
-   105,
-   1.06
+   "I am the wave.",
+   217,
+   1.41
   ],
   "after": [
    1.0,
-   "It's pumping.",
-   83,
-   1.06
+   "I am the wave.",
+   186,
+   1.38
   ]
  }
 ]
