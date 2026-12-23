@@ -79,7 +79,11 @@
    "instagram",
    "youtube"
   ],
-  "tiktok_cancelled": "9476f0c303a54a58962c6eb5fffbfa4c"
+  "tiktok_cancelled": "9476f0c303a54a58962c6eb5fffbfa4c",
+  "tiktok": "2026-12-23",
+  "vidiq_tiktok": {
+   "post": "67b0ec8a-ccca-461a-a8e6-b2004a204d18"
+  }
  },
  {
   "name": "m-spots",
@@ -119,5 +123,18 @@
    "instagram",
    "youtube"
   ]
+ },
+ {
+  "name": "m-tax",
+  "date": "2026-12-23",
+  "request_id": null,
+  "platforms": [
+   "instagram",
+   "youtube"
+  ],
+  "vidiq": {
+   "post": "ef86849d-3fa4-4a6c-a6ee-2527f019c8c2",
+   "youtube": "8sg1c_XyKuM"
+  }
  }
 ]

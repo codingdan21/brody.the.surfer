@@ -225,7 +225,8 @@ if __name__ == "__main__":
                 print(f"== TikTok: {d['name']} {d['tiktok']} ({d['tiktok_request'][:8]})")
                 status(d["tiktok_request"], wait=60)
         for d in json.loads(DONE.read_text("utf-8"))[-4:]:  # the last films, with their reposts
-            for rid in [d["request_id"]] + [r["request_id"] for r in d.get("reposts", [])]:
+            if d.get("vidiq"): print(f"== {d['name']} {d['date']} went out through vidIQ")
+            for rid in filter(None, [d.get("request_id")] + [r["request_id"] for r in d.get("reposts", [])]):
                 print(f"== {d['name']} {d['date']} ({rid[:8]})")
                 status(rid, wait=30)
     elif "--days" in sys.argv:  # reserve for the timers: today and the next days in one go

@@ -9,6 +9,8 @@ ROOT = Path(__file__).parent
 name = sys.argv[1]
 done = json.loads((ROOT / "posted.json").read_text("utf-8"))
 entry = next(d for d in reversed(done) if d["name"] == name)
+if not entry.get("request_id"):
+    sys.exit("This one went out through vidIQ: Claude cancels or hides it there.")
 user, platforms = find_profile()
 gone = []
 for p in ("youtube", "facebook", "x", "bluesky", "linkedin"):
