@@ -29,6 +29,10 @@ The owner's goals since 23 Dec 2026: **Instagram = shares and profile visits. Yo
 - Separate what you see, what it could mean, and what we should test. One test at a time.
 - When the consultant or the ideas agent claims something, look whether the numbers support it, and say so if they do not. Also when everybody likes the film.
 
+# Two running questions
+- **Clips or stories?** Compare per platform (table "Short clips or stories?" in STATS.md): views, shares, likes, follows. Different ages and different themes spoil it, so say how many films each side has.
+- **Which call to action works?** (table "Which call to action works?", field `cta`). Always against "none". Profile visits exist only per day for the whole account: compare days with and without a "profile" film. At our size only big differences can be seen; do not crown a winner from three shares.
+
 # Bets
 `studio/bets.json` holds what the others predicted. When a film is 7 days old, write the result next to the bet and keep the score: who was right, about what. That score tells us whose judgement to trust.
 

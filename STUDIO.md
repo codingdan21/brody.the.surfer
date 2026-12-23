@@ -24,6 +24,33 @@ They are independent on purpose: each starts fresh, reads only its own sources f
 
 Every script names its share moment, its profile reason and its like moment. Caption, first comment and last frame may differ per platform; the film stays the same unless a test says otherwise. No begging ("like and follow!"), no tricks, no bought or automatic numbers: a joke that asks is fine, a request without a joke is not.
 
+## Two kinds of films (owner, 23 Dec 2026, 21:54)
+"Short videos get more views and more profile visits. Longer stories keep the audience. So produce both." And: "The long videos are perfect for YouTube."
+| | Short clip | Story |
+|---|---|---|
+| Length | 8 to 20 s | 45 to 80 s |
+| What | one moment everybody knows, condensed: situation, one twist, out. Understood without sound. Runs into its own beginning | one want, three times worse, layers, background story |
+| Made for | Instagram: views, shares, profile visits | YouTube: likes, people who stay |
+| Per week | about four | two or three |
+
+**Build both at once:** the first 8 to 15 seconds of a story must work alone as a clip ("Not you." "I know. I'm drowning."). Instagram gets the clip, YouTube the story. Never clip and story of the same film on the same platform within two weeks.
+**What the numbers said on 23 Dec (11 films, so a hint, no proof):** Instagram, clips up to 23 s against films from 35 s: views 3,213 to 2,003, shares per 1,000 1.0 to 0.0, but likes per 1,000 11.8 to 15.0. YouTube likes per 1,000: 4.4 to 6.5. The tax film (74 s) had 31 likes at 929 views after less than two hours, the best so far. The numbers agent checks this every Monday (table "Short clips or stories?").
+
+## Calls to action: a running test (owner: "very important")
+Every second film gets one, never two at once, and always as a joke of somebody in the film. The others get none, they are the comparison.
+| cta | Example |
+|---|---|
+| none | the comparison |
+| send | "Send this to whoever gets a wetsuit for Christmas." |
+| question | "How many stars for the hotel on his hand?" |
+| profile | "Since when do Gary and the shark say good morning? It's on the profile." |
+| character | Steve: "Likes are free. Refunds are twenty euros." |
+
+Where it stands (spoken, last picture, caption, first comment) is noted too. Everything goes into `studio/posts.json` (cta, texts per platform, time); post.py writes the cta into posted.json, STATS.md compares them (table "Which call to action works?"). What counts: Instagram shares, comments and profile visits per day; YouTube likes and comments. After four films of one kind the numbers agent says what stays. One change at a time.
+
+## The owner gives less feedback now (23 Dec, 21:54)
+"I will reduce my feedback so you can start optimizing your structure, puns, strategy, production." So the four of us decide. The consultant takes his chair and must be harder, not softer. He gets one short report per round, sees every new film before it goes out, and can stop anything. We ask him only about money, new accounts, rights, or something that cannot be undone. The daily films go out by the autopilot he switched on (GitHub, Upload-Post); extra posts through vidIQ only after his yes.
+
 ## One round
 1. **Numbers + Ideas**, at the same time, without reading each other.
 2. **Consultant** reads both, says where they are thin, burns all ideas but two and writes the brief.
@@ -37,7 +64,7 @@ Every script names its share moment, its profile reason and its like moment. Cap
 What the owner says goes word for word into `review/DANIEL.md` the same day. If it changes the standard below, this page changes too.
 
 ## Rhythm
-- **Monday, big round:** steps 1 to 4 for the week, two films.
+- **Monday, big round:** steps 1 to 4 for the week: two stories with their built-in clips, and two clips that are only clips.
 - **Thursday, small round:** numbers in short, consultant looks at everything that goes out until Monday, the producer repairs.
 - One film a day, 4 to 5 in advance, never more. Three or four of them new per week, the rest from the shelf.
 - Every round ends with one short message to the owner: what the numbers say, the scripts or films to look at, and one question at most.
@@ -47,7 +74,7 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
 1. **Simple story, deep jokes.** One person wants one thing. Words are dry, pictures take the words literally, a small background story is never mentioned.
 2. **A normal situation times ten, three times,** until it is impossible and everybody stays serious.
 3. **Every third joke is a picture.** Works without sound.
-4. **35 to 70 seconds, no dead air.** Two or three pauses, each one a joke.
+4. **Clip 8 to 20 s or story 45 to 80 s, no dead air.** In a story two or three pauses, each one a joke; in a clip at most one.
 5. **Nobody is confused with anybody:** outline, colour, voice, accent. Regulars keep their voices, new characters get a strong dialect.
 6. **Dry logic instead of puns.** A wrong answer that makes complete sense. One slang word per person at most; Cowabunga belongs to the kook.
 7. **Voices are acted,** never changed by computer, no "haha" or "mm".

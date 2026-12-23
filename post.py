@@ -78,7 +78,24 @@ def build(ep, user, platforms):
             ("media_type", "REELS"), ("thumb_offset", "1100"), ("cover_timestamp", "1100"), ("is_ai_generated", "true"),
             ("categoryId", "23"), ("defaultLanguage", "en"), ("defaultAudioLanguage", "en"), ("async_upload", "true")]
     data += [("tags[]", t) for t in yt_tags(ep)] + [("platform[]", p) for p in platforms]
-    return data + ([("first_comment", ep["comment"])] if ep.get("comment") else [])
+    data += [("first_comment", ep["comment"])] if ep.get("comment") else []
+    own = posts().get(ep["name"], {})  # studio/posts.json: own texts per platform
+    for p in ("instagram", "youtube", "tiktok"):
+        o = own.get(p, {})
+        if o.get("text"):
+            t = f"{o['text']}\n\n{' '.join(tags)}"
+            data = [x for x in data if x[0] != "youtube_description"] if p == "youtube" else data
+            data.append(({"instagram": "instagram_description", "youtube": "youtube_description", "tiktok": "tiktok_title"}[p], t))
+        if o.get("title") and p == "youtube":
+            data = [x for x in data if x[0] != "youtube_title"] + [("youtube_title", f"{o['title']} 🏄 #shorts"[:100])]
+        if o.get("comment"):
+            data.append((f"{p}_first_comment", o["comment"]))
+    return data
+
+
+def posts():
+    f = ROOT / "studio" / "posts.json"
+    return json.loads(f.read_text("utf-8")) if f.exists() else {}
 
 
 def send(ep, data):
@@ -195,6 +212,7 @@ def main(now, dry, ahead=0, film=None):
         slots = []  # a holiday film goes out that evening and stays out of the time test
     if slots and not now:  # time test: rotate through the slots, so every time gets every kind of film
         clock = slots[sum(1 for d in done if d.get("slot")) % len(slots)]
+    clock = posts().get(ep["name"], {}).get("time", clock)
     hour, minute = map(int, clock.split(":"))
     when = today.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(hours=hour, minutes=minute)  # 25:30 = 01:30 the next night
     late = when < today + dt.timedelta(minutes=10)
@@ -211,7 +229,7 @@ def main(now, dry, ahead=0, film=None):
     if not r.ok:
         return
     request_id = r.json().get("request_id")
-    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, "seconds": ep.get("seconds"), **({"slot": clock} if slots and not now else {})}], indent=1), "utf-8")
+    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, "seconds": ep.get("seconds"), "cta": posts().get(ep["name"], {}).get("cta", "none"), **({"slot": clock} if slots and not now else {})}], indent=1), "utf-8")
     if request_id and (now or late):
         status(request_id)
     if len(ready) == 4 and os.environ.get("GITHUB_REPOSITORY"):

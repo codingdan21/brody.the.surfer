@@ -1,1 +1,202 @@
-[]
+[
+ {
+  "key": "36c672aeb874d7e7",
+  "who": "G",
+  "text": "Morning.",
+  "speed": 1.0,
+  "act": "dry, but for once almost warm, greeting an old friend",
+  "feel": 0.3
+ },
+ {
+  "key": "f9357f2741980cc4",
+  "who": "T",
+  "text": "Morning, Gary!",
+  "speed": 1.0,
+  "feel": 0.9,
+  "act": "overjoyed, far too loud, he has waited years for this"
+ },
+ {
+  "key": "03df24871cfd9a32",
+  "who": "G",
+  "text": "Not you.",
+  "speed": 0.9,
+  "feel": 0.15,
+  "act": "bone dry, flat, final, not unkind, looking past him"
+ },
+ {
+  "key": "61940603e8ace857",
+  "who": "S",
+  "text": "Morning, Gary.",
+  "speed": 0.97,
+  "feel": 0.3,
+  "act": "calm, warm, extremely polite, greeting an old friend"
+ },
+ {
+  "key": "165219b0b95b91fe",
+  "who": "T",
+  "text": "I know. I'm drowning.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "casual, a little too relaxed, quickly covering up an embarrassing moment"
+ },
+ {
+  "key": "9e4c6603c6d58597",
+  "who": "G",
+  "text": "You're standing.",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "bone dry, flat, simply stating a fact"
+ },
+ {
+  "key": "7e9832a58854b19a",
+  "who": "T",
+  "text": "Barely.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "slow and clear, quietly brave, sticking to his lie"
+ },
+ {
+  "key": "8afde8c922bfd899",
+  "who": "A",
+  "text": "How deep?",
+  "speed": 1.1016000000000001,
+  "feel": 0.6,
+  "act": "cheerful and brisk, a professional at work, clearly spoken, as if asking about the weather"
+ },
+ {
+  "key": "b302208694c4a611",
+  "who": "T",
+  "text": "Ankle.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "slow and clear, helpful, like telling somebody his shoe size"
+ },
+ {
+  "key": "d2fd702193f3a6ab",
+  "who": "A",
+  "text": "One or both?",
+  "speed": 1.08,
+  "feel": 0.6,
+  "act": "cheerful and practical, every word clearly spoken, like asking how many sugars in the tea"
+ },
+ {
+  "key": "eee4bf9163d35aad",
+  "who": "T",
+  "text": "Both.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "slow and clear, careful, he had to look down and count"
+ },
+ {
+  "key": "209894881a76acb8",
+  "who": "A",
+  "text": "Both! Send everything.",
+  "speed": 1.1340000000000001,
+  "feel": 0.75,
+  "act": "loud into a telephone, thrilled, the best day of his year, clearly spoken"
+ },
+ {
+  "key": "599420e4a21a8b2d",
+  "who": "A",
+  "text": "I can't get him up.",
+  "speed": 1.1016000000000001,
+  "feel": 0.6,
+  "act": "cheerful, a little strained from pulling, not worried at all"
+ },
+ {
+  "key": "da74efe504e58eb6",
+  "who": "G",
+  "text": "He's up.",
+  "speed": 0.92,
+  "feel": 0.15,
+  "act": "bone dry, flat, slow, watching a lift go past"
+ },
+ {
+  "key": "e0dd2d35e4a21e63",
+  "who": "A",
+  "text": "Time of death?",
+  "speed": 1.08,
+  "feel": 0.5,
+  "act": "friendly and polite, in a good mood, clearly spoken, like asking somebody for the time"
+ },
+ {
+  "key": "54d43fe8b9ab73b0",
+  "who": "T",
+  "text": "Ten past nine.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "helpful, precise, reading it from his watch, no sadness at all"
+ },
+ {
+  "key": "6c091f742c2d00f9",
+  "who": "A",
+  "text": "Cheers.",
+  "speed": 1.0584,
+  "feel": 0.5,
+  "act": "slow and clear, cheerful, casual, like thanking somebody for a pen"
+ },
+ {
+  "key": "fbab3b1478d36d13",
+  "who": "A",
+  "text": "Did you know him?",
+  "speed": 1.08,
+  "feel": 0.4,
+  "act": "quiet and low at a funeral, but still in a good mood, clearly spoken"
+ },
+ {
+  "key": "fcdf33ee77bf05d1",
+  "who": "F",
+  "text": "He waved at me once.",
+  "speed": 0.8280000000000001,
+  "feel": 0.45,
+  "act": "quiet, slow, deeply moved, holding back the tears"
+ },
+ {
+  "key": "d7ef6d6b0a4a3852",
+  "who": "G",
+  "text": "I've lost my best friend.",
+  "speed": 0.92,
+  "feel": 0.25,
+  "act": "bone dry, solemn at a lectern, for him this is a breakdown"
+ },
+ {
+  "key": "6659f10cf1c1a14f",
+  "who": "T",
+  "text": "I'm right here, Gary.",
+  "speed": 0.97,
+  "feel": 0.7,
+  "act": "tearful, touched and hurt at the same time, quiet"
+ },
+ {
+  "key": "224d93069dade457",
+  "who": "G",
+  "text": "Thumbs exist.",
+  "speed": 0.92,
+  "feel": 0.15,
+  "act": "bone dry, flat, not looking at him"
+ },
+ {
+  "key": "72cb65278baa6a1b",
+  "who": "P",
+  "text": "Morning!",
+  "speed": 1.0,
+  "feel": 0.6,
+  "act": "jovial and booming, slow and clear, delighted that somebody greets him"
+ },
+ {
+  "key": "4b21bd69792b2745",
+  "who": "G",
+  "text": "That's a statue.",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "bone dry, flat, simply stating a fact"
+ },
+ {
+  "key": "4ecd9dfa4f34e855",
+  "who": "P",
+  "text": "I know. I'm hitch-hiking.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "casual, a little too relaxed, quickly covering up an embarrassing moment, still jovial"
+ }
+]

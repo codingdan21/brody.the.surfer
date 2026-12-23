@@ -48,7 +48,7 @@ def main(today=None):
             if e.get("day7") and c.get("seconds"):
                 name = next(n for n, a, b in GROUPS[c.get("kind", "story")] if a <= c["seconds"] <= b)
                 week.setdefault((p, c.get("kind", "story"), name), []).append(e["day7"])
-                for label, key in (("angle", c.get("angle") or "before angles"), ("time", d.get("slot") or "fixed time"), ("opening", "hook" if c.get("hook") else "title card"), ("series", "two-part story" if "(Part" in c.get("title", "") else "single film")):
+                for label, key in (("angle", c.get("angle") or "before angles"), ("time", d.get("slot") or "fixed time"), ("opening", "hook" if c.get("hook") else "title card"), ("format", "short clip (up to 25 s)" if c["seconds"] <= 25 else "story (over 25 s)"), ("cta", d.get("cta") or "not noted"), ("series", "two-part story" if "(Part" in c.get("title", "") else "single film")):
                     other.setdefault((label, p, c.get("kind", "story"), key), []).append(e["day7"])
     L += ["", "Plays per person above 1 = people watch it again or let it loop.", "", "## Which length works?", "Numbers after 7 days, always the middle film of the group (so one lucky hit does not decide). Compare only inside one platform and one kind. Fewer than 4 films: too early to say.", "",
           "| Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Seconds watched (middle) | Enough? |", "|" + "---|" * 8]
@@ -59,13 +59,13 @@ def main(today=None):
                 if M:
                     sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]
                     L.append(f"| {p} | {k} | {n} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {statistics.median(m.get('avg_watch_seconds') or 0 for m in M):.0f} | {'yes' if len(M) >= 4 else 'too early'} |")
-    for label, title in (("opening", "Which opening works? (skipped = swiped away in the first seconds, lower is better)"), ("angle", "Relatable or absurd?"), ("time", "Which posting time works? (German time; 25:30 = 01:30 next night)"), ("series", "Do two-part stories work? (Part 1 + Part 2 against single films)")):
+    for label, title in (("format", "Short clips or stories?"), ("cta", "Which call to action works? (none = the comparison)"), ("opening", "Which opening works? (skipped = swiped away in the first seconds, lower is better)"), ("angle", "Relatable or absurd?"), ("time", "Which posting time works? (German time; 25:30 = 01:30 next night)"), ("series", "Do two-part stories work? (Part 1 + Part 2 against single films)")):
         rows = [(k, M) for k, M in other.items() if k[0] == label]
         if rows:
-            L += ["", f"## {title}", "", "| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |", "|" + "---|" * 8]
+            L += ["", f"## {title}", "", "| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |", "|" + "---|" * 10]
             for (_, p, k, key), M in sorted(rows):
                 sh = [1000 * (m.get("shares") or 0) / m["views"] for m in M if m.get("views")]; sk = [m["reels_skip_rate"] for m in M if m.get("reels_skip_rate") is not None]
-                L.append(f"| {p} | {k} | {key} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {f'{statistics.median(sk):.1f}' if sk else ''} | {'yes' if len(M) >= 4 else 'too early'} |")
+                L.append(f"| {p} | {k} | {key} | {len(M)} | {statistics.median(m.get('views') or 0 for m in M):g} | {statistics.median(sh) if sh else 0:.1f} | {statistics.median(1000 * (m.get('likes') or 0) / m['views'] for m in M if m.get('views')) if sh else 0:.1f} | {statistics.median(m.get('comments') or 0 for m in M):g} | {f'{statistics.median(sk):.1f}' if sk else ''} | {'yes' if len(M) >= 4 else 'too early'} |")
     store.write_text(json.dumps(S, indent=1), "utf-8")
     (ROOT / "STATS.md").write_text("\n".join(L) + "\n", "utf-8")
     print("\n".join(L))

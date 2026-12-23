@@ -47,3 +47,5 @@
 - "Our content should be crazy and go completely wild, fast hilarious."
 - "It feels like you don't have an idea for great content."
 - 21:48, about tonight's work: "It's great. Soundboard might be too redundant. But I love the rest. Keep that but adjust in the future."
+- 21:54: "I feel like short videos get liked more and get more views and give more profile visits. Longer stories probably keep the audience. So produce both, relatable very condensed clips and our stories. I will reduce my feedback with you so you can start optimizing your structure, puns, strategy, production. One very important thing: start building in different calls to action every now and then and check if they increase interaction with the videos and the channel."
+- 21:55: "The long videos are perfect for YouTube!!! Already got the most likes on today's video!!"

@@ -25,7 +25,7 @@ Line people quote = caption: / Question for the comments:
 Instagram, share moment (who sends it to whom, at which second): / reason to visit the profile:
 YouTube, like moment (the last laugh, and the dry reason to like):
 ```
-Mark every impossible moment with !! : at least one every 5 seconds, the maddest in the last third. Aim for 35 to 70 seconds. Write lines that are quick to say. Then do the second draft yourself before you hand over: strike the weakest third.
+Two kinds (STUDIO.md): a short clip of 8 to 20 s, or a story of 45 to 80 s whose first 8 to 15 s also work alone as a clip. Say where the clip ends. Name the call to action the film tests, or "none". Mark every impossible moment with !! : at least one every 5 seconds, the maddest in the last third. Write lines that are quick to say. Then do the second draft yourself before you hand over: strike the weakest third.
 
 When the consultant sends it back, change the thing, not the wording. If you think he is wrong, say why in one line under "I kept this because" and keep it. Being talked into a worse film is also a mistake.
 

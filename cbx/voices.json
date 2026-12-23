@@ -199,5 +199,23 @@
   ],
   "desc": "Male, 70, very thick Austrian mountain accent speaking English, tired Father Christmas, deep, cosy, grumbling. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
   "text": "Everybody asks for a barrel. I have a warehouse full of barrels."
+ },
+ "A": {
+  "same_as": "T2",
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 27, very thick broad Australian bogan accent, nasal, loud, cheerful and not very clever. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Forty euros! That is, like, basically a career."
+ },
+ "F": {
+  "same_as": "G1",
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 60, very thick Yorkshire farmer accent from the north of England, low, slow, grumpy, unimpressed. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Nothing. Since May. We're understaffed."
  }
 }

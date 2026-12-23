@@ -1,0 +1,22 @@
+{
+ "_note": "Texts per platform, time and call to action (cta) for a film. Everything is optional; what is missing comes from fertig/NAME.json. cta: none, send, question, profile, character. post.py reads this when it hands a film over and writes cta into posted.json.",
+ "m-tax": {
+  "cta": "question"
+ },
+ "m-wetsuit-s": {
+  "cta": "send",
+  "time": "12:00",
+  "instagram": {
+   "text": "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁",
+   "comment": "Same man who gave Brody's board a tiny ding on Tuesday. Same gull who sold the fin. It's all on our profile. 🎩"
+  },
+  "youtube": {
+   "title": "Man: L. Wetsuit: S.",
+   "text": "He looks like a sausage in cling film. 🌭 But it was on sale.",
+   "comment": "Likes are free. Refunds are twenty euros. (Steve) 🎩"
+  }
+ },
+ "m-ironing-board": {
+  "cta": "none"
+ }
+}
