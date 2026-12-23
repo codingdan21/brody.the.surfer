@@ -51,3 +51,4 @@
 - 21:55: "The long videos are perfect for YouTube!!! Already got the most likes on today's video!!"
 - 22:20: "Can you produce a video similar to the nazare one? This was the best. But apply our new standards but keep it short."
 - 22:22: "Less seagull in the future. More bodyboard and Brody as duo. And other stereotype surfers."
+- 23:11, about the pictures of the short spots film (ski lift at Nazaré, surfer in the coffee): "Great potential, you're cooking!! Use that for tomorrow."

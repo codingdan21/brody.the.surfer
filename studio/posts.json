@@ -7,7 +7,7 @@
   "cta": "send",
   "time": "12:00",
   "instagram": {
-   "text": "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁",
+   "text": "“...It's fine.” Send this to whoever got a wetsuit for Christmas. Before they cut the label off. 🎁",
    "comment": "Same man who gave Brody's board a tiny ding on Tuesday. Same gull who sold the fin. It's all on our profile. 🎩"
   },
   "youtube": {
@@ -18,5 +18,18 @@
  },
  "m-ironing-board": {
   "cta": "none"
+ },
+ "m-spots-short": {
+  "cta": "profile",
+  "time": "12:00",
+  "instagram": {
+   "text": "“My coffee has bigger waves.” ☕ Nazaré, second attempt. The first one lasted seven words. It's on our profile.",
+   "comment": "I told him to bring a jacket. (Gary)"
+  },
+  "youtube": {
+   "title": "What it's like to surf... with coffee",
+   "text": "Nazaré, Cloud 9, Chicama, and the one you drive to every morning anyway. The first attempt at Nazaré lasted seven words. It's on this channel.",
+   "comment": "“Getting crowded.” Population of the cup: one."
+  }
  }
 }
