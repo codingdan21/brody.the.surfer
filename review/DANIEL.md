@@ -52,3 +52,4 @@
 - 22:20: "Can you produce a video similar to the nazare one? This was the best. But apply our new standards but keep it short."
 - 22:22: "Less seagull in the future. More bodyboard and Brody as duo. And other stereotype surfers."
 - 23:11, about the pictures of the short spots film (ski lift at Nazaré, surfer in the coffee): "Great potential, you're cooking!! Use that for tomorrow."
+- 23:32, about the finished 16 s coffee film: "It's a bit too fast to follow. But great."

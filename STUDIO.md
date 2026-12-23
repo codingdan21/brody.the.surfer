@@ -70,7 +70,8 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
 - Every round ends with one short message to the owner: what the numbers say, the scripts or films to look at, and one question at most.
 
 ## The standard today (the newest verdicts, contradictions sorted out)
-0. **Crazy, completely wild, fast, hilarious** (owner, 23 Dec, 20:20). The world goes completely mad, the people in it stay completely dry. Something new and impossible at least every 5 seconds, a cut every 1.5 to 3 seconds, and the last third is the maddest. If the film could happen in real life, it is not finished.
+0. **Crazy, completely wild, fast, hilarious** (owner, 23 Dec, 20:20). The world goes completely mad, the people in it stay completely dry. Something new and impossible at least every 5 seconds, a cut every 2 to 4 seconds (within one place also faster), and the last third is the maddest. If the film could happen in real life, it is not finished.
+0a. **Wild, but you can follow it** (owner, 23 Dec, 23:32, about the 16 s coffee film: "It's a bit too fast to follow. But great."). First the eye, then the ear: every new place is on screen for 0.6 to 0.8 s before anybody speaks, about 0.35 s between two people, about 0.4 s after the joke before the cut. A new place with a line and an answer needs about 3.5 to 4 s. A picture without words needs at least 0.9 s. Dead air is still forbidden: this is time to look, something moves in it.
 1. **Simple story, deep jokes.** One person wants one thing. Words are dry, pictures take the words literally, a small background story is never mentioned.
 2. **A normal situation times ten, three times,** until it is impossible and everybody stays serious.
 3. **Every third joke is a picture.** Works without sound.
