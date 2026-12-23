@@ -1,240 +1,529 @@
 [
  {
   "who": "T",
-  "text": "I can't feel my face.",
+  "text": "Why is he so quiet?",
   "own_voice": true,
   "before": [
    1.0,
-   "I can't feel my face.",
-   104,
-   1.57
-  ],
-  "after": [
-   1.0,
-   "I can't feel my face.",
-   103,
-   1.57
-  ]
- },
- {
-  "who": "G",
-  "text": "It's an improvement.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's an improvement.",
-   107,
-   1.86
-  ],
-  "after": [
-   1.0,
-   "It's an improvement.",
-   97,
-   1.86
-  ]
- },
- {
-  "who": "M",
-  "text": "Hot water bottle. Ten euros.",
-  "own_voice": true,
-  "before": [
-   0.99,
-   "Hot water bottle, 10 euros.",
-   224,
-   1.76
-  ],
-  "after": [
-   1.0,
-   "Hot water bottle, 10 euros",
-   120,
+   "Why is he so quiet?",
+   122,
    1.73
+  ],
+  "after": [
+   1.0,
+   "Why is he so quiet?",
+   100,
+   1.66
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Cowabunga.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Cowabunga!",
+   281,
+   0.74
+  ],
+  "after": [
+   0.632,
+   "Hellabunga!",
+   234,
+   0.74
   ]
  },
  {
   "who": "T",
-  "text": "Why is the water brown?",
+  "text": "Is he okay?",
   "own_voice": true,
   "before": [
    1.0,
-   "Why is the water brown?",
-   114,
-   1.09
+   "Is he okay?",
+   144,
+   0.74
   ],
   "after": [
    1.0,
-   "Why is the water brown?",
-   105,
-   1.06
+   "Is he okay?",
+   124,
+   0.77
   ]
  },
  {
   "who": "G",
-  "text": "It's only peat. From the river.",
+  "text": "Ask me again in June.",
   "own_voice": true,
   "before": [
-   0.957,
-   "It's only Pete from the river.",
-   87,
-   2.59
+   1.0,
+   "Ask me again in June.",
+   101,
+   1.82
   ],
   "after": [
-   0.957,
-   "It's only Pete from the river.",
-   77,
+   1.0,
+   "Ask me again in June.",
+   89,
+   1.79
+  ]
+ },
+ {
+  "who": "T",
+  "text": "It's Tuesday. Why is everybody here?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It's Tuesday. Why is everybody here?",
+   176,
+   2.53
+  ],
+  "after": [
+   1.0,
+   "It's Tuesday, why is everybody here?",
+   173,
+   2.5
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Working.",
+  "own_voice": true,
+  "before": [
+   0.973,
+   "working",
+   68,
+   0.61
+  ],
+  "after": [
+   1.0,
+   "Working",
+   82,
+   0.61
+  ]
+ },
+ {
+  "who": "T",
+  "text": "What do you do for work, Gary?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "What do you do for work, Gary?",
+   145,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "What do you do for work, Gary?",
+   109,
+   1.15
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Things.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Things.",
+   76,
+   0.8
+  ],
+  "after": [
+   1.0,
+   "Things.",
+   81,
+   0.77
+  ]
+ },
+ {
+  "who": "T",
+  "text": "What things?!",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "What things?",
+   162,
+   1.22
+  ],
+  "after": [
+   0.842,
+   "What dings?",
+   117,
+   1.22
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Different things.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "different things.",
+   80,
+   1.54
+  ],
+  "after": [
+   1.0,
+   "different things.",
+   79,
+   1.54
+  ]
+ },
+ {
+  "who": "T",
+  "text": "And you, Steve?",
+  "own_voice": true,
+  "before": [
+   0.94,
+   "And you, Steve?",
+   220,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "And you, Steve.",
+   129,
+   0.9
+  ]
+ },
+ {
+  "who": "M",
+  "text": "Import. Export.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Import. Export.",
+   102,
+   2.05
+  ],
+  "after": [
+   0.5,
+   "Import. Export.",
+   401,
+   2.05
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Import of what?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Import of what?",
+   135,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "Import of what?",
+   114,
+   1.12
+  ]
+ },
+ {
+  "who": "M",
+  "text": "Ten euros.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "10 Euros",
+   202,
+   0.86
+  ],
+  "after": [
+   0.625,
+   "€10.",
+   120,
+   0.8
+  ]
+ },
+ {
+  "who": "L",
+  "text": "I work from home!",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "I work from home!",
+   280,
+   0.99
+  ],
+  "after": [
+   0.634,
+   "I read from home!",
+   392,
+   0.96
+  ]
+ },
+ {
+  "who": "T",
+  "text": "This is a beach!",
+  "own_voice": true,
+  "before": [
+   0.962,
+   "This is a beach.",
+   213,
+   1.47
+  ],
+  "after": [
+   1.0,
+   "This is a beach.",
+   157,
+   1.47
+  ]
+ },
+ {
+  "who": "L",
+  "text": "Yes. Home.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Yes, home.",
+   256,
+   1.82
+  ],
+  "after": [
+   0.939,
+   "Yes, home.",
+   352,
+   1.86
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Human resources.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Human Resources",
+   84,
+   1.25
+  ],
+  "after": [
+   1.0,
+   "human resources.",
+   107,
+   1.31
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Next question.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Next question.",
+   165,
+   0.96
+  ],
+  "after": [
+   1.0,
+   "Next question.",
+   126,
+   0.96
+  ]
+ },
+ {
+  "who": "K",
+  "text": "I am the economy.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I am the economy.",
+   210,
+   1.15
+  ],
+  "after": [
+   0.975,
+   "I AM THE ECONOMY!",
+   250,
+   1.18
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Yes, boss! I'm at my desk!",
+  "own_voice": true,
+  "before": [
+   0.939,
+   "Yes, boss! I'm at my desk!",
+   331,
+   2.56
+  ],
+  "after": [
+   1.0,
+   "Yes, boss! I'm at my desk!",
+   285,
    2.56
   ]
  },
  {
   "who": "H",
-  "text": "Cowabunga! It tastes like tea!",
+  "text": "That was the printer.",
   "own_voice": true,
   "before": [
-   0.899,
-   "Colabunga, it tastes like tea!",
-   330,
-   2.18
+   0.974,
+   "That was the printer!",
+   313,
+   1.73
   ],
   "after": [
-   0.875,
-   "Kalabunga, it tastes like tea!",
-   259,
-   2.14
+   1.0,
+   "That was the printer.",
+   233,
+   1.66
   ]
  },
  {
   "who": "G",
-  "text": "Nobody tell him.",
+  "text": "He got promoted twice.",
   "own_voice": true,
   "before": [
    1.0,
-   "Nobody tell him.",
-   83,
-   1.28
+   "He got promoted twice.",
+   91,
+   1.66
   ],
   "after": [
    1.0,
-   "Nobody tell him.",
-   84,
-   1.28
+   "He got promoted twice.",
+   81,
+   1.66
   ]
  },
  {
   "who": "T",
-  "text": "Where's the car?",
+  "text": "So nobody here has a real job?!",
   "own_voice": true,
   "before": [
-   0.97,
-   "Where's the car?",
-   210,
-   2.05
+   0.951,
+   "So nobody here has a real job?",
+   216,
+   1.98
   ],
   "after": [
    1.0,
-   "Where's the car?",
-   132,
-   2.05
-  ]
- },
- {
-  "who": "G",
-  "text": "Up there.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Up there.",
-   75,
-   0.9
-  ],
-  "after": [
-   1.0,
-   "Up there.",
-   80,
-   0.86
-  ]
- },
- {
-  "who": "T",
-  "text": "One thousand steps. But we made it!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "One thousand steps, but we made it.",
-   106,
-   2.94
-  ],
-  "after": [
-   1.0,
-   "One thousand steps, but we made it.",
+   "So nobody here has a real job?",
    133,
-   2.98
+   2.02
   ]
  },
  {
   "who": "G",
-  "text": "Where is your board?",
+  "text": "And what do you do?",
   "own_voice": true,
   "before": [
    1.0,
-   "Where is your board?",
-   86,
-   1.5
+   "And what do you do?",
+   87,
+   1.98
   ],
   "after": [
    1.0,
-   "Where is your board?",
-   90,
-   1.47
+   "And what do you do?",
+   83,
+   1.54
   ]
  },
  {
   "who": "T",
-  "text": "In the car.",
+  "text": "Content.",
+  "own_voice": false,
+  "before": [
+   0.982,
+   "content",
+   93,
+   0.74
+  ],
+  "after": [
+   0.5,
+   "Content",
+   0,
+   0.7
+  ]
+ },
+ {
+  "who": "G",
+  "text": "And how many followers?",
   "own_voice": true,
   "before": [
    1.0,
-   "in the car.",
-   96,
+   "and how many followers.",
+   79,
+   1.76
+  ],
+  "after": [
+   1.0,
+   "and how many followers",
+   83,
+   1.73
+  ]
+ },
+ {
+  "who": "T",
+  "text": "One.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "One.",
+   97,
+   0.45
+  ],
+  "after": [
+   0.0,
+   "What?",
+   97,
+   0.48
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Who is it?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Who is it?",
+   95,
+   0.7
+  ],
+  "after": [
+   1.0,
+   "Who is it?",
+   88,
+   0.67
+  ]
+ },
+ {
+  "who": "T",
+  "text": "My mum.",
+  "own_voice": false,
+  "before": [
+   0.8,
+   "My mom?",
+   132,
+   0.54
+  ],
+  "after": [
+   0.308,
+   "Night, Mom.",
+   114,
+   0.54
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Hello, Mum.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Hello, Mum.",
+   119,
    0.64
   ],
   "after": [
    1.0,
-   "in the car.",
-   96,
+   "Hello Mum.",
+   80,
    0.61
-  ]
- },
- {
-  "who": "G",
-  "text": "That's not a wave. That's the crab.",
-  "own_voice": true,
-  "before": [
-   0.962,
-   "Ah, that's not a wave. That's the crab.",
-   139,
-   3.23
-  ],
-  "after": [
-   0.962,
-   "Uh, that's not a wave. That's the crab.",
-   93,
-   3.23
-  ]
- },
- {
-  "who": "K",
-  "text": "I am the wave.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I am the wave.",
-   217,
-   1.41
-  ],
-  "after": [
-   1.0,
-   "I am the wave.",
-   186,
-   1.38
   ]
  }
 ]
