@@ -175,6 +175,15 @@ def fx_own(name):
         x = pluck(164.8, .9, .6) * .6; b = pluck(246.9, .8, .6) * .5; a = int(.04 * SR); x[a:a + len(b)] += b; return x * fade(.9) * .5
     if name == "boom": t = np.arange(int(1.8 * SR)) / SR; return np.sin(2 * np.pi * (38 * t + 14 * (1 - np.exp(-t * 9)))) * np.exp(-t * 2.4) * .95 + band(noise(1.8), 60, 400) * np.exp(-t * 6) * .3
     if name == "clunk": return tone(95, .25) * fade(.25, 3) * .7 + band(noise(.25), 300, 2500) * fade(.25, 7) * .5
+    if name == "putt": return tone(np.linspace(105, 55, int(.1 * SR)), .1) * fade(.1, 2.5) * .5 + band(noise(.1), 200, 1500) * fade(.1, 5) * .3  # one stroke of a very small engine
+    if name == "wind": n = int(3.4 * SR); t = np.arange(n) / SR; return band(rng.standard_normal(n), 250, 1100) * (.6 + .4 * np.sin(2 * np.pi * .45 * t)) * np.minimum(1, np.minimum(t * 6, (3.4 - t) * 3)) * .22
+    if name == "cupsurf": n = int(2.6 * SR); t = np.arange(n) / SR; return band(rng.standard_normal(n), 2600, 7000) * (.25 + .75 * np.sin(np.pi * ((t * .75) % 1)) ** 2) * np.minimum(1, np.minimum(t * 12, (2.6 - t) * 6)) * .12  # the sea, but in a cup
+    if name == "fair":  # a barrel organ far away, our own little waltz
+        out = np.zeros(int(3.4 * SR)); q = .2
+        for i, m in enumerate([76, 0, 79, 84, 83, 81, 79, 0, 76, 77, 0, 74, 72, 0, 0]):
+            for n, g in ([(m, .16)] if m else []) + ([(48, .13)] if i % 3 == 0 else [(64, .05), (67, .05)]):
+                t = t_(q * (1.0 if n == m else .7)); w = sum(np.sin(2 * np.pi * note(n) * h * t) / h for h in (1, 2, 3, 4)) * np.minimum(1, t * 60) * np.minimum(1, (t[-1] - t) * 30) * g; a0 = int(i * q * SR); out[a0:a0 + len(w)] += w
+        return room(band(out, 350, 3500), .5, .25)
     if name == "tink": t = np.arange(int(.5 * SR)) / SR; return sum(np.sin(2 * np.pi * f * t) for f in (2630, 3910, 5270)) * np.exp(-t * 14) * .09
     if name == "splat": return band(noise(.22), 200, 1800) * fade(.22, 2) * .8 + tone(np.linspace(260, 90, int(.22 * SR)), .22) * fade(.22, 2) * .5
     if name == "slide": return band(noise(.8), 900, 5000) * np.sin(np.linspace(0, np.pi, int(.8 * SR))) * .14
@@ -346,6 +355,7 @@ def plan_audio(ep):
         for f in s.get("sfx", []):
             at = f.get("at", 0) + (lines[f["after"]]["end"] if "after" in f else 0)
             stop = min(f.get("to", dur), dur) if "every" in f else at + .01
+            if "until" in f: stop = min(stop, lines[f["until"]]["end"] - f.get("cut", 0))  # a sound that stops together with a line
             while at < stop:
                 track.append((t0 + at, fx(f["n"]) * f.get("vol", 1))); at += f.get("every", 99)
         if s.get("wipe"): track.append((max(0, t0 - .38), fx("wash")))
@@ -358,7 +368,7 @@ def plan_audio(ep):
         j = k + 1
         while j < len(plan) and ep["shots"][j].get("music") is None: j += 1
         style = ep["shots"][k].get("music"); sec = sum(p["frames"] for p in plan[k:j]) / FPS; at = int(sum(p["frames"] for p in plan[:k]) / FPS * SR)
-        if style and style != "none": m = music(style, sec); score[at:at + len(m)] += m
+        if style and style != "none": m = music(style, sec) * ep["shots"][k].get("mvol", 1); score[at:at + len(m)] += m
         k = j
     for s, p in zip(ep["shots"], plan):
         k = p["frames"] * SR // FPS; mix[pos:pos + k] += ambience(k, s.get("sea", 1)); pos += k
