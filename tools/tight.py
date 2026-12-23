@@ -52,6 +52,7 @@ def tight(name):
         for f in s.get("sfx", []):
             if "after" not in f: f["at"] = max(0, f.get("at", 0) - shift); f.update({"to": f["to"] - shift} if "to" in f else {})
         s["sfx"] = [f for f in s.get("sfx", []) if f["n"] not in c.get("mute", [])] + [f for f in c.get("sfx", []) if (make.SOUNDS / f"{f['n']}.wav").exists() or (make.SOUNDS / f"{f['n']}.mp3").exists()]
+        if "music" in c: s["music"] = c["music"]
         s["shift"] = shift
     def shorter(l):
         x, c = squeeze(speak(l)); cuts.append(c); return x

@@ -101,7 +101,7 @@ def fx(name):
     if not f: return fx_own(name)
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
     x = np.frombuffer(raw, dtype=np.float32).astype(np.float64); on = np.flatnonzero(np.abs(x) > .01); x = x[on[0]:on[-1] + 1] if len(on) else x
-    return x / max(1e-6, np.abs(x).max()) * .62
+    return x / max(1e-6, np.abs(x).max()) * {"vineboom": .52, "airhorn": .42, "crickets": .34, "scratch": .45, "kaching": .45, "violin": .55}.get(name, .6)
 
 
 def fx_own(name):
