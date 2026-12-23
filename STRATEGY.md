@@ -1,3 +1,23 @@
+# The plan from 23 December 2026 (this part wins over anything older below)
+
+**Goal until 31 January:** find out what makes people follow. Baseline on 23 Dec: Instagram 1 follower from 19,624 people reached, 23 shares from 29,812 views; YouTube 6 subscribers; TikTok 0 (one day old).
+
+**What bau.ronny does (YouTube, looked up 23 Dec):** channel created 4 Nov, 25 shorts in about two weeks, 117K to 341K views each, 11.6K subscribers. No sign of deleted videos: all titles noted on 20 Dec are still up, the weakest too. One annoying type per film, one job, the same two men, the title is the situation. A "Best of" is his weakest film (47K): do not make one.
+
+**Our three formats, nothing else:**
+1. **What it's like to surf...** (numbered, three real spots plus "Your home break", asks for the next spot). Two or three a week.
+2. **The type** (one person every surfer knows, roasted: I also surf, Size S, He shaped his own board, Just a tiny ding). Two or three a week.
+3. **How it felt** (big moves against the sad truth). One a week at most.
+
+**Rules**
+- One film a day, never two on Instagram. Made new or remade; weak films are not deleted, they cost nothing and deleting loses the numbers.
+- Title = the situation in plain words. Every film ends on something to answer.
+- Decide only after four films of a format: shares per 1,000 views, then new followers. Best format gets one more slot a week, the worst loses one.
+- One change at a time, so we know what caused it.
+- Never: bought followers, automatic likes, comments or messages, other people's clips, characters or songs.
+
+---
+
 # How brody.the.surfer grows, and earns
 
 ## Rhythm
