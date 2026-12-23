@@ -54,7 +54,7 @@ def status(request_id, wait=420):
         elif x.get("retryable") or x.get("status") in ("retryable", "pending", "processing", "in_progress", "queued"):
             print(f"{x['platform']}: waiting ({x.get('status')}), {x.get('error') or x.get('error_message') or ''} retry at {x.get('retry_at') or x.get('retry_after') or '?'}"[:400])
         else:
-            print(f"{x['platform']}: {x.get('status')}, {x.get('error') or x.get('error_message') or ''}"[:400], json.dumps({k: v for k, v in x.items() if k not in ('prevalidation_metadata', 'changes')})[:300])
+            print(f"{x['platform']}: {x.get('status')}, {x.get('error') or x.get('error_message') or ''}"[:400], json.dumps({k: v for k, v in x.items() if k not in ('prevalidation_metadata', 'changes', 'user_email', 'profile_username')})[:300])
 
 
 def hashtags(ep):

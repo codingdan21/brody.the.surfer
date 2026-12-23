@@ -34,7 +34,7 @@ When the consultant sends it back, change the thing, not the wording. If you thi
 2. `python3 preview.py NAME t1 t2 ...`, open out/preview.png and look at every scene twice: once for the joke, once for cut-off signs, hidden faces, feet on the board.
 3. Voices: every line has an `act:`. `python3 tools/cbx_todo.py NAME`, push, wait for "Voices" on GitHub, pull, read cbx/report.json, then `python3 tools/voice_match.py NAME`. Lines marked CHECK are recorded again. Never change pitch by computer. Regulars keep their voices; new characters get one of the dialect voices (WRITERS-ROOM.md, rule 12).
 4. Film on GitHub (workflow film.yml, input `names`), about an hour. Never two workflow pushes of voices at once.
-5. `python3 tools/tight.py NAME` with its entry in tools/cuts.json: dead air out, real meme sounds in (`sounds/` exists only in the workspace; without that folder use the built-in sounds and say so).
+5. `python3 tools/tight.py NAME` with its entry in tools/cuts.json: dead air out, at most two meme sounds in, never the same twice (`sounds/` exists only in the workspace; without that folder use the built-in sounds and say so).
 6. Loudness about -14.5 LUFS, peak below -0.8. Stills from the finished file. Then the consultant sees it.
 
 # Step 3: ready to post
