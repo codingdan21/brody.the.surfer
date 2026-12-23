@@ -1,3 +1,20 @@
+# THE NEXT BIG FILMS (23 Dec 2026)
+Each one is made the new way (WRITERS-ROOM.md, first chapter): one want, three layers, second draft. About 3 to 4 a week; finished films fill the days in between.
+Order = my bet on what people send to a friend. After every four films: compare with STATS.md, reorder, throw out.
+
+| Film | Somebody wants | Words (dry logic) | Picture taken literally | Background story | Line to quote |
+|---|---|---|---|---|---|
+| **Kevin's parents' evening** | Brody wants to hear that his surfboard is gifted | Teacher: "He doesn't talk." "He's a good listener." "He doesn't move." "He's in balance." | a class photo: 19 children and a surfboard | on the blackboard a drawing contest; Kevin's empty sheet gets first prize at the end | "He has your eyes." "He has no eyes." |
+| **I'd like to report a stolen wave** | Brody wants justice | Police: "Can you describe it?" "Blue." "Height?" "Gary says knee. I say house." "Value?" "Forty euros" | a police line-up with five waves behind the glass | wanted posters on the wall: every one is the drop-in guy, with a different moustache | "Did it say anything?" "...Whoosh." |
+| **A loan for a surf trip** | Brody wants 4,000 euros | Bank: "Security?" "I always check the depth." "Income?" "Once." | the vault opens: Gary's forty euros, under glass, with a guard | the queue number: his is 7, they call 6 from the first to the last scene | "What do you own?" "Memories." |
+| **He knows a spot** | everybody wants the secret spot | "How far?" "Ten minutes." (again after 3 h, after the ferry, on the donkey) | the map gets bigger every time until it covers the car | the same old lady is always already there, knitting | "Is it better than home?" "It's quieter." (it is home, from the other side) |
+| **The set comes when you talk** | Gary wants to finish one sentence | every time he starts his story the wave of the year goes by behind him; nobody interrupts, it would be rude | the waves get bigger: 1 m, 3 m, a whale surfing | the lifeguard's flag changes: green, yellow, red, white | "...and that's why I never miss a wave." |
+| **The shark's job interview** | the shark wants an office job | "Your weaknesses?" "Tuesdays. And people." "Where do you see yourself in five years?" "Here. You: no." | references: a box of neckties | chairs at the table: five colleagues, four, three ... | "We'll call you." "I'd rather smell you." |
+| **Gary retires** | the beach wants to thank Gary for forty years | from what? nobody asks; "Who takes over?" "It's a big hole." "Of what?" "Of nothing." | the empty chair behind a velvet rope; the rock applies | the speech pages: all blank, he turns them carefully | "I'd do nothing differently." |
+| **Water temperature** | Brody wants somebody to come in with him | "It's fine once you're in." with bluer lips each time | he comes out inside an ice cube and still says it | a penguin tests the water with one foot and leaves | "It's fine once you're numb." |
+
+Running threads (people come back for them): Kevin the child, Gary's forty euros, Steve's "ten euros", the crab who owned the beach until the tax office came, the rock that got promoted.
+
 # The plan from 23 December 2026 (this part wins over anything older below)
 
 **Goal until 31 January:** find out what makes people follow. Baseline on 23 Dec: Instagram 1 follower from 19,624 people reached, 23 shares from 29,812 views; YouTube 6 subscribers; TikTok 0 (one day old).
