@@ -1,478 +1,138 @@
 [
  {
   "who": "T",
-  "text": "Nobody here today.",
+  "text": "Nobody move.",
   "own_voice": true,
   "before": [
    1.0,
-   "Nobody here today.",
-   149,
-   1.02
+   "Nobody move.",
+   102,
+   0.86
   ],
   "after": [
    1.0,
-   "Nobody here today.",
-   129,
-   0.99
-  ]
- },
- {
-  "who": "G",
-  "text": "Nobody brought friends.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nobody brought friends.",
-   75,
-   2.34
-  ],
-  "after": [
-   1.0,
-   "Nobody brought friends.",
-   78,
-   2.3
-  ]
- },
- {
-  "who": "G",
-  "text": "Do they bite?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Do they bite?",
-   121,
-   1.15
-  ],
-  "after": [
-   1.0,
-   "Do they bite?",
-   92,
-   1.18
-  ]
- },
- {
-  "who": "E",
-  "text": "Only the short ones.",
-  "own_voice": true,
-  "before": [
-   0.95,
-   "Only the short ones!",
-   357,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "Only the short ones!",
-   326,
-   1.25
-  ]
- },
- {
-  "who": "T",
-  "text": "There's still room.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "There's still room.",
-   123,
-   1.15
-  ],
-  "after": [
-   1.0,
-   "There's still room.",
-   111,
-   1.15
-  ]
- },
- {
-  "who": "G",
-  "text": "Standing room.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Standing Room",
-   90,
-   1.09
-  ],
-  "after": [
-   1.0,
-   "Standing Room",
-   80,
-   1.02
-  ]
- },
- {
-  "who": "T",
-  "text": "Easy paddle-out.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Easy paddle out.",
-   158,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "Easy paddle out.",
-   124,
-   1.18
-  ]
- },
- {
-  "who": "G",
-  "text": "It's laminate.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's laminate.",
-   98,
-   1.79
-  ],
-  "after": [
-   1.0,
-   "It's laminate.",
-   92,
-   1.76
-  ]
- },
- {
-  "who": "E",
-  "text": "Everybody, pizza!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Everybody, pizza!",
-   282,
-   1.86
-  ],
-  "after": [
-   1.0,
-   "Everybody, pizza!",
-   253,
-   1.86
-  ]
- },
- {
-  "who": "G",
-  "text": "Tuna.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Tuna",
-   105,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "Tuna.",
-   108,
-   0.93
-  ]
- },
- {
-  "who": "E",
-  "text": "What level are you?",
-  "own_voice": true,
-  "before": [
-   0.946,
-   "What level are you?",
-   359,
-   1.18
-  ],
-  "after": [
-   1.0,
-   "What level are you?",
-   318,
-   1.18
-  ]
- },
- {
-  "who": "G",
-  "text": "Sea level.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "sea level.",
-   80,
-   0.83
-  ],
-  "after": [
-   1.0,
-   "sea level",
-   76,
+   "Nobody move.",
+   118,
    0.86
   ]
  },
  {
-  "who": "T",
-  "text": "Busy line-up.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Busy line up",
-   137,
-   0.9
-  ],
-  "after": [
-   1.0,
-   "Busy line up",
-   123,
-   0.93
-  ]
- },
- {
   "who": "G",
-  "text": "It was number four.",
+  "text": "I'm not.",
   "own_voice": true,
   "before": [
    1.0,
-   "It was number four.",
-   82,
-   1.34
-  ],
-  "after": [
-   1.0,
-   "It was number four.",
-   84,
-   1.34
-  ]
- },
- {
-  "who": "E",
-  "text": "And now, stand up!",
-  "own_voice": true,
-  "before": [
-   0.965,
-   "And now, stand up!",
-   349,
-   1.6
-  ],
-  "after": [
-   0.873,
-   "And now, stand up!",
-   400,
-   1.6
-  ]
- },
- {
-  "who": "J",
-  "text": "Is this thing on?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Is this thing on?",
-   180,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "Is this thing on?",
-   317,
-   1.38
-  ]
- },
- {
-  "who": "G",
-  "text": "He's dying out there.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "He's dying out there.",
-   77,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "He's dying out there.",
-   78,
-   1.34
-  ]
- },
- {
-  "who": "T",
-  "text": "They're dropping in.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "They're dropping in.",
-   116,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "They're dropping in.",
-   119,
-   1.18
-  ]
- },
- {
-  "who": "G",
-  "text": "They could have called.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "They could have called.",
-   80,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "they could have called.",
-   85,
-   1.02
-  ]
- },
- {
-  "who": "T",
-  "text": "This is going south.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "This is going south.",
-   133,
-   1.06
-  ],
-  "after": [
-   1.0,
-   "This is going south.",
-   141,
-   1.02
-  ]
- },
- {
-  "who": "G",
-  "text": "Early this year.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "early this year.",
-   106,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "early this year.",
-   92,
-   1.06
-  ]
- },
- {
-  "who": "G",
-  "text": "Yours.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Yours",
-   82,
-   0.77
-  ],
-  "after": [
-   0.5,
-   "Yours.",
-   0,
-   0.83
-  ]
- },
- {
-  "who": "G",
-  "text": "Still tuna.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Still Tuna?",
-   139,
+   "I'm not.",
+   103,
    1.28
   ],
   "after": [
    1.0,
-   "Still Tuna.",
-   101,
-   1.31
+   "I'm not.",
+   87,
+   1.25
   ]
  },
  {
-  "who": "E",
-  "text": "Four thousand and one. Perfect.",
-  "own_voice": true,
-  "before": [
-   0.438,
-   "4001!  Perfect!",
-   232,
-   3.14
-  ],
-  "after": [
-   0.438,
-   "4001!  PERFECT!",
-   248,
-   3.14
-  ]
- },
- {
-  "who": "T",
-  "text": "I'm not with them!",
+  "who": "S",
+  "text": "Dude, what are you doing?",
   "own_voice": true,
   "before": [
    1.0,
-   "I'm not with them.",
-   194,
-   1.06
+   "Dude, what are you doing?",
+   126,
+   1.79
   ],
   "after": [
    1.0,
-   "I'm not with them.",
-   161,
-   1.06
+   "Dude, what are you doing?",
+   121,
+   1.76
   ]
  },
  {
-  "who": "E",
-  "text": "Day one, they all say this.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Day one, they all say this.",
-   239,
-   2.11
-  ],
-  "after": [
-   0.829,
-   "They won! They all say this!",
-   246,
-   2.11
-  ]
- },
- {
-  "who": "T",
-  "text": "What are you doing here?",
+  "who": "S",
+  "text": "Stop scrolling and go catch a wave.",
   "own_voice": true,
   "before": [
    1.0,
-   "What are you doing here?",
-   198,
-   1.38
+   "Stop scrolling and go catch a wave.",
+   96,
+   2.14
   ],
   "after": [
    1.0,
-   "What are you doing here?",
-   190,
-   1.38
+   "Stop scrolling and go catch a wave.",
+   92,
+   2.14
   ]
  },
  {
   "who": "G",
-  "text": "Carpool.",
+  "text": "Still scrolling.",
   "own_voice": true,
   "before": [
    1.0,
-   "Carpool",
-   85,
-   0.74
+   "Still scrolling.",
+   119,
+   1.22
   ],
   "after": [
    1.0,
-   "Carpool",
-   83,
-   0.8
+   "Still scrolling",
+   105,
+   1.12
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Nobody move.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nobody move.",
+   158,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "Nobody move.",
+   157,
+   0.96
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Dude, what are you doing?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Dude, what are you doing?",
+   119,
+   1.86
+  ],
+  "after": [
+   1.0,
+   "Dude, what are you doing?",
+   121,
+   1.89
+  ]
+ },
+ {
+  "who": "S",
+  "text": "Stop scrolling and go catch a wave.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Stop scrolling and go catch a wave.",
+   137,
+   2.37
+  ],
+  "after": [
+   1.0,
+   "Stop scrolling and go catch a wave.",
+   130,
+   2.37
   ]
  }
 ]
