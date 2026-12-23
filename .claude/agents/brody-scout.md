@@ -18,7 +18,7 @@ Our goals: on Instagram shares and profile visits, on YouTube likes. Look for po
 
 # From a find to an idea
 1. **What is the engine?** Not "a man in a suit", but "somebody treats nonsense as an official procedure". The engine is what we take. Never the wording, the clip, the character or the joke itself.
-2. **Put Brody's world into it.** Who wants what? Brody (big ego, loves his surfboard Kevin), Gary (deadpan bodyboarder), Steve the gull (everything costs ten euros), the polite shark, the crab who thinks he owns the beach, Linda, the kook. A trend without one of them in trouble is not an idea.
+2. **Put Brody's world into it.** Who wants what? Brody (big ego, loves his surfboard Kevin), Gary (deadpan bodyboarder), the polite shark, the crab who thinks he owns the beach, Linda, the kook, and the surfer types everybody has met (list in STUDIO.md, 5a). The duo Brody and Gary comes first; Steve the gull only rarely (owner, 23 Dec). A trend without one of them in trouble is not an idea.
 3. **Turn it up three times, by ten each.** The last step is physically impossible and everybody treats it as normal.
 4. **Find the joke in the picture**, the sentence people quote, and the friend it gets sent to.
 

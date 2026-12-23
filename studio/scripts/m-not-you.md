@@ -22,7 +22,9 @@
 | Farmer, new, one line | short and wide, brown, flat cap, wellies | G1, Yorkshire |
 | The gentleman | ginger curls, moustache, mirrored glasses, bright green; speaks only from 53.5 | keep |
 
-Silent: Steve, crab, duck, gull, snowman, hotel guests, mourners.
+Silent: crab, duck, gull, snowman, hotel guests, mourners.
+
+> **Studio head, 23 Dec, 22:28:** the owner wants less of the seagull. The hotel is now called PALM HOTEL (it stands on his palm). Steve is out of this film.
 
 ## Shots
 !! = something impossible that was not there before.
@@ -46,7 +48,7 @@ Silent: Steve, crab, duck, gull, snowman, hotel guests, mourners.
 | 15 | 19.4 | 2.00 | !! A rope from above pulls somebody out: the shark, in a blanket, with a cup of tea, fin still up. TV banner: ONE SURVIVOR. On Brody's hand: ROOM 10 € |  | the winch of the rope, the teacup rattles on its saucer |
 | 16 | 21.4 | 2.10 | !! !! Three pictures of 0.7, Brody the same in all: **night,** only the hotel on his hand, lit. **Snow,** a snowman waves at him. **Morning,** a farmer from behind, large, exactly where Gary stood in shot 1, waves at him |  | hum of the hotel sign / wind / squelch of the farmer's wellies |
 | 17 | 23.5 | 1.60 | The lifeguard pulls at Brody with both hands. Gary watches | Lifeguard: "I can't get him up." | none |
-| 18 | 25.1 | 0.80 | !! A tiny lift with a guest and a suitcase drives up Brody's arm: HOTEL STEVE | Gary: "He's up." | ding of the lift |
+| 18 | 25.1 | 0.80 | !! A tiny lift with a guest and a suitcase drives up Brody's arm: PALM HOTEL | Gary: "He's up." | ding of the lift |
 | 19 | 25.9 | 1.20 | The lifeguard takes off his cap and asks Brody | Lifeguard: "Time of death?" | none |
 | 20 | 27.1 | 1.50 | Brody looks up: the watch is on the arm that is up. He turns his wrist, not his arm | Brody: "Ten past nine." | none |
 | 21 | 28.6 | 0.70 | The lifeguard writes it down | Lifeguard: "Cheers." | none |
@@ -64,7 +66,7 @@ Silent: Steve, crab, duck, gull, snowman, hotel guests, mourners.
 | 33 | 47.1 | 1.40 | Gary next to Brody, does not look at him | Gary: "Thumbs exist." | none |
 | 34 | 48.5 | 2.80 | !! **Pause 3** (1.0). Brody looks up at his hand. Index, middle, ring finger fold: **a shaka.** The whole hotel stands on his little finger (0.3). Then that one folds too: a thumb. The hotel falls, the guests slide off with their suitcases |  | his finger joints: pop, pop, pop ... pop |
 | 35 | 51.3 | 2.20 | !! **The same shot, twenty metres high.** Bronze shaka (0.4). Bronze thumb. The bronze hotel falls into the sea |  | bronze: deep thuds, one huge splash |
-| 36 | 53.5 | 2.40 | The gentleman from Didn't See You strolls past, sees the thumb and gives one back, high above his head. Steve sits on the ruins, silent, sign: CLOSED (THUMB) | Gentleman: "Morning!" / Gary: "That's a statue." | none |
+| 36 | 53.5 | 2.40 | The gentleman from Didn't See You strolls past, sees the thumb and gives one back, high above his head. On the ruins only a sign: CLOSED (THUMB) | Gentleman: "Morning!" / Gary: "That's a statue." | none |
 | 37 | 55.9 | 2.70 | !! The shot from Pause 1: thumb up, one drop of sweat. Time stops, the gull hangs in the air again and looks at us | Gentleman: "I know. I'm hitch-hiking." | silence |
 | 38 | 58.6 | 1.30 | !! The submarine bursts out of the dry sand and brakes right in front of him |  | the submarine's brakes squeal |
 | 39 | 59.9 | 1.50 | The hatch opens. Inside sits the shark with his tea. He moves over a little and lifts a fin. Hard cut on the fin, straight into shot 1 |  | the hatch, then Gary's "Morning." |
@@ -82,7 +84,7 @@ Speaking times are calculated from our recorded takes; lifeguard and farmer are 
 - **Question for the comments:** How many stars for the hotel on his hand?
 - **Instagram, share moment:** 2.1 to 9.3, to the friend who would rather drown than admit it ("this is you"). Surfers send the shaka (50.0 to 52.0).
 - **Instagram, reason to visit the profile:** since when do Gary and the shark say good morning? Last line of the caption: "Gary and the shark have been on waving terms since Sunday. It's on the profile." Only true if Shark Vlog goes out on 27 Dec. Second thread: the forty euros on the wreath.
-- **YouTube, like moment:** 48.5 to 53.5, two thumbs, one of them twenty metres high. Nobody asks for one. First comment, Steve: "Please don't press the thumb. I have guests."
+- **YouTube, like moment:** 48.5 to 53.5, two thumbs, one of them twenty metres high. Nobody asks for one. First comment, the Palm Hotel: "Please don't press the thumb. We have guests."
 
 ## The three open lines
 | Was | Now | Alternative |
