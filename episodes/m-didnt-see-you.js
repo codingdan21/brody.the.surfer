@@ -45,7 +45,7 @@ const bobS = (w, t) => { if (w.sc) { w.sc.position.y = w.seaY(-1.06, Z - 4.6, t)
 const S = o => ({ music: 'none', time: 'tag', pre: .2, post: .3, ...o })
 const ride = (meme, extra, tk) => ({ meme, music: 'chase', time: 'tag', shadow: 11, cam: RIDE, pre: 2.1, post: 0, min: 2.1, lines: [], sfx: [{ n: 'whoosh', at: .7 }, { n: 'big_splash', at: 1.35 }], init: w => { set(w, extra) }, tick: (w, t) => { crash(w, t); tk?.(w, t) } })
 const says = (who, text, act, o = {}, x = {}) => S({ cam: who === 'G' ? cuL(.92, 3) : who === 'P' ? cuL(1.16, 3.2) : cuL(), lines: [[who, text, { act, speed: 1, feel: .6, ...o }]], init: w => { solo(w, who, x.n, x.up); if (who === 'T' && !x.bare) PINK(w) }, tick: who === 'T' ? tT(x.mood || 'tired') : who === 'P' ? tP : tG, ...x })
-const sorry = (meme, x = {}) => says('P', "Sorry! Didn't see you!", 'jovial, booming, very polite, not sorry at all', { say: "Sorry! Didn't see you!", speed: 1.05, loud: 1.1 }, { meme, ...x })
+const sorry = (meme, x = {}) => says('P', "Sorry! Didn't see you!", 'very deep and calm, slow, polite, chest voice, like greeting someone at the golf club', { say: "Sorry! Didn't see you!", speed: 1.05, loud: 1.1 }, { meme, ...x })
 export default {
   nr: 121, kind: 'meme', angle: 'relatable', feel: 'everyone has met this guy -> each excuse is perfectly logical and more insane -> Gary uses his own words against him: "You said you were THERE." "I was HERE!" "Get a sign."',
   hook: 'Every drop-in ever.', place: 'portugal', tags: ['#dropin', '#surfetiquette', '#surfhumor'], title: "Didn't see you", caption: '“I had a SIGN!” “It said HERE. I was THERE.” 🪧🌊', comment: 'Tag the guy who never sees you 👇',
