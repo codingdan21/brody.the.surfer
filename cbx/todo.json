@@ -1,1 +1,250 @@
-[]
+[
+ {
+  "key": "5baadade520796d6",
+  "who": "T",
+  "text": "Why is he so quiet?",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "freezing, puzzled, a little worried"
+ },
+ {
+  "key": "ed5ade3c5c3f2194",
+  "who": "H",
+  "text": "Cowabunga.",
+  "speed": 0.95,
+  "feel": 0.4,
+  "act": "frozen solid, muffled, speaking through clenched teeth, still cheerful"
+ },
+ {
+  "key": "f086d418b906743b",
+  "who": "T",
+  "text": "Is he okay?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "worried, freezing"
+ },
+ {
+  "key": "0eab7f1fafee6460",
+  "who": "G",
+  "text": "Ask me again in June.",
+  "speed": 0.95,
+  "feel": 0.1,
+  "act": "bone dry, looking straight ahead, not worried at all"
+ },
+ {
+  "key": "76c7a1638006504c",
+  "who": "T",
+  "text": "It's Tuesday. Why is everybody here?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "suspicious, looking around the full beach"
+ },
+ {
+  "key": "cdf49d0c85f1f43e",
+  "who": "G",
+  "text": "Working.",
+  "speed": 0.88,
+  "feel": 0.1,
+  "act": "bone dry, as if it were obvious"
+ },
+ {
+  "key": "e5f5d396b73d8238",
+  "who": "T",
+  "text": "What do you do for work, Gary?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "curious, like a police interview"
+ },
+ {
+  "key": "a652b17426f38d57",
+  "who": "G",
+  "text": "Things.",
+  "speed": 0.86,
+  "feel": 0.1,
+  "act": "bone dry, giving away nothing"
+ },
+ {
+  "key": "790d3445eed7d316",
+  "who": "T",
+  "text": "What things?!",
+  "speed": 1.0,
+  "feel": 0.6,
+  "act": "getting impatient"
+ },
+ {
+  "key": "ab8c03f549e66635",
+  "who": "G",
+  "text": "Different things.",
+  "speed": 0.86,
+  "feel": 0.1,
+  "act": "bone dry, slow, final"
+ },
+ {
+  "key": "c4b8200211837440",
+  "who": "T",
+  "text": "And you, Steve?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "strict, next suspect please"
+ },
+ {
+  "key": "79f23cd9b889221c",
+  "who": "M",
+  "text": "Import. Export.",
+  "speed": 0.9025,
+  "feel": 0.45,
+  "act": "smooth, shady, looking around"
+ },
+ {
+  "key": "9578cb54063b5c00",
+  "who": "T",
+  "text": "Import of what?",
+  "speed": 1.0,
+  "feel": 0.7,
+  "act": "demanding, loud"
+ },
+ {
+  "key": "ab6e2557d4a9eb24",
+  "who": "M",
+  "text": "Ten euros.",
+  "speed": 0.9025,
+  "feel": 0.45,
+  "act": "caught, quickly changing the subject to a sale"
+ },
+ {
+  "key": "d46fb9e9ba79d625",
+  "who": "L",
+  "text": "I work from home!",
+  "speed": 1.02,
+  "feel": 0.7,
+  "act": "cheerful, jogging past with her surfboard"
+ },
+ {
+  "key": "336dc41cdf2c00bb",
+  "who": "T",
+  "text": "This is a beach!",
+  "speed": 1.0,
+  "feel": 0.6,
+  "act": "annoyed, correcting her"
+ },
+ {
+  "key": "1575b17b33e6bf8f",
+  "who": "L",
+  "text": "Yes. Home.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "happy, completely serious"
+ },
+ {
+  "key": "073b47f9e1ac8f82",
+  "who": "S",
+  "text": "Human resources.",
+  "speed": 0.92,
+  "feel": 0.3,
+  "act": "extremely polite, professional, warm smile"
+ },
+ {
+  "key": "1e6153908d819926",
+  "who": "T",
+  "text": "Next question.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "nervous, quickly moving on"
+ },
+ {
+  "key": "bb95c03000b59866",
+  "who": "K",
+  "text": "I am the economy.",
+  "speed": 1.029,
+  "feel": 0.7,
+  "act": "furious, proud, threatening, mafia boss"
+ },
+ {
+  "key": "6f5b01483e876d9f",
+  "who": "H",
+  "text": "Yes, boss! I'm at my desk!",
+  "speed": 0.9974999999999999,
+  "feel": 0.7,
+  "act": "nervous fake professional voice on the phone, too loud"
+ },
+ {
+  "key": "d76c587f3efcdae7",
+  "who": "H",
+  "text": "That was the printer.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "soaked, out of breath, trying to sound completely normal on the phone"
+ },
+ {
+  "key": "3084975ddf75b1aa",
+  "who": "G",
+  "text": "He got promoted twice.",
+  "speed": 0.95,
+  "feel": 0.2,
+  "act": "dry, factual, a little impressed"
+ },
+ {
+  "key": "d2d58534df24d28f",
+  "who": "T",
+  "text": "So nobody here has a real job?!",
+  "speed": 1.0,
+  "feel": 0.85,
+  "act": "triumphant, outraged, very loud"
+ },
+ {
+  "key": "4651860e9ad6c909",
+  "who": "G",
+  "text": "And what do you do?",
+  "speed": 0.92,
+  "feel": 0.2,
+  "act": "calm, dry, turning the tables"
+ },
+ {
+  "key": "8cf0fd377049d064",
+  "who": "T",
+  "text": "Content.",
+  "speed": 0.9,
+  "feel": 0.5,
+  "act": "caught, very small voice"
+ },
+ {
+  "key": "3b0ae9bf8f07701f",
+  "who": "G",
+  "text": "And how many followers?",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "dry, merciless"
+ },
+ {
+  "key": "911f2ec81b482f53",
+  "who": "T",
+  "text": "One.",
+  "speed": 0.9,
+  "feel": 0.4,
+  "act": "tiny, ashamed"
+ },
+ {
+  "key": "c7d202edce040210",
+  "who": "G",
+  "text": "Who is it?",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "dry, slightly curious"
+ },
+ {
+  "key": "d3e846f34905b1d8",
+  "who": "T",
+  "text": "My mum.",
+  "speed": 0.9,
+  "feel": 0.5,
+  "act": "very small voice, honest"
+ },
+ {
+  "key": "41ebb68eb5e1c485",
+  "who": "G",
+  "text": "Hello, Mum.",
+  "speed": 0.9,
+  "feel": 0.3,
+  "act": "dry but warm, speaking politely into the camera"
+ }
+]
