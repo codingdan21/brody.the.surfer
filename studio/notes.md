@@ -1,3 +1,10 @@
+## 2026-12-23, m-school-day, "Nobody Here Today", brief (owner's wish, 23:43)
+Gut: "That's us, last August."
+Verdict: FILM IT, after one script round. Everything else is in `studio/brief-m-school-day.md`. No pictures tested yet.
+Biggest problem: station 7 (51 to 61 s) has three jokes in ten seconds, and two of them are B.
+Throw out: board meeting first, then "You teach surfing?", then the learning curve, if it runs over 78 s.
+Bet after 7 days: Instagram (13 s clip) shares per 1,000 views 2.0, skipped 21 %; YouTube (film) likes per 1,000 views 8.0
+
 ## 2026-12-23, 22:40, m-spots-short, brief with test stills (owner's wish, 22:20)
 Gut: "There is a man in the coffee."
 Verdict: FILM IT. Everything else is in `studio/brief-m-spots-short.md`, stills in the .png next to it. The owner sees it before it goes out.

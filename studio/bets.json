@@ -64,5 +64,27 @@
   "likes_per_1000": 6.0,
   "why": "Brief stage. The old film had 5.9, our middle film 4.9. The last two seconds are the best ones, nobody asks for a like. Short clips were weaker than stories there so far.",
   "result": null
+ },
+ {
+  "film": "m-school-day",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "instagram",
+  "shares_per_1000": 2.0,
+  "skipped": 21,
+  "likes_per_1000": null,
+  "why": "Brief stage, no pictures yet (studio/brief-m-school-day.md). The 13 s clip (car park, then the full sea): everybody has a friend who says 'nobody here today', and 'Standing room.' can be sent alone. Our middle film 0.6 shares and 24.9 % skipped, best 3.0.",
+  "result": null
+ },
+ {
+  "film": "m-school-day",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 8.0,
+  "why": "Brief stage. The whole film, about 74 s, best picture in the last second. Stories so far 6.5, and the tax film started far above that. Risk: many jokes and little story, people may leave at the second station.",
+  "result": null
  }
 ]
