@@ -51,7 +51,7 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
 5. **Nobody is confused with anybody:** outline, colour, voice, accent. Regulars keep their voices, new characters get a strong dialect.
 6. **Dry logic instead of puns.** A wrong answer that makes complete sense. One slang word per person at most; Cowabunga belongs to the kook.
 7. **Voices are acted,** never changed by computer, no "haha" or "mm".
-8. **Real meme sounds,** one per joke, on the last syllable. The version with our own sounds is kept in case a platform mutes one.
+8. **Meme sounds are spice, not a soundboard** (owner, 23 Dec, 21:48: "might be too redundant"). At most two per film, never the same one twice, only where the picture alone is not enough. Better: a sound that comes from something in the scene (the crab stops playing his violin). Films already made stay as they are.
 9. **The detail nobody had to do** is in every film.
 10. **Surf truth first,** then madness. Feet stay on the board.
 

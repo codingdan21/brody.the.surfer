@@ -46,3 +46,4 @@
 - "All four agents should work for the set and regularly cooperate for production and management of the channels."
 - "Our content should be crazy and go completely wild, fast hilarious."
 - "It feels like you don't have an idea for great content."
+- 21:48, about tonight's work: "It's great. Soundboard might be too redundant. But I love the rest. Keep that but adjust in the future."
