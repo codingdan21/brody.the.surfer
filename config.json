@@ -128,8 +128,8 @@
  ],
  "pause_note": "Days on which the automatic post does nothing, because films go out by hand (21 Dec: It Was This Big ~18:30 and Dear Santa ~21:30, both reworked that day, Daniel's wish).",
  "tiktok": {
-  "hold": true,
-  "ready": ["m-didnt-see-you", "m-tiny-ding", "m-work", "m-wetsuit-s", "shark-vlog", "m-ironing-board", "m-i-also-surf", "m-spots-cold", "m-slang", "the-edit"],
+  "hold": false,
+  "ready": ["m-didnt-see-you", "m-dear-santa", "m-tiny-ding", "m-work", "m-wetsuit-s", "shark-vlog", "m-ironing-board", "m-i-also-surf", "m-spots-cold", "m-slang", "the-edit"],
   "mode": "best_first",
   "time": "19:00",
   "min_age_days": 2,
