@@ -1,6 +1,6 @@
 # How the films are doing (23 Dec 2026)
 
-**instagram**: followers 1, views 29904.0, reach 19688.0, shares 23.0, saves 12.0  
+**instagram**: followers 1, views 29906.0, reach 19689.0, shares 23.0, saves 12.0  
 **youtube**: followers 6, reach 0, shares 0, saves 0, average_view_duration_seconds 10  
 **tiktok**: followers 0, reach 0, shares 0  
 
@@ -15,19 +15,19 @@
 | secret-spot | story | 44 s | 2026-12-18 | youtube | 1359 |  | 5 | 1 | 0 |  | 0.0 |  | 24 s (55 %) |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | instagram |  |  |  |  |  |  |  |  |  |  |
-| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1222 |  | 10 | 1 | 2 | 1 | 1.6 | 33.5 | 10 s (94 %) | 1.56 |
+| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1222 |  | 10 | 1 | 2 | 1 | 1.6 | 33.5 | 10 s (94 %) | 1.55 |
 | m-what-surfers-think | meme | 11 s | 2026-12-19 | youtube | 1235 |  | 6 | 1 | 0 |  | 0.0 |  | 12 s (109 %) |  |
 | the-influencer | story | 35 s | 2026-12-19 | instagram | 250 |  | 1 | 1 | 0 | 0 | 0.0 | 31.5 | 12 s (34 %) | 1.25 |
 | the-influencer | story | 35 s | 2026-12-19 | youtube | 1217 |  | 2 | 1 | 0 |  | 0.0 |  | 15 s (43 %) |  |
-| m-didnt-see-you | meme | 38 s | 2026-12-20 | youtube | 1314 |  | 3 | 1 | 0 |  | 0.0 |  | 16 s (42 %) |  |
-| m-didnt-see-you | meme | 38 s | 2026-12-20 | instagram | 3635 |  | 40 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (41 %) | 1.66 |
-| m-spots | story | 45 s | 2026-12-20 | instagram | 9448 |  | 198 | 4 | 9 | 7 | 1.0 | 19.7 | 16 s (36 %) | 1.62 |
-| m-spots | story | 45 s | 2026-12-20 | youtube | 1350 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
+| m-didnt-see-you | meme | 23 s | 2026-12-20 | youtube | 1314 |  | 3 | 1 | 0 |  | 0.0 |  | 16 s (70 %) |  |
+| m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3635 |  | 40 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (68 %) | 1.66 |
+| m-spots | story | 19 s | 2026-12-20 | instagram | 9448 |  | 198 | 4 | 9 | 7 | 1.0 | 19.7 | 16 s (86 %) | 1.62 |
+| m-spots | story | 19 s | 2026-12-20 | youtube | 1350 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
 | m-this-big | meme | 23 s | 2026-12-21 | instagram | 1985 |  | 35 | 1 | 6 | 1 | 3.0 | 24.0 | 12 s (54 %) | 1.29 |
-| m-this-big | meme | 23 s | 2026-12-21 | youtube | 1025 |  | 4 | 1 | 0 |  | 0.0 |  |  |  |
-| m-dear-santa | meme | 54 s | 2026-12-21 | instagram | 2689 |  | 38 | 1 | 2 | 1 | 0.7 | 24.9 | 18 s (33 %) | 1.36 |
-| m-dear-santa | meme | 54 s | 2026-12-21 | youtube | 1295 |  | 9 | 1 | 0 |  | 0.0 |  |  |  |
-| m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2186 |  | 21 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (46 %) | 1.27 |
+| m-this-big | meme | 23 s | 2026-12-21 | youtube | 1027 |  | 4 | 1 | 0 |  | 0.0 |  |  |  |
+| m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2689 |  | 38 | 1 | 2 | 1 | 0.7 | 24.9 | 18 s (47 %) | 1.36 |
+| m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1295 |  | 9 | 1 | 0 |  | 0.0 |  |  |  |
+| m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2187 |  | 21 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (46 %) | 1.27 |
 | m-tiny-ding | story | 43 s | 2026-12-22 | youtube |  |  |  |  |  |  |  |  |  |  |
 
 Plays per person above 1 = people watch it again or let it loop.

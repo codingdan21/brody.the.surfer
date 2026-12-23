@@ -198,19 +198,19 @@
     "media_product_type": "REELS",
     "views": 1222,
     "impressions": 1222,
-    "reach": 785,
+    "reach": 786,
     "saves": 1,
     "shares": 2,
     "likes_insight": 10,
     "comments_insight": 1,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 10380,
-    "ig_reels_video_view_total_time": 8179863,
+    "ig_reels_avg_watch_time": 10386,
+    "ig_reels_video_view_total_time": 8194989,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 33.5,
-    "avg_watch_seconds": 10.38,
-    "watch_time_seconds": 8179.863
+    "avg_watch_seconds": 10.386,
+    "watch_time_seconds": 8194.989
    }
   },
   "youtube": {
@@ -333,13 +333,13 @@
     "likes_insight": 198,
     "comments_insight": 4,
     "total_interactions": 221,
-    "ig_reels_avg_watch_time": 16332,
-    "ig_reels_video_view_total_time": 93780056,
+    "ig_reels_avg_watch_time": 16331,
+    "ig_reels_video_view_total_time": 93792921,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 19.7,
-    "avg_watch_seconds": 16.332,
-    "watch_time_seconds": 93780.056
+    "avg_watch_seconds": 16.331,
+    "watch_time_seconds": 93792.921
    }
   },
   "youtube": {
@@ -384,7 +384,7 @@
   },
   "youtube": {
    "now": {
-    "views": 1025,
+    "views": 1027,
     "likes": 4,
     "comments": 1,
     "favorites": 0,
@@ -413,13 +413,13 @@
     "likes_insight": 38,
     "comments_insight": 1,
     "total_interactions": 43,
-    "ig_reels_avg_watch_time": 17998,
-    "ig_reels_video_view_total_time": 35672819,
+    "ig_reels_avg_watch_time": 17990,
+    "ig_reels_video_view_total_time": 35674500,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 24.9,
-    "avg_watch_seconds": 17.998,
-    "watch_time_seconds": 35672.819
+    "avg_watch_seconds": 17.99,
+    "watch_time_seconds": 35674.5
    }
   },
   "youtube": {
@@ -445,8 +445,8 @@
     "likes": 21,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 2186,
-    "impressions": 2186,
+    "views": 2187,
+    "impressions": 2187,
     "reach": 1728,
     "saves": 0,
     "shares": 0,
