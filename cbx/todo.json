@@ -1,1 +1,218 @@
-[]
+[
+ {
+  "key": "3a8950b65c5759da",
+  "who": "O",
+  "text": "Thank you for coming. It's about Kevin.",
+  "speed": 0.9384,
+  "feel": 0.3,
+  "act": "calm, serious, tired"
+ },
+ {
+  "key": "71a7a2477959a818",
+  "who": "T",
+  "text": "He's gifted. Isn't he.",
+  "speed": 0.97,
+  "feel": 0.55,
+  "act": "full of hope, almost whispering, already proud"
+ },
+ {
+  "key": "0637fda79c245bf8",
+  "who": "O",
+  "text": "He's a surfboard.",
+  "speed": 0.874,
+  "feel": 0.2,
+  "act": "flat, factual, gentle"
+ },
+ {
+  "key": "aaceaea538e38e8f",
+  "who": "T",
+  "text": "And he's only four!",
+  "speed": 1.0,
+  "feel": 0.85,
+  "act": "overwhelmed with pride"
+ },
+ {
+  "key": "ea57a771f10aa685",
+  "who": "O",
+  "text": "He doesn't talk.",
+  "speed": 0.92,
+  "feel": 0.2,
+  "act": "dry, reading from her folder"
+ },
+ {
+  "key": "728f4cb7c5e42edd",
+  "who": "T",
+  "text": "He listens.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "wise, proud, without missing a beat"
+ },
+ {
+  "key": "ccc0feed642d1cdd",
+  "who": "O",
+  "text": "He doesn't move.",
+  "speed": 0.92,
+  "feel": 0.2,
+  "act": "dry, reading the next point"
+ },
+ {
+  "key": "3bb1dcdf02d097aa",
+  "who": "T",
+  "text": "Balance.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "wise, proud, one word is enough"
+ },
+ {
+  "key": "29b2a37dbd0b737c",
+  "who": "O",
+  "text": "In the exam, he didn't write one word.",
+  "speed": 0.92,
+  "feel": 0.3,
+  "act": "dry, tired, slowly losing hope"
+ },
+ {
+  "key": "2878578294fe9189",
+  "who": "T",
+  "text": "And?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "nervous, holding his breath"
+ },
+ {
+  "key": "42fb4fcfe9eae214",
+  "who": "O",
+  "text": "He came third.",
+  "speed": 0.8556,
+  "feel": 0.35,
+  "act": "it costs her something to say it"
+ },
+ {
+  "key": "d9d16cdc1691dbee",
+  "who": "T",
+  "text": "Third! Out of?",
+  "speed": 1.0,
+  "feel": 0.85,
+  "act": "ecstatic, then curious"
+ },
+ {
+  "key": "ea07608278b841a3",
+  "who": "O",
+  "text": "Four.",
+  "speed": 0.8464,
+  "feel": 0.2,
+  "act": "flat, gentle, terrible"
+ },
+ {
+  "key": "062cee60862d2eaf",
+  "who": "H",
+  "text": "Cowabunga.",
+  "speed": 0.9025,
+  "feel": 0.4,
+  "act": "quiet, friendly, very concentrated on his work"
+ },
+ {
+  "key": "6eb8d98fe282e218",
+  "who": "O",
+  "text": "He's thirty-five.",
+  "speed": 0.874,
+  "feel": 0.2,
+  "act": "from far away, tired, factual"
+ },
+ {
+  "key": "e064e7bfec172dea",
+  "who": "O",
+  "text": "We're worried about his friends.",
+  "speed": 0.92,
+  "feel": 0.35,
+  "act": "lowers her voice, serious"
+ },
+ {
+  "key": "84dd57bfe6cc0189",
+  "who": "T",
+  "text": "Is that true?",
+  "speed": 0.92,
+  "feel": 0.4,
+  "act": "very quiet, serious father, disappointed"
+ },
+ {
+  "key": "19599aed52e32554",
+  "who": "T",
+  "text": "Don't you take that tone with me.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "low, dangerous, strict father, very hurt"
+ },
+ {
+  "key": "970bfe71e7ba4779",
+  "who": "O",
+  "text": "On the school trip, he ran away. Into the sea.",
+  "speed": 0.8924,
+  "feel": 0.35,
+  "act": "careful, she would rather not tell him"
+ },
+ {
+  "key": "83d289666239413d",
+  "who": "T",
+  "text": "He always comes back.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "calm, sure, loving"
+ },
+ {
+  "key": "9fb805328c80109c",
+  "who": "O",
+  "text": "Yes. With another man on him.",
+  "speed": 0.8464,
+  "feel": 0.35,
+  "act": "long pause, then very gently"
+ },
+ {
+  "key": "3d21ef4e759c306b",
+  "who": "T",
+  "text": "Was he happy?",
+  "speed": 0.88,
+  "feel": 0.5,
+  "act": "broken, barely a whisper"
+ },
+ {
+  "key": "7c3151b3bff393a0",
+  "who": "O",
+  "text": "He was fast.",
+  "speed": 0.8280000000000001,
+  "feel": 0.3,
+  "act": "she cannot lie to him"
+ },
+ {
+  "key": "ef1cd5be028c790f",
+  "who": "O",
+  "text": "Mister Brody. I have thirty children. They shout. They cry. They throw things.",
+  "speed": 0.874,
+  "feel": 0.4,
+  "act": "tired, honest, forty years of school in her voice"
+ },
+ {
+  "key": "0c9e558c74fa3e8e",
+  "who": "O",
+  "text": "He's gifted.",
+  "speed": 0.8096,
+  "feel": 0.5,
+  "act": "very soft, warm for the first time in forty years"
+ },
+ {
+  "key": "bb9bd212fc23fd2b",
+  "who": "O",
+  "text": "Next, please. And what can she do?",
+  "speed": 0.9016000000000001,
+  "feel": 0.3,
+  "act": "from the next room, tired again"
+ },
+ {
+  "key": "9b0ea1ffaca3fe4c",
+  "who": "G",
+  "text": "She absorbs everything.",
+  "speed": 0.92,
+  "feel": 0.2,
+  "act": "bone dry, a little proud"
+ }
+]
