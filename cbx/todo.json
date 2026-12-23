@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "key": "sorry0",
+  "who": "P",
+  "text": "Sorry. Didn't see you.",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "calm, deep, polite, as if greeting a neighbour"
+ },
+ {
+  "key": "sorry1",
+  "who": "P",
+  "text": "Sorry! Didn't see you!",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "jovial, reasonable, as if that settled the matter"
+ },
+ {
+  "key": "sorry2",
+  "who": "P",
+  "text": "Sorry, didn't see you.",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "dignified and friendly, not sorry at all"
+ },
+ {
+  "key": "sorry3",
+  "who": "P",
+  "text": "Sorry. Didn't see you.",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "patient, friendly, like a gentleman explaining the rules of golf"
+ },
+ {
+  "key": "sorry4",
+  "who": "P",
+  "text": "Sorry! Didn't see you!",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "cheerful deep chest voice, relaxed, smiling"
+ },
+ {
+  "key": "sorry5",
+  "who": "P",
+  "text": "Sorry, didn't see you.",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "calm and self-satisfied, slow, low voice"
+ }
+]
