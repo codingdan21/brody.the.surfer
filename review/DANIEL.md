@@ -54,3 +54,4 @@
 - 23:11, about the pictures of the short spots film (ski lift at Nazaré, surfer in the coffee): "Great potential, you're cooking!! Use that for tomorrow."
 - 23:32, about the finished 16 s coffee film: "It's a bit too fast to follow. But great."
 - 23:43: "Also try one video where we follow Brody and Gary in a hilarious situation. Not super much story but many jokes and them trying to handle the situation but showing their strong characters. E.g. getting a wave on a day where a surf school is out. Many beginners, hard to catch waves, many boards shooting. The video should follow both of them through the whole surf session. So it should be like two dudes being filmed. They should throw many puns."
+- 23:56: "Nah keep the fast version and see how it performs. Don't upload tomorrow, keep the old schedule." (the 16 s coffee film stays as it is)

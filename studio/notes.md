@@ -13,7 +13,7 @@ Throw out: Cloud 9, if it runs over 17.5 s with the real voices.
 Bet after 7 days: Instagram shares per 1,000 views 1.8, skipped 20 %; YouTube likes per 1,000 views 6.0
 
 ## 2026-12-23, 22:00, open work for the next round (studio head)
-- **24 Dec, 12:00: m-spots-short** ("with coffee", 16 s) is handed over to Instagram and YouTube through Upload-Post; the owner saw the pictures and said "use that for tomorrow". **Size S** moved to 25 Dec, 12:00 (goes out by the autopilot; its vidIQ draft 8f2e7981 must NOT be published). "The cold ones" moved to 11 January, "He shaped his own board" to 28 Dec.
+- **Schedule (owner, 23:56: "keep the old schedule"):** 24 Dec, 12:00 Size S, then as in config.json. The coffee film **m-spots-short stays in the fast 16 s version** (fertig/ holds it; do not run tight.py on it again, long/ holds a newer, slower filming) and goes out on 1 January. The vidIQ draft 8f2e7981 of Size S must NOT be published.
 - **NOT YOU**: script finished (studio/scripts/m-not-you.md), all 25 voices are recorded and checked (all ok in voice_match; letters A = lifeguard, F = farmer). The hotel is now PALM HOTEL, no seagull. Next: build the props and film. The quality to reach is m-spots-short (studio/m-spots-short-stills.png). The first 9 seconds (shots 1 to 6) are the short clip for Instagram, the whole film goes to YouTube. post.py still sends one file to both platforms: it needs a video per platform in studio/posts.json.
 - **Just a tiny ding** never reached YouTube: on 22 Dec Upload-Post's shared daily YouTube limit was used up. It can go to YouTube on a day without another film, or through vidIQ after the owner's yes.
 - Short clips are missing on the shelf: the consultant looks for clips inside films we already have.
