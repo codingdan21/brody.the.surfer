@@ -217,5 +217,13 @@
   ],
   "desc": "Male, 60, very thick Yorkshire farmer accent from the north of England, low, slow, grumpy, unimpressed. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
   "text": "Nothing. Since May. We're understaffed."
+ },
+ "R": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 55, very strong French accent speaking English, retired longboarder from Biarritz, half asleep, extremely relaxed, slightly offended. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Good morning. The wave is small, the coffee is hot. Please, do not hurry."
  }
 }

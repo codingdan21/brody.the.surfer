@@ -1,3 +1,10 @@
+## 2026-12-23, 22:40, m-spots-short, brief with test stills (owner's wish, 22:20)
+Gut: "There is a man in the coffee."
+Verdict: FILM IT. Everything else is in `studio/brief-m-spots-short.md`, stills in the .png next to it. The owner sees it before it goes out.
+Biggest problem: it talks more than its brother (27 words in 15.9 s against 19 in 18.8 s).
+Throw out: Cloud 9, if it runs over 17.5 s with the real voices.
+Bet after 7 days: Instagram shares per 1,000 views 1.8, skipped 20 %; YouTube likes per 1,000 views 6.0
+
 ## 2026-12-23, 22:00, open work for the next round (studio head)
 - **Size S** is handed over for 24 Dec, 12:00, Instagram and YouTube, through Upload-Post (texts and first comments from studio/posts.json). The vidIQ draft of the same film (8f2e7981) must NOT be published.
 - **NOT YOU**: script finished (studio/scripts/m-not-you.md), voices are being recorded on GitHub since 21:57 (25 lines, new letters A = lifeguard, F = farmer). Next: read cbx/report.json, check the very short lines first ("Barely.", "Ankle.", "Both.", "Cheers.") with voice_match, build the props, film. The first 9 seconds (shots 1 to 6) are the short clip for Instagram, the whole film goes to YouTube. post.py still sends one file to both platforms: it needs a video per platform in studio/posts.json.

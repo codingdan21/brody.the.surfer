@@ -42,5 +42,27 @@
   "likes_per_1000": 7.0,
   "why": "Idea stage. Longer, with an animal, biggest laugh in the last second, and a thumb that belongs to the story. Middle film so far 4.9, best 7.6; differences there may be chance.",
   "result": null
+ },
+ {
+  "film": "m-spots-short",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "instagram",
+  "shares_per_1000": 1.8,
+  "skipped": 20,
+  "likes_per_1000": null,
+  "why": "Brief stage, checked with test stills, the film does not exist yet (studio/brief-m-spots-short.md). Same build as m-spots (1.0 shares, 19.7 % skipped), plus a line that can be sent alone: 'My coffee has bigger waves.' On the side: 4,500 views after 7 days; more than 3,635 after 42 hours speaks for the format, about 2,000 for luck.",
+  "result": null
+ },
+ {
+  "film": "m-spots-short",
+  "by": "brody-consultant",
+  "date": "2026-12-23",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 6.0,
+  "why": "Brief stage. The old film had 5.9, our middle film 4.9. The last two seconds are the best ones, nobody asks for a like. Short clips were weaker than stories there so far.",
+  "result": null
  }
 ]

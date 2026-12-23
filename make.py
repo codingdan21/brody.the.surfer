@@ -14,10 +14,10 @@ ROOT = Path(__file__).parent
 OUT, VOICES = ROOT / "out", ROOT / "voices"
 FPS, SR = 30, 44100
 KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"  # Apache 2.0, free for commercial use
-CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05), "D": ("af_bella", 1.02), "B": ("am_fenrir", .95), "O": ("bf_isabella", .92), "P": ("am_michael", 1.0), "H": ("am_adam", .95), "N": ("bm_lewis", 1.0), "Q": ("af_sarah", .94), "U": ("af_heart", 1.06), "I": ("bm_daniel", 1.0), "A": ("bm_daniel", 1.08), "F": ("bm_lewis", .9)}  # Brody, Gary, gull, crab, shark, Linda, the kid; A = lifeguard (voice T2), F = farmer (voice G1), both from Not You
+CAST = {"T": ("am_puck", 1.0), "G": ("bm_george", 1.0), "M": ("am_onyx", .95), "K": ("bm_fable", 1.05), "S": ("bm_fable", 1.0), "L": ("bf_emma", 1.0), "C": ("bf_lily", 1.05), "D": ("af_bella", 1.02), "B": ("am_fenrir", .95), "O": ("bf_isabella", .92), "P": ("am_michael", 1.0), "H": ("am_adam", .95), "N": ("bm_lewis", 1.0), "Q": ("af_sarah", .94), "U": ("af_heart", 1.06), "I": ("bm_daniel", 1.0), "A": ("bm_daniel", 1.08), "F": ("bm_lewis", .9), "R": ("bm_fable", .88)}  # Brody, Gary, gull, crab, shark, Linda, the kid; A = lifeguard (voice T2), F = farmer (voice G1), both from Not You; R = French longboarder in the coffee (What it's like to surf... with coffee)
 rng = np.random.default_rng(4)
 CBX, TODO = ROOT / "cbx", None  # Chatterbox takes, and the list of lines still waiting for one
-CBX_FEEL = {"T": .6, "G": .3, "M": .45, "K": .5, "S": .35, "L": .6, "C": .75, "D": .55, "B": .5, "O": .5, "P": .45, "H": .8, "N": .35, "Q": .5, "U": .6, "I": .35, "A": .6, "F": .35}  # how much acting per character: Gary stays deadpan
+CBX_FEEL = {"T": .6, "G": .3, "M": .45, "K": .5, "S": .35, "L": .6, "C": .75, "D": .55, "B": .5, "O": .5, "P": .45, "H": .8, "N": .35, "Q": .5, "U": .6, "I": .35, "A": .6, "F": .35, "R": .35}  # how much acting per character: Gary stays deadpan
 
 
 def cbx_key(line):
