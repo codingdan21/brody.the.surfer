@@ -428,7 +428,7 @@ def finish(name):
     info = json.loads((OUT / f"{name}.json").read_text("utf-8"))
     # small channel name at the top, so shared clips lead back to the account
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(OUT / f"{name}.mp4"), "-vf",
-                    f"drawtext=fontfile={ROOT / 'fonts' / 'Poppins-Bold.ttf'}:text='@brody.the.surfer':fontsize=34:fontcolor=white@0.72:borderw=3:bordercolor=0x10212e@0.45:x=(w-tw)/2:y=212",
+                    f"drawtext=fontfile={ROOT / 'fonts' / 'Poppins-Bold.ttf'}:text='@brody.the.surfer':fontsize=34:fontcolor=white@0.72:borderw=3:bordercolor=0x10212e@0.45:x=(w-tw)/2:y={ep.get('markY') or 212}",
                     "-c:v", "libx264", "-crf", "21", "-maxrate", "3600k", "-bufsize", "7200k", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(shelf / f"{name}.mp4")], check=True)
     (shelf / f"{name}.json").write_text(json.dumps({"name": name, "nr": info["nr"], "title": info["title"], "caption": info["caption"], "kind": info.get("kind", "story"), "comment": info.get("comment", ""), "angle": info.get("angle", ""), "hook": info.get("hook", ""), "tags": info.get("tags", []), "seconds": round(sum(s["frames"] for s in info["plan"]) / 30)}, ensure_ascii=False, indent=1), "utf-8")
 
