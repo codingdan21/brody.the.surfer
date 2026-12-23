@@ -4,118 +4,16 @@
   "text": "Sorry! Didn't see you!",
   "own_voice": false,
   "before": [
-   0.889,
+   0.976,
    "Sorry, didn't see you.",
-   178,
-   1.95
+   156,
+   1.7
   ],
   "after": [
-   0.694,
-   "Sorry, didn't see you!",
-   226,
-   1.92
-  ]
- },
- {
-  "who": "P",
-  "text": "Exactly. I wasn't expecting anyone.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Exactly. I wasn't expecting anyone.",
-   116,
-   2.98
-  ],
-  "after": [
-   1.0,
-   "Exactly. I wasn't expecting anyone.",
-   126,
-   2.94
-  ]
- },
- {
-  "who": "P",
-  "text": "I'm colour-blind.",
-  "own_voice": true,
-  "before": [
-   0.96,
-   "I'm colorblind.",
-   116,
-   1.31
-  ],
-  "after": [
-   0.96,
-   "I'm colorblind.",
-   100,
-   1.31
-  ]
- },
- {
-  "who": "P",
-  "text": "It said here. I was there.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It said here, I was there.",
-   109,
-   2.14
-  ],
-  "after": [
-   1.0,
-   "It said here, I was there.",
-   119,
-   2.11
-  ]
- },
- {
-  "who": "P",
-  "text": "I saw a light. I followed it.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I saw a light, I followed it.",
-   148,
-   2.72
-  ],
-  "after": [
-   1.0,
-   "I saw a light. I followed it.",
-   141,
-   2.69
-  ]
- },
- {
-  "who": "P",
-  "text": "Hey! You looked right at me!",
-  "own_voice": true,
-  "before": [
-   0.933,
-   "Hey, you looked right at me.",
-   167,
-   2.82
-  ],
-  "after": [
-   0.95,
-   "Hey, you look right at me.",
-   128,
-   2.78
-  ]
- },
- {
-  "who": "P",
-  "text": "I was here!",
-  "own_voice": true,
-  "before": [
-   0.893,
-   "I was here.",
-   177,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "I was here.",
-   126,
-   1.22
+   0.5,
+   "Sorry, didn't see you.",
+   210,
+   1.7
   ]
  }
 ]
