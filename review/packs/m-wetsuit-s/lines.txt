@@ -1,10 +1,9 @@
 SCRIPT (in order):
+man H: It was on SALE, bro-dude!
 Gary: He bought his wetsuit online.
 Brody: ...Size S. To save money.
-man H: It was on SALE, bro-dude!
 Brody: You look like a sausage in cling film.
 man H: Cowa... bunga. I can\'t feel my legs.
-Gary: He walks like a penguin carrying shopping bags.
 Brody: On three! One... two...
 Gary: Three.
 Steve (gull): Wetsuit. Ten euros.
@@ -15,11 +14,10 @@ Gary: ...It\'s fine.
 Steve (gull): Refunds: twenty euros.
 
 WHAT A LISTENER HEARS (speech model, 5 s chunks):
-   0-5 s: He bought his wet suit online. Size S to save money.
-   5-10 s: It was on sale, bro, dude. You look like a sausage in Kling film.
-  10-15 s: Co-op, Bunga, I can't feel my legs. He rocks like a penguin.
-  15-20 s: when carrying shopping bags. On three, one, two, three.
-  20-25 s: Wetsuit 10 euros
-  25-30 s: Towards size S. I'll take it.
-  30-35 s: It's fine. Refunds 20 euros.
-  35-40 s: [MUSIC
+   0-5 s: It was on sale, bro, dude. He bought his wet suit online. Size S.
+   5-10 s: to save money. You look like a sausage in cling film.
+  10-15 s: Koa, Bunga, I can't feel my legs! On three, one, two...
+  15-20 s: 3.
+  20-25 s: I'll take it
+  25-30 s: It's fine.
+  30-35 s: [BLANK_AUDIO]

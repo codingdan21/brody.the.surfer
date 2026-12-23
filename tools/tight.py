@@ -10,7 +10,7 @@ import make
 F, SR = make.FPS, make.SR
 LONG = ROOT / "long"  # the films as they were filmed, only in the workspace
 PRE, POST, INSIDE = .05, .08, .18
-# shot number: pre / post = pause before / after the lines that is meant; beats = {line: pause before it}; pictures without words: off = skip at the start, len = how long
+# shot number: pre / post = pause before / after the lines that is meant; beats = {line: pause before it}; pictures without words: off = skip at the start, len = how long; loop = no guitar at the end
 CUTS = json.loads((ROOT / "tools" / "cuts.json").read_text("utf-8"))
 
 
@@ -56,7 +56,10 @@ def tight(name):
         s["shift"] = shift
     def shorter(l):
         x, c = squeeze(speak(l)); cuts.append(c); return x
-    make.speak = shorter; plan, sound = make.plan_audio(new_ep); make.speak = speak
+    fx = make.fx
+    if spec.get("loop"): make.fx = lambda n: np.zeros(1) if n == "sting" else fx(n)  # "loop": true = the last word runs straight into the first one: no guitar at the end, .08 s fade
+    make.speak = shorter; plan, sound = make.plan_audio(new_ep); make.speak, make.fx = speak, fx
+    if spec.get("loop"): sound[-int(.08 * SR):] *= np.linspace(1, 0, int(.08 * SR))
     # which old frame shows at every new frame?
     want, base, n = [], 0, 0
     for s, o, e in zip(plan, old, new_ep["shots"]):

@@ -1,6 +1,8 @@
 import { props, T, mix, ease, clamp } from '../web/world.js'
 import { dude } from '../web/travel.js'
 import { spin } from '../web/fx.js'
+// Recut 23 Dec evening, not filmed again: the man opens with the label next to his face, the penguin shot is out (git history has it), the end loops into the start.
+// If it is filmed again: `hook` would also show as a banner over the first shot, so take one of the two away.
 // Everything we learned, in one sketch. One line sets it up ("He bought his wetsuit online. Size S. To save money.").
 // Close-up ping-pong with roast similes, surf slang, a visual gag (the human sausage), emotional voices with loudness,
 // meme soundboard on every beat, a physical payoff (the suit snaps off and hits Steve), and a twist that escalates:
@@ -22,8 +24,8 @@ const unsausage = (w, f) => { for (const [o, m] of w.swaps || []) o.material = m
 // label next to a face: same white boxes as banner() in web/player.js
 const label = (g, lines, x, y0, h = 80) => { g.save(); g.font = '700 62px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffffff'; lines.forEach((l, i) => { const w = g.measureText(l).width + 64; g.beginPath(); g.roundRect(x - w / 2, y0 + i * h - 6, w, h + 12, 24); g.fill() }); g.fillStyle = '#10212e'; lines.forEach((l, i) => g.fillText(l, x, y0 + i * h + h / 2 + 3)); g.restore() }
 export default {
-  nr: 40, angle: 'relatable', feel: 'one-line setup -> the human sausage (visual) -> roast ping-pong -> the pull, SNAP -> it hits Steve -> Steve sells it on -> Gary buys it -> Gary is the sausage: "...It\'s fine."',
-  hook: 'He bought his wetsuit online. Size S.', tags: ['#wetsuit', '#kook', '#surfers'], title: 'Size S', caption: "“He walks like a penguin carrying shopping bags.” 🐧 Send this to the friend who buys wetsuits online.", comment: 'Tag the friend who buys everything on sale 👇',
+  nr: 40, angle: 'relatable', feel: 'the man and his label -> one-line setup -> the human sausage -> the pull, SNAP -> it hits Steve -> Steve sells it on -> Gary buys it -> Gary is the sausage: "...It\'s fine."',
+  hook: 'Man: L. / Wetsuit: S.', tags: ['#wetsuit', '#kook', '#surfers'], title: 'Man: L. Wetsuit: S.', caption: "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁", comment: "Same man who gave Brody's board a tiny ding on Tuesday. Same gull who sold the fin. It's all on our profile. 🎩",
   shots: [
     { over: g => label(g, ['Man: L.', 'Wetsuit: S.'], 275, 560), music: 'none', time: 'tag', cam: [[1.4, 1.9, 9.4], [1.2, 1.5, 4.3], 32], pre: 1.6, post: .5, lines: [['H', 'It was on SALE, bro-dude!', { act: 'very proud and loud, but squeezed and short of breath because his suit is far too tight', say: 'It was on sale, bro dude!', speed: 1.08, feel: .95, loud: 1.35 }]], sfx: [{ n: 'squeal', every: .32, to: 1.7, vol: .35 }, { n: 'kaching', after: 0, at: .0, vol: .7 }],
       init: w => beach(w), tick: (w, t) => { const k = clamp(t / 1.6), x = mix(3.2, P.H[0], k); w.stand(w.h, x, P.H[1], -1.2).walk(k < 1 ? 1.1 : 0); stiff(w.h, t); if (k >= 1) { w.h.look(V(1.4, 1.9, 9.4)); w.h.mood('proud') } eyes(w) } },
