@@ -1,801 +1,359 @@
 [
  {
-  "who": "P",
-  "text": "Exactly. I wasn't expecting anyone.",
-  "own_voice": true,
-  "before": [
-   0.949,
-   "Huh, exactly. I wasn't expecting anyone.",
-   127,
-   2.91
-  ],
-  "after": [
-   0.933,
-   "Ahem, exactly. I wasn't expecting anyone.",
-   120,
-   2.88
-  ]
- },
- {
   "who": "T",
-  "text": "I'm pink!",
+  "text": "One barrel, please!",
   "own_voice": true,
   "before": [
    1.0,
-   "I'm pink.",
-   177,
-   0.86
+   "One barrel, please.",
+   151,
+   1.31
   ],
   "after": [
    1.0,
-   "I'm pink.",
-   108,
-   0.83
-  ]
- },
- {
-  "who": "P",
-  "text": "I'm colour-blind.",
-  "own_voice": false,
-  "before": [
-   0.96,
-   "I'm color blind.",
-   123,
-   1.28
-  ],
-  "after": [
-   0.8,
-   "on Colorblind.",
-   105,
-   1.28
-  ]
- },
- {
-  "who": "G",
-  "text": "On Monday he was deaf.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "On Monday, he was deaf.",
-   99,
-   2.02
-  ],
-  "after": [
-   1.0,
-   "On Monday, he was deaf.",
-   88,
-   2.02
-  ]
- },
- {
-  "who": "P",
-  "text": "It said here. I was there.",
-  "own_voice": true,
-  "before": [
-   0.978,
-   "It said here. I was there!",
-   239,
-   2.34
-  ],
-  "after": [
-   1.0,
-   "It said here.  I was there.",
-   138,
-   2.37
-  ]
- },
- {
-  "who": "P",
-  "text": "I saw a light. I followed it.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I saw a light. I followed it.",
-   158,
-   2.56
-  ],
-  "after": [
-   1.0,
-   "I saw a light. I followed it.",
-   103,
-   2.24
-  ]
- },
- {
-  "who": "G",
-  "text": "You said you were there.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You said you were there.",
-   89,
-   1.63
-  ],
-  "after": [
-   1.0,
-   "You said you were there.",
-   84,
-   1.6
-  ]
- },
- {
-  "who": "P",
-  "text": "I was here!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I was here!",
-   132,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "I was here!",
-   101,
-   0.99
-  ]
- },
- {
-  "who": "G",
-  "text": "Get a sign.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Get a sign",
-   106,
-   1.41
-  ],
-  "after": [
-   1.0,
-   "Get a sign.",
-   100,
-   1.38
-  ]
- },
- {
-  "who": "I",
-  "text": "Tax office. What do you do for a living?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Tax office. What do you do for a living?",
-   123,
-   2.37
-  ],
-  "after": [
-   1.0,
-   "Tax office. What do you do for a living?",
-   128,
-   2.34
-  ]
- },
- {
-  "who": "G",
-  "text": "Nothing.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nothing.",
-   101,
-   0.7
-  ],
-  "after": [
-   1.0,
-   "Nothing.",
-   81,
-   0.67
-  ]
- },
- {
-  "who": "I",
-  "text": "Full time?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Full time.",
-   105,
-   1.18
-  ],
-  "after": [
-   1.0,
-   "Full time.",
-   107,
-   1.18
-  ]
- },
- {
-  "who": "G",
-  "text": "Since May. We're understaffed.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Since May, we're understaffed.",
-   89,
-   2.34
-  ],
-  "after": [
-   1.0,
-   "Since May, we're understaffed.",
-   88,
-   2.34
-  ]
- },
- {
-  "who": "I",
-  "text": "And you?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "And you?",
-   143,
-   0.54
-  ],
-  "after": [
-   1.0,
-   "And you?",
-   121,
-   0.58
-  ]
- },
- {
-  "who": "T",
-  "text": "Self-employed!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Self-employed.",
-   186,
-   1.01
-  ],
-  "after": [
-   1.0,
-   "Self-employed.",
-   125,
-   1.04
-  ]
- },
- {
-  "who": "I",
-  "text": "Income last year?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Income last year?",
-   161,
-   1.09
-  ],
-  "after": [
-   1.0,
-   "income last year",
-   122,
-   1.09
-  ]
- },
- {
-  "who": "T",
-  "text": "Forty euros!",
-  "own_voice": true,
-  "before": [
-   0.701,
-   "40 euros!",
-   300,
-   1.09
-  ],
-  "after": [
-   0.961,
-   "40 Euros",
-   213,
-   0.96
-  ]
- },
- {
-  "who": "I",
-  "text": "From whom?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "From whom?",
-   104,
-   0.74
-  ],
-  "after": [
-   1.0,
-   "from whom.",
-   118,
-   0.74
-  ]
- },
- {
-  "who": "T",
-  "text": "Gary.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Gary.",
-   181,
-   0.67
-  ],
-  "after": [
-   0.5,
-   "Gary.",
-   0,
-   0.54
-  ]
- },
- {
-  "who": "G",
-  "text": "That was a loan.",
-  "own_voice": true,
-  "before": [
-   0.917,
-   "That was alone.",
-   94,
-   1.54
-  ],
-  "after": [
-   0.917,
-   "That was alone.",
-   89,
-   1.54
-  ]
- },
- {
-  "who": "T",
-  "text": "It's income, if you never pay it back.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's income, if you never pay it back.",
-   115,
-   2.21
-  ],
-  "after": [
-   1.0,
-   "It's income, if you never pay it back.",
-   114,
-   2.18
-  ]
- },
- {
-  "who": "I",
-  "text": "Is the gull your accountant?",
-  "own_voice": true,
-  "before": [
-   0.957,
-   "Is the gall your accountant?",
-   101,
-   1.47
-  ],
-  "after": [
-   0.913,
-   "Is the girl your accountant?",
-   107,
-   1.47
-  ]
- },
- {
-  "who": "M",
-  "text": "Ten euros.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "10 Euros",
-   167,
-   0.86
-  ],
-  "after": [
-   1.0,
-   "10 euros",
-   109,
-   0.86
-  ]
- },
- {
-  "who": "I",
-  "text": "For what?",
-  "own_voice": false,
-  "before": [
-   0.945,
-   "For what?",
-   85,
-   0.83
-  ],
-  "after": [
-   0.5,
-   "For what?",
-   0,
-   0.74
-  ]
- },
- {
-  "who": "M",
-  "text": "Twenty.",
-  "own_voice": false,
-  "before": [
-   0.955,
-   "20",
-   91,
-   0.58
-  ],
-  "after": [
-   0.796,
-   "Twenty.",
-   79,
-   0.54
-  ]
- },
- {
-  "who": "M",
-  "text": "Thirty.",
-  "own_voice": true,
-  "before": [
-   0.0,
-   "30.",
-   164,
-   0.45
-  ],
-  "after": [
-   0.0,
-   "30.",
-   102,
-   0.42
-  ]
- },
- {
-  "who": "I",
-  "text": "I didn't say anything!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I didn't say anything!",
-   190,
-   1.34
-  ],
-  "after": [
-   0.944,
-   "Oh, I didn't say anything.",
-   109,
+   "One barrel, please.",
+   156,
    1.31
   ]
  },
  {
-  "who": "M",
-  "text": "Thinking time.",
+  "who": "B",
+  "text": "Everybody asks for that.",
   "own_voice": true,
   "before": [
    1.0,
-   "Thinking Time",
-   116,
-   0.93
+   "Everybody asks for that.",
+   128,
+   2.88
   ],
   "after": [
-   0.937,
-   "Thinking Time",
-   89,
-   0.86
+   1.0,
+   "Everybody asks for that.",
+   114,
+   2.72
   ]
  },
  {
-  "who": "I",
-  "text": "You declared a surfboard. As a child.",
+  "who": "B",
+  "text": "Something realistic?",
   "own_voice": true,
   "before": [
    1.0,
-   "You declared a surfboard as a child.",
-   108,
-   2.4
+   "Something realistic?",
+   158,
+   1.25
   ],
   "after": [
    1.0,
-   "You declared a surfboard as a child.",
-   117,
-   2.37
+   "something realistic.",
+   106,
+   1.18
   ]
  },
  {
   "who": "T",
-  "text": "Not in front of him!",
+  "text": "An empty beach. On a Sunday. With sun.",
   "own_voice": true,
   "before": [
    1.0,
-   "Not in front of him.",
-   138,
-   1.25
+   "An empty beach on a Sunday with sun.",
+   104,
+   4.0
   ],
   "after": [
    1.0,
-   "Not in front of him.",
+   "an empty beach on a Sunday with sun.",
+   143,
+   4.0
+  ]
+ },
+ {
+  "who": "B",
+  "text": "What kind of barrel?",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "What kind of barrel?",
+   153,
+   1.57
+  ],
+  "after": [
+   0.5,
+   "What kind of barrel?",
+   0,
+   1.47
+  ]
+ },
+ {
+  "who": "T",
+  "text": "A big one!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "A big one!",
+   162,
+   1.09
+  ],
+  "after": [
+   1.0,
+   "A big one.",
    126,
-   1.22
+   1.09
   ]
  },
  {
-  "who": "G",
-  "text": "He thinks he's adopted.",
+  "who": "S",
+  "text": "Something vegetarian, please.",
   "own_voice": true,
   "before": [
    1.0,
-   "He thinks he's adopted.",
-   91,
-   1.54
-  ],
-  "after": [
-   1.0,
-   "He thinks he's adopted.",
-   86,
-   1.5
-  ]
- },
- {
-  "who": "I",
-  "text": "Any employees?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Any employees?",
+   "Something vegetarian, please.",
    95,
-   1.28
-  ],
-  "after": [
-   1.0,
-   "Any employees?",
-   103,
-   1.28
-  ]
- },
- {
-  "who": "S",
-  "text": "Before lunch, or after?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "before lunch or after?",
-   114,
-   1.89
-  ],
-  "after": [
-   1.0,
-   "before lunch or after?",
-   110,
-   1.92
-  ]
- },
- {
-  "who": "I",
-  "text": "Before.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "before.",
-   92,
-   0.58
-  ],
-  "after": [
-   0.5,
-   "before.",
-   0,
-   0.54
-  ]
- },
- {
-  "who": "S",
-  "text": "Eleven.",
-  "own_voice": true,
-  "before": [
-   0.0,
-   "11.",
-   116,
-   0.8
-  ],
-  "after": [
-   0.0,
-   "11",
-   123,
-   0.7
-  ]
- },
- {
-  "who": "I",
-  "text": "Who owns this beach?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Who owns this beach?",
-   141,
-   1.28
-  ],
-  "after": [
-   1.0,
-   "Who owns this beach?",
-   136,
-   1.25
-  ]
- },
- {
-  "who": "K",
-  "text": "I am the beach!",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I AM THE BEACH!",
-   227,
-   1.82
-  ],
-  "after": [
-   0.983,
-   "I am the beach!",
-   247,
-   1.79
-  ]
- },
- {
-  "who": "I",
-  "text": "Then you owe forty years of property tax.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Then you owe 40 years of property tax.",
-   111,
-   2.78
-  ],
-  "after": [
-   0.923,
-   "And you owe 40 years of property tax.",
-   114,
-   2.78
-  ]
- },
- {
-  "who": "K",
-  "text": "I am a crab.",
-  "own_voice": false,
-  "before": [
-   0.983,
-   "I am a crab.",
-   247,
    1.47
   ],
   "after": [
-   0.5,
-   "I am a crab.",
-   0,
-   1.47
-  ]
- },
- {
-  "who": "I",
-  "text": "Does anybody here actually work?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Does anybody here actually work?",
-   139,
-   1.73
-  ],
-  "after": [
-   1.0,
-   "Does anybody here actually work?",
-   122,
-   1.66
-  ]
- },
- {
-  "who": "G",
-  "text": "You do.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You do.",
-   80,
-   0.54
-  ],
-  "after": [
-   1.0,
-   "You do.",
-   76,
-   0.54
-  ]
- },
- {
-  "who": "G",
-  "text": "Look at you.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Look at you.",
-   80,
-   0.8
-  ],
-  "after": [
-   1.0,
-   "Look at you.",
-   82,
-   0.83
-  ]
- },
- {
-  "who": "I",
-  "text": "Are you hiring?",
-  "own_voice": true,
-  "before": [
-   0.975,
-   "Are you hiring?",
-   88,
-   0.93
-  ],
-  "after": [
-   1.0,
-   "Are you hiring?",
-   127,
-   0.93
-  ]
- },
- {
-  "who": "M",
-  "text": "Forty.",
-  "own_voice": true,
-  "before": [
-   0.6,
-   "40.",
-   458,
-   0.48
-  ],
-  "after": [
-   1.0,
-   "40.",
-   116,
-   0.45
-  ]
- },
- {
-  "who": "G",
-  "text": "For what?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "For what?",
-   127,
-   0.7
-  ],
-  "after": [
-   1.0,
-   "For what?",
-   89,
-   0.67
-  ]
- },
- {
-  "who": "I",
-  "text": "Nothing.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nothing.",
+   0.88,
+   "Something vegetarian, Fleece.",
    97,
-   0.67
+   1.47
+  ]
+ },
+ {
+  "who": "B",
+  "text": "For you?",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "for you?",
+   160,
+   0.58
   ],
   "after": [
-   1.0,
-   "Nothing.",
-   101,
+   0.595,
+   "Are you?",
+   190,
    0.58
   ]
  },
  {
-  "who": "G",
-  "text": "You're overqualified.",
+  "who": "S",
+  "text": "For my conscience.",
   "own_voice": true,
   "before": [
-   0.981,
-   "You're overqualified.",
-   69,
-   1.79
+   1.0,
+   "for my conscience.",
+   91,
+   1.34
   ],
   "after": [
    1.0,
-   "You're overqualified.",
-   83,
-   1.82
+   "for my conscience.",
+   95,
+   1.31
+  ]
+ },
+ {
+  "who": "K",
+  "text": "More beach.",
+  "own_voice": true,
+  "before": [
+   0.755,
+   "MORE PEACH!",
+   294,
+   0.96
+  ],
+  "after": [
+   0.825,
+   "MORE PEACH!",
+   265,
+   0.93
+  ]
+ },
+ {
+  "who": "B",
+  "text": "You got a beach last year.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "You got a beach last year.",
+   115,
+   1.47
+  ],
+  "after": [
+   0.769,
+   "Ivetta Beach last year.",
+   102,
+   1.47
+  ]
+ },
+ {
+  "who": "K",
+  "text": "I finished it.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I finished it!",
+   232,
+   1.09
+  ],
+  "after": [
+   0.935,
+   "I finished it!",
+   266,
+   1.09
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Cowabunga! I was a very good surfer this year!",
+  "own_voice": true,
+  "before": [
+   0.944,
+   "Kawabunga! I was a very good surfer this year!",
+   290,
+   3.01
+  ],
+  "after": [
+   0.943,
+   "Kobunga! I was a very good surfer this year!",
+   269,
+   3.01
+  ]
+ },
+ {
+  "who": "B",
+  "text": "I'm Santa. I can see everything.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'm Santa. I can see everything.",
+   129,
+   2.82
+  ],
+  "after": [
+   0.917,
+   "On Santa, I can see everything.",
+   112,
+   2.78
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Cowabunga.",
+  "own_voice": false,
+  "before": [
+   0.94,
+   "Coa-bunga!",
+   301,
+   1.12
+  ],
+  "after": [
+   0.706,
+   "KOLBUNGA!",
+   292,
+   0.9
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Fin socks, please. My toes are cold.",
+  "own_voice": true,
+  "before": [
+   0.982,
+   "Finn socks, please. My toes are cold.",
+   89,
+   3.68
+  ],
+  "after": [
+   0.945,
+   "Thin socks, please. My toes are cold.",
+   82,
+   3.71
+  ]
+ },
+ {
+  "who": "B",
+  "text": "Finally! Something realistic!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Finally, something realistic.",
+   170,
+   2.62
+  ],
+  "after": [
+   1.0,
+   "Finally, something realistic.",
+   119,
+   2.59
+  ]
+ },
+ {
+  "who": "T",
+  "text": "It's a barrel.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "It's a barrel.",
+   183,
+   0.67
+  ],
+  "after": [
+   0.5,
+   "It's a barrel.",
+   0,
+   0.67
+  ]
+ },
+ {
+  "who": "B",
+  "text": "A big one.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "A big one.",
+   106,
+   0.96
+  ],
+  "after": [
+   1.0,
+   "A big one.",
+   88,
+   0.96
+  ]
+ },
+ {
+  "who": "G",
+  "text": "They're both lefts.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "They're both lefts.",
+   93,
+   1.12
+  ],
+  "after": [
+   1.0,
+   "They're both lefts.",
+   89,
+   1.06
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Lucky.",
+  "own_voice": true,
+  "before": [
+   0.906,
+   "Lucky.",
+   87,
+   0.45
+  ],
+  "after": [
+   1.0,
+   "Lucky.",
+   105,
+   0.45
   ]
  }
 ]
