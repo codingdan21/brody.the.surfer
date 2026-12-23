@@ -1,0 +1,18 @@
+// people and things that come back in more than one film
+import { props, T } from './world.js'
+import { dude } from './travel.js'
+const X = (c, r = .6, m = 0) => new T.MeshStandardMaterial({ color: c, roughness: r, metalness: m })
+// the drop-in gentleman (P): ginger curls, moustache, mirrored glasses (up = pushed up), green suit
+export const gent = (w, up = false) => { const f = dude({ skin: '#f2b09a', lid: '#dd8f78', hair: '#9c3d14', suit: '#17301c', name: 'P' }), add = (g, m, x, y, z) => { const q = new T.Mesh(g, m); q.position.set(x, y, z); q.castShadow = true; f.head.add(q); return q }
+  for (let i = 0; i < 26; i++) { const a = i * 2.4, y = .12 + (i / 26) * .27, k = Math.sqrt(Math.max(0, 1 - ((y - .02) / .42) ** 2)) * .3; const zz = Math.sin(a) * k; if (zz > .16 && y < .27) continue; add(new T.SphereGeometry(.088, 14, 10), X('#a8431a', .9), Math.cos(a) * k, y, zz - .02) }
+  for (const s of [-1, 1]) { const m = add(new T.SphereGeometry(.07, 16, 12), X('#a8431a', .8), s * .075, -.135, .325); m.scale.set(1.35, .5, .55); m.rotation.z = -s * .25; const c = add(new T.TorusGeometry(.045, .016, 8, 16, 3.6), X('#a8431a', .8), s * .175, -.115, .3); c.rotation.z = s > 0 ? -2.2 : 1.8 }
+  const gl = new T.Group(); for (const s of [-1, 1]) { const l = new T.Mesh(new T.CylinderGeometry(.108, .1, .035, 28), X('#ff7a1a', .12, .75)), o = new T.Mesh(new T.TorusGeometry(.107, .014, 10, 30), X('#101316', .3)); l.rotation.x = Math.PI / 2; l.position.x = o.position.x = s * .112; o.position.z = .016; gl.add(l, o) } const b = new T.Mesh(new T.BoxGeometry(.05, .016, .016), X('#101316', .3)); b.position.set(0, .03, .01); gl.add(b); f.head.add(gl); gl.position.set(0, .055, .365); if (up) { gl.position.set(.05, .27, .3); gl.rotation.set(-.5, 0, -.35) }
+  f.glasses = gl; return f }
+export const suitP = (w, f) => w.wetsuit(f, '#4fd13a')
+export const ironing = () => { const g = new T.Group(), M = c => new T.MeshStandardMaterial({ color: c, roughness: .55 })
+  const top = props.shortboard(1.5, '#cfe3f5'); g.add(top); const cover = new T.Mesh(new T.BoxGeometry(.3, .012, 1.0), M('#7fb3e0')); cover.position.set(0, .03, 0); cover.rotation.x = -1.57; top.add?.(cover)
+  g.legs = new T.Group(); for (const s of [-1, 1]) { const l = new T.Mesh(new T.CylinderGeometry(.018, .018, 1.1, 8), M('#9aa3ab')); l.rotation.x = s * .6; l.position.set(0, 0, -.45); g.legs.add(l) } g.add(g.legs)
+  const tag = props.card('40€', '#c4281c'); tag.scale.setScalar(.28); tag.position.set(.12, .45, .05); g.add(tag)   // the price tag is still on it
+  g.iron = new T.Group(); const ib = new T.Mesh(new T.BoxGeometry(.11, .07, .2), M('#e9ecef')); g.iron.add(ib); const ih = new T.Mesh(new T.TorusGeometry(.05, .012, 6, 12, Math.PI), M('#2bb3c0')); ih.position.y = .05; g.iron.add(ih); const cord = new T.Mesh(new T.CylinderGeometry(.006, .006, .5, 5), M('#22272b')); cord.position.y = .3; g.iron.add(cord); g.iron.position.set(.18, -.35, .12); g.add(g.iron)   // and the iron dangles on its cord
+  const fin = new T.Mesh(new T.ConeGeometry(.08, .18, 3), M('#33373c')); fin.position.set(0, -.62, -.07); fin.rotation.x = Math.PI; g.add(fin); const tape = new T.Mesh(new T.BoxGeometry(.16, .07, .03), M('#c9ccd0')); tape.position.set(0, -.6, -.03); g.add(tape); return g }
+export const kook = w => { const f = w.actor(dude({ skin: '#f1c6a8', lid: '#dba98b', hair: '#5a3b22', suit: '#ff8a1f', name: 'H' }), 0, 0); const bowl = new T.Mesh(new T.SphereGeometry(.2, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), new T.MeshStandardMaterial({ color: '#5a3b22', roughness: .9 })); bowl.scale.set(1.5, 1.05, 1.5); bowl.position.set(0, .1, -.02); bowl.rotation.z = .22; f.head.add(bowl); f.mood('proud'); return f }

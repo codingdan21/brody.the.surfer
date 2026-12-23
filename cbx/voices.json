@@ -87,5 +87,13 @@
   ],
   "desc": "Male, 48 years old, dry nasal British civil servant from the tax office, precise, humourless and tired, every word like filling in a form. Natural, realistic human voice, close studio microphone, no music, no background noise.",
   "text": "Good morning. This is a routine visit from the tax office. Please answer briefly, and do not touch the form."
+ },
+ "O": {
+  "f0": [
+   130,
+   260
+  ],
+  "desc": "Female, 62 years old, strict Scottish primary school teacher shortly before retirement, dry, precise, tired low alto, says terrible things very calmly. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Good evening. Please sit down. I have taught at this school for forty years, and I have never written a report like this one."
  }
 }
