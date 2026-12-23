@@ -1,127 +1,110 @@
 [
  {
-  "who": "I",
-  "text": "Before.",
+  "who": "B",
+  "text": "You got a beach last year.",
   "own_voice": true,
   "before": [
    1.0,
-   "before.",
-   104,
-   0.8
+   "You got a beach last year.",
+   119,
+   1.57
   ],
   "after": [
    1.0,
-   "before.",
-   123,
-   0.86
+   "You got a beach last year.",
+   119,
+   1.54
   ]
  },
  {
-  "who": "I",
-  "text": "Before.",
-  "own_voice": false,
+  "who": "B",
+  "text": "You got a beach last year.",
+  "own_voice": true,
+  "before": [
+   0.966,
+   "You got a beach last year.",
+   180,
+   1.54
+  ],
+  "after": [
+   1.0,
+   "You got a beach last year.",
+   117,
+   1.54
+  ]
+ },
+ {
+  "who": "B",
+  "text": "You got a beach last year.",
+  "own_voice": true,
   "before": [
    1.0,
-   "Before.",
+   "You got a beach last year.",
+   98,
+   1.34
+  ],
+  "after": [
+   1.0,
+   "You got a beach last year.",
    109,
-   0.93
-  ],
-  "after": [
-   0.615,
-   "The Four",
-   120,
-   0.9
+   1.38
   ]
  },
  {
-  "who": "I",
-  "text": "For what?",
-  "own_voice": false,
+  "who": "H",
+  "text": "Yes.",
+  "own_voice": true,
   "before": [
+   0.902,
+   "Yes!",
+   349,
+   0.56
+  ],
+  "after": [
    1.0,
-   "For what?",
-   131,
+   "Yes!",
+   228,
    0.61
-  ],
-  "after": [
-   0.571,
-   "for wood.",
-   139,
-   0.67
   ]
  },
  {
-  "who": "I",
-  "text": "For what?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "For what?",
-   129,
-   0.7
-  ],
-  "after": [
-   1.0,
-   "For what?",
-   125,
-   0.67
-  ]
- },
- {
-  "who": "I",
-  "text": "From whom?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "From Whom.",
-   102,
-   1.95
-  ],
-  "after": [
-   1.0,
-   "From Whom.",
-   104,
-   2.02
-  ]
- },
- {
-  "who": "I",
-  "text": "From whom?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "From whom?",
-   128,
-   0.77
-  ],
-  "after": [
-   1.0,
-   "From whom?",
-   141,
-   0.74
-  ]
- },
- {
-  "who": "T",
-  "text": "Gary.",
+  "who": "H",
+  "text": "Yes.",
   "own_voice": false,
   "before": [
-   1.0,
-   "Gary.",
-   102,
-   0.38
+   0.873,
+   "Yes!",
+   364,
+   0.51
   ],
   "after": [
    0.5,
-   "Gary",
+   "Yes.",
    0,
-   0.35
+   0.54
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Yes.",
+  "own_voice": false,
+  "before": [
+   0.952,
+   "Yes!",
+   324,
+   0.42
+  ],
+  "after": [
+   0.5,
+   "Yes!",
+   0,
+   0.48
   ]
  },
  {
   "who": "T",
   "text": "Gary.",
-  "own_voice": false,
+  "own_voice": true,
   "before": [
    1.0,
    "Gary.",
@@ -129,180 +112,44 @@
    0.42
   ],
   "after": [
-   0.5,
-   "Gary.",
-   0,
-   0.38
-  ]
- },
- {
-  "who": "M",
-  "text": "Twenty.",
-  "own_voice": true,
-  "before": [
    1.0,
-   "20.",
-   107,
-   0.48
-  ],
-  "after": [
-   0.943,
-   "20.",
-   90,
-   0.48
-  ]
- },
- {
-  "who": "M",
-  "text": "Twenty.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "20.",
-   137,
+   "Gary",
+   115,
    0.45
-  ],
-  "after": [
-   1.0,
-   "20.",
-   102,
-   0.48
   ]
  },
  {
-  "who": "K",
-  "text": "I am a crab.",
-  "own_voice": true,
-  "before": [
-   0.887,
-   "I am a crab!",
-   285,
-   1.57
-  ],
-  "after": [
-   1.0,
-   "I am a crab!",
-   226,
-   1.54
-  ]
- },
- {
-  "who": "K",
-  "text": "I am a crab.",
+  "who": "T",
+  "text": "Gary.",
   "own_voice": false,
   "before": [
-   0.972,
-   "I am a crab.",
-   251,
-   1.02
+   0.979,
+   "Gary.",
+   207,
+   0.42
   ],
   "after": [
-   0.5,
-   "I am a crab.",
-   0,
-   1.06
-  ]
- },
- {
-  "who": "B",
-  "text": "What kind of barrel?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "What kind of barrel?",
-   105,
-   1.66
-  ],
-  "after": [
-   1.0,
-   "What kind of barrel?",
-   104,
-   1.7
-  ]
- },
- {
-  "who": "B",
-  "text": "What kind of barrel?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "What kind of barrel?",
-   115,
-   1.18
-  ],
-  "after": [
-   1.0,
-   "What kind of barrel?",
-   102,
-   1.09
-  ]
- },
- {
-  "who": "B",
-  "text": "For you?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "For you?",
-   137,
-   0.58
-  ],
-  "after": [
-   1.0,
-   "For you?",
-   142,
-   0.58
-  ]
- },
- {
-  "who": "B",
-  "text": "For you?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "For you?",
-   98,
-   0.61
-  ],
-  "after": [
-   1.0,
-   "For you?",
-   101,
-   0.54
+   0.75,
+   "Dary.",
+   147,
+   0.45
   ]
  },
  {
   "who": "T",
-  "text": "It's a barrel.",
+  "text": "Gary.",
   "own_voice": true,
   "before": [
-   1.0,
-   "It's a barrel.",
-   113,
-   0.86
+   0.721,
+   "Gary!",
+   293,
+   0.48
   ],
   "after": [
-   1.0,
-   "It's a barrel.",
-   155,
-   0.86
-  ]
- },
- {
-  "who": "T",
-  "text": "It's a barrel.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's a barrel.",
-   106,
-   1.02
-  ],
-  "after": [
-   1.0,
-   "It's a barrel.",
-   130,
-   0.99
+   0.647,
+   "Dairy",
+   206,
+   0.51
   ]
  }
 ]
