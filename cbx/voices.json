@@ -71,5 +71,21 @@
   ],
   "desc": "Male, 28 years old, smug carefree Australian surfer, bright sunny tenor, never sorry for anything, always sounds as if he is smiling. Natural, realistic human voice, close studio microphone, no music, no background noise.",
   "text": "Sorry, mate! I honestly did not see you there. What a wave, though! Did you see me? I was amazing."
+ },
+ "B": {
+  "f0": [
+   70,
+   170
+  ],
+  "desc": "Male, 68 years old, deep warm grandfatherly voice of a tired Father Christmas on his last working day, friendly but completely worn out, dry humour, American. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Ho, ho, ho. Next, please. I have been doing this job for a very long time, and honestly, my back hurts."
+ },
+ "I": {
+  "f0": [
+   90,
+   210
+  ],
+  "desc": "Male, 48 years old, dry nasal British civil servant from the tax office, precise, humourless and tired, every word like filling in a form. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Good morning. This is a routine visit from the tax office. Please answer briefly, and do not touch the form."
  }
 }

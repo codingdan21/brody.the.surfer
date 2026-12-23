@@ -124,6 +124,8 @@ def tiktok_day(done, today, dry):
         seen.add(n)
         if any(e["name"] == n and (e.get("tiktok") or "tiktok" in e.get("platforms", [])) for e in done):
             continue
+        if tk.get("ready") and n not in tk["ready"]:  # Daniel, 23 Dec: only films in the new style
+            continue
         if (today.date() - dt.date.fromisoformat(d["date"])).days < tk.get("min_age_days", 2) or not (ROOT / "fertig" / f"{n}.json").exists():
             continue
         pool.append(d)

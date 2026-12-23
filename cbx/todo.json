@@ -1,1 +1,378 @@
-[]
+[
+ {
+  "key": "ec612d773953637e",
+  "who": "P",
+  "text": "Exactly. I wasn't expecting anyone.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "relaxed, reasonable, as if that explained everything"
+ },
+ {
+  "key": "bc272ee55865714f",
+  "who": "T",
+  "text": "I'm pink!",
+  "speed": 1.0,
+  "feel": 0.8,
+  "act": "furious, desperate"
+ },
+ {
+  "key": "b8693d4059d57651",
+  "who": "P",
+  "text": "I'm colour-blind.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "calm, a little hurt, expecting sympathy"
+ },
+ {
+  "key": "55ea00cbbdecacba",
+  "who": "G",
+  "text": "On Monday he was deaf.",
+  "speed": 0.95,
+  "feel": 0.12,
+  "act": "bone dry, stating a fact, bored"
+ },
+ {
+  "key": "b4094f4efcae5275",
+  "who": "P",
+  "text": "It said here. I was there.",
+  "speed": 0.95,
+  "feel": 0.4,
+  "act": "patient, friendly, like a teacher explaining the rules"
+ },
+ {
+  "key": "58410eaa29842ad6",
+  "who": "P",
+  "text": "I saw a light. I followed it.",
+  "speed": 0.92,
+  "feel": 0.4,
+  "act": "peaceful, enlightened, almost religious, smiling"
+ },
+ {
+  "key": "0c82402d4c6ebe08",
+  "who": "G",
+  "text": "You said you were there.",
+  "speed": 0.95,
+  "feel": 0.12,
+  "act": "bone dry, factual, not sorry at all"
+ },
+ {
+  "key": "2c2ada958e50884c",
+  "who": "P",
+  "text": "I was here!",
+  "speed": 1.0,
+  "feel": 0.85,
+  "act": "outraged, helpless, voice cracking"
+ },
+ {
+  "key": "7c63370137cb19fd",
+  "who": "G",
+  "text": "Get a sign.",
+  "speed": 0.9,
+  "feel": 0.1,
+  "act": "bone dry, final, slow"
+ },
+ {
+  "key": "cb4929771cc94b69",
+  "who": "I",
+  "text": "Tax office. What do you do for a living?",
+  "speed": 1.05,
+  "feel": 0.3,
+  "act": "dry, official, reading from a form"
+ },
+ {
+  "key": "010944f424fe524e",
+  "who": "G",
+  "text": "Nothing.",
+  "speed": 0.9,
+  "feel": 0.15,
+  "act": "bone dry, honest, no shame at all"
+ },
+ {
+  "key": "fdd37fd5ea277c16",
+  "who": "I",
+  "text": "Full time?",
+  "speed": 1.02,
+  "feel": 0.3,
+  "act": "dry, writing it down, no reaction"
+ },
+ {
+  "key": "d1575fdf5fdadf7f",
+  "who": "G",
+  "text": "Since May. We're understaffed.",
+  "speed": 0.98,
+  "feel": 0.15,
+  "act": "bone dry, tired like an overworked manager"
+ },
+ {
+  "key": "dd4f7d4f7521279f",
+  "who": "I",
+  "text": "And you?",
+  "speed": 1.02,
+  "feel": 0.3,
+  "act": "dry, turning to the next person"
+ },
+ {
+  "key": "77020ae364f4868e",
+  "who": "T",
+  "text": "Self-employed!",
+  "speed": 1.0,
+  "feel": 0.6,
+  "act": "proud, smiling, chest out"
+ },
+ {
+  "key": "42fa038598024b5a",
+  "who": "I",
+  "text": "Income last year?",
+  "speed": 1.02,
+  "feel": 0.3,
+  "act": "dry, official"
+ },
+ {
+  "key": "cbb14218b7cece4a",
+  "who": "T",
+  "text": "Forty euros!",
+  "speed": 1.0,
+  "feel": 0.65,
+  "act": "very proud, as if it were a fortune"
+ },
+ {
+  "key": "c9a9f79e9543a627",
+  "who": "I",
+  "text": "From whom?",
+  "speed": 1.02,
+  "feel": 0.3,
+  "act": "dry, suspicious"
+ },
+ {
+  "key": "5ae74f59b9a03d85",
+  "who": "T",
+  "text": "Gary.",
+  "speed": 1.0,
+  "feel": 0.45,
+  "act": "cheerful, casual"
+ },
+ {
+  "key": "b7ab8b8057d622fc",
+  "who": "G",
+  "text": "That was a loan.",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "slow, dry, realising something"
+ },
+ {
+  "key": "23b1c6e4cf769a9b",
+  "who": "T",
+  "text": "It's income, if you never pay it back.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "wise, patient, explaining finance to a child"
+ },
+ {
+  "key": "f1383dfe83345157",
+  "who": "I",
+  "text": "Is the gull your accountant?",
+  "speed": 1.02,
+  "feel": 0.35,
+  "act": "dry, a little desperate"
+ },
+ {
+  "key": "21f1794c3fb93317",
+  "who": "M",
+  "text": "Ten euros.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "smooth salesman, instantly"
+ },
+ {
+  "key": "f7b7543fb1329cd0",
+  "who": "I",
+  "text": "For what?",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "irritated, dry"
+ },
+ {
+  "key": "b61a1b010f3aaf90",
+  "who": "M",
+  "text": "Twenty.",
+  "speed": 0.95,
+  "feel": 0.45,
+  "act": "smooth salesman, instantly, pleased"
+ },
+ {
+  "key": "1a6022a29bff1272",
+  "who": "M",
+  "text": "Thirty.",
+  "speed": 0.9309999999999999,
+  "feel": 0.45,
+  "act": "smooth salesman, calm, pleased"
+ },
+ {
+  "key": "8a89175d45ff900a",
+  "who": "I",
+  "text": "I didn't say anything!",
+  "speed": 1.05,
+  "feel": 0.7,
+  "act": "outraged, high voice"
+ },
+ {
+  "key": "90fa68384eecfa39",
+  "who": "M",
+  "text": "Thinking time.",
+  "speed": 0.9025,
+  "feel": 0.4,
+  "act": "smooth, very pleased with himself, explaining the bill"
+ },
+ {
+  "key": "ff0d80317f817d18",
+  "who": "I",
+  "text": "You declared a surfboard. As a child.",
+  "speed": 1.02,
+  "feel": 0.4,
+  "act": "dry, reading slowly, cannot believe the form"
+ },
+ {
+  "key": "c724feb37f2539d9",
+  "who": "T",
+  "text": "Not in front of him!",
+  "speed": 1.0,
+  "feel": 0.75,
+  "act": "shocked, whispering loudly, protective father"
+ },
+ {
+  "key": "7baa4f2b6cc46b54",
+  "who": "G",
+  "text": "He thinks he's adopted.",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "quiet, dry, confidential"
+ },
+ {
+  "key": "1082c4a34407c2c8",
+  "who": "I",
+  "text": "Any employees?",
+  "speed": 1.02,
+  "feel": 0.3,
+  "act": "dry, giving up on the last answer"
+ },
+ {
+  "key": "7a1e27a1a581ced8",
+  "who": "S",
+  "text": "Before lunch, or after?",
+  "speed": 0.97,
+  "feel": 0.3,
+  "act": "extremely polite, professional, helpful"
+ },
+ {
+  "key": "5f06febf1e96a97c",
+  "who": "I",
+  "text": "Before.",
+  "speed": 0.95,
+  "feel": 0.3,
+  "act": "careful, quiet, a little afraid"
+ },
+ {
+  "key": "bfcaf4c35ce6e268",
+  "who": "S",
+  "text": "Eleven.",
+  "speed": 0.92,
+  "feel": 0.3,
+  "act": "extremely polite, warm smile, proud"
+ },
+ {
+  "key": "2d7581877949ded4",
+  "who": "I",
+  "text": "Who owns this beach?",
+  "speed": 1.06,
+  "feel": 0.45,
+  "act": "quickly changing the subject, nervous"
+ },
+ {
+  "key": "6980e0a4b2385111",
+  "who": "K",
+  "text": "I am the beach!",
+  "speed": 1.05,
+  "feel": 0.7,
+  "act": "furious, proud, threatening, mafia boss"
+ },
+ {
+  "key": "56971688cfa3b624",
+  "who": "I",
+  "text": "Then you owe forty years of property tax.",
+  "speed": 1.02,
+  "feel": 0.45,
+  "act": "dry, finally happy, writing it down"
+ },
+ {
+  "key": "cb31bc2d66dcd635",
+  "who": "K",
+  "text": "I am a crab.",
+  "speed": 0.9660000000000001,
+  "feel": 0.4,
+  "act": "suddenly tiny, quiet, scared, innocent"
+ },
+ {
+  "key": "773438490b3bb84f",
+  "who": "I",
+  "text": "Does anybody here actually work?",
+  "speed": 1.02,
+  "feel": 0.85,
+  "act": "losing his patience for the first time, desperate"
+ },
+ {
+  "key": "e388a7ff4d417ccd",
+  "who": "G",
+  "text": "You do.",
+  "speed": 0.92,
+  "feel": 0.15,
+  "act": "bone dry, calm"
+ },
+ {
+  "key": "795e249ff0d81429",
+  "who": "G",
+  "text": "Look at you.",
+  "speed": 0.9,
+  "feel": 0.15,
+  "act": "dry, almost kind, brutal"
+ },
+ {
+  "key": "a951942469c5551b",
+  "who": "I",
+  "text": "Are you hiring?",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "shy, hopeful, quietly"
+ },
+ {
+  "key": "e382250e4fa1329d",
+  "who": "M",
+  "text": "Forty.",
+  "speed": 0.9309999999999999,
+  "feel": 0.4,
+  "act": "smooth salesman from the side, calm"
+ },
+ {
+  "key": "135d8cb02400e5b1",
+  "who": "G",
+  "text": "For what?",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "bone dry, not looking up"
+ },
+ {
+  "key": "005dd22f556effe1",
+  "who": "I",
+  "text": "Nothing.",
+  "speed": 1.02,
+  "feel": 0.45,
+  "act": "small, hopeful, honest"
+ },
+ {
+  "key": "f55b01c4f90a0ae2",
+  "who": "G",
+  "text": "You're overqualified.",
+  "speed": 0.9,
+  "feel": 0.15,
+  "act": "bone dry, final, a little sorry"
+ }
+]
