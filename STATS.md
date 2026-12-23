@@ -1,33 +1,33 @@
 # How the films are doing (23 Dec 2026)
 
-**instagram**: followers 1, views 29906.0, reach 19689.0, shares 23.0, saves 12.0  
-**youtube**: followers 6, reach 0, shares 0, saves 0, average_view_duration_seconds 10  
+**instagram**: followers 1, views 32134.0, reach 21327.0, shares 23.0, saves 12.0  
+**youtube**: followers 7, reach 0, shares 0, saves 0, average_view_duration_seconds 10  
 **tiktok**: followers 0, reach 0, shares 0  
 
 | Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched | Plays per person |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ransom | story | 59 s | 2026-12-16 | youtube | 1321 | 1319 | 10 | 0 | 0 |  | 0.0 |  | 32 s (54 %) |  |
-| ransom | story | 59 s | 2026-12-16 | instagram | 2027 | 2027 | 38 | 0 | 0 | 2 | 0.0 | 26.3 | 26 s (44 %) | 1.37 |
+| ransom | story | 59 s | 2026-12-16 | instagram | 2028 | 2027 | 38 | 0 | 0 | 2 | 0.0 | 26.4 | 26 s (44 %) | 1.37 |
 | shark | story | 49 s | 2026-12-17 | youtube | 1391 |  | 9 | 1 | 0 |  | 0.0 |  | 21 s (43 %) |  |
-| shark | story | 49 s | 2026-12-17 | instagram | 1978 |  | 42 | 1 | 2 | 0 | 1.0 | 23.7 | 23 s (48 %) | 1.42 |
+| shark | story | 49 s | 2026-12-17 | instagram | 1979 |  | 41 | 1 | 2 | 0 | 1.0 | 23.7 | 23 s (48 %) | 1.42 |
 | m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3213 |  | 38 | 1 | 2 | 0 | 0.6 | 26.7 | 11 s (92 %) | 1.76 |
 | secret-spot | story | 44 s | 2026-12-18 | instagram | 1894 |  | 30 | 1 | 0 | 0 | 0.0 | 25.9 | 20 s (45 %) | 1.38 |
 | secret-spot | story | 44 s | 2026-12-18 | youtube | 1359 |  | 5 | 1 | 0 |  | 0.0 |  | 24 s (55 %) |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | instagram |  |  |  |  |  |  |  |  |  |  |
-| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1222 |  | 10 | 1 | 2 | 1 | 1.6 | 33.5 | 10 s (94 %) | 1.55 |
+| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1226 |  | 10 | 1 | 2 | 1 | 1.6 | 33.4 | 10 s (95 %) | 1.56 |
 | m-what-surfers-think | meme | 11 s | 2026-12-19 | youtube | 1235 |  | 6 | 1 | 0 |  | 0.0 |  | 12 s (109 %) |  |
 | the-influencer | story | 35 s | 2026-12-19 | instagram | 250 |  | 1 | 1 | 0 | 0 | 0.0 | 31.5 | 12 s (34 %) | 1.25 |
 | the-influencer | story | 35 s | 2026-12-19 | youtube | 1217 |  | 2 | 1 | 0 |  | 0.0 |  | 15 s (43 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | youtube | 1314 |  | 3 | 1 | 0 |  | 0.0 |  | 16 s (70 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3635 |  | 40 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (68 %) | 1.66 |
-| m-spots | story | 19 s | 2026-12-20 | instagram | 9448 |  | 198 | 4 | 9 | 7 | 1.0 | 19.7 | 16 s (86 %) | 1.62 |
+| m-spots | story | 19 s | 2026-12-20 | instagram | 9454 |  | 199 | 4 | 9 | 7 | 1.0 | 19.7 | 16 s (86 %) | 1.62 |
 | m-spots | story | 19 s | 2026-12-20 | youtube | 1350 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
-| m-this-big | meme | 23 s | 2026-12-21 | instagram | 1985 |  | 35 | 1 | 6 | 1 | 3.0 | 24.0 | 12 s (54 %) | 1.29 |
+| m-this-big | meme | 23 s | 2026-12-21 | instagram | 1986 |  | 35 | 1 | 6 | 1 | 3.0 | 24.0 | 12 s (54 %) | 1.30 |
 | m-this-big | meme | 23 s | 2026-12-21 | youtube | 1027 |  | 4 | 1 | 0 |  | 0.0 |  |  |  |
-| m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2689 |  | 38 | 1 | 2 | 1 | 0.7 | 24.9 | 18 s (47 %) | 1.36 |
+| m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2693 |  | 38 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
 | m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1295 |  | 9 | 1 | 0 |  | 0.0 |  |  |  |
-| m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2187 |  | 21 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (46 %) | 1.27 |
+| m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2187 |  | 21 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (46 %) | 1.26 |
 | m-tiny-ding | story | 43 s | 2026-12-22 | youtube |  |  |  |  |  |  |  |  |  |  |
 
 Plays per person above 1 = people watch it again or let it loop.
@@ -40,30 +40,44 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | instagram | story | 55 to 78 s | 1 | 2027 | 0.0 | 26 | too early |
 | youtube | story | 55 to 78 s | 1 | 1319 | 0.0 | 32 | too early |
 
+## Short clips or stories?
+
+| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
+|---|---|---|---|---|---|---|---|---|---|
+| instagram | story | story (over 25 s) | 1 | 2027 | 0.0 | 18.7 | 0 | 26.3 | too early |
+| youtube | story | story (over 25 s) | 1 | 1319 | 0.0 | 7.6 | 0 |  | too early |
+
+## Which call to action works? (none = the comparison)
+
+| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
+|---|---|---|---|---|---|---|---|---|---|
+| instagram | story | not noted | 1 | 2027 | 0.0 | 18.7 | 0 | 26.3 | too early |
+| youtube | story | not noted | 1 | 1319 | 0.0 | 7.6 | 0 |  | too early |
+
 ## Which opening works? (skipped = swiped away in the first seconds, lower is better)
 
-| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |
-|---|---|---|---|---|---|---|---|
-| instagram | story | title card | 1 | 2027 | 0.0 | 26.3 | too early |
-| youtube | story | title card | 1 | 1319 | 0.0 |  | too early |
+| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
+|---|---|---|---|---|---|---|---|---|---|
+| instagram | story | title card | 1 | 2027 | 0.0 | 18.7 | 0 | 26.3 | too early |
+| youtube | story | title card | 1 | 1319 | 0.0 | 7.6 | 0 |  | too early |
 
 ## Relatable or absurd?
 
-| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |
-|---|---|---|---|---|---|---|---|
-| instagram | story | before angles | 1 | 2027 | 0.0 | 26.3 | too early |
-| youtube | story | before angles | 1 | 1319 | 0.0 |  | too early |
+| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
+|---|---|---|---|---|---|---|---|---|---|
+| instagram | story | before angles | 1 | 2027 | 0.0 | 18.7 | 0 | 26.3 | too early |
+| youtube | story | before angles | 1 | 1319 | 0.0 | 7.6 | 0 |  | too early |
 
 ## Which posting time works? (German time; 25:30 = 01:30 next night)
 
-| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |
-|---|---|---|---|---|---|---|---|
-| instagram | story | fixed time | 1 | 2027 | 0.0 | 26.3 | too early |
-| youtube | story | fixed time | 1 | 1319 | 0.0 |  | too early |
+| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
+|---|---|---|---|---|---|---|---|---|---|
+| instagram | story | fixed time | 1 | 2027 | 0.0 | 18.7 | 0 | 26.3 | too early |
+| youtube | story | fixed time | 1 | 1319 | 0.0 | 7.6 | 0 |  | too early |
 
 ## Do two-part stories work? (Part 1 + Part 2 against single films)
 
-| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Skipped % (middle) | Enough? |
-|---|---|---|---|---|---|---|---|
-| instagram | story | single film | 1 | 2027 | 0.0 | 26.3 | too early |
-| youtube | story | single film | 1 | 1319 | 0.0 |  | too early |
+| Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
+|---|---|---|---|---|---|---|---|---|---|
+| instagram | story | single film | 1 | 2027 | 0.0 | 18.7 | 0 | 26.3 | too early |
+| youtube | story | single film | 1 | 1319 | 0.0 | 7.6 | 0 |  | too early |
