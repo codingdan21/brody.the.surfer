@@ -38,6 +38,9 @@ if st.get("job_id") and st.get("status") not in ("completed", "failed"):  # part
         st2 = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": entry["request_id"]}, timeout=60)
         print("after:", st2.text[:600])
 entry["removed"] = sorted(set(entry.get("removed", []) + gone))
+never = st.get("results") is not None and not any(x.get("status") == "completed" for x in st.get("results") or []) and set(entry.get("platforms", [])) <= set(gone)
+if never:  # it was only waiting and never online: back on the shelf, and the day is free for another film
+    done.remove(entry); print("Never online: back on the shelf.")
 (ROOT / "posted.json").write_text(json.dumps(done, indent=1), "utf-8")
 left = [p for p in entry.get("platforms", []) if p not in gone]
 print("Removed from:", gone or "nothing", "| still there (remove by hand):", left)
