@@ -1,1 +1,461 @@
-[]
+[
+ {
+  "who": "O",
+  "text": "Thank you for coming. It's about Kevin.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Thank you for coming. It's about Kevin.",
+   186,
+   2.75
+  ],
+  "after": [
+   1.0,
+   "Thank you for coming. It's about Kevin.",
+   144,
+   2.69
+  ]
+ },
+ {
+  "who": "T",
+  "text": "He's gifted. Isn't he.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He's gifted, isn't he?",
+   160,
+   2.59
+  ],
+  "after": [
+   1.0,
+   "He's gifted, isn't he?",
+   120,
+   2.59
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He's a surfboard.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He's a surfboard.",
+   161,
+   1.18
+  ],
+  "after": [
+   1.0,
+   "He's a surfboard.",
+   141,
+   1.18
+  ]
+ },
+ {
+  "who": "T",
+  "text": "And he's only four!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "And he's only four.",
+   156,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "and he's only four.",
+   123,
+   0.99
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He doesn't talk.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He doesn't talk.",
+   194,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "He doesn't talk.",
+   148,
+   1.18
+  ]
+ },
+ {
+  "who": "T",
+  "text": "He listens.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He listens.",
+   129,
+   0.9
+  ],
+  "after": [
+   1.0,
+   "He listens.",
+   133,
+   0.86
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He doesn't move.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He doesn't move.",
+   201,
+   2.02
+  ],
+  "after": [
+   1.0,
+   "He doesn't move.",
+   174,
+   2.02
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Balance.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Balance.",
+   101,
+   0.58
+  ],
+  "after": [
+   0.937,
+   "Balance.",
+   89,
+   0.58
+  ]
+ },
+ {
+  "who": "O",
+  "text": "In the exam, he didn't write one word.",
+  "own_voice": true,
+  "before": [
+   0.953,
+   "In the exam, he didn't write one word.",
+   124,
+   3.07
+  ],
+  "after": [
+   1.0,
+   "In the exam, he didn't write one word.",
+   149,
+   3.07
+  ]
+ },
+ {
+  "who": "T",
+  "text": "And?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "and...",
+   187,
+   0.45
+  ],
+  "after": [
+   1.0,
+   "and",
+   117,
+   0.45
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He came third.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He came third.",
+   232,
+   1.12
+  ],
+  "after": [
+   1.0,
+   "He came third.",
+   175,
+   1.06
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Third! Out of?",
+  "own_voice": true,
+  "before": [
+   0.5,
+   "Third, out of...",
+   0,
+   1.63
+  ],
+  "after": [
+   1.0,
+   "third out of",
+   165,
+   1.54
+  ]
+ },
+ {
+  "who": "O",
+  "text": "Four.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Four.",
+   180,
+   0.54
+  ],
+  "after": [
+   1.0,
+   "Four.",
+   139,
+   0.48
+  ]
+ },
+ {
+  "who": "H",
+  "text": "Cowabunga.",
+  "own_voice": false,
+  "before": [
+   0.778,
+   "Kohabunga.",
+   294,
+   0.7
+  ],
+  "after": [
+   0.5,
+   "Cowabunga.",
+   0,
+   0.7
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He's thirty-five.",
+  "own_voice": true,
+  "before": [
+   0.375,
+   "He's 35.",
+   202,
+   1.63
+  ],
+  "after": [
+   0.375,
+   "He's 35.",
+   157,
+   1.57
+  ]
+ },
+ {
+  "who": "O",
+  "text": "We're worried about his friends.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "We're worried about his friends.",
+   204,
+   1.63
+  ],
+  "after": [
+   1.0,
+   "We're worried about his friends.",
+   147,
+   1.89
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Is that true?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Is that true?",
+   116,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "Is that true?",
+   103,
+   0.93
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Don't you take that tone with me.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Don't you take that tone with me.",
+   109,
+   1.92
+  ],
+  "after": [
+   1.0,
+   "Don't you take that tone with me.",
+   109,
+   1.89
+  ]
+ },
+ {
+  "who": "O",
+  "text": "On the school trip, he ran away. Into the sea.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "On the school trip, he ran away into the sea.",
+   181,
+   4.38
+  ],
+  "after": [
+   1.0,
+   "on the school trip, he ran away into the sea.",
+   155,
+   4.38
+  ]
+ },
+ {
+  "who": "T",
+  "text": "He always comes back.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He always comes back.",
+   111,
+   1.89
+  ],
+  "after": [
+   1.0,
+   "He always comes back.",
+   109,
+   1.76
+  ]
+ },
+ {
+  "who": "O",
+  "text": "Yes. With another man on him.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Yes, with another man on him.",
+   148,
+   3.04
+  ],
+  "after": [
+   1.0,
+   "Yes, with another man on him.",
+   155,
+   3.04
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Was he happy?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Was he happy?",
+   113,
+   0.9
+  ],
+  "after": [
+   1.0,
+   "Was he happy?",
+   107,
+   0.93
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He was fast.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He was fast.",
+   154,
+   0.96
+  ],
+  "after": [
+   1.0,
+   "He was fast.",
+   132,
+   0.96
+  ]
+ },
+ {
+  "who": "O",
+  "text": "Mister Brody. I have thirty children. They shout. They cry. They throw things.",
+  "own_voice": true,
+  "before": [
+   0.966,
+   "Mr. Brody. I have thirty children. They shout, they cry, they throw things.",
+   183,
+   6.82
+  ],
+  "after": [
+   0.966,
+   "Mr. Brody, I have thirty children.  They shout, they cry, they throw things.",
+   156,
+   6.82
+  ]
+ },
+ {
+  "who": "O",
+  "text": "He's gifted.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He's gifted.",
+   151,
+   0.83
+  ],
+  "after": [
+   1.0,
+   "He's gifted.",
+   149,
+   0.7
+  ]
+ },
+ {
+  "who": "O",
+  "text": "Next, please. And what can she do?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Next, please. And what can she do?",
+   213,
+   2.78
+  ],
+  "after": [
+   1.0,
+   "Next, please. And what can she do?",
+   211,
+   2.82
+  ]
+ },
+ {
+  "who": "G",
+  "text": "She absorbs everything.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "She absorbs everything.",
+   133,
+   2.05
+  ],
+  "after": [
+   1.0,
+   "She absorbs everything.",
+   90,
+   2.02
+  ]
+ }
+]
