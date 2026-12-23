@@ -1,138 +1,53 @@
 [
  {
-  "who": "T",
-  "text": "Nobody move.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nobody move.",
-   102,
-   0.86
-  ],
-  "after": [
-   1.0,
-   "Nobody move.",
-   118,
-   0.86
-  ]
- },
- {
   "who": "G",
-  "text": "I'm not.",
+  "text": "All yours.",
   "own_voice": true,
   "before": [
    1.0,
-   "I'm not.",
-   103,
-   1.28
+   "All yours.",
+   77,
+   1.06
   ],
   "after": [
    1.0,
-   "I'm not.",
-   87,
-   1.25
+   "All yours.",
+   82,
+   1.02
   ]
  },
  {
-  "who": "S",
-  "text": "Dude, what are you doing?",
+  "who": "E",
+  "text": "Day one. They all say this.",
   "own_voice": true,
   "before": [
    1.0,
-   "Dude, what are you doing?",
-   126,
-   1.79
-  ],
-  "after": [
-   1.0,
-   "Dude, what are you doing?",
-   121,
-   1.76
-  ]
- },
- {
-  "who": "S",
-  "text": "Stop scrolling and go catch a wave.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Stop scrolling and go catch a wave.",
-   96,
-   2.14
-  ],
-  "after": [
-   1.0,
-   "Stop scrolling and go catch a wave.",
-   92,
-   2.14
-  ]
- },
- {
-  "who": "G",
-  "text": "Still scrolling.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Still scrolling.",
-   119,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "Still scrolling",
-   105,
-   1.12
-  ]
- },
- {
-  "who": "T",
-  "text": "Nobody move.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nobody move.",
-   158,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "Nobody move.",
-   157,
-   0.96
-  ]
- },
- {
-  "who": "S",
-  "text": "Dude, what are you doing?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Dude, what are you doing?",
-   119,
-   1.86
-  ],
-  "after": [
-   1.0,
-   "Dude, what are you doing?",
-   121,
+   "Day one, they all say this.",
+   302,
    1.89
+  ],
+  "after": [
+   0.965,
+   "Day one, they all say this.",
+   349,
+   1.86
   ]
  },
  {
-  "who": "S",
-  "text": "Stop scrolling and go catch a wave.",
+  "who": "E",
+  "text": "On day one, they all say this.",
   "own_voice": true,
   "before": [
    1.0,
-   "Stop scrolling and go catch a wave.",
-   137,
-   2.37
+   "On day one, they all say this.",
+   232,
+   2.08
   ],
   "after": [
    1.0,
-   "Stop scrolling and go catch a wave.",
-   130,
-   2.37
+   "On day one, they all say this!",
+   222,
+   2.08
   ]
  }
 ]
