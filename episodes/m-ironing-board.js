@@ -22,7 +22,7 @@ const toCam = (f, k) => f.look(V(P[k][0] + .5, HY[k], P[k][1] + 3))   // the spe
 const looks = (w, at) => { w._n = (w._n || 0) + 1; if (w.stv) w.stv.rotation.y = Math.sin(w._n / 27) * .3; if (w.ib?.iron) w.ib.iron.rotation.z = Math.sin(w._n / 9) * .25; w.T.look(at ?? w.h?.head.getWorldPosition(V(0, 0, 0)) ?? V(3, 1.6, 4)); w.G.look(at ?? w.h?.head.getWorldPosition(V(0, 0, 0)) ?? V(3, 1.6, 4)) }
 export default {
   nr: 39, angle: 'relatable', feel: 'situation in one line -> fast roast ping-pong -> the kook fights back -> twist: the cheap board wins -> the pros secretly want one',
-  hook: 'He shaped his own board. To save money.', tags: ['#kook', '#surfboard', '#surfers'], title: 'He shaped his own board', caption: 'Forty euros. Wave of the day. 🏄‍♂️🧺', comment: 'What\'s the cheapest board you ever rode? 👇',
+  hook: 'He shaped his own board. To save money.', tags: ['#kook', '#surfboard', '#surfers'], title: 'He shaped his own board', caption: "“That's an ironing board.” 🏄‍♂️ Send this to the friend who shapes his own.", comment: 'What\'s the cheapest board you ever rode? 👇',
   shots: [
     { meme: 'He shaped his own board.', music: 'none', time: 'tag', cam: [[-.38, 2.0, 10.6], [-.38, 1.62, 4.5], 33], pre: .3, post: .3, sfx: [{ n: 'crickets', after: 1, at: .05, vol: .9 }], lines: [['G', 'He shaped his own board.', { act: 'flat and dry, as if announcing a death', speed: .95, gap: .2 }], ['T', '...To save money.', { act: 'gossiping, trying not to laugh', say: 'To save money.', speed: .95, beat: .4 }]],
       init: w => beach(w, false), tick: w => looks(w, V(3, 1.6, 4)) },

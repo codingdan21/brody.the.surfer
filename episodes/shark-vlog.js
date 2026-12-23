@@ -23,7 +23,7 @@ const guest = (w, who) => { w.swell = .05; shark(w, SX, Z, -.35); if (who === 'H
 const duo = (w, t) => { bob(w, t, SX, Z); const f = w.who; w.float(f, KX, Z + .1, t, .35); if (w.bb) { f.board.visible = false; w.bb.position.set(KX + .02, w.seaY(KX, Z, t) + .14, Z + .52); w.bb.rotation.set(-1.25, .2, 0); f.want.aL = [.7, .35, .7]; f.want.aR = [.7, .35, .7] } }
 export default {
   nr: 28, angle: 'absurd', feel: 'cute (a shark taking a selfie, FRIENDS: 0) -> laugh at the panic -> the kook takes him for a costume -> "...How real?" -> sad -> Gary, of all people, stays -> warm -> dread at the button',
-  hook: 'Shark vlog, day 1.', tags: ['#shark', '#surflife'], title: 'Shark Vlog', caption: 'He just wants ONE friend. 🦈📱', comment: 'Would you be his friend? Be honest 👇', tag: 'FOLLOW FOR DAY 2',
+  hook: 'Shark vlog, day 1.', tags: ['#shark', '#surflife'], title: 'Shark Vlog', caption: "“Nice costume, bro-dude!” “Thank you. I was born in it.” 🦈📱", comment: 'Would you be his friend? Be honest 👇', tag: 'FOLLOW FOR DAY 2',
   shots: [
     { meme: 'Shark vlog, day 1:', over: live(0, null, true), music: 'island', time: 'tag', cam: SELFIE, push: .04, pre: .05, post: .25, lines: [['S', 'Good morning, friends! Shark here!', { act: 'cheerful vlogger, warm and excited, smiling', speed: 1.02 }]], sfx: [{ n: 'boing', at: 0, vol: .5 }],
       init: w => { w.swell = .05; shark(w) }, tick: (w, t) => { bob(w, t); w.sh.turn = Math.sin(t * 2) * .1 } },

@@ -18,7 +18,7 @@ const shaka = (w, t) => { w.h.want.aR = [2.2, .7, .9 + Math.sin(t * 14) * .25] }
 const one = (who, text, o, x = {}) => ({ music: 'none', time: 'tag', cam: cu(who, who === 'H' ? -.15 : .12), pre: .2, post: .35, lines: [[who, text, o]], init: w => beach(w), tick: (w, t) => { const f = who === 'H' ? w.h : w[who]; toCam(f, who); if (who === 'H') { w.h.mood('proud'); shaka(w, t) } }, ...x })
 export default {
   nr: 42, angle: 'absurd', feel: 'confusion -> roast -> "Nobody talks like that." -> the whole beach does -> betrayal by Gary -> he gives in, too late',
-  hook: 'He learned surf slang online.', tags: ['#surfslang', '#kook', '#surfers'], title: 'Surf slang', caption: 'Cowabunga, my salty noodles. 🍜🤙', comment: 'Teach us the best surf slang from YOUR beach. Made up counts 👇',
+  hook: 'He learned surf slang online.', tags: ['#surfslang', '#kook', '#surfers'], title: 'Surf slang', caption: "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.", comment: 'Teach us the best surf slang from YOUR beach. Made up counts 👇',
   shots: [
     { meme: 'He learned surf slang online.', music: 'none', time: 'tag', cam: [[-.38, 2.0, 10.6], [-.38, 1.62, 4.5], 33], pre: .15, post: .35, lines: [['G', 'He learned surf slang online.', { act: 'flat and dry, as if announcing a death', speed: .95, feel: .2, gap: .15 }], ['T', '...How bad is it?', { act: 'worried, quiet, expecting the worst', say: 'How bad is it?', speed: .95, feel: .5 }]], sfx: [{ n: 'whoosh', at: 0, vol: .4 }],
       init: w => beach(w, false), tick: (w, t, s) => { w.T.look(headOf(w.G)); w.G.look(t > s.L[0].end ? headOf(w.T) : V(3, 1.9, 6)); w.T.mood(t > s.L[0].end ? 'worried' : 'dry') } },

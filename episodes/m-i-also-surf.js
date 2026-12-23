@@ -24,7 +24,7 @@ const says = (text, act, o = {}, x = {}) => ({ music: 'none', time: 'tag', cam: 
 const gary = (text, act, o = {}, x = {}) => ({ music: 'none', time: 'tag', cam: cu('G'), pre: .3, post: .5, lines: [['G', text, { act, speed: .9, feel: .2, loud: .85, ...o }]], sfx: [{ n: 'rimshot', after: 0, at: .1, vol: .6 }], init: w => beach(w), tick: w => { holdB(w); toCam(w.G, 'G') }, ...x })
 export default {
   nr: 106, angle: 'relatable', feel: 'smug superiority, round by round -> the villa -> silence -> humiliation -> he copies the kook word for word',
-  hook: 'He says he also surfs.', tags: ['#surfer', '#kook', '#surfhumor'], title: 'I also surf', caption: 'Everybody also surfs. 🟦🏄‍♂️', comment: 'What was YOUR first board? Blue counts 👇',
+  hook: 'He says he also surfs.', tags: ['#surfer', '#kook', '#surfhumor'], title: 'I also surf', caption: "“What board is it?” “Blue.” 🟦 Everybody knows this guy.", comment: 'What was YOUR first board? Blue counts 👇',
   shots: [
     { meme: 'He says he also surfs.', music: 'none', time: 'tag', cam: [[.3, 2.0, 12.6], [.3, 1.62, 4.5], 38], pre: .15, post: .3, lines: [['H', 'I also surf!', { act: 'loud, proud, bursting into the conversation', speed: 1.05, feel: .9, loud: 1.25 }]], sfx: [{ n: 'whoosh', at: 0, vol: .6 }],
       init: w => { beach(w) }, tick: (w, t) => { holdB(w); w.h.want.aR = [.5, 2.3, .3]; w.T.look(t > .5 ? headOf(w.h) : V(-3, 1.9, 6)); w.G.look(t > .7 ? headOf(w.h) : V(-3, 1.9, 6)) } },

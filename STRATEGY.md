@@ -4,6 +4,12 @@
 
 **What bau.ronny does (YouTube, looked up 23 Dec):** channel created 4 Nov, 25 shorts in about two weeks, 117K to 341K views each, 11.6K subscribers. No sign of deleted videos: all titles noted on 20 Dec are still up, the weakest too. One annoying type per film, one job, the same two men, the title is the situation. A "Best of" is his weakest film (47K): do not make one.
 
+**Added with vidIQ, 23 Dec:** Instagram 108.2K followers with 25 posts (first one 7 Dec), 355K to 1.5M plays each, about 5 likes per 100 plays (we: 1.6). His films run 87 to 177 seconds, on Instagram too. Captions quote the best line of the film. One or two films a day, around noon and around 18:00 German time.
+
+**What breaks out in surfing (Instagram and TikTok, Sept to Dec):** surfers' mysterious jobs (1.6M from 8.3K followers), "better five minutes ago" (629K), cold water drama (566K), chatting and missing the set (468K), the big Portugal trip against reality (375K), the friend who "knows a spot" (333K). Use the truths, never their wording or clips.
+
+**Test from 24 Dec:** sketches of 75 to 120 seconds with a real story against our 40-second ones. Judge after four of each.
+
 **Our three formats, nothing else:**
 1. **What it's like to surf...** (numbered, three real spots plus "Your home break", asks for the next spot). Two or three a week.
 2. **The type** (one person every surfer knows, roasted: I also surf, Size S, He shaped his own board, Just a tiny ding). Two or three a week.

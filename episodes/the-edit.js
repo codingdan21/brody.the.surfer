@@ -19,7 +19,7 @@ const headOf = f => f.head.getWorldPosition(V(0, 0, 0))
 const pair = w => { w.swell = .05; w.stand(w.T, -.55, 4.6, .4).mood('proud'); w.stand(w.G, .65, 4.5, -.1).mood('dry'); w.ph = w.G.hold(props.phone(), 'R'); w.ph.rotation.set(-1.9, 0, 0); w.G.want.aR = [1.5, -.2, .5] }
 export default {
   nr: 30, angle: 'relatable', feel: 'awe -> AWE (slow-mo spray) -> absurd SICK (backflip + board spinning) -> awe (barrel) -> hard cut: knee high, plank fall -> laugh, Gary filmed all of it',
-  hook: 'How it felt:', tags: ['#howitfelt', '#surfing', '#wipeout'], title: 'How it felt', caption: 'How it felt vs. how it looked 🏄‍♂️', comment: 'Tag the friend who films your "sick waves" 👇',
+  hook: 'How it felt:', tags: ['#howitfelt', '#surfing', '#wipeout'], title: 'How it felt', caption: "“How did I look?” “Like a falling wardrobe.” 🚪🌊", comment: 'Tag the friend who films your "sick waves" 👇',
   shots: [
     { meme: 'How it felt:', music: 'epic', time: 'gold', shadow: 13, cam: [[3.8, .9, -4.6], [.3, 4.0, Z], 68], pre: 3.4, post: 0, min: 3.4, lines: [], sfx: [{ n: 'rumble', at: 0 }, { n: 'whoosh', at: .45 }, { n: 'boom', at: 2.5, vol: .7 }, { n: 'big_splash', at: 2.5 }], rate: t => t > .6 && t < 2.4 ? .3 : 1,
       init: w => big(w, 8.5, -17.4), tick: (w, t) => { const tt = slow(t, .6, 2.4, .3), x = mix(2.4, -.4, clamp(tt / 1.6)); w.wv.position.x = -tt * 2.2; w.wv.tick(tt)   // air drop from the lip of an 8 m wave

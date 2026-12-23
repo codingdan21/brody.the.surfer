@@ -21,7 +21,7 @@ const suit = () => { const g = new T.Group(), m = new T.MeshStandardMaterial({ c
 const unsausage = (w, f) => { for (const [o, m] of w.swaps || []) o.material = m; w.swaps = []; (w.hid || []).forEach(o => o.visible = true); (w.temp || []).forEach(o => { if (o.parent === f.torso) o.visible = false }); f.root.scale.set(1, 1, 1) }
 export default {
   nr: 40, angle: 'relatable', feel: 'one-line setup -> the human sausage (visual) -> roast ping-pong -> the pull, SNAP -> it hits Steve -> Steve sells it on -> Gary buys it -> Gary is the sausage: "...It\'s fine."',
-  hook: 'He bought his wetsuit online. Size S.', tags: ['#wetsuit', '#kook', '#surfers'], title: 'Size S', caption: 'It was on sale. 🧜‍♂️🌭', comment: 'Tag the friend who buys everything on sale 👇',
+  hook: 'He bought his wetsuit online. Size S.', tags: ['#wetsuit', '#kook', '#surfers'], title: 'Size S', caption: "“He walks like a penguin carrying shopping bags.” 🐧 Send this to the friend who buys wetsuits online.", comment: 'Tag the friend who buys everything on sale 👇',
   shots: [
     { meme: 'He bought his wetsuit online.', music: 'none', time: 'tag', cam: [[-.38, 2.0, 10.6], [-.38, 1.62, 4.5], 33], pre: .3, post: .4, lines: [['G', 'He bought his wetsuit online.', { act: 'flat and dry, as if announcing a death', speed: .95, gap: .2, feel: .2 }], ['T', '...Size S. To save money.', { act: 'gossiping, trying not to laugh', say: 'Size S. To save money.', speed: .95, beat: .5, feel: .5 }]], sfx: [{ n: 'crickets', after: 1, at: .05, vol: .9 }],
       init: w => beach(w, false), tick: w => eyes(w, V(3, 1.6, 4)) },
