@@ -1,3 +1,12 @@
+## 2026-12-24, m-shark-scroll, "Dude", brief (owner's wish, 00:20; his sentence, 00:22)
+Gut: "Oh. He means me."
+Verdict: FILM IT. Everything else is in `studio/brief-m-shark-scroll.md`, lines at the very top. No pictures tested. The owner will not check it before it goes out, so the finished film needs a stranger's look first.
+What stays: his skeleton and his sentence, word for word. New: the indicator that keeps ticking in the silence, and Gary's "Still scrolling."
+Biggest problem: 8.0 to 9.1, the hole in the sea. If it is not understood at once, take one more round of shot 4 instead.
+Throw out: the duck, then 0.4 s of shot 4, if it runs over 18 s.
+Who sends it to whom: to the friend who is always "coming next time"; the shark's sentence is the message.
+Bet after 7 days: Instagram shares per 1,000 views 2.4, skipped 19 %; YouTube likes per 1,000 views 5.5
+
 ## 2026-12-24, 00:05, new film in work (studio head)
 - **NOBODY HERE TODAY** (m-school-day), the owner's idea of 23:43: a camera follows Brody and Gary through one session on a surf-school day. Script: studio/scripts/m-school-day.md (74 s, clip of 13 s inside), brief: studio/brief-m-school-day.md. 28 voices are being recorded on GitHub since 00:05. Next: cbx/report.json, voice_match (Brody's lines first), one test picture each of 3a (four hundred beginners), 5b (police line-up) and 7a (the wave of beginners), consultant looks at them, then build.
 - **Order of building:** first NOT YOU (voices finished) or this one, whichever test pictures are stronger; one film at a time. No date yet: the old schedule stays until 1 January.

@@ -86,5 +86,27 @@
   "likes_per_1000": 8.0,
   "why": "Brief stage. The whole film, about 74 s, best picture in the last second. Stories so far 6.5, and the tax film started far above that. Risk: many jokes and little story, people may leave at the second station.",
   "result": null
+ },
+ {
+  "film": "m-shark-scroll",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 2.4,
+  "skipped": 19,
+  "likes_per_1000": null,
+  "why": "Brief stage, no pictures yet (studio/brief-m-shark-scroll.md). A fin and people in the first half second, and a sentence that can be sent as it is ('Dude, what are you doing?'). Our middle film 0.6 shares and 24.9 % skipped, best 3.0. Risk: sounds like a motivation page if the butler voice fails. On the side: more plays per person than m-spots-short, otherwise the loop did not work.",
+  "result": null
+ },
+ {
+  "film": "m-shark-scroll",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 5.5,
+  "why": "Brief stage. Short clips so far 4.4, stories 6.5. The last second is a second laugh and starts the film again. Risk: no word for six seconds.",
+  "result": null
  }
 ]

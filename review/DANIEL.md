@@ -55,3 +55,7 @@
 - 23:32, about the finished 16 s coffee film: "It's a bit too fast to follow. But great."
 - 23:43: "Also try one video where we follow Brody and Gary in a hilarious situation. Not super much story but many jokes and them trying to handle the situation but showing their strong characters. E.g. getting a wave on a day where a surf school is out. Many beginners, hard to catch waves, many boards shooting. The video should follow both of them through the whole surf session. So it should be like two dudes being filmed. They should throw many puns."
 - 23:56: "Nah keep the fast version and see how it performs. Don't upload tomorrow, keep the old schedule." (the 16 s coffee film stays as it is)
+
+## 24 Dec
+- 00:20: "Also make one clip you can directly upload once it's ready. Film a 3rd person video of a shark fin swimming. It's going faster, then faster and circling a group of surfers. Tension builds up and then the shark jumps out but, twist, breaks the 4th wall to the viewer and says something like enough scrolling. Go out surfing (something like this but rework that idea with the agents)."
+- 00:22: "Shark should say: dude what are you doing. Stop scrolling and go catch a wave. Like this phrasing."
