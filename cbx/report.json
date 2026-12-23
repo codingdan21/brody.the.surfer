@@ -1,529 +1,138 @@
 [
  {
-  "who": "T",
-  "text": "Why is he so quiet?",
+  "who": "P",
+  "text": "Sorry! Didn't see you!",
   "own_voice": true,
   "before": [
-   1.0,
-   "Why is he so quiet?",
-   122,
-   1.73
+   0.897,
+   "Sorry, didn't see you.",
+   269,
+   1.89
   ],
   "after": [
    1.0,
-   "Why is he so quiet?",
-   100,
-   1.66
-  ]
- },
- {
-  "who": "H",
-  "text": "Cowabunga.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Cowabunga!",
-   281,
-   0.74
-  ],
-  "after": [
-   0.632,
-   "Hellabunga!",
-   234,
-   0.74
-  ]
- },
- {
-  "who": "T",
-  "text": "Is he okay?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Is he okay?",
-   144,
-   0.74
-  ],
-  "after": [
-   1.0,
-   "Is he okay?",
-   124,
-   0.77
-  ]
- },
- {
-  "who": "G",
-  "text": "Ask me again in June.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Ask me again in June.",
-   101,
-   1.82
-  ],
-  "after": [
-   1.0,
-   "Ask me again in June.",
-   89,
-   1.79
-  ]
- },
- {
-  "who": "T",
-  "text": "It's Tuesday. Why is everybody here?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's Tuesday. Why is everybody here?",
-   176,
-   2.53
-  ],
-  "after": [
-   1.0,
-   "It's Tuesday, why is everybody here?",
-   173,
-   2.5
-  ]
- },
- {
-  "who": "G",
-  "text": "Working.",
-  "own_voice": true,
-  "before": [
-   0.973,
-   "working",
-   68,
-   0.61
-  ],
-  "after": [
-   1.0,
-   "Working",
-   82,
-   0.61
-  ]
- },
- {
-  "who": "T",
-  "text": "What do you do for work, Gary?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "What do you do for work, Gary?",
-   145,
-   1.15
-  ],
-  "after": [
-   1.0,
-   "What do you do for work, Gary?",
-   109,
-   1.15
-  ]
- },
- {
-  "who": "G",
-  "text": "Things.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Things.",
-   76,
-   0.8
-  ],
-  "after": [
-   1.0,
-   "Things.",
-   81,
-   0.77
-  ]
- },
- {
-  "who": "T",
-  "text": "What things?!",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "What things?",
-   162,
-   1.22
-  ],
-  "after": [
-   0.842,
-   "What dings?",
-   117,
-   1.22
-  ]
- },
- {
-  "who": "G",
-  "text": "Different things.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "different things.",
-   80,
-   1.54
-  ],
-  "after": [
-   1.0,
-   "different things.",
-   79,
-   1.54
-  ]
- },
- {
-  "who": "T",
-  "text": "And you, Steve?",
-  "own_voice": true,
-  "before": [
-   0.94,
-   "And you, Steve?",
-   220,
-   0.86
-  ],
-  "after": [
-   1.0,
-   "And you, Steve.",
-   129,
-   0.9
-  ]
- },
- {
-  "who": "M",
-  "text": "Import. Export.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Import. Export.",
-   102,
-   2.05
-  ],
-  "after": [
-   0.5,
-   "Import. Export.",
-   401,
-   2.05
-  ]
- },
- {
-  "who": "T",
-  "text": "Import of what?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Import of what?",
-   135,
-   1.15
-  ],
-  "after": [
-   1.0,
-   "Import of what?",
-   114,
-   1.12
-  ]
- },
- {
-  "who": "M",
-  "text": "Ten euros.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "10 Euros",
-   202,
-   0.86
-  ],
-  "after": [
-   0.625,
-   "€10.",
-   120,
-   0.8
-  ]
- },
- {
-  "who": "L",
-  "text": "I work from home!",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "I work from home!",
-   280,
-   0.99
-  ],
-  "after": [
-   0.634,
-   "I read from home!",
-   392,
-   0.96
-  ]
- },
- {
-  "who": "T",
-  "text": "This is a beach!",
-  "own_voice": true,
-  "before": [
-   0.962,
-   "This is a beach.",
-   213,
-   1.47
-  ],
-  "after": [
-   1.0,
-   "This is a beach.",
-   157,
-   1.47
-  ]
- },
- {
-  "who": "L",
-  "text": "Yes. Home.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Yes, home.",
-   256,
-   1.82
-  ],
-  "after": [
-   0.939,
-   "Yes, home.",
-   352,
+   "Sorry, didn't see you.",
+   150,
    1.86
   ]
  },
  {
-  "who": "S",
-  "text": "Human resources.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Human Resources",
-   84,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "human resources.",
-   107,
-   1.31
-  ]
- },
- {
   "who": "T",
-  "text": "Next question.",
+  "text": "We're the only two people here.",
   "own_voice": true,
   "before": [
-   1.0,
-   "Next question.",
-   165,
-   0.96
-  ],
-  "after": [
-   1.0,
-   "Next question.",
-   126,
-   0.96
-  ]
- },
- {
-  "who": "K",
-  "text": "I am the economy.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I am the economy.",
+   0.97,
+   "We're the only two people here.",
    210,
-   1.15
-  ],
-  "after": [
-   0.975,
-   "I AM THE ECONOMY!",
-   250,
-   1.18
-  ]
- },
- {
-  "who": "H",
-  "text": "Yes, boss! I'm at my desk!",
-  "own_voice": true,
-  "before": [
-   0.939,
-   "Yes, boss! I'm at my desk!",
-   331,
-   2.56
-  ],
-  "after": [
-   1.0,
-   "Yes, boss! I'm at my desk!",
-   285,
-   2.56
-  ]
- },
- {
-  "who": "H",
-  "text": "That was the printer.",
-  "own_voice": true,
-  "before": [
-   0.974,
-   "That was the printer!",
-   313,
-   1.73
-  ],
-  "after": [
-   1.0,
-   "That was the printer.",
-   233,
-   1.66
-  ]
- },
- {
-  "who": "G",
-  "text": "He got promoted twice.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "He got promoted twice.",
-   91,
-   1.66
-  ],
-  "after": [
-   1.0,
-   "He got promoted twice.",
-   81,
-   1.66
-  ]
- },
- {
-  "who": "T",
-  "text": "So nobody here has a real job?!",
-  "own_voice": true,
-  "before": [
-   0.951,
-   "So nobody here has a real job?",
-   216,
-   1.98
-  ],
-  "after": [
-   1.0,
-   "So nobody here has a real job?",
-   133,
-   2.02
-  ]
- },
- {
-  "who": "G",
-  "text": "And what do you do?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "And what do you do?",
-   87,
-   1.98
-  ],
-  "after": [
-   1.0,
-   "And what do you do?",
-   83,
    1.54
-  ]
- },
- {
-  "who": "T",
-  "text": "Content.",
-  "own_voice": false,
-  "before": [
-   0.982,
-   "content",
-   93,
-   0.74
   ],
   "after": [
-   0.5,
-   "Content",
-   0,
-   0.7
+   1.0,
+   "We're the only two people here.",
+   142,
+   1.5
   ]
  },
  {
   "who": "G",
-  "text": "And how many followers?",
+  "text": "You can see him from space.",
   "own_voice": true,
   "before": [
    1.0,
-   "and how many followers.",
-   79,
+   "You can see him from space.",
+   99,
+   3.01
+  ],
+  "after": [
+   1.0,
+   "You can see him from space.",
+   82,
+   2.98
+  ]
+ },
+ {
+  "who": "T",
+  "text": "I had a sign!",
+  "own_voice": true,
+  "before": [
+   0.959,
+   "I had a sign!",
+   214,
+   1.44
+  ],
+  "after": [
+   0.998,
+   "I had a sign.",
+   201,
+   1.38
+  ]
+ },
+ {
+  "who": "P",
+  "text": "I can't read.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I can't read.",
+   140,
+   1.02
+  ],
+  "after": [
+   1.0,
+   "I can't read.",
+   115,
+   0.99
+  ]
+ },
+ {
+  "who": "P",
+  "text": "Sorry! Didn't hear you!",
+  "own_voice": true,
+  "before": [
+   0.909,
+   "Sorry, didn't hear ya.",
+   177,
+   1.79
+  ],
+  "after": [
+   0.909,
+   "Sorry, didn't hear ya.",
+   134,
    1.76
-  ],
-  "after": [
-   1.0,
-   "and how many followers",
-   83,
-   1.73
   ]
  },
  {
-  "who": "T",
-  "text": "One.",
+  "who": "P",
+  "text": "Hey! You looked right at me!",
   "own_voice": false,
   "before": [
-   1.0,
-   "One.",
-   97,
-   0.45
+   0.902,
+   "Hey! You looked right at me!",
+   268,
+   3.68
   ],
   "after": [
-   0.0,
-   "What?",
-   97,
-   0.48
+   0.769,
+   "Hey, you look wike at me!",
+   216,
+   3.58
   ]
  },
  {
   "who": "G",
-  "text": "Who is it?",
+  "text": "I thought you were a buoy.",
   "own_voice": true,
   "before": [
    1.0,
-   "Who is it?",
-   95,
-   0.7
+   "I thought you were a buoy.",
+   101,
+   2.72
   ],
   "after": [
    1.0,
-   "Who is it?",
-   88,
-   0.67
-  ]
- },
- {
-  "who": "T",
-  "text": "My mum.",
-  "own_voice": false,
-  "before": [
-   0.8,
-   "My mom?",
-   132,
-   0.54
-  ],
-  "after": [
-   0.308,
-   "Night, Mom.",
-   114,
-   0.54
-  ]
- },
- {
-  "who": "G",
-  "text": "Hello, Mum.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Hello, Mum.",
-   119,
-   0.64
-  ],
-  "after": [
-   1.0,
-   "Hello Mum.",
-   80,
-   0.61
+   "I thought you were a buoy.",
+   84,
+   2.69
   ]
  }
 ]
