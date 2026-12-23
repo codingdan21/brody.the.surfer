@@ -1,3 +1,42 @@
+## 2026-12-23, NOT YOU (m-not-you), script, first time on my desk
+Gut, picture alone: "He's waving at both of them." Gut, script: "Oh, that got better than my brief."
+Verdict: **AGAIN.** One round, 12 of 37 shots. The next draft is the last one: FILM IT or BURN IT.
+What stays: "Time of death?" "Ten past nine." "Cheers." and "I've lost my best friend." Both beat what I had written, and you were right to throw out my protected line. More of that.
+**Biggest problem: 52.8, the ending contradicts itself.** At 50.6 the bronze hand folds into a thumb. Two seconds later the gentleman "waves back" at it, but it is not waving any more. The whole film is about waving back, so the last joke has lost its reason.
+
+### Times ten
+1. **He gives the thumb back, and a thumb needs a different excuse.** Gentleman, thumb above his head: "Morning!" Gary: "That's a statue." Time stops, drop of sweat, gull in the air. **"I know, old boy. I'm hitch-hiking."** Everybody expects "drowning", and the new word comes last. Then the submarine bursts out of the dry sand in front of him, brakes squealing. The hatch opens. Inside sits the shark with his tea. He moves over a little and lifts a fin. Hard cut on the fin, into Gary's "Morning." The first picture answers the last one. Nobody speaks, and submarine and shark are already built.
+2. **No giant man. Only the hand.** A hand and forearm, twenty metres high, bronze, out of the sea, waving, hotel on top. A huge bronze man with a raised arm stays doubtful however wide he grins, and "doubtful means out" is our rule. The hand alone is safer, cheaper, readable on a phone, and it is what is left of a man who "drowned". In front of it stands Brody, tiny, in the same pose.
+3. **On its way from wave to thumb the hand passes through the surfers' greeting.** Fold index, middle, ring: thumb and little finger are left, a shaka. Hold it 0.3 s, then the little finger. Same with the bronze hand: a shaka twenty metres high is the picture surfers will send. This order is fixed, and the thumb is out from the start. In any other order you get a fist or a middle finger.
+
+### Throw out or rebuild: the weakest third
+| Shot | What is wrong | Instead |
+|---|---|---|
+| 1 | The shark stands beside Brody, not behind him, and is bigger. Brody's eyebrows say fear, not joy | Tested in a copy, see `studio/scripts/m-not-you-first-consultant.png`: shark (-0.6, -4.4), scale 1.1, y -0.5; Gary x 0.45; camera (-0.1, 3.1, 6.2) to (0.2, 1.1, -1.35), 47 degrees. Fin down in the first frame, up at 0.3 as the answer to "Morning.", Brody at 1.0. Brows about [.05, -.02, .12] |
+| 6 | "Barely." over a nodding head. Nobody has seen yet how shallow it is | Camera at water level: two ankles. The crab walks between them and stays dry on top. "Barely." Now "Ankle." lands too |
+| 9 | Same joke as 10: for him the beach is the sea | Out. The duck paddles past the snorkel in 10, on dry sand (1.5 s) |
+| 17 | Light, hotel and a new person all change every half second. Nobody will see the farmer, and his line needs him | Three pictures of 0.7 s: night, only the hotel. Snow, the snowman waves. Morning, the farmer from behind, large, exactly where Gary stood in shot 1 |
+| 23 | The best picture of the film carries three jokes in 2.6 s | Two cuts. 1.2 s outline: coffin, chimney, a hand waving out of it. 1.6 s closer: the others let go, it stays up |
+| 30 | GOOD MOURNING on the wreath. Nobody reads it in 1.4 s, and it explains the pun that "Morning." at a funeral makes by itself | No text |
+| 31 | The plaque is the deepest joke in the film and cannot be read next to something twenty metres high | Two cuts. 1.6 s: the towel falls, the hand. 1.5 s: only the plaque, HE ONLY WANTED ONE WAVE. Behind it the perfect wave, and on it, in perfect style, **the duck** !! (In This Big the duck was also surfing) |
+| 33 | Good, but only a thumb | Stop at the shaka |
+| 34 | see 2 | Bronze hand, shaka, thumb, hotel into the sea |
+| 35 | Four things at once: gentleman, statue, giant suitcase, Steve's sign | Suitcase out. Steve with CLOSED (THUMB) may sit there, silent |
+| 36, 37 | see 1 | Hitch-hiking, submarine, shark |
+
+### Checks
+- **Length:** 59.5 s, I added it up, it is right. With my changes about 60 s. Limit with the real voices: 65 s. If it gets longer, the queue (26) goes first.
+- **Gaps:** your longest is 5.0 s (44.5 to 49.5). That is on the line, not under it. The surfing duck closes it. Then the longest is about 4.9 s in the funeral (bearers let go, until the queue): do not let 24 and 25 grow.
+- **The arm:** passes in the still. Elbow bent, hand open, nothing to the front. The giant man does not pass, see 2. Mourners with their arms down: right.
+- **Three open lines:** "He waved at me once.": yes, the best new line. "Thumbs exist.": yes, that is Gary. "Time of death?": yes.
+- **Voice, before anything is built:** the lifeguard has 7 of 27 lines, and his voice is the one that swallowed words. If "One or both?" is not understood, the film falls apart at 14 s. Record his seven lines first. If the second round fails too, Linda is the lifeguard: Australian, bossy, voice and figure exist.
+- **Small:** `nr: 46` already belongs to m-parents.
+- Steve's comment, "Please don't press the thumb. I have guests.": keep exactly like that.
+
+Who sends it to whom: to the friend who would rather drown than admit it, "this is you" (2.1 to 9.1). Surfers send the shaka.
+Bet after 7 days, unchanged, if the points above are in: Instagram 2.5 shares per 1,000 views, 21 % skipped; YouTube 7.0 likes per 1,000 views. Filmed as it stands now: 1.8, 23 % and 6.0.
+What I cannot judge: I know the idea, so I am no stranger for the first picture. Somebody who knows nothing has to look at the new still. And I have heard nothing.
+
 ## 2026-12-23, "Size S" (m-wetsuit-s, 35 s, finished film, goes out 24 Dec)
 Gut: "Who is 'he'? The fat one?"
 Verdict: SHOW THE OWNER, but in the new cut below. The version in fertig/ should not go out as it is.

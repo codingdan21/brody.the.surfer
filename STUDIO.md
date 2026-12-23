@@ -27,7 +27,7 @@ Every script names its share moment, its profile reason and its like moment. Cap
 ## One round
 1. **Numbers + Ideas**, at the same time, without reading each other.
 2. **Consultant** reads both, says where they are thin, burns all ideas but two and writes the brief.
-3. **Producer** writes the script on paper.
+3. **Producer** writes the script on paper, with one real picture of the first second.
 4. **Consultant** sends it back with the weakest third marked. Draft 2. At most draft 3, then FILM IT or BURN IT.
 5. **Owner sees the script** (one page). A change costs a minute now and an hour later.
 6. **Producer** builds, voices, films, cuts. **Consultant** watches the finished film as a stranger, before reading anything.
