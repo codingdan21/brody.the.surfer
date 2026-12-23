@@ -1,223 +1,427 @@
 [
  {
-  "who": "T1",
-  "text": "Forty euros! That is, like, basically a career.",
+  "who": "G",
+  "text": "Morning.",
   "own_voice": true,
   "before": [
    1.0,
-   "40 euros! That is, like, basically a career?",
-   237,
-   4.96
+   "Morning",
+   92,
+   0.58
   ],
   "after": [
    1.0,
-   "40 Euros! That is, like, basically a career?",
-   251,
-   4.93
+   "Morning.",
+   81,
+   0.58
   ]
  },
  {
-  "who": "T2",
-  "text": "Forty euros! That is, like, basically a career.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "40 Euros! That is, like, basically a career.",
-   314,
-   3.74
-  ],
-  "after": [
-   0.815,
-   "That is, like, basically, a career.",
-   364,
-   3.68
-  ]
- },
- {
-  "who": "T3",
-  "text": "Forty euros! That is, like, basically a career.",
+  "who": "T",
+  "text": "Morning, Gary!",
   "own_voice": true,
   "before": [
    1.0,
-   "40 Euros! That is like, basically a career.",
-   276,
-   2.85
+   "Morning, Gary.",
+   136,
+   0.93
   ],
   "after": [
    1.0,
-   "40 euros, that is like basically a career.",
-   262,
-   2.86
+   "Morning, Gary.",
+   113,
+   0.96
   ]
  },
  {
-  "who": "G1",
-  "text": "Nothing. Since May. We're understaffed.",
+  "who": "G",
+  "text": "Not you.",
   "own_voice": true,
   "before": [
    1.0,
-   "Nothing. Since May. We're understaffed.",
-   165,
-   3.04
+   "Not you.",
+   102,
+   0.93
   ],
   "after": [
    1.0,
-   "Nothing. Since May. We're understaffed.",
-   121,
-   3.04
+   "Not you.",
+   83,
+   0.9
   ]
  },
  {
-  "who": "G2",
-  "text": "Nothing. Since May. We're understaffed.",
+  "who": "S",
+  "text": "Morning, Gary.",
   "own_voice": true,
   "before": [
    1.0,
-   "Nothing! Since May, we're understaffed!",
-   242,
-   4.35
+   "Morning, Gary.",
+   101,
+   0.9
   ],
   "after": [
    1.0,
-   "Nothing! Since May, we're understaffed!",
+   "Morning Gary",
+   102,
+   0.86
+  ]
+ },
+ {
+  "who": "T",
+  "text": "I know. I'm drowning.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I know, I'm drowning.",
+   143,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "I know, I'm drowning.",
+   120,
+   1.18
+  ]
+ },
+ {
+  "who": "G",
+  "text": "You're standing.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You're standing.",
+   71,
+   1.31
+  ],
+  "after": [
+   1.0,
+   "You're standing",
+   77,
+   1.28
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Barely.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Barely.",
+   111,
+   0.54
+  ],
+  "after": [
+   1.0,
+   "Barely.",
+   136,
+   0.51
+  ]
+ },
+ {
+  "who": "A",
+  "text": "How deep?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "How deep?",
    287,
-   4.1
+   0.58
+  ],
+  "after": [
+   0.971,
+   "HOW DEEP!",
+   367,
+   0.54
   ]
  },
  {
-  "who": "M1",
-  "text": "Ten euros! For you, my friend, twenty.",
+  "who": "T",
+  "text": "Ankle.",
   "own_voice": true,
   "before": [
    1.0,
-   "10 euros for you, my friend, 20!",
-   333,
-   5.66
+   "Ankle",
+   131,
+   0.64
   ],
   "after": [
    1.0,
-   "10 euros for you, my friend, 20!",
-   282,
-   5.68
+   "ankle",
+   155,
+   0.67
   ]
  },
  {
-  "who": "M2",
-  "text": "Ten euros! For you, my friend, twenty.",
+  "who": "A",
+  "text": "One or both?",
   "own_voice": true,
   "before": [
-   0.934,
-   "10 Euros! For you, my friend. 20.",
-   389,
-   4.22
-  ],
-  "after": [
-   0.977,
-   "10 euros for you, my friend, 20.",
-   364,
-   4.19
-  ]
- },
- {
-  "who": "H1",
-  "text": "Cowabunga! I bought a surfboard! It came with an iron!",
-  "own_voice": true,
-  "before": [
-   0.952,
-   "Cool Bunga! I bought a surfboard! It came with an iron!",
-   297,
-   4.58
-  ],
-  "after": [
-   0.848,
-   "Koopunga! I bought a surfboard! It came with an iron!",
-   390,
-   4.58
-  ]
- },
- {
-  "who": "K1",
-  "text": "This sand? Mine. That rock? Mine. You? Also mine.",
-  "own_voice": true,
-  "before": [
-   0.928,
-   "This sand? Mine! That rock? Mine! You? Also mine!",
-   392,
-   6.18
-  ],
-  "after": [
-   0.869,
-   "The sand? Mine! That rock? Mine? You? Also mine!",
-   401,
-   6.18
-  ]
- },
- {
-  "who": "K2",
-  "text": "This sand? Mine. That rock? Mine. You? Also mine.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "This sand, mine! That rock, mine! You, also mine!",
-   300,
-   5.79
+   0.993,
+   "One or both?!",
+   354,
+   0.96
   ],
   "after": [
    1.0,
-   "This sand, mine! That rock, mine! You, also mine!",
+   "ONE OR BOTH?!",
+   326,
+   0.86
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Both.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "both",
+   169,
+   0.8
+  ],
+  "after": [
+   1.0,
+   "both",
+   154,
+   0.74
+  ]
+ },
+ {
+  "who": "A",
+  "text": "Both! Send everything.",
+  "own_voice": true,
+  "before": [
+   0.943,
+   "BOTH SEND EVERYTHING!!!",
+   383,
+   2.5
+  ],
+  "after": [
+   0.919,
+   "Boats send everything!",
    349,
-   5.7
+   2.46
   ]
  },
  {
-  "who": "I1",
-  "text": "You have declared a surfboard. As a child. This is not correct.",
+  "who": "A",
+  "text": "I can't get him up.",
   "own_voice": true,
   "before": [
    1.0,
-   "You have declared a surfboard.  As a child, this is not correct.",
-   265,
-   7.07
+   "I can't get him up!",
+   230,
+   1.28
   ],
   "after": [
    1.0,
-   "You have declared a surfboard.  As a child, this is not correct.",
+   "I can't get him up!",
+   323,
+   1.25
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He's up.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He's up.",
+   80,
+   0.61
+  ],
+  "after": [
+   1.0,
+   "He's up.",
+   84,
+   0.58
+  ]
+ },
+ {
+  "who": "A",
+  "text": "Time of death?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Time of death?",
+   264,
+   0.96
+  ],
+  "after": [
+   1.0,
+   "Time of death?",
+   339,
+   0.93
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Ten past nine.",
+  "own_voice": true,
+  "before": [
+   0.778,
+   "10 past 9.",
+   147,
+   0.86
+  ],
+  "after": [
+   0.778,
+   "10 past 9",
+   136,
+   0.9
+  ]
+ },
+ {
+  "who": "A",
+  "text": "Cheers.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Cheers!",
+   324,
+   0.83
+  ],
+  "after": [
+   0.916,
+   "Cheers!",
+   399,
+   0.83
+  ]
+ },
+ {
+  "who": "A",
+  "text": "Did you know him?",
+  "own_voice": true,
+  "before": [
+   0.983,
+   "Did you know him?",
+   360,
+   1.02
+  ],
+  "after": [
+   1.0,
+   "Did you know him?",
    302,
-   6.88
+   1.06
   ]
  },
  {
-  "who": "O1",
-  "text": "He did not write one single word in the exam.",
+  "who": "F",
+  "text": "He waved at me once.",
   "own_voice": true,
   "before": [
    1.0,
-   "He did not write one single word in the exam.",
-   336,
-   3.04
+   "He waved at me once!",
+   226,
+   1.63
   ],
   "after": [
    1.0,
-   "He did not write one single word in the exam.",
-   301,
-   3.01
+   "He waved at me once.",
+   143,
+   1.6
   ]
  },
  {
-  "who": "B1",
-  "text": "Everybody asks for a barrel. I have a warehouse full of barrels.",
+  "who": "G",
+  "text": "I've lost my best friend.",
   "own_voice": true,
   "before": [
    1.0,
-   "Everybody asks for a barrel. I have a warehouse full of barrels.",
-   214,
-   5.22
+   "I've lost my best friend.",
+   75,
+   2.02
   ],
   "after": [
    1.0,
-   "Everybody asks for a barrel. I have a warehouse full of barrels.",
-   217,
-   5.22
+   "I've lost my best friend.",
+   79,
+   1.92
+  ]
+ },
+ {
+  "who": "T",
+  "text": "I'm right here, Gary.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'm right here, Gary.",
+   102,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "I'm right here, Gary.",
+   96,
+   1.02
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Thumbs exist.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Thumbs exist.",
+   87,
+   1.25
+  ],
+  "after": [
+   1.0,
+   "Thumbs exist.",
+   105,
+   1.15
+  ]
+ },
+ {
+  "who": "P",
+  "text": "Morning!",
+  "own_voice": true,
+  "before": [
+   0.6,
+   "Morning!",
+   272,
+   0.61
+  ],
+  "after": [
+   1.0,
+   "Morning!",
+   150,
+   0.61
+  ]
+ },
+ {
+  "who": "G",
+  "text": "That's a statue.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That's a statue.",
+   75,
+   1.63
+  ],
+  "after": [
+   1.0,
+   "That's a statue.",
+   74,
+   1.5
+  ]
+ },
+ {
+  "who": "P",
+  "text": "I know. I'm hitch-hiking.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I know, I'm hitchhiking.",
+   97,
+   1.66
+  ],
+  "after": [
+   1.0,
+   "I know.  I'm hitchhiking.",
+   141,
+   1.63
   ]
  }
 ]
