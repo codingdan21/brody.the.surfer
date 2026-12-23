@@ -82,7 +82,9 @@
   "tiktok_cancelled": "9476f0c303a54a58962c6eb5fffbfa4c",
   "tiktok": "2026-12-23",
   "vidiq_tiktok": {
-   "post": "67b0ec8a-ccca-461a-a8e6-b2004a204d18"
+   "post": "67b0ec8a-ccca-461a-a8e6-b2004a204d18",
+   "id": "7722575696354102567",
+   "at": "2026-12-23T19:58"
   }
  },
  {
@@ -134,7 +136,10 @@
   ],
   "vidiq": {
    "post": "ef86849d-3fa4-4a6c-a6ee-2527f019c8c2",
-   "youtube": "8sg1c_XyKuM"
+   "youtube": "8sg1c_XyKuM",
+   "instagram": "18666184786052394",
+   "instagram_url": "https://www.instagram.com/reel/DhTVl9ahfTq/",
+   "at": "2026-12-23T20:03"
   }
  }
 ]
