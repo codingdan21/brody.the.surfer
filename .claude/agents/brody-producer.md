@@ -21,7 +21,9 @@ Shots: | time | picture | words | joke in the picture | sound |
 First second: what is seen, without reading
 Pauses: at most three, each one named as a joke
 Last line turns the first line around:
-Line people quote = caption: / Picture people send: / Question for the comments:
+Line people quote = caption: / Question for the comments:
+Instagram, share moment (who sends it to whom, at which second): / reason to visit the profile:
+YouTube, like moment (the last laugh, and the dry reason to like):
 ```
 Aim for 35 to 70 seconds. Write lines that are quick to say. Then do the second draft yourself before you hand over: strike the weakest third.
 

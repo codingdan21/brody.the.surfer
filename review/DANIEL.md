@@ -42,3 +42,5 @@
 - The more you overdo a normal situation that everybody knows, with words or pictures, into the unreal, the funnier it gets.
 - Vine boom, air horn, bruh, crickets: build them in.
 - "Why 21:00? Why not now?" Waiting needs a reason.
+- "We want to maximize sharing the posts and going to the profile on Instagram. And on YouTube, get likes."
+- "All four agents should work for the set and regularly cooperate for production and management of the channels."

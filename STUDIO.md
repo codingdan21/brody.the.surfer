@@ -13,6 +13,15 @@ This page wins over everything older in this repository. Where WRITERS-ROOM.md, 
 
 They are independent on purpose: each starts fresh, reads only its own sources first, and is allowed to disagree. Nobody grades his own work.
 
+## What we play for (owner, 23 Dec 2026)
+| Platform | Goal | What a film needs for it |
+|---|---|---|
+| **Instagram** | **shares, and visits to our profile** | one person the viewer knows ("this is you"), a line short enough to send as a message; and a reason to look for more: a running thread (Kevin, Gary's forty euros, Steve's ten euros), a numbered series, a story whose other half is on the profile |
+| **YouTube** | **likes** | an ending that earns it: the best laugh comes last, nothing after it; one dry, in-character reason to like, said or shown by somebody who has something to lose |
+| **TikTok** | not set yet: watch what happens | |
+
+Every script names its share moment, its profile reason and its like moment. Caption, first comment and last frame may differ per platform; the film stays the same unless a test says otherwise. No begging ("like and follow!"), no tricks, no bought or automatic numbers: a joke that asks is fine, a request without a joke is not.
+
 ## One round
 1. **Numbers + Ideas**, at the same time, without reading each other.
 2. **Consultant** reads both, says where they are thin, burns all ideas but two and writes the brief.
