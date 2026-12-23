@@ -1,3 +1,20 @@
+# HOW ONE FILM GETS MADE NOW (Daniel, 23 Dec 2026). Comes before everything else in this file
+"The humour is too easy. Make it more dry, complex." "Use more graphic humour, this is our strength." "Put more effort in a single video.
+Details, background, strategy, story, puns. For now, they feel really easy made."
+**Fewer new films (3 to 4 a week), much more in each one. A film that is not good enough waits a day; a finished one takes its place.**
+Benchmarks: `m-tax`, `m-didnt-see-you` (23 Dec), `m-dear-santa` (23 Dec).
+
+1. **Story.** Somebody wants ONE thing (the inspector: one euro of tax). Every scene makes it worse. A moment of hope just before the worst one. The end turns the first line around ("Nothing").
+2. **Three layers in every scene.**
+   - *Words:* everybody follows his own logic with a straight face; the answer is wrong and completely reasonable. No insult, no explaining, no slang as a joke. Exact numbers.
+   - *Picture:* at least every third joke is SHOWN, without words, right after it was said: said once, then taken literally (understaffed -> a rock with a tie; "before lunch or after?" -> eleven neckties; "I finished it" -> the crab on the last handful of sand).
+   - *Background:* one small story that runs behind the actors from the first to the last scene and is never mentioned (the boat with the colleagues, the pile of barrels, the score on the buoy). It pays off for people who watch twice, and it is the question for the comments.
+3. **How the picture jokes are built** (the mechanics of good cartoons, never their characters or lines): wrong idea taken as true and followed to the end; literal picture; serious cut (sad music, rain, a surfboard with a school bag); ugly close-up (sweat, trembling); silence that is one second too long; the first picture comes back changed at the end.
+4. **Props and signs belong to the place.** No empty beach: signs, letters, a castle, things that change. Text on things with `plate()`, on people with `onto()` (web/signs.js).
+5. **Second draft.** Write it, then throw out the weakest third and replace it. Ask of every line: could another surf page have written this? Then it goes.
+6. **Strategy, one line each:** which sentence will people quote (it becomes the caption), which picture will they send to a friend, what do we ask in the comments.
+7. **Look at every scene before filming**, twice: once for the joke, once for cut-off signs, hidden faces, things sunk in the sand (`w.put`, not `w.add` at height 0).
+
 # THE STYLE (Daniel, 20 Dec 2026). This is the house style for every new film
 
 Daniel on The Edit and What it's like to surf...: "the videos are strong!! ... that's the style we want. Do this style for all future videos."
