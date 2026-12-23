@@ -10,7 +10,7 @@ let w, ep, plan, cur = -1, starts
 window.load = async name => {
   await document.fonts.load('80px Lilita'); await document.fonts.load('700 60px Fredoka')
   ep = (await import(`/episodes/${name}.js`)).default
-  return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', angle: ep.angle || '', hook: ep.hook || '', feel: ep.feel || '', look: ep.look || '', markY: ep.markY || 0, tags: ep.tags || [], shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
+  return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', angle: ep.angle || '', hook: ep.hook || '', feel: ep.feel || '', look: ep.look || '', markY: ep.markY || 0, loop: !!ep.loop, tags: ep.tags || [], shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
 }
 window.start = p => { plan = p; reseed(ep.nr); w = new World(W, H); let t = 0; starts = plan.map(s => { const a = t; t += s.frames; return a }); cur = -1; return t }
 
@@ -20,12 +20,13 @@ function words(lines, y, size, font, fill, tilt = 0, pop = 1, gap = 1.12, stroke
   lines.forEach((l, i) => { const yy = (i - (lines.length - 1) / 2) * size * gap; g.lineWidth = size * stroke; g.strokeStyle = '#10212e'; g.strokeText(l, 0, yy + size * .03); g.fillStyle = fill; g.fillText(l, 0, yy) }); g.restore()
 }
 const INK = { T: '#7df3e6', G: '#ffe14d', M: '#ff9d7a', K: '#ffab91', S: '#9fd0ff', L: '#d7a6ff', C: '#ff9fd0', X: '#ffe14d', A: '#ff8fa3', F: '#b8e986', R: '#ffa63d', E: '#ff7566', J: '#cdb8ff' }
-function caption(l, k, y) {
+function caption(l, k, y, cap) {  // cap: [1, 4] = how many words stand together, only where the automatic split looks wrong
   const ws = l.text.split(' '), len = ws.map(x => x.length + 1.6 + (/[.,?!]$/.test(x) ? 3 : 0)), all = len.reduce((a, b) => a + b); let acc = 0, now = ws.length - 1
   for (let i = 0; i < ws.length; i++) { acc += len[i] / all; if (k < acc) { now = i; break } }
   const groups = [[]]; ws.forEach((x, i) => { const c = groups.at(-1); c.push(i); if (/[.?!,]$/.test(x) && i < ws.length - 1 && (c.length > 1 || /[.?!]$/.test(x)) || c.length >= 4 && ws.length - i > 2) groups.push([]) })
+  if (cap) { groups.length = 0; let a = 0; for (const n of cap) { groups.push(ws.map((_, i) => i).slice(a, a + n)); a += n } }
   const c = groups.find(c => c.includes(now)), F = 84; g.save(); g.font = `${F}px Lilita`; g.textBaseline = 'middle'; g.lineJoin = 'round'
-  const rows = [[]]; let x = 0; for (const i of c) { const w = g.measureText(ws[i].toUpperCase()).width; if (x + w > 900 && rows.at(-1).length) { rows.push([]); x = 0 } rows.at(-1).push([i, w]); x += w + 24 }
+  const rows = [[]]; let x = 0; for (const i of c) { const w = g.measureText(ws[i].toUpperCase()).width; if (x + w > (cap ? 985 : 900) && rows.at(-1).length) { rows.push([]); x = 0 } rows.at(-1).push([i, w]); x += w + 24 }
   rows.forEach((r, n) => { let x = W / 2 - (r.reduce((a, b) => a + b[1], 0) + 24 * (r.length - 1)) / 2; for (const [i, w] of r) { const on = i === now, yy = y + n * F * 1.12; g.save(); g.translate(x + w / 2, yy); if (on) g.scale(1.08, 1.08); g.textAlign = 'center'; g.lineWidth = 20; g.strokeStyle = '#10212e'; g.strokeText(ws[i].toUpperCase(), 0, 3); g.fillStyle = on ? INK[l.who] || '#ffc7a0' : '#fff'; g.fillText(ws[i].toUpperCase(), 0, 0); g.restore(); x += w + 24 } }); g.restore()
 }
 function wash(g, k) { // k 0..1 covers the picture, 1..2 uncovers it
@@ -62,7 +63,7 @@ window.frame = i => {
   else if (ep.hook && T < 3.4) banner(ep.hook, T, T > 3.1 ? (3.4 - T) / .3 : 1) // the opening promise, from the very first frame
   else if (ep.kind !== 'meme' && !ep.hook && T < 1.9) { const q = T < .25 ? 0.6 + 2.2 * T + Math.sin(T * 12.5) * .12 : T > 1.75 ? 1 - (T - 1.75) * 5 : 1; g.font = '132px Lilita'; words(wrap(ep.title.toUpperCase(), 900), 345, 132, '#px Lilita', '#7df3e6', -.045, q, 1.0, .24) }
   else if (s.big && t < 1.7) words((g.font = '112px Lilita', s.big.split('\n').flatMap(l => wrap(l, 930))), 345, 112, '#px Lilita', '#fff', -.03, Math.min(1, .7 + t * 1.6), 1.05, .22)
-  for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390)
+  for (const [q, l] of p.lines.entries()) if (t >= l.start - .03 && t < Math.min(l.end + .3, (p.lines[q + 1]?.start ?? 99) - .03)) caption(l, clamp((t - l.start) / (l.end - l.start)), s.subY || 1390, s.lines?.[q]?.[2]?.cap)
   if (i >= plan.reduce((a, s) => a + s.frames, 0) - 24 && ep.tag && ep.end !== false && ep.kind !== 'meme') { g.globalAlpha = .9; words([ep.tag], 560, 46, '#px Lilita', '#fff'); g.globalAlpha = 1 }  // upper third: the bottom is under Instagram's caption
   return out.toDataURL('image/jpeg', .93)
 }

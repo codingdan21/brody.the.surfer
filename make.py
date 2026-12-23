@@ -202,6 +202,12 @@ def fx_own(name):
     if name == "rumble": t = np.arange(int(3 * SR)) / SR; return band(noise(3), 30, 260) * np.sin(np.pi * t / 3) ** .7 * .9
     if name == "crash": t = np.arange(int(2.6 * SR)) / SR; return (band(noise(2.6), 80, 900) * .8 + band(noise(2.6), 900, 7000) * .35) * np.exp(-t * 1.6) * np.minimum(1, t * 25)
     if name == "bell": t = np.arange(int(1.6 * SR)) / SR; return sum(np.sin(2 * np.pi * f * t) * a for f, a in ((880, .5), (1760, .25), (2637, .16))) * np.exp(-t * 3) * .3
+    if name in ("tick", "tack"):  # the indicator of a car: a small relay behind the dashboard
+        t = t_(.06); f = 2350 if name == "tick" else 1750; return (np.sin(2 * np.pi * f * t) * np.exp(-t * 130) * .5 + np.sin(2 * np.pi * f * .41 * t) * np.exp(-t * 90) * .45 + band(noise(.06), 1800, 8000) * np.exp(-t * 260) * .8) * .62
+    if name == "clack":  # the indicator lever snaps back
+        t = t_(.12); a = band(noise(.12), 700, 5200) * np.exp(-t * 95) * 1.0 + np.sin(2 * np.pi * 520 * t) * np.exp(-t * 70) * .5; k = int(.034 * SR); a[k:] += (band(noise(.12), 900, 6000) * np.exp(-t * 130) * .6)[:len(a) - k]; return a * .7
+    if name == "shutter":  # a dry camera click, nothing more
+        t = t_(.2); a = band(noise(.2), 1200, 9000) * np.exp(-t * 120) * .9; k = int(.075 * SR); a[k:] += (band(noise(.2), 900, 6500) * np.exp(-t * 90) * .6)[:len(a) - k]; return a
     if name == "ding": t = np.arange(int(.5 * SR)) / SR; return (np.sin(2 * np.pi * 1320 * t) + .6 * np.sin(2 * np.pi * 1980 * t)) * np.exp(-t * 9) * .22
     if name == "quack":  # a duck: nasal sawtooth with a falling pitch, twice
         def q(d):
@@ -296,6 +302,25 @@ def music(style, sec):
             put(i * b, hat(), 1.0 if i % 2 == 0 else .55)
             if i % 16 == 14: [put(i * b + q * b / 4, hat(), .8) for q in range(4)]
         x *= .68
+    if style == "hunt":  # m-shark-scroll: wood, a hand drum, a trembling cluster far up, water. One layer more per step. The bass is ONE note that never changes; no melody, no two notes taking turns
+        ends, tempo = [1.45, 2.9, 4.3, sec - 1.0, sec], [96, 120, 144, 160, 176]; N = int(sec * SR); T_ = np.arange(N) / SR; step = np.searchsorted(ends, T_, "right").clip(0, 4)
+        def wood(f): t = np.arange(int(.09 * SR)) / SR; return (np.sin(2 * np.pi * f * t) + .5 * np.sin(2 * np.pi * f * 2.7 * t)) * np.exp(-t * 75) * .2
+        def hand(): t = np.arange(int(.2 * SR)) / SR; return np.sin(2 * np.pi * (196 * t + 1.1 * (1 - np.exp(-t * 60)))) * np.exp(-t * 24) * .42 + band(noise(.2), 900, 5000) * np.exp(-t * 85) * .2
+        at, i = 0.0, 0
+        while at < sec - .01:
+            k = int(np.searchsorted(ends, at + 1e-6, "right").clip(0, 4)); q = 60 / tempo[k] / 2
+            if i % 2 == 0 or k >= 2: put(at, wood(940), [1.25, 1.15, 1.1, 1.0, 1.15][k] * (1 if i % 2 == 0 else .55))
+            if k >= 1 and i % 4 in (0, 3): put(at, hand(), [0, .85, 1.0, .95, 1.2][k])
+            if k >= 2 and i % 2: put(at, hat(), 1.0)
+            if k >= 4: put(at + q / 2, wood(940), .6); put(at + q / 2, hat(), .8)
+            at += q; i += 1
+        grow = T_ / sec; up = 2 ** (grow ** 1.4 * 7 / 12); trem = .62 + .38 * np.sin(2 * np.pi * np.cumsum(9 + 6 * grow) / SR); cl = np.zeros(N)
+        for m, d in ((76, 1), (77, 1.003), (78, .998), (80, 1.002)): ph = np.cumsum(note(m) * d * up) / SR; cl += (ph % 1) * 2 - 1
+        x[:N] += band(cl, 900, 6000) * trem * (.006 + .05 * grow ** 1.6)
+        lv = np.convolve(np.array([.45, .55, .68, .72, 1.0])[step], np.ones(4000) / 4000, "same")
+        x[:N] += (np.sin(2 * np.pi * 55 * T_) * .16 + np.sin(2 * np.pi * 110 * T_) * .1 + np.sin(2 * np.pi * 220 * T_) * .035) * lv
+        x[:N] += (band(rng.standard_normal(N), 350, 2600) * .16 + band(rng.standard_normal(N), 2600, 8000) * .06) * (lv - .22) * (.8 + .2 * np.sin(2 * np.pi * 2.6 * T_))
+        x = x[:N] * 1.5; x[-120:] *= np.linspace(1, 0, 120); return x  # stops on one frame, no fade
     n = int(sec * SR); x = x[:n]; e = min(n, int(.12 * SR)); x[-e:] *= np.linspace(1, 0, e); return x
 
 
@@ -350,18 +375,20 @@ def plan_audio(ep):
             track.append((t0 + t, x * l.get("vol", 1)))
             t += len(x) / SR - .3 + l.get("gap", .22)
         if lines: t = lines[-1]["end"]
-        frames = round(max(t + max(s.get("post", .4), .75 if lines and not ep.get("tight") else 0), s.get("min", 0)) * FPS)  # room to laugh after the last line
+        frames = round(max(t + max(s.get("post", .4), .75 if lines and not (ep.get("tight") or ep.get("loop")) else 0), s.get("min", 0)) * FPS)  # room to laugh after the last line
         dur = frames / FPS
         for f in s.get("sfx", []):
             at = f.get("at", 0) + (lines[f["after"]]["end"] if "after" in f else 0)
             stop = min(f.get("to", dur), dur) if "every" in f else at + .01
             if "until" in f: stop = min(stop, lines[f["until"]]["end"] - f.get("cut", 0))  # a sound that stops together with a line
             while at < stop:
-                track.append((t0 + at, fx(f["n"]) * f.get("vol", 1))); at += f.get("every", 99)
+                x = fx(f["n"]) * f.get("vol", 1)
+                if "len" in f: x = x[:max(1, int(f["len"] * SR))].copy(); k = min(len(x), 90); x[-k:] *= np.linspace(1, 0, k)  # a sound that is cut off hard (m-shark-scroll: total silence on one frame)
+                track.append((t0 + at, x)); at += f.get("every", 99)
         if s.get("wipe"): track.append((max(0, t0 - .38), fx("wash")))
         plan.append({"frames": frames, "lines": lines}); t0 += dur
     last = t0 - plan[-1]["frames"] / FPS + max([l["end"] for l in plan[-1]["lines"]], default=0)
-    track.append((max(t0 - .85, last + .05), fx("sting")))  # never over the punchline; track.append((0, fx("hit")))
+    if not ep.get("loop"): track.append((max(t0 - .85, last + .05), fx("sting")))  # never over the punchline; track.append((0, fx("hit")))
     n = int(t0 * SR); mix = np.zeros(n + 4 * SR); score = np.zeros(n + 4 * SR); pos = 0
     k = 0  # one piece of music runs on until a shot asks for another
     while k < len(plan):
@@ -379,6 +406,7 @@ def plan_audio(ep):
     w = int(.09 * SR); duck = np.convolve(duck, np.ones(w) / w, "same")
     for at, x in track:
         a = int(at * SR); x = x[:len(mix) - a]; mix[a:a + len(x)] += x
+    if ep.get("loop"): mix[:4 * SR] += mix[n:n + 4 * SR].copy()  # a film that runs into its own beginning: the last sound rings on in the first second
     return plan, np.tanh((mix + score * duck * .62)[:n] * 1.15) * .9
 
 
