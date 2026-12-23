@@ -21,3 +21,24 @@
 - The Edit: Brody didn't really stand on the board. Physics must look right (fixed: surf stance, feet on deck, straight air with grab).
 - Pipeline (old version, the lineup turning to stare): joke not understood. Now nine locals on one wave, Brody watches: "...Best seat in the house."
 - 18:30 How it felt: "perfect", third move (backflip + spinning board) "looks sick!! that's the level we want"; first two moves made crazier (air drop from 8 m lip, 450° roundhouse, spray hits a gull).
+
+## 21 Dec
+- The easier it is to understand what is happening, the longer people stay: a clear plot from the start, or a picture so absurd that it needs no plot. Never in between. Jumps between scenes must be explained. More storytelling. Humour like SpongeBob and Borat.
+- "Don't make a video for shit pipe."
+
+## 22 Dec
+- Just a tiny ding: "awesome!!!!!!!!!" I also surf: "i love it. thats how we want it!!!" More dry lines like in the wetsuit and ironing board films.
+- "Way too often bruh." Use Cowabunga more, and other funny made-up surfer slang. Voices realistic, with feeling.
+- "Only produce like 4-5 in advance", so that feedback can still change things.
+
+## 23 Dec
+- "The humour is too easy. Make it more dry, complex", in the style of bau.ronny, SpongeBob or Borat.
+- "Use more graphic humour. This is our strength, visuals and complex but dry humour." Look at how SpongeBob and Patrick build up a joke.
+- "Put more effort in a single video. Details, background, strategy, story, puns, etc. For now, they feel really easy made."
+- Didn't see you + tax film: "Great, only thing: Brody's voice and the other surfer's voice sound super similar. With both looking super similar as well, it's difficult to follow who is talking."
+- "The first time the voice is really weird. Wtf" (a take whose pitch had been changed by computer).
+- "It feels really long, not catchy and not really flowing. Long breaks can be good if comically used, but often it's just awkward dead silence, that's when you swipe."
+- "Use more strong dialects. They sound very clean and American, we want more goofy characters." Later the same evening: only for new characters, the regulars keep their voices.
+- The more you overdo a normal situation that everybody knows, with words or pictures, into the unreal, the funnier it gets.
+- Vine boom, air horn, bruh, crickets: build them in.
+- "Why 21:00? Why not now?" Waiting needs a reason.

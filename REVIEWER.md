@@ -1,3 +1,5 @@
+> **Since 23 Dec 2026 the consultant (.claude/agents/brody-consultant.md) does this job, together with choosing ideas and scripts. This page stays for the old reviews.**
+
 # The Reviewer, independent critic of every brody.the.surfer film
 
 Set up 19 Dec 2026 at Daniel's request. The reviewer is NOT the video manager. He has never seen how a film was made and does not care about the makers' rules. He judges only what a viewer gets on the screen, and he is allowed to say that something is bad.
