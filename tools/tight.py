@@ -8,6 +8,7 @@ import numpy as np
 ROOT = Path(__file__).parent.parent; sys.path.insert(0, str(ROOT))
 import make
 F, SR = make.FPS, make.SR
+LONG = ROOT / "long"  # the films as they were filmed, only in the workspace
 PRE, POST, INSIDE = .05, .08, .18
 # shot number: pre / post = pause before / after the lines that is meant; beats = {line: pause before it}; pictures without words: off = skip at the start, len = how long
 CUTS = json.loads((ROOT / "tools" / "cuts.json").read_text("utf-8"))
@@ -34,21 +35,23 @@ def tight(name):
     from playwright.sync_api import sync_playwright
     from scipy.io import wavfile
     with sync_playwright() as p: ep = make.browser(p).evaluate("n => load(n)", name)
-    old, _ = make.plan_audio(copy.deepcopy(ep)); src = ROOT / "fertig" / f"{name}.mp4"
-    have = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().strip(","))
+    old, _ = make.plan_audio(copy.deepcopy(ep)); done = ROOT / "fertig" / f"{name}.mp4"; count = lambda f: int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout.strip().strip(",") or 0)
+    LONG.mkdir(exist_ok=True); src = LONG / f"{name}.mp4"
     total = sum(s["frames"] for s in old)
-    if have != total: sys.exit(f"{name}: the film has {have} frames, the plan {total}: film it again first")
+    if count(done) == total: shutil.copy(done, src)  # freshly filmed: keep the long version, every new cut starts from it
+    if not src.exists() or count(src) != total: sys.exit(f"{name}: no filmed version with {total} frames: film it again first")
     spec, new_ep, cuts, speak = CUTS.get(name, {}), copy.deepcopy(ep), [], make.speak
     new_ep["tight"] = True
     for k, s in enumerate(new_ep["shots"]):
         c = spec.get(str(k), {}); was = s.get("pre", .2)
         if s["lines"]:
-            s["pre"] = min(c.get("pre", PRE), was); s["post"] = c.get("post", POST); s["min"] = 0; shift = was - s["pre"]
+            s["pre"] = min(c.get("pre", PRE), was); s["post"] = c.get("post", POST) if not c.get("sfx") or any((make.SOUNDS / f"{f['n']}{e}").exists() for f in c["sfx"] for e in (".wav", ".mp3")) else POST; s["min"] = 0; shift = was - s["pre"]
             for i, l in enumerate(s["lines"]): l["gap"] = 0; l["beat"] = c.get("beats", {}).get(str(i), .1 if i else 0)
         else:
             shift = c.get("off", 0); L = c.get("len", 1.4); s["pre"] = 0; s["post"] = L; s["min"] = L
         for f in s.get("sfx", []):
             if "after" not in f: f["at"] = max(0, f.get("at", 0) - shift); f.update({"to": f["to"] - shift} if "to" in f else {})
+        s["sfx"] = [f for f in s.get("sfx", []) if f["n"] not in c.get("mute", [])] + [f for f in c.get("sfx", []) if (make.SOUNDS / f"{f['n']}.wav").exists() or (make.SOUNDS / f"{f['n']}.mp3").exists()]
         s["shift"] = shift
     def shorter(l):
         x, c = squeeze(speak(l)); cuts.append(c); return x
@@ -75,7 +78,7 @@ def tight(name):
         enc.stdin.write(pic)
     enc.stdin.close(); dec.kill()
     if enc.wait(): sys.exit("ffmpeg failed")
-    Path("/tmp/long").mkdir(exist_ok=True); shutil.copy(src, f"/tmp/long/{name}.mp4"); shutil.move(out, src)
+    shutil.move(out, done)
     info = ROOT / "fertig" / f"{name}.json"; d = json.loads(info.read_text("utf-8")); d["seconds"] = round(len(want) / F); info.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
     t, starts = 0, []
     for s in plan: starts.append(round(t, 1)); t += s["frames"] / F

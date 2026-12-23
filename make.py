@@ -93,7 +93,18 @@ def pluck(f, sec=1.2, bright=.5):
     return lfilter([1], np.r_[1, np.zeros(n - 1), -.994 * bright, -.994 * (1 - bright)], x)
 
 
+SOUNDS = ROOT / "sounds"  # real meme sounds (vidIQ library), only in the workspace, never in the public repo
+
+
 def fx(name):
+    f = next((f for f in (SOUNDS / f"{name}.wav", SOUNDS / f"{name}.mp3") if f.exists()), None)
+    if not f: return fx_own(name)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(f), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, dtype=np.float32).astype(np.float64); on = np.flatnonzero(np.abs(x) > .01); x = x[on[0]:on[-1] + 1] if len(on) else x
+    return x / max(1e-6, np.abs(x).max()) * .62
+
+
+def fx_own(name):
     # ---- meme soundboard (all synthesized here, no samples) ----
     t_ = lambda d: np.arange(int(d * SR)) / SR
     if name == "vineboom":  # the deep dramatic boom
