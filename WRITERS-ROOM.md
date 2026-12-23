@@ -14,6 +14,7 @@ Benchmarks: `m-tax`, `m-didnt-see-you` (23 Dec), `m-dear-santa` (23 Dec).
 5. **Second draft.** Write it, then throw out the weakest third and replace it. Ask of every line: could another surf page have written this? Then it goes.
 6. **Strategy, one line each:** which sentence will people quote (it becomes the caption), which picture will they send to a friend, what do we ask in the comments.
 8. **Nobody may be confused with anybody** (Daniel, 23 Dec: "Brody and the other surfer sound super similar, and look super similar, it's difficult to follow who is talking"). Two people in one film differ in all four: silhouette (hair, hat, glasses), main colour, voice height, accent. Test: could you tell from the black outline who it is, and with closed eyes who is talking? Brody = blond bun, bare chest, warm American voice. Nobody else gets blond hair, a bare chest or a young American voice. The drop-in guy = ginger curls, moustache, mirrored glasses, bright green suit, posh deep voice.
+9. **Listen by numbers before filming:** `python tools/voice_match.py FILM` compares every line with its character's voice. A line marked CHECK is recorded again (several takes, best one wins). Never change the pitch of a take by computer: Daniel heard it at once.
 7. **Look at every scene before filming**, twice: once for the joke, once for cut-off signs, hidden faces, things sunk in the sand (`w.put`, not `w.add` at height 0).
 
 # THE STYLE (Daniel, 20 Dec 2026). This is the house style for every new film
