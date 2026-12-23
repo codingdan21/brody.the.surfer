@@ -155,16 +155,5 @@
   },
   "seconds": 74,
   "cta": "question"
- },
- {
-  "name": "m-spots-short",
-  "date": "2026-12-24",
-  "request_id": "2ea85f79152f4ac8a3fe5587ab11c14d",
-  "platforms": [
-   "instagram",
-   "youtube"
-  ],
-  "seconds": 16,
-  "cta": "profile"
  }
 ]
