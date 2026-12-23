@@ -6,13 +6,52 @@
     "likes": 10,
     "comments": 0,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 406,
+    "average_view_duration_seconds": 32,
+    "average_view_percentage": 55.73,
+    "engaged_views": 639,
+    "subscribers_gained": 2,
+    "shares": 0,
+    "watch_time_seconds": 24360.0,
+    "avg_watch_seconds": 32.0
+   },
+   "day7": {
+    "views": 1319,
+    "likes": 10,
+    "comments": 0,
+    "favorites": 0,
+    "watch_time_minutes": 406,
+    "average_view_duration_seconds": 32,
+    "average_view_percentage": 55.73,
+    "engaged_views": 639,
+    "subscribers_gained": 2,
+    "shares": 0,
+    "watch_time_seconds": 24360.0,
+    "avg_watch_seconds": 32.0
    }
   },
   "instagram": {
    "now": {
+    "likes": 38,
+    "comments": 0,
+    "media_product_type": "REELS",
+    "views": 2027,
+    "impressions": 2027,
+    "reach": 1476,
+    "saves": 2,
+    "shares": 0,
+    "likes_insight": 38,
+    "comments_insight": 0,
+    "total_interactions": 40,
+    "ig_reels_avg_watch_time": 26124,
+    "ig_reels_video_view_total_time": 39839207,
+    "crossposted_views": null,
+    "facebook_views": null,
+    "reels_skip_rate": 26.3,
+    "avg_watch_seconds": 26.124,
+    "watch_time_seconds": 39839.207
+   },
+   "day7": {
     "likes": 38,
     "comments": 0,
     "media_product_type": "REELS",
@@ -41,31 +80,36 @@
     "likes": 9,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 262,
+    "average_view_duration_seconds": 21,
+    "average_view_percentage": 43.26,
+    "engaged_views": 648,
+    "subscribers_gained": 3,
+    "shares": 0,
+    "watch_time_seconds": 15720.0,
+    "avg_watch_seconds": 21.0
    }
   },
   "instagram": {
    "now": {
-    "likes": 41,
+    "likes": 42,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 1976,
-    "impressions": 1976,
-    "reach": 1392,
+    "views": 1978,
+    "impressions": 1978,
+    "reach": 1396,
     "saves": 0,
     "shares": 2,
-    "likes_insight": 41,
+    "likes_insight": 42,
     "comments_insight": 1,
-    "total_interactions": 44,
-    "ig_reels_avg_watch_time": 23368,
-    "ig_reels_video_view_total_time": 33393582,
+    "total_interactions": 45,
+    "ig_reels_avg_watch_time": 23351,
+    "ig_reels_video_view_total_time": 33415805,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 23.8,
-    "avg_watch_seconds": 23.368,
-    "watch_time_seconds": 33393.582
+    "reels_skip_rate": 23.7,
+    "avg_watch_seconds": 23.351,
+    "watch_time_seconds": 33415.805
    }
   }
  },
@@ -75,21 +119,21 @@
     "likes": 37,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 3202,
-    "impressions": 3202,
-    "reach": 1823,
+    "views": 3211,
+    "impressions": 3211,
+    "reach": 1830,
     "saves": 0,
     "shares": 2,
     "likes_insight": 37,
     "comments_insight": 1,
     "total_interactions": 40,
-    "ig_reels_avg_watch_time": 11021,
-    "ig_reels_video_view_total_time": 20852115,
+    "ig_reels_avg_watch_time": 11004,
+    "ig_reels_video_view_total_time": 20898103,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 26.6,
-    "avg_watch_seconds": 11.021,
-    "watch_time_seconds": 20852.115
+    "reels_skip_rate": 26.7,
+    "avg_watch_seconds": 11.004,
+    "watch_time_seconds": 20898.103
    }
   }
  },
@@ -99,21 +143,21 @@
     "likes": 30,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 1891,
-    "impressions": 1891,
-    "reach": 1370,
+    "views": 1894,
+    "impressions": 1894,
+    "reach": 1372,
     "saves": 0,
     "shares": 0,
     "likes_insight": 30,
     "comments_insight": 1,
     "total_interactions": 31,
-    "ig_reels_avg_watch_time": 20006,
-    "ig_reels_video_view_total_time": 27488518,
+    "ig_reels_avg_watch_time": 19995,
+    "ig_reels_video_view_total_time": 27513642,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 25.8,
-    "avg_watch_seconds": 20.006,
-    "watch_time_seconds": 27488.518
+    "reels_skip_rate": 25.9,
+    "avg_watch_seconds": 19.995,
+    "watch_time_seconds": 27513.642
    }
   },
   "youtube": {
@@ -122,9 +166,14 @@
     "likes": 5,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 269,
+    "average_view_duration_seconds": 24,
+    "average_view_percentage": 55.1,
+    "engaged_views": 590,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 16140.0,
+    "avg_watch_seconds": 24.0
    }
   }
  },
@@ -135,35 +184,40 @@
  "m-what-surfers-think": {
   "instagram": {
    "now": {
-    "likes": 9,
+    "likes": 10,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 1211,
-    "impressions": 1211,
-    "reach": 781,
+    "views": 1216,
+    "impressions": 1216,
+    "reach": 782,
     "saves": 1,
     "shares": 2,
-    "likes_insight": 9,
+    "likes_insight": 10,
     "comments_insight": 1,
-    "total_interactions": 13,
-    "ig_reels_avg_watch_time": 10414,
-    "ig_reels_video_view_total_time": 8144046,
+    "total_interactions": 14,
+    "ig_reels_avg_watch_time": 10392,
+    "ig_reels_video_view_total_time": 8168332,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 33.2,
-    "avg_watch_seconds": 10.414,
-    "watch_time_seconds": 8144.046
+    "reels_skip_rate": 33.3,
+    "avg_watch_seconds": 10.392,
+    "watch_time_seconds": 8168.332
    }
   },
   "youtube": {
    "now": {
-    "views": 1228,
+    "views": 1229,
     "likes": 6,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 103,
+    "average_view_duration_seconds": 12,
+    "average_view_percentage": 117.41,
+    "engaged_views": 370,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 6180.0,
+    "avg_watch_seconds": 12.0
    }
   }
  },
@@ -173,21 +227,21 @@
     "likes": 1,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 248,
-    "impressions": 248,
-    "reach": 199,
+    "views": 250,
+    "impressions": 250,
+    "reach": 200,
     "saves": 0,
     "shares": 0,
     "likes_insight": 1,
     "comments_insight": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 11988,
-    "ig_reels_video_view_total_time": 2493652,
+    "ig_reels_avg_watch_time": 11935,
+    "ig_reels_video_view_total_time": 2494487,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 31.2,
-    "avg_watch_seconds": 11.988,
-    "watch_time_seconds": 2493.652
+    "reels_skip_rate": 31.5,
+    "avg_watch_seconds": 11.935,
+    "watch_time_seconds": 2494.487
    }
   },
   "youtube": {
@@ -196,22 +250,32 @@
     "likes": 2,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 114,
+    "average_view_duration_seconds": 15,
+    "average_view_percentage": 64.76,
+    "engaged_views": 301,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 6840.0,
+    "avg_watch_seconds": 15.0
    }
   }
  },
  "m-didnt-see-you": {
   "youtube": {
    "now": {
-    "views": 1306,
+    "views": 1311,
     "likes": 3,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 181,
+    "average_view_duration_seconds": 16,
+    "average_view_percentage": 93.48,
+    "engaged_views": 565,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 10860.0,
+    "avg_watch_seconds": 16.0
    }
   },
   "instagram": {
@@ -219,127 +283,167 @@
     "likes": 40,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 3627,
-    "impressions": 3627,
-    "reach": 2184,
+    "views": 3635,
+    "impressions": 3635,
+    "reach": 2187,
     "saves": 0,
     "shares": 0,
     "likes_insight": 40,
     "comments_insight": 1,
     "total_interactions": 41,
-    "ig_reels_avg_watch_time": 15630,
-    "ig_reels_video_view_total_time": 36154008,
+    "ig_reels_avg_watch_time": 15628,
+    "ig_reels_video_view_total_time": 36226778,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 22.5,
-    "avg_watch_seconds": 15.63,
-    "watch_time_seconds": 36154.008
+    "avg_watch_seconds": 15.628,
+    "watch_time_seconds": 36226.778
    }
   }
  },
  "m-spots": {
   "instagram": {
    "now": {
-    "likes": 193,
+    "likes": 196,
     "comments": 4,
     "media_product_type": "REELS",
-    "views": 9193,
-    "impressions": 9193,
-    "reach": 5681,
+    "views": 9403,
+    "impressions": 9403,
+    "reach": 5814,
     "saves": 7,
     "shares": 9,
-    "likes_insight": 193,
+    "likes_insight": 196,
     "comments_insight": 4,
-    "total_interactions": 216,
-    "ig_reels_avg_watch_time": 16342,
-    "ig_reels_video_view_total_time": 91172075,
+    "total_interactions": 219,
+    "ig_reels_avg_watch_time": 16332,
+    "ig_reels_video_view_total_time": 93292831,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 19.6,
-    "avg_watch_seconds": 16.342,
-    "watch_time_seconds": 91172.075
+    "reels_skip_rate": 19.7,
+    "avg_watch_seconds": 16.332,
+    "watch_time_seconds": 93292.831
    }
   },
   "youtube": {
    "now": {
-    "views": 1347,
+    "views": 1349,
     "likes": 8,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 0,
+    "average_view_duration_seconds": 0,
+    "average_view_percentage": 0.0,
+    "engaged_views": 0,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 0.0,
+    "avg_watch_seconds": 0.0
    }
   }
  },
  "m-this-big": {
   "instagram": {
    "now": {
-    "likes": 34,
+    "likes": 35,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 1917,
-    "impressions": 1917,
-    "reach": 1489,
+    "views": 1968,
+    "impressions": 1968,
+    "reach": 1520,
     "saves": 1,
-    "shares": 5,
-    "likes_insight": 34,
+    "shares": 6,
+    "likes_insight": 35,
     "comments_insight": 1,
-    "total_interactions": 41,
-    "ig_reels_avg_watch_time": 12328,
-    "ig_reels_video_view_total_time": 18208996,
+    "total_interactions": 43,
+    "ig_reels_avg_watch_time": 12357,
+    "ig_reels_video_view_total_time": 18746952,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 23.8,
-    "avg_watch_seconds": 12.328,
-    "watch_time_seconds": 18208.996
+    "reels_skip_rate": 23.9,
+    "avg_watch_seconds": 12.357,
+    "watch_time_seconds": 18746.952
    }
   },
   "youtube": {
    "now": {
-    "views": 1005,
+    "views": 1023,
     "likes": 4,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 0,
+    "average_view_duration_seconds": 0,
+    "average_view_percentage": 0.0,
+    "engaged_views": 0,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 0.0,
+    "avg_watch_seconds": 0.0
    }
   }
  },
  "m-dear-santa": {
   "instagram": {
    "now": {
-    "likes": 35,
+    "likes": 38,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 2519,
-    "impressions": 2519,
-    "reach": 1835,
+    "views": 2674,
+    "impressions": 2674,
+    "reach": 1966,
     "saves": 1,
     "shares": 2,
-    "likes_insight": 35,
+    "likes_insight": 38,
     "comments_insight": 1,
-    "total_interactions": 40,
-    "ig_reels_avg_watch_time": 17779,
-    "ig_reels_video_view_total_time": 33052448,
+    "total_interactions": 43,
+    "ig_reels_avg_watch_time": 17958,
+    "ig_reels_video_view_total_time": 35377312,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 25.1,
-    "avg_watch_seconds": 17.779,
-    "watch_time_seconds": 33052.448
+    "reels_skip_rate": 25.0,
+    "avg_watch_seconds": 17.958,
+    "watch_time_seconds": 35377.312
    }
   },
   "youtube": {
    "now": {
-    "views": 1279,
+    "views": 1296,
     "likes": 9,
     "comments": 1,
     "favorites": 0,
-    "warnings": [
-     "YouTube watch time, average view duration and retention are temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. Views, likes and comments are current."
-    ]
+    "watch_time_minutes": 0,
+    "average_view_duration_seconds": 0,
+    "average_view_percentage": 0.0,
+    "engaged_views": 0,
+    "subscribers_gained": 0,
+    "shares": 0,
+    "watch_time_seconds": 0.0,
+    "avg_watch_seconds": 0.0
    }
   }
+ },
+ "m-tiny-ding": {
+  "instagram": {
+   "now": {
+    "likes": 21,
+    "comments": 1,
+    "media_product_type": "REELS",
+    "views": 2172,
+    "impressions": 2172,
+    "reach": 1716,
+    "saves": 0,
+    "shares": 0,
+    "likes_insight": 21,
+    "comments_insight": 1,
+    "total_interactions": 22,
+    "ig_reels_avg_watch_time": 19598,
+    "ig_reels_video_view_total_time": 34827125,
+    "crossposted_views": null,
+    "facebook_views": null,
+    "reels_skip_rate": 20.6,
+    "avg_watch_seconds": 19.598,
+    "watch_time_seconds": 34827.125
+   }
+  },
+  "youtube": {}
  }
 }
