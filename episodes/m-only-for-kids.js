@@ -138,9 +138,9 @@ const s5 = (w, t) => { const b = C5.b(t), push = ramp(b, 27.45, 28), sq = b < 28
   strandTick(w, t, b, { arm: 1 - ramp(b, 30.3, 30.8), slide: push, squeeze: sq, hold, gh: [mix(0, .1, look1) * (1 - look2), mix(-.1, .5, look1) * (1 - look2) + mix(0, 0, look2), 0], ge: [.12 * look1 * (1 - look2), .22 * look1 * (1 - look2)], brow: [mix(-.01, .035, look2 * (1 - back)), 0], lid: .4, kh: [.12 * hold, mix(0, .1, 1 - hold), 0], ke: [.1 * hold, 0], up1: look2 * (1 - back) }); const e = look2 * (1 - back); w.G.brows[0][0].position.y += .02 * e; w.G.brows[0][0].position.z += .02 * e; w.G.brows[0][0].rotation.z = -.2 * e; w.hat.rotation.x = -.08 - .36 * e; w.hat.position.y = .13 + .05 * e }
 const s0 = (w, t) => { const b = C0.b(t) + 32, c = b - 32, go = ramp(c, 1.9, 3.9), lift = .08 * sin(clamp((c - 1.7) / 2.3) * PI), stop = c > 4 ? Math.exp(-(c - 4) * 5) : 0, up = ramp(c, 5.9, 7)
   strandTick(w, t, b, { dx: .25 * go, dy: lift - .02 * go, arm: 0, slide: 1, hold: 0, tip: .06 * lift / .08 * cos(clamp((c - 1.7) / 2.3) * PI) + .05 * stop, gh: [.05 * stop, 0, 0], lid: blinkAt(c, 7.15), kh: [mix(0, -.42, up), mix(0, .1, up), 0], ke: [-.3 * up, 0] }) }
-const black = (g, k) => { g.fillStyle = '#000000'; g.fillRect(0, 0, 1080, 690 * k); g.fillRect(0, 1920 - 730 * k, 1080, 730 * k + 1) }
-const POP = await (async () => { const f = new FontFace('PoppinsL', 'url(/fonts/Poppins-Light.ttf)'); await f.load(); document.fonts.add(f); return 'PoppinsL' })()
-const claim = g => { g.save(); black(g, 1); g.font = `58px ${POP}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffffff'; g.fillText('\u201cBodyboards are only for kids\u201d', 540, 560); g.restore() }
+const black = (g, k) => { g.fillStyle = '#000000'; g.fillRect(0, 0, 1080, 690 * k); g.fillRect(0, 1920 - 640 * k, 1080, 640 * k + 1) }
+const POP = await (async () => { const f = new FontFace('PoppinsL', 'url(/fonts/Poppins-Bold.ttf)'); await f.load(); document.fonts.add(f); return 'PoppinsL' })()
+const claim = g => { g.save(); black(g, 1); g.font = `102px ${POP}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffffff'; g.fillText('\u201cBodyboards', 540, 420); g.fillText('are only for kids\u201d', 540, 552); g.restore() }   // big on purpose: the first two seconds decide (STUDIO.md 0c)
 
 // ================= 1: far away. The wave is 150 m high, the lighthouse 28, she is a dot
 TIMES.goldwand = { sky: ['#d59a4e', '#fff0c6'], fog: '#f3d79a', sun: '#ffe2a0', si: 3.2, hemi: .75, dir: [-3, 7, -8], sea: ['#0a2423', '#e9c070'] }
