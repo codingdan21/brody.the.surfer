@@ -276,7 +276,7 @@ def laze(bars=10):
             if still:  # the bow has stopped: nothing. Then three hits and the bass runs in
                 for k, n in enumerate((41, 43, 45)): put(dry, z + 3.5 + k / 6, low(n, .16), 1.0); put(dry, z + 3.5 + k / 6, [rim(), rim(), one()][k], .9)
                 continue
-            hush = lambda p: last and p >= 3  # the lamp cord: dark and mute
+            hush = lambda p: last and p >= 3.5  # the lamp cord: dark and mute
             for i in range(8):
                 p = i / 2
                 if hush(p): continue
@@ -295,15 +295,15 @@ def laze(bars=10):
                 put(dry, z + 2, one(), 1.0); x = rim(); put(dry, z + 2, x, .95 if b != 0 else .8); put(wet, z + 2, x, .35)
                 if b % 2 and not last: put(dry, z + 3.75, wood(520), .8)
                 for p, n, d in tune.get(b, ()):
-                    x = reed(n, d if not (last and p + d > 3) else 3 - p); put(dry, z + p, x, 2.1 if not last else 1.5); put(wet, z + p, x, .55 if not last else .15)
+                    x = reed(n, d if not (last and p + d > 3.45) else 3.45 - p); put(dry, z + p, x, 2.1 if not last else 1.5); put(wet, z + p, x, .55 if not last else .15)
         z = rep * bars * 4
-        for p, f in ((3 + 1, 210), (5, 185), (6, 235), (6.5, 150)): put(dry, z + p, plank(f), .55)
+        for p, f in ((3, 210), (4, 185), (5, 235), (6, 140)): put(dry, z + p, plank(f), .55)
         for p in (14, 15, 16): put(dry, z + p, crack(), .5)
-        put(dry, z + 22, horn(), 1.0); put(dry, z + 30.5, pour(), 1.0); put(dry, z + 35, click(), .6)
+        put(dry, z + 22, horn(), 1.0); put(dry, z + 30.5, pour(), 1.0); put(dry, z + 35.5, click(), .6)
     e = np.zeros_like(wet); d = int(.75 * B * SR); x = wet.copy(); dark = butter(1, [300, 2200], "bandpass", fs=SR, output="sos")
     for k in range(1, 6): x = sosfilt(dark, np.r_[np.zeros(d), x[:-d]]) * (.62 if k == 1 else .42); e += x
     for z in (28, 68):  # where the ship stops and where it goes dark, the echo stops too
-        for a, b in ((z, z + 3.5), (z + 7, z + 8)): i, j = int(a * B * SR), int(b * B * SR); w = int(.03 * SR); e[i:i + w] *= np.linspace(1, 0, w); e[i + w:j] = 0
+        for a, b in ((z, z + 3.5), (z + 7.5, z + 8)): i, j = int(a * B * SR), int(b * B * SR); w = int(.03 * SR); e[i:i + w] *= np.linspace(1, 0, w); e[i + w:j] = 0
     out = (dry + e)[N:2 * N]; w = int(.012 * SR); lv = np.sqrt(np.convolve(np.tile(out, 3) ** 2, np.ones(w) / w, "same"))[N:2 * N]  # a gentle hand on the loudest hits
     out = out / np.maximum(1, lv / .42) ** .6; return out * .95
 
