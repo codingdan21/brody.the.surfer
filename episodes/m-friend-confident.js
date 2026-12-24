@@ -1,15 +1,15 @@
 import { props, T, TIMES, mix, ease, clamp } from '../web/world.js'
 import { V, PI, sin, cos, ramp, lin, pop, hit, M, B, add, bx, bl, cy, hs, canvas, many, stage, eye, pose, reach, mixA, toLens, DRY, mats, beach, beachTick } from '../web/friend.js'
 // "That one friend who thinks he nailed it" (studio/brief-friend-series.md, B2, 24 Dec 2026). Film 2 of the series.
-// The engine: a disaster, and on the next beat a victory pose. He never sees the disaster. The one time it goes well, he is ashamed.
+// The engine: a disaster, and on the next beat a victory pose. He never sees the disaster. The one time it goes well he is ashamed, and breaks the board himself: that is why it hangs round his neck in frame 1.
 // Everything hangs on beats, in the brief's numbers (beat 1 = first frame): when the song changes, only BPM changes.
-// SOUNDS, two, laid in by hand (nothing in here makes a noise): van beep-beep = beat 10, clink on the sun = beat 20.
-//   second of beat n = (n - 1) x 60 / BPM. At 125: beep-beep 4.32 s (second beep 4.52), clink 9.12 s.
+// SOUNDS, laid in by hand (nothing in here makes a noise): van beep-beep = beat 10, clink on the sun = beat 16, crack of the board = beat 30.
+//   second of beat n = (n - 1) x 60 / BPM. At 125: beep-beep 4.32 s (second beep 4.52), clink 7.20 s, crack 13.92 s.
 export const BPM = 125
-export const CUT = [0, 4, 8, 12, 16, 24, 32]        // in beats
-export const FIRST = [1, 5, 9, 13, 17, 25]          // the brief's number of the first beat of each shot
+export const CUT = [0, 4, 8, 12, 20, 32]        // in beats
+export const FIRST = [1, 5, 9, 13, 21]          // the brief's number of the first beat of each shot
 const F = CUT.map(n => Math.round(n * 1800 / BPM)), LEN = F.slice(1).map((f, i) => f - F[i])
-const clock = i => ({ b: t => FIRST[i] + (F[i] + t * 30) * BPM / 1800 - CUT[i], u: t => F[i] / 30 + t })   // b(t): beat (brief), u(t): seconds since the start of the film
+const clock = i => ({ b: t => FIRST[i] + (F[i] + t * 30) * BPM / 1800 - CUT[i] + 1e-6, u: t => F[i] / 30 + t })   // b(t): beat (brief), u(t): seconds since the start of the film
 
 // ---- small tools
 const at = (w, x, y, z) => { const c = w.cam.position, v = V(x / 540 - 1, 1 - y / 960, .5).unproject(w.cam).sub(c); return c.clone().addScaledVector(v, (z - c.z) / v.z) }   // the point at depth z that lies on this pixel
@@ -27,11 +27,11 @@ const brody = w => { const f = w.T, h = f.head, g = new T.Group(); g.position.se
   const half = (W, H, k = .16) => { const s = new T.Shape(); s.moveTo(-W, 0); s.quadraticCurveTo(0, -H * k, W, 0); s.bezierCurveTo(W * .92, -H * .75, W * .45, -H, 0, -H); s.bezierCurveTo(-W * .45, -H, -W * .92, -H * .75, -W, 0); const e = new T.ExtrudeGeometry(s, { depth: .012, bevelEnabled: false, curveSegments: 14 }), P = e.attributes.position; for (let i = 0; i < P.count; i++) P.setZ(i, P.getZ(i) - P.getX(i) ** 2 * 2.6); e.computeVertexNormals(); return e }
   f.up = new T.Group(); g.add(f.up); add(f.up, half(.142, .098), M('#7a2f28', .7), 0, .012, .004); add(f.up, half(.121, .07), M('#ffffff', .35, { emissive: '#8a8a86', emissiveIntensity: .5 }), 0, .003, .012)
   f.dn = new T.Group(); g.add(f.dn); f.dn.add(arc([V(-.085, -.055, -.004), V(-.045, -.012, .012), V(0, 0, .02), V(.045, -.012, .012), V(.085, -.055, -.004)], .0145, '#7a2f28')); bl(f.dn, .03, '#d98a66', 0, -.045, .006, 1.3, .55, .5)
-  f.blush = [-1, 1].map(k => { const q = bl(h, .058, M('#ff5f55', .9), k * .135, -.092, .168, 1, .7, .4); w.temp.push(q); return q }); for (const q of [f.lips, f.hole, f.tongue]) q.visible = false
+  f.ok = new T.Group(); g.add(f.ok); f.ok.add(arc([V(-.088, .012, -.006), V(-.05, -.022, .01), V(0, -.036, .017), V(.05, -.022, .01), V(.088, .012, -.006)], .0135, '#7a2f28')); f.blush = [-1, 1].map(k => { const q = bl(h, .058, M('#ff5f55', .9), k * .135, -.092, .168, 1, .7, .4); w.temp.push(q); return q }); for (const q of [f.lips, f.hole, f.tongue]) q.visible = false
   f.brows.forEach(([q]) => q.scale.set(.9, 1.45, 1)); const col = f.skull.material.color, lid = f.lids.map(q => q.material.color.clone())
   f.bic = ['L', 'R'].map((k, i) => { const b = bl(f.j['a' + k], .066, '#efb487', (i ? -1 : 1) * .022, -.17, 0, .9, 1.25, .95); b.visible = false; w.temp.push(b); return b })
   undo(w, () => { for (const k of ['fL', 'fR']) f.j[k].scale.setScalar(1); f.torso.children.forEach(q => { q.visible = true }); f.lips.visible = f.hole.visible = f.tongue.visible = true; f.brows.forEach(([q]) => q.scale.set(1, 1, 1)); col.set('#ffffff'); f.lids.forEach((q, i) => q.material.color.copy(lid[i])); for (const k of ['aL', 'aR', 'lL', 'lR']) f.j[k].scale.setScalar(1) })
-  f.face = s => { f.up.visible = s < .5; f.dn.visible = s >= .5; f.dn.scale.setScalar(mix(.7, 1.32, clamp(s * 2 - 1))); col.set('#ffffff').lerp(new T.Color('#ffccbd'), clamp(s)); f.blush.forEach(q => { q.visible = s > .05; q.scale.set(1.15 * s, .72 * s, .4) }) }; f.face(0); f.arms = (L = 1, R = L) => { f.j.aL.scale.set(1, L, 1); f.j.aR.scale.set(1, R, 1) }
+  f.face = (s, calm = 0) => { f.up.visible = s < .5 && !calm; f.ok.visible = s < .5 && !!calm; f.dn.visible = s >= .5; f.dn.scale.setScalar(mix(.7, 1.32, clamp(s * 2 - 1))); col.set('#ffffff').lerp(new T.Color('#ffccbd'), clamp(s)); f.blush.forEach(q => { q.visible = s > .05; q.scale.set(1.15 * s, .72 * s, .4) }) }; f.face(0); f.arms = (L = 1, R = L) => { f.j.aL.scale.set(1, L, 1); f.j.aR.scale.set(1, R, 1) }
   f.flex = k => f.bic.forEach((b, i) => { b.visible = k > .02; b.position.x = (i ? -1 : 1) * mix(.0, .045, k); b.scale.set(.9 * k + .1, 1.25, .95) }); return f }
 const PROUD = { brow: [.004, .1], lid: .36, h: [-.17, 0, 0] }                                   // chin up, lids of a champion
 const FLEX = [0, 1.42, 0, -2.05], UPR = [2.85, .42, .12], LEG = [.04, .16, .08]                   // double biceps; arms up; standing
@@ -47,8 +47,8 @@ const plank = (hole = 0, W = .262, len = 1.75) => { const g = new T.Group(), s =
   for (const z of [.034, -.034]) for (const [y, l] of hole ? [[len * .345, len * .2], [-len * .345, len * .2]] : [[0, len * .86]]) g.red.push(bx(g, .05, l, .003, M('#e8483f', .6), 0, y, z))
   g.fins = [-.12, 0, .12].map(x => { const q = new T.Shape(); q.moveTo(0, 0); q.lineTo(.15, 0); q.quadraticCurveTo(.09, .1, .0, .17); q.quadraticCurveTo(.03, .08, 0, 0); const m = add(g, new T.ExtrudeGeometry(q, { depth: .014, bevelEnabled: false }), M('#222c35', .5), x, -len / 2 + (x ? .2 : .08), -.02); m.rotation.set(0, PI / 2, 0); return m }); return g }
 
-// ================= 5: he breaks the sun
-const C5 = clock(CUT.length - 3), SX = 640, SY = 762, SR = 282, SZ = -60, BX = 318
+// ================= 4: he breaks the sun. Film beats 13 to 20; inside this shot they are still called 17 to 24
+const C5 = clock(3), SX = 640, SY = 762, SR = 282, SZ = -60, BX = 318
 const crack = (p, pts, w0) => { const L = pts.map(q => V(...q, 0)), a = [], b = []; L.forEach((q, i) => { const d = (L[i + 1] || q).clone().sub(L[i - 1] || q).normalize(), w = w0 * (1 - i / (L.length - 1)) + .01; a.push([q.x - d.y * w, q.y + d.x * w]); b.unshift([q.x + d.y * w, q.y - d.x * w]) }); const s = new T.Shape(); [...a, ...b].forEach((q, i) => s[i ? 'lineTo' : 'moveTo'](q[0], q[1])); return add(p, new T.ShapeGeometry(s), B('#a8420c')) }
 const sun5 = w => { const p = stage(w, 3), f = brody(w); w.scene.fog = null; w.tm = { ...w.tm }; w.P5 = p; eye(w, [0, 1.5, 14], 1190, 30)
   w.sk = sky(p, '#ff7a1c', '#ffc35a', '#0c1638', '#27407a', '#ffe9a0', 1190); w.bc = beach(w, p, { shore: -2.6, near: '#ffa04e', far: '#e8651c', lite: '#ffe2a4', haze: '#f98a34' }); w.bc.sand.material.color.set('#ffcf9c'); w.bc.day = ['near', 'far', 'lite', 'haze'].map(k => w.bc.sea.material.uniforms[k].value.clone()); const RAW = c => new T.Color().setStyle(c, T.LinearSRGBColorSpace); w.bc.night = ['#27457e', '#12264f', '#6f93c4', '#1a3466'].map(RAW)
@@ -59,7 +59,7 @@ const sun5 = w => { const p = stage(w, 3), f = brody(w); w.scene.fog = null; w.t
   const mt = canvas(512, 512, (q, W) => { q.fillStyle = '#f5f0d8'; q.fillRect(0, 0, W, W); for (const [x, y, r] of [[170, 190, 58], [330, 150, 34], [350, 330, 66], [200, 370, 36], [262, 262, 22], [110, 300, 24], [410, 230, 20]]) { q.fillStyle = '#dcd4b2'; q.beginPath(); q.arc(x, y, r, 0, 7); q.fill(); q.fillStyle = '#cfc69f'; q.beginPath(); q.arc(x - r * .12, y - r * .12, r * .74, 0, 7); q.fill() } }); w.moon = add(p, new T.CircleGeometry(132 / ppm(w, -50), 80), B('#ffffff', { map: mt }), 0, 0, -50)
   w.foam = bl(p, 1, B('#fff0d0'), 0, 0, SZ + .6) }
 const flight = (w, b) => { const k = lin(b, 18.35, 20), z = mix(.1, SZ + .5, ease(k) ** 1.5), L5 = 350, px = mix(1.75 * ppm(w, .1), L5, ease(k)), s = px / 1.75 / ppm(w, z); const e = at(w, SX, SY, SZ).add(w.I5), n = e.clone().project(w.cam), ex = (n.x + 1) * 540, ey = (1 - n.y) * 960; const th = 3.72 + 2 * PI, tx = .62 * k; const tail = [Math.sin(th) * cos(.62), 0]; return { k, z, s, th: mix(PI / 2, th, k ** .9), tx, x: bez(BX, 400, ex - 62, k), y: bez(0, 300, ey - 92, k) } }
-const tick5 = (w, t) => { const b = C5.b(t), u = C5.u(t), f = w.T; eye(w, [0, 1.5, 14], 1190, 30, { focus: [-.9, 1, 0] }); beachTick(w.bc, u)
+const tick5 = (w, t) => { const b = C5.b(t) + 4, u = C5.u(t), f = w.T; eye(w, [0, 1.5, 14], 1190, 30, { focus: [-.9, 1, 0] }); beachTick(w.bc, u)
   const night = ramp(b, 23.05, 23.6), moon = pop(lin(b, 24, 24.42)), sk = w.sk.material.uniforms; sk.k.value = night; w.bc.sea.material.uniforms; ['near', 'far', 'lite', 'haze'].forEach((q, i) => w.bc.sea.material.uniforms[q].value.copy(w.bc.day[i]).lerp(w.bc.night[i], night))
   w.sun.intensity = mix(mix(2.1, .12, night), 1.15, clamp(moon)); w.sun.color.set('#ffb978').lerp(new T.Color('#c4d6ff'), night); w.hemi.intensity = mix(mix(1.5, .8, night), .95, clamp(moon)); w.hemi.color.set('#ffffff').lerp(new T.Color('#8fb0ff'), night); w.tm.hemi = w.hemi.intensity
   // the sun: hangs, tips over like a picture on its last nail, slides into the sea
@@ -109,27 +109,8 @@ const tick3 = (w, t) => { const b = C3.b(t), f = w.T; eye(w, [0, 1.0, 16], 1250,
   const bl0 = b > 12.05 && b < 12.75; f.up.visible = !bl0; f.lips.visible = f.hole.visible = bl0; if (bl0) { f.hole.scale.set(.42, .42, .4); f.lips.scale.set(.42, .42, 1) }
   const kq = f.j.hR.getWorldQuaternion(new T.Quaternion()).invert(), eu = new T.Euler(mix(-.6, -.1, k2), 0, mix(.25, 0, k2)); w.ky.quaternion.copy(kq).multiply(new T.Quaternion().setFromEuler(eu)); if (k1 + k2 < .5) w.ky.rotation.set(0, 0, 0); const tip = w.ky.getWorldPosition(V(0, 0, 0)).add(V(0, .28, 0)); w.puff.forEach((q, i) => { const s = lin(b, 12.1 + i * .12, 12.95); q.visible = s > 0 && s < 1; q.position.copy(tip).add(V(-.06 - s * (.3 + i * .1), .05 + s * (.25 + .1 * i), .05)); q.scale.setScalar(.6 + 1.5 * s); q.material.opacity = .9 * (1 - s) }) }
 
-// ================= 4: saved from drowning
-const C4 = clock(3)
-Object.assign(TIMES, { hell: plain(['#8fd3f2', '#dff5fc'], { hemi: 1.4 }) })
-// a fish that can bend: rings along a curve. s 0 = nose, 1 = root of the tail
-const fish = () => { const g = new T.Group(), L = 1.02, prof = s => .205 * Math.pow(Math.max(0, sin(PI * Math.pow(s, .66))), .75) * (1 - .25 * s) + .046 * s
-  const tube = (N, s0, s1, off, col) => { const K = 26, e = new T.PlaneGeometry(1, 1, K, N), P = e.attributes.position, C = new T.BufferAttribute(new Float32Array(P.count * 3), 3); e.setAttribute('color', C); const m = add(g, e, new T.MeshStandardMaterial({ vertexColors: true, roughness: .42, side: T.DoubleSide })); m.frustumCulled = false; m.at = cv => { for (let i = 0; i < P.count; i++) { const a = (i % (K + 1)) / K * PI * 2, s = mix(s0, s1, Math.floor(i / (K + 1)) / N), c = cv(s), r = prof(s) + off * (s > .02 ? 1 : 0), k = cos(a); P.setXYZ(i, c.x + c.nx * r * k, c.y + c.ny * r * k, sin(a) * r * .78); const q = col(s, k); C.setXYZ(i, q.r, q.g, q.b) } P.needsUpdate = C.needsUpdate = true; e.computeVertexNormals() }; return m }
-  const O = new T.Color('#ff6b2c'), Y = new T.Color('#ffe0a8'), W = new T.Color('#ffffff'), PK = new T.Color('#ff3d8b'), t = new T.Color(); const body = tube(46, 0, 1, 0, (s, k) => t.copy(O).lerp(Y, ease((-k + .15) / .8))), towel = tube(24, .33, .66, .02, s => Math.floor((s - .33) / .0471) % 2 ? W : PK)
-  const tl = new T.Group(); g.add(tl); const q = new T.Shape(); q.moveTo(-.04, -.02); q.quadraticCurveTo(-.09, .1, -.2, .3); q.quadraticCurveTo(-.06, .25, 0, .17); q.quadraticCurveTo(.06, .25, .2, .3); q.quadraticCurveTo(.09, .1, .04, -.02); add(tl, new T.ExtrudeGeometry(q, { depth: .03, bevelEnabled: true, bevelSize: .012, bevelThickness: .012, curveSegments: 14 }), M('#ff8f3a', .45), 0, 0, -.015)
-  const hd = new T.Group(); g.add(hd); g.eyes = [1, -1].map(k => { const e = new T.Group(); e.position.set(0, .115, k * .1); hd.add(e); bl(e, .074, M('#ffffff', .3), 0, 0, 0); e.p = bl(e, .035, '#14100e', .0, .0, .055, 1, 1, .6); return e }); const mo = add(hd, new T.TorusGeometry(.046, .021, 12, 26), M('#ffb08a', .5), .185, -.03, .0); mo.rotation.y = PI / 2; bl(hd, .042, '#5a1a18', .176, -.03, 0, .4, 1, 1); g.mo = mo
-  const fn = add(g, new T.SphereGeometry(.1, 20, 14), M('#ff8f3a', .45)); fn.scale.set(1, .5, .16)
-  g.bend = (B2, u) => { const N = 60, T0 = [{ x: L / 2, y: 0 }]; let x = L / 2, y = 0; const ph = s => B2 * ease((s - .5) / .5); for (let i = 1; i <= N; i++) { const a = ph((i - .5) / N); x -= cos(a) * L / N; y += sin(a) * L / N; T0.push({ x, y }) } const cv = s => { const i = clamp(s) * N, a = Math.min(N - 1, Math.floor(i)), f = i - a, p = T0[a], r = T0[a + 1], h = ph(s); return { x: mix(p.x, r.x, f), y: mix(p.y, r.y, f), nx: sin(h), ny: cos(h) } }; body.at(cv); towel.at(cv); const e = cv(1), h = ph(1); tl.position.set(e.x, e.y, 0); tl.rotation.z = PI / 2 - h; hd.position.set(L / 2 - .17, 0, 0); const f0 = cv(.27); fn.position.set(f0.x, -.05, .165); fn.rotation.z = .5 + .5 * sin(u * 22) }
-  g.bend(0, 0); return g }
-const hero = w => { const p = stage(w, 2.6), f = brody(w); w.scene.fog = null; w.bc = beach(w, p, { shore: -2.2, near: '#a6ece6', far: '#58bfd2', lite: '#ffffff', haze: '#7fcfe0' }); w.fi = fish(); f.torso.add(w.fi); w.temp.push(w.fi) }
-const tick4 = (w, t) => { const b = C4.b(t), u = C4.u(t), f = w.T, go = lin(b, 13, 15), z = 1.1 * go, st = 1 - ramp(b, 14.8, 15), ph = go * 2 * PI + .6, sp = step(ph, .45 * st); eye(w, [0, 1.66, 4.25 + z], 1010, 34, { focus: [0, 1.4, z] }); beachTick(w.bc, u)
-  const wind = ramp(b, 14.45, 14.85) * (1 - ramp(b, 14.85, 15.0)), slap = b < 14.85 ? 0 : b < 15 ? lin(b, 14.85, 15) ** 2 : 1 - ramp(b, 15.25, 15.7), hitk = b < 15 ? 0 : Math.exp(-(b - 15) * 2.6) * cos((b - 15) * 5), nod = sin(lin(b, 15.95, 16.75) * PI)
-  const fx = 0, fy = .40, fz = .43, aL = reach(f, 'L', .2, .22, .5, 1, [.8, .3, 1.2, .2]), aR = reach(f, 'R', -.17, .22, .5, 1, [.8, .3, 1.2, .2])
-  pose(f, { x: 0, z, yaw: .0, aL, aR, lL: sp.lL, lR: sp.lR, t: [-.05, .03 * sin(ph), .05 * sin(ph) * st], ...PROUD, lid: Math.max(.34, .34 + .66 * nod, hitk > .5 ? 1 : 0), brow: [.006 + .03 * nod, .12], h: [-.14 + .34 * nod, .62 * hitk + .12 * nod, -.32 * hitk - .1 * nod] }); f.face(0); f.flex(0); f.root.position.y = -.03 * Math.abs(sin(ph)) * st
-  w.fi.position.set(fx, fy, fz); w.fi.rotation.set(0, -.1, .04 + .03 * sin(ph) * st); w.fi.bend(-.25 * wind + 2.45 * slap + .1 * sin(u * 16) * (1 - slap), u); w.fi.eyes.forEach((e, i) => { const k = 1.0 + .14 * hit(b, 15, 3); e.scale.setScalar(k); e.p.position.set(-.012, .014, i ? -.055 : .055) }) }
-
-// ================= 1 and 6: the beach. One camera, one light, and the sun wears a plaster
-const C1 = clock(0), C6 = clock(CUT.length - 2), BRX = -.24, GAX = .72, GAZ = .12
+// ================= 1 and 5: the beach. One camera, one light, and the sun wears a plaster
+const C1 = clock(0), C6 = clock(4), BRX = -.24, GAX = .72, GAZ = .12
 const cam1 = w => eye(w, [0, 1.4, 6.13], 905, 40, { focus: [.1, .9, 0] })
 const card = () => { const g = new T.Group(), fig = n => canvas(512, 440, (q, W, H) => { q.fillStyle = '#ffffff'; q.fillRect(0, 0, W, H); q.strokeStyle = '#1d2126'; q.lineWidth = 20; q.strokeRect(10, 10, W - 20, H - 20); q.fillStyle = '#1d2126'; q.font = '440px Lilita'; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText(n, W / 2, H / 2 + 22) }), m = n => new T.MeshStandardMaterial({ map: fig(n), roughness: .85, emissive: '#ffffff', emissiveMap: fig(n), emissiveIntensity: .12 }), e = M('#1d2126'); add(g, new T.BoxGeometry(.41, .352, .022), [e, e, e, e, m('10'), m('0')]); cy(g, .015, .015, .42, '#8a6a48', 0, -.36, 0, 12); return g }
 const beach1 = w => { const p = stage(w, 3.4), f = brody(w); w.scene.fog = null; w.P1 = p; w.bc = beach(w, p, { shore: -1.0 }); cam1(w)
@@ -138,7 +119,7 @@ const beach1 = w => { const p = stage(w, 3.4), f = brody(w); w.scene.fog = null;
   w.cd = card(); p.add(w.cd) }
 // Gary with his card. look 0..1: the look into the lens. cy: height of the card, ca: how far it is turned (0 = "10", 1 = "0")
 const gary = (w, o) => { const G = w.G, cx = GAX - .16, cz = GAZ + .44; w.cd.position.set(cx, o.cy, cz); w.cd.rotation.set(0, PI * o.ca + (o.side || 0), o.tilt || 0); w.cd.updateMatrixWorld(true)
-  const P = { x: GAX, z: GAZ, yaw: -.22, lL: [0, .12, 0], lR: [0, .12, 0], aL: [.05, .2, .25], h: o.h, eye: o.ge || [0, 0], lid: mix(.3, DRY, o.look), brow: [-.012, 0] }; pose(G, P); const c = G.torso.worldToLocal(w.cd.localToWorld(V(0, -.5, 0))); P.aR = reach(G, 'R', +c.x.toFixed(2), +c.y.toFixed(2), +c.z.toFixed(2)); pose(G, P); if (o.look > 0) { const q = toLens(w, G, o.look, o.h); P.h = [q[0] + .02 * o.look, q[1], q[2]]; pose(G, P) } }
+  const P = { x: GAX, z: GAZ, yaw: -.22, lL: [0, .12, 0], lR: [0, .12, 0], aL: [.05, .2, .25], h: o.h, eye: o.ge || [0, 0], lid: Math.max(mix(.3, DRY, o.look), o.shut || 0), brow: [-.012, 0] }; pose(G, P); const c = G.torso.worldToLocal(w.cd.localToWorld(V(0, -.5, 0))); P.aR = reach(G, 'R', +c.x.toFixed(2), +c.y.toFixed(2), +c.z.toFixed(2)); pose(G, P); if (o.look > 0) { const q = toLens(w, G, o.look, o.h); P.h = [q[0] + .02 * o.look, q[1], q[2]]; pose(G, P) } }
 const in1 = w => { beach1(w); w.cb = plank(1, .29); w.T.neck.add(w.cb) ; w.temp.push(w.cb); w.fin = w.cb.fins[0].clone(); w.fin.scale.setScalar(1.5); w.P1.add(w.fin) }
 const tick1 = (w, t) => { const b = C1.b(t), u = C1.u(t), f = w.T; cam1(w); beachTick(w.bc, u)
   const go = lin(b, 1, 3), z = mix(-1.25, 0, go), ph = 1.2 + (go * 2) * PI, st = 1 - ramp(b, 2.8, 3.05), sp = step(ph, .62 * st), kiss = ramp(b, 4.0, 4.3), pump = .16 * Math.abs(sin((b - 1) * PI)) * (1 - kiss), lk = ramp(b, 3, 3.45) * (1 - ramp(b, 4.25, 4.75))
@@ -147,36 +128,50 @@ const tick1 = (w, t) => { const b = C1.b(t), u = C1.u(t), f = w.T; cam1(w); beac
   w.cb.position.set(0, -.02, .02); w.cb.rotation.set(-.8, 0, -PI / 2 + .06 + .03 * sin(b * PI * 2) * st, 'XYZ')
   w.cb.updateMatrixWorld(true); w.cb.fins[0].visible = b < 4; w.fin.visible = b >= 4; if (b >= 4) { const o = w.cb.localToWorld(w.cb.fins[0].position.clone()), s = (b - 4) * .48, y = o.y - .16 - 9.5 * s * s; w.fin.position.set(o.x - .12 * s, Math.max(.04, y), o.z + .5 * s); w.fin.rotation.set(s * 7 * (y > .05 ? 1 : 0) , 1.2, 1.4) }
   gary(w, { cy: 1.1, ca: 1, look: lk, h: [-.05, -.62, 0], ge: [0, -.25] }) }
-// a knee-high, perfect little wave
-const wavelet = p => { const N = 90, K = 22, g = new T.PlaneGeometry(1, 1, N, K), P = g.attributes.position, G = new T.Group(); p.add(G); const m = add(G, g, mats({ t: 0, c0: '#1f9fae', c1: '#7fe3da', c2: '#ffffff' }, `uniform vec3 c0, c1, c2; void main(){ float h = clamp(wp.y / .5, 0., 1.); float s = fb(vec2(wp.x * 5., wp.y * 6. - t * 1.2)); vec3 c = mix(c0, c1, smoothstep(.0, .95, h + (s - .5) * .5)); c = mix(c, c2, smoothstep(.62, .75, s) * .5 * h); gl_FragColor = vec4(c, 1.); }`)); m.frustumCulled = false; const lip = many(G, 60, B('#ffffff'))
-  G.set = (H, u) => { G.visible = H > .02; if (!G.visible) return; const env = x => ease((1.75 - Math.abs(x)) / 1.1); for (let i = 0; i < P.count; i++) { const x = mix(-1.9, 1.9, (i % (N + 1)) / N), v = Math.floor(i / (N + 1)) / K, e = env(x) * (1 + .05 * sin(x * 4 + u * 3)), a = v * 2 - 1; const y = Math.pow(cos(a * PI / 2), 1.5) * H * e, z = v < .5 ? mix(-1.3, .05, v * 2) : mix(.05, .42, (v - .5) * 2) + .16 * e * sin((v - .5) * 2 * PI) * -1; P.setXYZ(i, x, y, z) } P.needsUpdate = true; g.computeVertexNormals(); m.material.uniforms.t.value = u
-    lip.put(i => { const x = mix(-1.55, 1.55, (i + .5) / 60), e = env(x); return [x, H * e - .012, .04 + .03 * hs(i), .035 + .03 * hs(i + 3) * e + .012, .03 + .02 * e, .05] }) }; return G }
-const in6 = w => { beach1(w); w.wl = wavelet(w.P1); w.bo = plank(); w.P1.add(w.bo); w.ar = new T.Object3D(); w.T.torso.add(w.ar); w.temp.push(w.ar); const s = -1; w.ar.position.set(s * (w.T.d.shoulder + w.T.d.carry), w.T.d.torsoH * .3, .05); w.ar.rotation.set(0, PI / 2, 0); w.ar.rotateZ(PI / 2 + .12) }
+// a perfect little wave. It breaks behind him (left) and stays clean in front of him (right)
+const wavelet = p => { const N = 130, K = 26, g = new T.PlaneGeometry(1, 1, N, K), P = g.attributes.position, G = new T.Group(); p.add(G); const m = add(G, g, mats({ t: 0, H: 1, c0: '#168a9c', c1: '#8df0e2', c2: '#ffffff' }, `uniform vec3 c0, c1, c2; uniform float H; void main(){ float h = clamp(wp.y / H, 0., 1.); float s = fb(vec2(wp.x * 4., wp.y * 3.2 - t * 1.5)), q = fb(vec2(wp.x * 13. + wp.y * 5., wp.y * 5. - t * 2.)); vec3 c = mix(c0, c1, smoothstep(.05, .95, h + (s - .5) * .45)); c = mix(c, c2, smoothstep(.6, .72, q) * .35 * smoothstep(.1, .6, h)); gl_FragColor = vec4(c, 1.); }`)); m.frustumCulled = false; const lip = many(G, 110, M('#ffffff', .8, { emissive: '#9fd8dc', emissiveIntensity: .35 })), foam = many(G, 190, M('#ffffff', .85, { emissive: '#8fcfd6', emissiveIntensity: .35 }))
+  const env = x => x < .4 ? 1 : ease((3.1 - x) / 2.7)
+  G.set = (H, u) => { G.visible = H > .02; if (!G.visible) return; m.material.uniforms.H.value = H; for (let i = 0; i < P.count; i++) { const x = mix(-3.4, 3.2, (i % (N + 1)) / N), v = Math.floor(i / (N + 1)) / K, e = env(x) * (1 + .03 * sin(x * 3 + u * 2)), y = Math.pow(cos((v * 2 - 1) * PI / 2), 1.5) * H * e, z = v < .5 ? mix(-1.5, .05, v * 2) : mix(.05, .62, (v - .5) * 2) - .2 * e * sin((v - .5) * 2 * PI); P.setXYZ(i, x, y, z) } P.needsUpdate = true; g.computeVertexNormals(); m.material.uniforms.t.value = u
+    lip.put(i => { const x = mix(-1.1, 2.7, (i + .5) / 110), e = env(x), k = ease((1.1 - x) / 2); return [x, H * e - .01, .05 + .04 * hs(i), .02 + .035 * k * (.6 + hs(i + 3)), .016 + .03 * k, .045] })
+    foam.put(i => { const x = -.62 - 2.7 * hs(i) ** 1.3, k = ease((-.45 - x) / .7), y = hs(i + 5) ** .8; return [x + .03 * sin(u * 9 + i), H * k * y * (1 + .07 * sin(u * 11 + i * 2)) * 1.04, .1 + .55 * (1 - y) + .12 * hs(i + 9), (.05 + .085 * hs(i + 2)) * k * Math.min(1, H * 2)] }) }; return G }
+// value of a curve at beat b: [[beat, value], ...]
+const key = (b, L) => { if (b <= L[0][0]) return L[0][1]; for (let i = 1; i < L.length; i++) if (b < L[i][0]) return mix(L[i - 1][1], L[i][1], ramp(b, L[i - 1][0], L[i][0])); return L[L.length - 1][1] }
+const in6 = w => { beach1(w); w.wl = wavelet(w.P1); w.bo = plank(); w.P1.add(w.bo); w.cb = plank(1, .29); w.T.neck.add(w.cb); w.temp.push(w.cb)
+  w.chip = Array.from({ length: 20 }, (_, i) => { const q = bx(w.P1, .03 + .05 * hs(i), .1 + .13 * hs(i + 3), .02, i % 3 ? '#fbf9f2' : '#d79a4e', 0, 0, 0); q.visible = false; return q }) }
+const CRACK = 30, qe = (x, y, z, o = 'XYZ') => new T.Quaternion().setFromEuler(new T.Euler(x, y, z, o))
 const tick6 = (w, t) => { const b = C6.b(t), u = C6.u(t), f = w.T; cam1(w); beachTick(w.bc, u)
-  // 25: carried in. 26: one step onto dry sand, the board turns once and lands under his arm
-  const ride = lin(b, 25, 26.05), zb = mix(-4.6, -1.35, ride), off = ramp(b, 26, 26.45), z = mix(zb, 0, off), by = .2 * (1 - ramp(b, 25.8, 26.1)) + .06, fly = lin(b, 26.08, 26.85), land = hit(b, 26.85, 7)
-  const x1 = mix(BRX + .16, BRX, ride); w.wl.set(.5 * (1 - ramp(b, 25.8, 26.35)), u); w.wl.position.set(x1 - .1, 0, zb - .35 + .5 * ramp(b, 25.9, 26.4))
-  // 28: he sees the ten. 29, 30: no, no. 31: he turns it to zero himself
-  const see = ramp(b, 27.95, 28.2), sad = ramp(b, 28.15, 28.6), front = ramp(b, 28.5, 28.85), take = ramp(b, 30.75, 31.05), turn = ramp(b, 31.12, 31.55), rel = ramp(b, 31.75, 32.1), shake = b > 28.9 && b < 30.95 ? .5 * sin((b - 28.9) * PI) * ease((b - 28.9) / .2) * ease((30.95 - b) / .2) : 0
-  const SL = [.03, .1, .06], lookC = Math.max(see * (1 - front), take * (1 - rel * .6)), loose = [.12, .3, .25], arm = [.05, .42, .25], up = PROUD
-  gary(w, { cy: mix(.62, 1.1, pop(lin(b, 27, 27.28))), side: 1.35 * (1 - ramp(b, 26.95, 27.2)), ca: turn, tilt: -.03 * sin(turn * PI), look: ramp(b, 31.8, 32.1), h: [mix(-.05, .08, take * (1 - rel)), mix(-.62, -.5, take), 0], ge: [0, -.2] })
-  const YB = -.42, x0 = mix(BRX + .16, BRX, ride); const P = { x: mix(x0, BRX, off), z, yaw: mix(YB + PI / 2 - .25, .06, off), aL: mixA([.15, .75 + .05 * sin(u * 3), .3], loose, off), aR: mixA([.1, .8 - .05 * sin(u * 3), .3], arm, off), lL: mixA([.3, .36, .42], SL, off), lR: mixA([.3, .36, .42], SL, off), t: [mix(-.05, .26, sad), .22 * take * (1 - rel), 0], brow: [mix(.004, .05, sad), mix(.07, .52, sad)], lid: mix(.4, .3, sad), h: [mix(mix(-.14, .1, lookC), .06, sad * (1 - lookC)), .85 * lookC + shake - .8 * (1 - ramp(b, 25.9, 26.35)), .1 * sad * (1 - lookC)], eye: [.34 * sad, .15 * lookC] }
-  if (off > 0 && off < 1) { P.lL = [.7 * sin(off * PI), .1, .7 * sin(off * PI)] } pose(f, P)
-  if (take > 0) { const c = f.torso.worldToLocal(w.cd.localToWorld(V(mix(-.2, .2, turn) , -.1, .02 * cos(turn * PI)))), c0 = f.torso.worldToLocal(V(GAX - .16 - .205 * Math.abs(cos(turn * PI)), 1.02, GAZ + .46 + .2 * sin(turn * PI))); P.aL = mixA(P.aL, reach(f, 'L', +c0.x.toFixed(2), +c0.y.toFixed(2), +c0.z.toFixed(2), 1, [.9, .3, .4, .2]), take * (1 - rel)); pose(f, P) }
-  f.face(sad); f.flex(0); stand(f, off < 1 ? by * (1 - off) + .03 * (1 - off) + .1 * sin(off * PI) : 0)
-  w.ar.updateWorldMatrix(true, false); const q1 = w.ar.getWorldQuaternion(new T.Quaternion()), p1 = w.ar.getWorldPosition(V(0, 0, 0)), p0 = V(x0, by - .02, zb), q0 = new T.Quaternion().setFromEuler(new T.Euler(PI / 2 - .1, YB, 0, 'YXZ')), s = ease(fly); q0.premultiply(new T.Quaternion()); w.bo.quaternion.copy(q0).slerp(q1, s); w.bo.quaternion.premultiply(new T.Quaternion().setFromAxisAngle(V(1, 0, 0), -2 * PI * s)); w.bo.position.set(bez(p0.x, BRX - .9, p1.x, s), bez(p0.y, 2.5, p1.y, s), bez(p0.z, -.7, p1.z, s)); if (fly >= 1) { w.bo.position.copy(p1); w.bo.quaternion.copy(q1) } }
+  // 21 to 24: the perfect ride. 24: one step onto the sand, the board comes up beside him
+  const ride = lin(b, 21, 24.05), xb = mix(-.82, BRX - .06, ride), zb = mix(-2.35, -1.05, ride), yb = .3 - .16 * ramp(b, 23.2, 24.1) + .025 * sin(u * 3.1), off = ramp(b, 24, 24.5), YB = .5
+  w.wl.set(.78 * (1 - ramp(b, 23.3, 24.7)), u); w.wl.position.set(xb + .1, 0, zb - .5)
+  // 25 ten. 26 he sees it. 27 the board: nothing broken. 28 zero. 29 up. 30 crack. 31 champion
+  const sad = key(b, [[26.1, 0], [26.55, 1], [30.06, 1], [30.2, 0]]), take = key(b, [[27.86, 0], [28.12, 1], [28.62, 1], [28.95, 0]]), turn = ramp(b, 28.15, 28.52), lift = ramp(b, 29.0, 29.5), down = lin(b, 29.78, CRACK) ** 2, done = b >= CRACK, win = key(b, [[30.4, 0], [30.8, 1]]), squat = key(b, [[29.05, 0], [29.5, 1], [29.75, .9], [30, 1.25], [30.25, 1.1], [30.75, 0]]), pump = .16 * Math.abs(sin((b - 1) * PI)) * win
+  gary(w, { cy: mix(.62, 1.1, pop(lin(b, 25, 25.28))), side: 1.35 * (1 - ramp(b, 24.95, 25.2)), ca: turn, tilt: -.03 * sin(turn * PI), look: ramp(b, 31.75, 32.08), shut: key(b, [[29.95, 0], [30.05, 1], [30.45, 1], [30.7, 0]]), h: [key(b, [[27.9, -.05], [28.2, .1], [28.6, .1], [28.95, -.05]]), key(b, [[27.9, -.62], [28.2, -.5], [28.6, -.5], [28.95, -.62]]), 0], ge: [0, -.2] })
+  const yaw = key(b, [[21, .52], [24, .52], [24.45, 0], [25.95, 0], [26.2, .85], [26.5, .85], [26.75, .05], [26.88, .05], [27.05, -.72], [27.75, -.72], [28.05, .85], [28.6, .85], [28.9, 0]]), pit = key(b, [[24, -.1], [25.95, -.1], [26.2, .08], [26.75, .1], [27.05, .16], [27.75, .16], [28.05, .1], [28.95, .12], [29.4, -.12], [29.9, -.05], [30.03, .3], [30.4, .1], [30.8, -.14]])
+  const topR = V(BRX - .64, 1.79, .1), at0 = (k, v) => { const c = f.torso.worldToLocal(v.clone()); return reach(f, k, +c.x.toFixed(2), +c.y.toFixed(2), +c.z.toFixed(2)) }
+  const SL = [.03 + .55 * squat, .1 + .1 * squat, .06 + 1.1 * squat], RL = [.26, .3, .4], OV = [2.96, .34, .05], loose = [.1, .26, .25], relax = [.12, .42 + .04 * sin(u * 3), .3]
+  const P = { x: mix(xb, BRX, off), z: mix(zb, 0, off), yaw: mix(-.62, .06, off), aL: mixA(relax, loose, off), aR: mixA(relax, loose, off), lL: mixA(RL, SL, off), lR: mixA(RL, SL, off), t: [key(b, [[26.1, -.05], [26.6, .22], [28.9, .18], [29.4, -.04], [29.95, .02], [30.03, .16], [30.7, -.04]]), .2 * take, 0], brow: [mix(.006, .05, sad), mix(.08, .52, sad)], lid: key(b, [[26, .46], [26.2, .2], [26.6, .3], [29.9, .3], [30, 1], [30.12, 1], [30.3, .3]]), h: [pit, yaw, .08 * sad * (1 - take)], eye: [.3 * sad * (1 - lift), 0] }
+  if (off > 0 && off < 1) P.lL = [.7 * sin(off * PI), .1, .7 * sin(off * PI)]
+  f.arms(1); pose(f, P); if (off >= 1) stand(f, 0)
+  const hold = ramp(b, 24.35, 24.8) * (1 - ramp(b, 29.0, 29.25)); if (hold > 0) P.aR = mixA(P.aR, at0('R', topR), hold)
+  if (take > 0) P.aL = mixA(P.aL, at0('L', V(GAX - .16 - .205 * Math.abs(cos(turn * PI)), 1.02, GAZ + .46 + .2 * sin(turn * PI))), take)
+  const o1 = ramp(b, 29.08, 29.45), grip = [reach(f, 'L', .5, .42, .16), reach(f, 'R', -.5, .42, .16)], UP = [2.75, .5 - pump, .1], pd = lin(b, CRACK, CRACK + .14); if (o1 > 0) { P.aL = mixA(mixA(mixA(P.aL, OV, o1), grip[0], pd), UP, win); P.aR = mixA(mixA(mixA(P.aR, OV, o1), grip[1], pd), UP, win) }
+  const st = o1 * (1 - pd) * (1 - .3 * down); pose(f, P); f.face(sad, b < CRACK); f.flex(0); stand(f, off < 1 ? (yb - .02) * (1 - off) + .1 * sin(off * PI) : 0); f.arms(mix(1, 1.4, st)); f.root.updateMatrixWorld(true)
+  // the board: under his feet, upright beside him, one turn, over his head, round his neck
+  const qR = qe(PI / 2 - .1, YB, 0, 'YXZ'), qS = qe(-.05, 0, .03), qO = qe(-1.0, 0, -PI / 2 + .04), up = ramp(b, 24.12, 24.72), spin = ramp(b, 27.02, 27.82) * 2 * PI, top = f.head.localToWorld(V(0, .44, -.1)).y, pS = V(BRX - .66, .9, .08)
+  w.bo.visible = !done; w.cb.visible = done; const pR = V(xb, yb - .02, zb); if (lift <= 0) { w.bo.position.set(mix(pR.x, pS.x, up), bez(pR.y, .35, pS.y, up), mix(pR.z, pS.z, up)); w.bo.quaternion.copy(qR).slerp(qS, up).multiply(qe(0, spin, 0)) } else { const yo = top + .13 - .1 * down; w.bo.position.set(bez(pS.x, BRX - .6, BRX, lift), bez(pS.y, 1.55, yo, lift), bez(pS.z, 1.35, .0, lift)); w.bo.quaternion.copy(qS).slerp(qO, lift) }
+  const fall = 1 - lin(b, CRACK, CRACK + .16); w.cb.position.set(0, -.02 + .62 * fall, .02); w.cb.rotation.set(-.8 - .2 * fall, 0, -PI / 2 + .06 + (done ? .1 * Math.exp(-(b - CRACK) * 4) * sin((b - CRACK) * 16) : 0), 'XYZ')
+  w.chip.forEach((q, i) => { const s = (b - CRACK) * .48; q.visible = s >= 0 && s < .5; if (!q.visible) return; const a = hs(i + 20) * 6.28, v = 1.1 + 1.7 * hs(i + 6); q.position.set(BRX + cos(a) * (.25 + v * s), 1.72 + (.9 + 2.3 * hs(i + 1)) * s - 5.5 * s * s, .15 + sin(a) * (.2 + v * .5 * s)); q.rotation.set(s * 9 * hs(i), s * 7, i + s * 12 * (hs(i + 2) - .5)); q.scale.setScalar(1 - .7 * lin(s, .32, .5)) }) }
 
 // ================= the film
 const S = (i, o) => ({ time: 'friend', freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], set: 'none', music: 'none', pre: 0, post: 0, push: 0, punch: 0, sea: 0, min: LEN[i] / 30, lines: [], ...o })
 export default {
-  nr: 131, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'what is he wearing -> proud -> prouder -> he broke the sun -> the one time it works, he is ashamed',
+  nr: 131, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'what is he wearing -> proud -> prouder -> he broke the sun -> the one time it works he is ashamed -> so he breaks it himself',
   hook: '', title: 'That one friend who thinks he nailed it', caption: 'He asked me if I got that on film. I said yes. (Gary)', comment: 'Which friend is missing? Three words. No names, he can read. (Gary)', tags: ['#surfing'], tag: '',
   shots: [
     S(0, { init: in1, tick: tick1 }),
     S(1, { time: 'minze', init: legs2, tick: tick2 }),
     S(2, { time: 'gelb', init: tree3, tick: tick3 }),
-    S(3, { time: 'hell', init: hero, tick: tick4 }),
-    S(4, { time: 'glut', init: sun5, tick: tick5 }),
-    S(5, { init: in6, tick: tick6 }),
+    S(3, { time: 'glut', init: sun5, tick: tick5 }),
+    S(4, { init: in6, tick: tick6 }),
   ],
 }

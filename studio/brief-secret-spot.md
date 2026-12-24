@@ -1,5 +1,5 @@
 # CHANGE (owner, 25 Dec, 00:10): "Everybody pizza, no one understands if the teacher didn't get introduced as a ski teacher"
-In this clip nobody is a ski teacher. He is a normal surf teacher (no goggles, no ski suit) and shouts **"Everybody, PADDLE!"**. All 400 drop flat on their bellies on the DRY SAND in the same frame (one thud) and paddle with both arms in turn, seriously, without moving an inch. They go on paddling while Gary asks. On "posted" they are up again with their phones.
+In this clip nobody is a ski teacher. He is a normal surf teacher (no goggles, no ski suit) and shouts what every surf teacher in the world shouts: **"Paddle! Paddle! PADDLE!"** (they drop on the first word). All 400 drop flat on their bellies on the DRY SAND in the same frame (one thud) and paddle with both arms in turn, seriously, without moving an inch. They go on paddling while Gary asks. On "posted" they are up again with their phones.
 
 # m-secret-spot (nr 132), Instagram cut of the surf school film, made new after the owner's words (24 Dec, 23:31)
 Owner: "The insta version builds up to a busy crowd. But I am not sure what this should create for reaction? Also start first from a view where you don't see nobody: we got the whole beach for the two of us..."
