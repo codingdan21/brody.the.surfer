@@ -1,0 +1,10 @@
+SCRIPT (in order):
+
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: (upbeat music)
+   5-10 s: (upbeat music)
+  10-15 s: (upbeat music)
+  15-20 s: (upbeat music)
+  20-25 s: (upbeat music)
+  25-30 s: (upbeat music)
