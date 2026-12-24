@@ -11,6 +11,7 @@
 | shark | story | 49 s | 2026-12-17 | youtube | 1392 | 1391 | 9 | 1 | 0 |  | 0.0 |  | 21 s (43 %) |  |
 | shark | story | 49 s | 2026-12-17 | instagram | 1980 | 1980 | 41 | 1 | 2 | 0 | 1.0 | 23.7 | 23 s (48 %) | 1.42 |
 | m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3218 |  | 38 | 1 | 2 | 0 | 0.6 | 26.7 | 11 s (92 %) | 1.75 |
+| m-other-beach | meme | 12 s | 2026-12-18 | youtube | 1919 |  | 4 | 1 |  |  | 0.0 |  |  |  |
 | secret-spot | story | 44 s | 2026-12-18 | instagram | 1895 |  | 30 | 1 | 0 | 0 | 0.0 | 25.9 | 20 s (45 %) | 1.38 |
 | secret-spot | story | 44 s | 2026-12-18 | youtube | 1363 |  | 5 | 1 | 0 |  | 0.0 |  | 24 s (55 %) |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | youtube |  |  |  |  |  |  |  |  |  |  |
@@ -23,6 +24,7 @@
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3647 |  | 40 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (68 %) | 1.66 |
 | m-spots | story | 19 s | 2026-12-20 | instagram | 9476 |  | 199 | 4 | 9 | 7 | 0.9 | 19.7 | 16 s (86 %) | 1.62 |
 | m-spots | story | 19 s | 2026-12-20 | youtube | 1352 |  | 8 | 1 | 0 |  | 0.0 |  | 13 s (68 %) |  |
+| m-spots | story | 19 s | 2026-12-20 | tiktok | 257 |  | 2 | 1 | 0 |  | 0.0 |  | 7 s (35 %) | 1.01 |
 | m-this-big | meme | 23 s | 2026-12-21 | instagram | 1990 |  | 36 | 1 | 6 | 1 | 3.0 | 24.0 | 12 s (54 %) | 1.30 |
 | m-this-big | meme | 23 s | 2026-12-21 | youtube | 1229 |  | 5 | 1 | 0 |  | 0.0 |  |  |  |
 | m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2698 |  | 38 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
@@ -30,11 +32,12 @@
 | m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2189 |  | 21 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (46 %) | 1.27 |
 | m-tiny-ding | story | 43 s | 2026-12-22 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-wetsuit-s | story | 31 s | 2026-12-24 | youtube | 946 |  | 8 | 1 |  |  | 0.0 |  |  |  |
-| m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 1933 |  | 10 | 1 | 0 | 0 | 0.0 | 26.5 | 17 s (55 %) | 1.48 |
-| m-shark-scroll | meme | 18 s | 2026-12-24 | instagram | 1681 |  | 45 | 1 | 2 | 0 | 1.2 | 32.6 | 10 s (56 %) | 1.27 |
-| m-shark-scroll | meme | 18 s | 2026-12-24 | youtube |  |  |  |  |  |  |  |  |  |  |
+| m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 1933 |  | 10 | 1 | 0 | 0 | 0.0 | 26.7 | 17 s (55 %) | 1.47 |
+| m-shark-scroll | meme | 18 s | 2026-12-24 | instagram | 1683 |  | 45 | 1 | 2 | 0 | 1.2 | 32.6 | 10 s (56 %) | 1.27 |
+| m-shark-scroll | meme | 18 s | 2026-12-24 | youtube | 1128 |  | 5 | 1 |  |  | 0.0 |  |  |  |
 | m-naughty-list | meme | 24 s | 2026-12-24 | youtube | 954 |  | 3 | 1 |  |  | 0.0 |  |  |  |
 | m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 220 |  | 1 | 1 | 0 | 0 | 0.0 | 49.7 | 10 s (40 %) | 1.24 |
+| m-naughty-list | meme | 24 s | 2026-12-24 | tiktok | 74 |  | 1 | 1 | 0 |  | 0.0 |  | 3 s (12 %) |  |
 
 Plays per person above 1 = people watch it again or let it loop.
 
