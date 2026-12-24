@@ -1,121 +1,19 @@
 [
  {
-  "who": "T",
-  "text": "We've got the whole beach to ourselves.",
+  "who": "E",
+  "text": "Everybody, paddle!",
   "own_voice": true,
   "before": [
-   0.975,
-   "We've got the whole beach to ourselves.",
-   208,
-   2.11
+   0.872,
+   "EVERYBODY PEDDLE!",
+   364,
+   1.41
   ],
   "after": [
-   1.0,
-   "We've got the whole beach to ourselves.",
-   155,
-   2.08
-  ]
- },
- {
-  "who": "G",
-  "text": "Nobody knows this place.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nobody knows this place.",
-   122,
-   1.79
-  ],
-  "after": [
-   1.0,
-   "Nobody knows this place.",
-   85,
-   1.76
-  ]
- },
- {
-  "who": "T",
-  "text": "Not a soul.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Not a soul.",
-   118,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "Not a soul.",
-   127,
-   0.9
-  ]
- },
- {
-  "who": "G",
-  "text": "Listen.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Listen.",
-   71,
-   0.86
-  ],
-  "after": [
-   1.0,
-   "Listen.",
-   82,
-   0.9
-  ]
- },
- {
-  "who": "G",
-  "text": "Did you tell anyone?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Did you tell anyone?",
-   87,
-   1.47
-  ],
-  "after": [
-   1.0,
-   "Did you tell anyone?",
-   80,
-   1.22
-  ]
- },
- {
-  "who": "T",
-  "text": "No.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "No.",
-   116,
-   0.38
-  ],
-  "after": [
-   0.5,
-   "No.",
-   0,
-   0.42
-  ]
- },
- {
-  "who": "T",
-  "text": "I posted it.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I posted it.",
-   106,
-   0.83
-  ],
-  "after": [
-   1.0,
-   "I posted it.",
-   135,
-   0.9
+   0.933,
+   "EVERYBODY PEDDLE!",
+   313,
+   1.44
   ]
  }
 ]
