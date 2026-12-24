@@ -87,7 +87,7 @@ const tick2 = (w, t) => { const b = C2.b(t), f = w.T, q = lin(b, 5, 6), y = mix(
   pose(f, { x: 0, y: 0, z: 0, sink: f.d.leg * 2 + f.d.foot - y, roll: PI + tw, aL: [3.1, .12, 0], aR: [3.1, .12, 0], lL: [0, op, 0], lR: [0, op, 0], ...PROUD, h: [0, 0, 0] }); f.face(0); f.flex(0)
   for (const k of ['fL', 'fR']) f.j[k].rotation.x = 1.02; f.toe.forEach((g, i) => { const on = ramp(b, 7.9, 8.05); g.rotation.x = on * .62 * sin(b * 17 + (i % 5) * 1.1) - .1 }); f.root.updateMatrixWorld(true)
   w.ring.visible = in1; const r = pop(lin(b, 5.98, 6.22)); w.ring.scale.set(r, r, r)
-  w.dr.put(i => { const s = (b - 6) * .48; if (s < 0 || s > .5) return 0; const a = hs(i) * 6.28, v0 = .5 + hs(i + 4) * 1.1, y1 = (2.2 + 1.9 * hs(i + 8)) * s - 5.5 * s * s; return y1 < 0 ? 0 : [cos(a) * (.25 + v0 * s), y1, sin(a) * (.25 + v0 * s) + .1, .011 + .016 * hs(i + 2)] }) }
+  w.dr.put(i => { const s = (b - 6) * .48; if (s < 0 || s > .5) return 0; const a = hs(i) * 6.28, v0 = .5 + hs(i + 4) * 1.1, y1 = (1.6 + 1.7 * hs(i + 8)) * s - 8 * s * s; return y1 < 0 ? 0 : [cos(a) * (.25 + v0 * s), y1, sin(a) * (.25 + v0 * s) + .1, .011 + .016 * hs(i + 2)] }) }
 
 // ================= 3: parked
 const C3 = clock(2), TZ = -6.5
@@ -139,13 +139,13 @@ const beach1 = w => { const p = stage(w, 3.4), f = brody(w); w.scene.fog = null;
 // Gary with his card. look 0..1: the look into the lens. cy: height of the card, ca: how far it is turned (0 = "10", 1 = "0")
 const gary = (w, o) => { const G = w.G, cx = GAX - .16, cz = GAZ + .44; w.cd.position.set(cx, o.cy, cz); w.cd.rotation.set(0, PI * o.ca + (o.side || 0), o.tilt || 0); w.cd.updateMatrixWorld(true)
   const P = { x: GAX, z: GAZ, yaw: -.22, lL: [0, .12, 0], lR: [0, .12, 0], aL: [.05, .2, .25], h: o.h, eye: o.ge || [0, 0], lid: mix(.3, DRY, o.look), brow: [-.012, 0] }; pose(G, P); const c = G.torso.worldToLocal(w.cd.localToWorld(V(0, -.5, 0))); P.aR = reach(G, 'R', +c.x.toFixed(2), +c.y.toFixed(2), +c.z.toFixed(2)); pose(G, P); if (o.look > 0) { const q = toLens(w, G, o.look, o.h); P.h = [q[0] + .02 * o.look, q[1], q[2]]; pose(G, P) } }
-const in1 = w => { beach1(w); w.cb = plank(1, .29); w.T.neck.add(w.cb) ; w.temp.push(w.cb); w.fin = w.cb.fins[0].clone(); w.P1.add(w.fin) }
+const in1 = w => { beach1(w); w.cb = plank(1, .29); w.T.neck.add(w.cb) ; w.temp.push(w.cb); w.fin = w.cb.fins[0].clone(); w.fin.scale.setScalar(1.5); w.P1.add(w.fin) }
 const tick1 = (w, t) => { const b = C1.b(t), u = C1.u(t), f = w.T; cam1(w); beachTick(w.bc, u)
   const go = lin(b, 1, 3), z = mix(-1.25, 0, go), ph = 1.2 + (go * 2) * PI, st = 1 - ramp(b, 2.8, 3.05), sp = step(ph, .62 * st), kiss = ramp(b, 4.0, 4.3), pump = .16 * Math.abs(sin((b - 1) * PI)) * (1 - kiss), lk = ramp(b, 3, 3.45) * (1 - ramp(b, 4.25, 4.75))
   const upL = [2.75, .5 - pump, .1], kR = [.25, 1.72, 0, -2.3]
   pose(f, { x: BRX - .1 * (1 - go), z, yaw: .06, aL: mixA(upL, FLEX, kiss), aR: mixA(upL, kR, kiss), lL: sp.lL, lR: sp.lR, t: [-.04, 0, .05 * sin(ph) * st], ...PROUD, lid: mix(.3, 1, kiss), h: [mix(-.14, .2, kiss), -.8 * kiss, .34 * kiss] }); f.face(0); if (b > 4.2) { f.up.visible = false; f.lips.visible = f.hole.visible = true; f.hole.scale.set(.5, .4, .4); f.lips.scale.set(.5, .45, 1.6) } else f.lips.visible = f.hole.visible = false; f.flex(kiss); stand(f, z < -1.05 ? -.05 : 0)
-  w.cb.position.set(0, -.02, .02); w.cb.rotation.set(-.8, 0, PI / 2 + .06 + .03 * sin(b * PI * 2) * st, 'XYZ')
-  w.cb.updateMatrixWorld(true); w.cb.fins[0].visible = b < 4; w.fin.visible = b >= 4; if (b >= 4) { const o = w.cb.localToWorld(w.cb.fins[0].position.clone()), s = (b - 4) * .48, y = o.y - 5.2 * s * s; w.fin.position.set(o.x - .1 * s, Math.max(.05, y), o.z + .25 * s); w.fin.rotation.set(s * 7 * (y > .05 ? 1 : 0) , 1.2, 1.4) }
+  w.cb.position.set(0, -.02, .02); w.cb.rotation.set(-.8, 0, -PI / 2 + .06 + .03 * sin(b * PI * 2) * st, 'XYZ')
+  w.cb.updateMatrixWorld(true); w.cb.fins[0].visible = b < 4; w.fin.visible = b >= 4; if (b >= 4) { const o = w.cb.localToWorld(w.cb.fins[0].position.clone()), s = (b - 4) * .48, y = o.y - .16 - 9.5 * s * s; w.fin.position.set(o.x - .12 * s, Math.max(.04, y), o.z + .5 * s); w.fin.rotation.set(s * 7 * (y > .05 ? 1 : 0) , 1.2, 1.4) }
   gary(w, { cy: 1.1, ca: 1, look: lk, h: [-.05, -.62, 0], ge: [0, -.25] }) }
 // a knee-high, perfect little wave
 const wavelet = p => { const N = 90, K = 22, g = new T.PlaneGeometry(1, 1, N, K), P = g.attributes.position, G = new T.Group(); p.add(G); const m = add(G, g, mats({ t: 0, c0: '#1f9fae', c1: '#7fe3da', c2: '#ffffff' }, `uniform vec3 c0, c1, c2; void main(){ float h = clamp(wp.y / .5, 0., 1.); float s = fb(vec2(wp.x * 5., wp.y * 6. - t * 1.2)); vec3 c = mix(c0, c1, smoothstep(.0, .95, h + (s - .5) * .5)); c = mix(c, c2, smoothstep(.62, .75, s) * .5 * h); gl_FragColor = vec4(c, 1.); }`)); m.frustumCulled = false; const lip = many(G, 60, B('#ffffff'))
