@@ -98,8 +98,28 @@ def posts():
     return json.loads(f.read_text("utf-8")) if f.exists() else {}
 
 
-def send(ep, data):
-    with (ROOT / "fertig" / f"{ep['name']}.mp4").open("rb") as f:
+def videos(ep, platforms):
+    """Which file goes to which platform. studio/posts.json may name another cut per platform, for example the 13 s clip for Instagram:
+    "instagram": {"video": "studio/clips/m-school-day-clip.mp4"}. Returns {file: [platforms]}, the film itself first."""
+    own, out = posts().get(ep["name"], {}), {}
+    main_file = f"fertig/{ep['name']}.mp4"
+    for p in sorted(platforms, key=lambda p: bool(own.get(p, {}).get("video"))):
+        f = own.get(p, {}).get("video") or main_file
+        if not (ROOT / f).exists():
+            sys.exit(f"{f} is missing: nothing posted.")  # never quietly the wrong cut
+        out.setdefault(f, []).append(p)
+    return out
+
+
+def seconds(file):
+    try:
+        return round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(ROOT / file)], capture_output=True, text=True).stdout))
+    except Exception:
+        return None
+
+
+def send(ep, data, file=None):
+    with (ROOT / (file or f"fertig/{ep['name']}.mp4")).open("rb") as f:
         r = requests.post(f"{API}/upload", headers=KEY, data=data, files={"video": (f"{ep['name']}.mp4", f, "video/mp4")}, timeout=900)
     print("Upload-Post answered:", r.status_code, r.text[:800])
     if r.status_code == 429:
@@ -216,22 +236,35 @@ def main(now, dry, ahead=0, film=None):
     hour, minute = map(int, clock.split(":"))
     when = today.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(hours=hour, minutes=minute)  # 25:30 = 01:30 the next night
     late = when < today + dt.timedelta(minutes=10)
-    print(f"{ep['title']}:", "now" if now or late else f"{when:%d.%m.%Y %H:%M}" + (f" (time test {clock})" if slots and not now else ""))
+    print(f"{ep['title']}" + "".join(f" [{p}: {seconds(f)} s]" for f, g in videos(ep, ["instagram", "youtube"]).items() for p in g) + ":", "now" if now or late else f"{when:%d.%m.%Y %H:%M}" + (f" (time test {clock})" if slots and not now else ""))
     if dry:
         return
     user, platforms = find_profile()
     if CFG.get("tiktok", {}).get("mode") == "best_first":
         platforms = [p for p in platforms if p != "tiktok"]  # TikTok only gets films that already proved themselves
-    data = build(ep, user, platforms)
-    if not (now or late):
-        data += [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]
-    r = send(ep, data)
-    if not r.ok:
+    cuts, request_id, sent, more, by = videos(ep, platforms), None, [], [], {}
+    for file, group in cuts.items():
+        data = build(ep, user, group)
+        if not (now or late):
+            data += [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]
+        r = send(ep, data, file)
+        if not r.ok:
+            print(f"{file} for {group} did not go out.")
+            continue
+        rid = r.json().get("request_id")
+        if len(cuts) > 1:
+            by.update({p: seconds(file) for p in group})
+        if request_id is None:
+            request_id, sent = rid, group
+        else:
+            more.append({"request_id": rid, "platforms": group, "at": "same time, other cut"})
+    if request_id is None:
         return
-    request_id = r.json().get("request_id")
-    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, "seconds": ep.get("seconds"), "cta": posts().get(ep["name"], {}).get("cta", "none"), **({"slot": clock} if slots and not now else {})}], indent=1), "utf-8")
-    if request_id and (now or late):
-        status(request_id)
+    platforms = sent
+    DONE.write_text(json.dumps(done + [{"name": ep["name"], "date": today.date().isoformat(), "request_id": request_id, "platforms": platforms, "seconds": ep.get("seconds"), "cta": posts().get(ep["name"], {}).get("cta", "none"), **({"slot": clock} if slots and not now else {}), **({"reposts": more, "seconds_by": by} if by else {})}], indent=1), "utf-8")
+    if now or late:
+        for rid in filter(None, [request_id] + [m["request_id"] for m in more]):
+            status(rid)
     if len(ready) == 4 and os.environ.get("GITHUB_REPOSITORY"):
         subprocess.run(["gh", "issue", "create", "--repo", os.environ["GITHUB_REPOSITORY"], "--title", "Only 3 films left", "--body", "Ask Claude for new episodes."])
 

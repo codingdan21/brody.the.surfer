@@ -2,7 +2,7 @@
 import json, sys
 from pathlib import Path
 
-from post import CFG, ROOT, DONE, build, find_profile, send
+from post import CFG, ROOT, DONE, build, find_profile, send, videos
 
 name, want = sys.argv[1], sys.argv[2].split(",")
 at = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] else None
@@ -12,7 +12,10 @@ targets = [p for p in want if p in have]
 if not targets:
     sys.exit(f"None of {want} is connected.")
 data = build(ep, user, targets) + ([("scheduled_date", at + ":00"), ("timezone", CFG["timezone"])] if at else [])
-r = send(ep, data)
+cuts = videos(ep, targets)
+if len(cuts) > 1:
+    sys.exit(f"{name} has different cuts per platform: one platform at a time, please.")
+r = send(ep, data, next(iter(cuts)))
 if r.ok:
     done = json.loads(DONE.read_text("utf-8"))
     e = next(d for d in reversed(done) if d["name"] == name)

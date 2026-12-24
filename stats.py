@@ -32,8 +32,14 @@ def main(today=None):
     week, other = {}, {}
     for d in json.loads((ROOT / "posted.json").read_text("utf-8")):
         c = {**card.get(d["name"], {}), **({"seconds": d["seconds"]} if d.get("seconds") else {})}; age = (today - dt.date.fromisoformat(d["date"])).days
-        r = ask(f"uploadposts/post-analytics/{d['request_id']}") if d.get("request_id") else {}
-        for p, x in (r.get("platforms") or {q: {} for q in S.get(d["name"], {}) if d.get("vidiq")}).items():  # went out through vidIQ: the numbers agent writes them into stats.json
+        found = {}  # a film can have several uploads: one cut per platform, later platforms, TikTok
+        for rid in filter(None, [d.get("request_id")] + [m.get("request_id") for m in d.get("reposts", [])] + [d.get("tiktok_request")]):
+            for p, x in ((ask(f"uploadposts/post-analytics/{rid}") or {}).get("platforms") or {}).items():
+                if p not in found or (x.get("post_metrics") and not found[p].get("post_metrics")):
+                    found[p] = x
+        base = c
+        for p, x in (found or {q: {} for q in S.get(d["name"], {}) if d.get("vidiq")}).items():  # went out through vidIQ: the numbers agent writes them into stats.json
+            c = {**base, **({"seconds": d["seconds_by"][p]} if (d.get("seconds_by") or {}).get(p) else {})}
             m = x.get("post_metrics") or {}
             e = S.setdefault(d["name"], {}).setdefault(p, {})
             if m:

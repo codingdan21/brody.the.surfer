@@ -39,6 +39,17 @@ if st.get("job_id") and st.get("status") not in ("completed", "failed"):  # part
         gone += [x["platform"] for x in st.get("results", []) if x.get("status") != "completed"]
         st2 = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": entry["request_id"]}, timeout=60)
         print("after:", st2.text[:600])
+for m in list(entry.get("reposts", [])):  # the other cut of the same film (13 s clip for Instagram): cancel it too while it waits
+    if m.get("at") != "same time, other cut":
+        continue
+    s2 = requests.get(f"{API}/uploadposts/status", headers=KEY, params={"request_id": m["request_id"]}, timeout=60).json()
+    if s2.get("job_id") and s2.get("status") not in ("completed", "failed"):
+        c = requests.delete(f"{API}/uploadposts/schedule/{s2['job_id']}", headers=KEY, timeout=60)
+        print("cancel the other cut:", m["platforms"], c.status_code, c.text[:200])
+        if c.ok:
+            entry["reposts"].remove(m)
+            continue
+    st = {"results": [{"status": "completed"}]}  # it is online: the film does not go back on the shelf
 entry["removed"] = sorted(set(entry.get("removed", []) + gone))
 never = st.get("results") is not None and not any(x.get("status") == "completed" for x in st.get("results") or []) and set(entry.get("platforms", [])) <= set(gone)
 if never:  # it was only waiting and never online: back on the shelf, and the day is free for another film
