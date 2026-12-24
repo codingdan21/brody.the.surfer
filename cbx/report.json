@@ -1,19 +1,19 @@
 [
  {
   "who": "E",
-  "text": "Everybody, paddle!",
-  "own_voice": true,
+  "text": "Paddle! Paddle! Paddle!",
+  "own_voice": false,
   "before": [
-   0.872,
-   "EVERYBODY PEDDLE!",
-   364,
-   1.41
+   1.0,
+   "Paddle! Paddle! Paddle!",
+   320,
+   1.79
   ],
   "after": [
-   0.933,
-   "EVERYBODY PEDDLE!",
-   313,
-   1.44
+   -0.197,
+   "Pedal, pedal, pedal.",
+   282,
+   1.79
   ]
  }
 ]
