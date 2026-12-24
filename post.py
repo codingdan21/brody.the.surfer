@@ -90,6 +90,8 @@ def build(ep, user, platforms):
             data = [x for x in data if x[0] != "youtube_title"] + [("youtube_title", f"{o['title']} 🏄 #shorts"[:100])]
         if o.get("comment"):
             data.append((f"{p}_first_comment", o["comment"]))
+        if p == "instagram" and o.get("trial"):   # trial reel: strangers only (from 200 followers, see STUDIO.md). "auto" = shared with everyone if it does well within 72 h, anything else = we decide in the app
+            data.append(("share_mode", "TRIAL_REELS_SHARE_TO_FOLLOWERS_IF_LIKED" if o["trial"] == "auto" else "TRIAL_REELS_DONT_SHARE_TO_FOLLOWERS"))
     return data
 
 

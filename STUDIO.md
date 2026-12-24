@@ -48,6 +48,13 @@ Every second film gets one, never two at once, and always as a joke of somebody 
 
 Where it stands (spoken, last picture, caption, first comment) is noted too. Everything goes into `studio/posts.json` (cta, texts per platform, time); post.py writes the cta into posted.json, STATS.md compares them (table "Which call to action works?"). What counts: Instagram shares, comments and profile visits per day; YouTube likes and comments. After four films of one kind the numbers agent says what stays. One change at a time.
 
+## Trial reels: from 200 followers (owner asked 24 Dec 2026, 23:28)
+Instagram shows a trial reel only to people who don't follow us. It needs a public professional account with **200 followers** (Help Center as of November 2026; the guide of Upload-Post still says 1,000). On 24 Dec we have **3**, so not yet. Until then every normal post is the same thing: almost everybody who sees it is a stranger. So we test one thing at a time across different films, first the first two seconds.
+- **The Monday round reads the followers** (audience.json, profile.instagram.followers). At 200: tell the owner, then start.
+- **How:** two or three versions with a really different opening, edit or song. Never the same film with small changes: Instagram recognises that and can cut the reach (Mosseri, September 2026).
+- **Switch:** studio/posts.json, `"instagram": {"trial": "manual"}` (we decide in the app) or `"auto"` (shared with everyone if it does well within 72 hours). Built into post.py on 24 Dec, never used for real yet.
+- **Judge by:** swiped away, watch time, shares, after 24 to 72 hours. Best one is shared with everyone in the app (the owner has to tap that).
+
 ## The owner gives less feedback now (23 Dec, 21:54)
 "I will reduce my feedback so you can start optimizing your structure, puns, strategy, production." So the four of us decide. The consultant takes his chair and must be harder, not softer. He gets one short report per round, sees every new film before it goes out, and can stop anything. We ask him only about money, new accounts, rights, or something that cannot be undone. The daily films go out by the autopilot he switched on (GitHub, Upload-Post); extra posts through vidIQ only after his yes.
 
