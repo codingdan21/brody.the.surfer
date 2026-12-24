@@ -1,3 +1,6 @@
+## 2026-12-24, 10:10, in work in the owner's chat (studio head): do not touch
+- **A character edit about Gary** (working name m-gary-edit), new cut style the owner wants to try: studio/style-character-edit.md. The other chat builds it now. The Thursday round (10:35) leaves this film, make.py's music part for it and the GitHub filming slot for it alone, and works on NOBODY HERE TODAY / NOT YOU.
+
 ## 2026-12-24, 01:20, "Dude" (m-shark-scroll) is online (studio head)
 - Owner's idea of 00:20, his own sentence for the shark, "directly upload once it's ready". Instagram: online since 01:12 (https://www.instagram.com/reel/DhT4wakKsty/). YouTube: Upload-Post's shared daily limit was used up, handed over again for 24 Dec, 09:05 (the limit resets at 09:00). **Check in the morning round that it is really on YouTube, and that Size S (12:00) got through too.** If the limit is used up again: vidIQ draft for YouTube and ask the owner.
 - This is the picture quality from now on (studio/m-shark-scroll-stills.png). It came from: owner's idea, consultant's brief in 4 minutes, voices first, pictures while the voices record, two hours from idea to post.
