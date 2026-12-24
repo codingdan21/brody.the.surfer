@@ -1,8 +1,9 @@
 ## 2026-12-24, 13:15, FROM THE OWNER: NOTHING MORE GOES ONLINE TODAY, on no platform
 "Don't upload anything else today. We uploaded too much." Three films on Instagram in 12 hours (Dude 01:12, Size S 12:00, The Naughty List 12:20). config.json has today as a pause day. From tomorrow again exactly one film a day; a special film takes the place of the planned one, it never comes on top.
 
-## 2026-12-24, 13:05, in work in the owner's chat (studio head): do not touch
-- **m-only-for-kids** (nr 128, claim + drop, studio/brief-m-only-for-kids.md): the producer builds the pictures, the song is chosen by the owner. First choice: ANGELPLAYA, PSYCHOPATHIC [NCS Release], 146 beats a minute, drop at about 16 s, rules in MUSIC-NCS.md. Filming slot at GitHub needed between about 13:50 and 14:30.
+## 2026-12-24, 13:35 (studio head): Bodyboards are only for kids (m-only-for-kids, nr 128, 13.2 s) is finished with the NCS song and was sent to the owner
+Not in the line-up, waits for his word. Proposal: Sunday 3 January. Not on 26 December, not right after the Gary edit. GitHub slot is free. The song file is only in /tmp/song of that session.
+
 ## 2026-12-24, m-school-day "Nobody Here Today" (finished film, 75.0 s, watched as frames before any notes; sound measured, not heard)
 Gut: "He became one of them. Send it." Verdict: SHOW THE OWNER, in the shorter cut (71.1 s), nothing filmed again.
 What stays: guests on the wave with a cake, the police line-up, 4,002 in the bus, the wave down the aisle as the last picture. More of that.

@@ -217,7 +217,7 @@ const turnTick = (w, t) => { const b = C4.b(t), u = b * 60 / BPM, f = w.rd.f, fr
 const S = (i, o) => ({ time: 'tag', freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], set: 'none', music: 'none', pre: 0, post: 0, push: 0, punch: 0, sea: 0, min: LEN[i] / 30, lines: [], ...o })
 export default {
   nr: 128, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'nodding -> stunned -> bigger -> bigger still -> oh. It is true',
-  hook: '', title: 'Only for kids', caption: "It's true. The adults are too scared. 🟧", comment: "She starts kindergarten next year. I'm in her beginners' group. (Gary)", tags: ['#bodyboarding', '#bodyboarder'], tag: '',
+  hook: '', title: 'Only for kids', caption: "It's true. The adults are too scared. 🟧", comment: "She starts kindergarten next year. I'm in her beginners' group. (Gary)", tags: ['#bodyboarding'], tag: '',
   shots: [
     S(0, { time: 'strand0', init: strand, tick: s0, over: claim }),
     S(1, { time: 'goldwand', init: far1, tick: far1Tick }),
