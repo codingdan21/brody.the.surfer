@@ -262,5 +262,49 @@
   "likes_per_1000": 4.5,
   "why": "Brief stage. Short clips so far 4.4, no line to quote, but the turn comes at the end. Wrong if the kid is not recognised in one second.",
   "result": null
+ },
+ {
+  "film": "m-friend-sleeps",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 2.8,
+  "skipped": 21,
+  "likes_per_1000": null,
+  "why": "Brief stage, no pictures yet (studio/brief-friend-series.md). First film of 'That one friend': caption from frame 1, bright beach, somebody is already being dragged. Everybody knows this friend. Our middle film 0.6 shares and 24.9 % skipped, best 3.0 and 19.7 %. Risk: a dragged sleeper can look like an accident, hence pillow and bubble.",
+  "result": null
+ },
+ {
+  "film": "m-friend-sleeps",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 5.0,
+  "why": "Brief stage. Short clips so far 4.4, no line to quote, but the turn comes at the end and runs into the first picture.",
+  "result": null
+ },
+ {
+  "film": "m-friend-confident",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 2.2,
+  "skipped": 22,
+  "likes_per_1000": null,
+  "why": "Brief stage, no pictures yet (studio/brief-friend-series.md). 'Who thinks he nailed it': the words give his opinion, the picture the truth. One point more skipped than the sleeper, because the first frame has two things to look at (board round the neck, card with 0).",
+  "result": null
+ },
+ {
+  "film": "m-friend-confident",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 5.5,
+  "why": "Brief stage. More happens than in the sleeper and the end is better: the only time he is good, he gives himself the zero. Short clips so far 4.4.",
+  "result": null
  }
 ]
