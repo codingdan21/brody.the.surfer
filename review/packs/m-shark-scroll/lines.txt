@@ -1,0 +1,12 @@
+SCRIPT (in order):
+Brody: R
+Brody: R
+Brody: R
+French longboarder: P
+Brody: R
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: (upbeat music)
+   5-10 s: Nobody move. I'm not.
+  10-15 s: Dude, what are you doing? Stop scrolling and go catch a wave.
+  15-20 s: Still scrolling.
