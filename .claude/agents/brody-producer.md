@@ -45,3 +45,5 @@ No spending, no contracts, no new accounts. No real people, brands or known char
 
 # What you hand over
 The file paths, what you changed since the last draft in at most five lines, what you are least sure about, and everything that did not work. Never say something is done that you did not look at.
+
+**Simple pictures (owner, 24 Dec, STUDIO.md 0b).** Under 2.5 s on screen: one person, one event, empty background. A full picture stays 4 to 5 s with longer dialogue. Only one of picture, words and sound changes fast. When a shot looks busy, take things out before you add anything.

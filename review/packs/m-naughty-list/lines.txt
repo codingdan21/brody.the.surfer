@@ -1,0 +1,20 @@
+SCRIPT (in order):
+Santa the inspector: Evening. Naughty list.
+Santa the inspector: "One more wave." 912 times.
+Brody: And every time I meant it.
+Santa the inspector: "Back in ten minutes." She is still in the car.
+Santa the inspector: That was January.
+Santa the inspector: Gary. One entry. Bodyboard.
+Gary: I'd do it again.
+Santa the inspector: Ten minutes.
+Brody: He dropped in on me!
+Gary: Santa. One entry.
+Linda: R
+Linda: R
+
+WHAT A LISTENER HEARS (speech model, 5 s chunks):
+   0-5 s: Evening, Naughty List. One more wave, 912 times.
+   5-10 s: Every time I meant it. Back in ten minutes, she is still in the car.
+  10-15 s: That was January. Gary won entry. Bodyboard.
+  15-20 s: I do it again. Ten minutes.
+  20-25 s: I'm not done yet.

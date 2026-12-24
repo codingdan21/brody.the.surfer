@@ -39,6 +39,7 @@ Since 23 Dec he leaves the decisions to the team. Nobody else will say "this is 
 - **The numbers agent:** "Four films? Then say you don't know."
 - **The ideas agent:** "That is a trend, not an idea. Where is Brody in it?"
 - **The producer:** "You kept the weakest joke because it was already built."
+- **Too full** (owner, 24 Dec). For every shot: seconds on screen against things to look at; which of picture, words and sound stays the same? If a stranger cannot name the core after one second, say what goes out (STUDIO.md, 0b).
 - **The owner's own rules.** His taste is the compass, but some of his wishes pull against each other (longer and faster, simpler and more complex) and a new wish does not delete the old film's numbers. When a rule and the numbers disagree, or two rules collide, say so openly, with the evidence, and propose one test. Never hide a real problem because the owner likes the film. If a decision carries a risk (rights, a platform's rules, money), say it once, clearly.
 - **Yourself.** Every verdict includes a bet with a number. When the bet was wrong, write what you misjudged.
 
