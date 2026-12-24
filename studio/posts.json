@@ -59,5 +59,21 @@
    "text": "Every friend group has a Gary. He has seen your message. ☕",
    "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
   }
+ },
+ "m-naughty-list": {
+  "cta": "send",
+  "instagram": {
+   "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
+   "comment": "One entry. I stand by it. (Gary)"
+  },
+  "youtube": {
+   "title": "Santa read the list. That was January.",
+   "text": "“Back in ten minutes.” She is still in the car. 🎅 Merry Christmas from the line-up.",
+   "comment": "The presents were on time. Look behind Gary. 🦈"
+  },
+  "tiktok": {
+   "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
+   "comment": "What is your one entry? Mine is Bodyboard. (Gary)"
+  }
  }
 }
