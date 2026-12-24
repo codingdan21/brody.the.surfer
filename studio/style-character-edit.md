@@ -15,3 +15,6 @@ The video: a fan edit of one relaxed side character from an animated surf film, 
 
 ## What we take, and what we never take
 We take the engine: one unbothered person, music, cut on the bar, a long shot, the loop, a colour per place. We do not take the character, the scenes (no hula beach, no boulder, no cooking pot, no hanging upside down, no lying on the board with a raised finger), the song or its bass line, and we use no film material.
+
+## Added by the owner (24 Dec, 12:44)
+One big caption on the picture, the whole time, two short lines under the channel name, that says whose life this is ("How life feels as a boogie boarder"). Plan the free space for it (y 246 to 470) before the pictures are built. tools/caption.py makes it.

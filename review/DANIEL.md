@@ -61,3 +61,4 @@
 - 00:22: "Shark should say: dude what are you doing. Stop scrolling and go catch a wave. Like this phrasing."
 - 24 Dec, 10:04, with a TikTok video attached (fan edit of one relaxed character from an animated surf film, reggae, no talking): "I wanna try a new content and cut style. Study this video, and try to make one with our characters for surfing."
 - 24 Dec, 11:02: "Also do a Christmas special today. Upload it directly"
+- 24 Dec, 12:44, about the Gary edit: "Add a relatable caption (how life feels like being a boogie boarder or so to garries edit. Should be visible and easy to read." -> burned in for the whole film: "How life feels / as a boogie boarder". Lesson: a film without words needs one big line on the picture that says who this is about.
