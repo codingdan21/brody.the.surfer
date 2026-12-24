@@ -1,5 +1,5 @@
 # NOBODY HERE TODAY: two friends, one surf session, one surf school
-`m-school-day`, draft 2, 24 Dec 2026, producer. Lines and order are in `episodes/m-school-day.js`, pictures there are placeholders.
+`m-school-day`, draft 2, 24 Dec 2026, producer. Lines, order and all pictures are in `episodes/m-school-day.js` (built 24 Dec, stills: `studio/m-school-day-stills.png`). With the real voices the film was 83.4 s, so station 6 is out by the rule below (switch `SIX` in the episode): 75.5 s. The vest number is 401, Gary's is 4002.
 
 **74 seconds (72.9 with estimated voices, 74.2 with the speed of our real recordings), 26 shots, 13 spoken jokes, 9 picture jokes, 17 impossible moments. Every new place is seen before anybody speaks (rule 0a).**
 
@@ -45,7 +45,7 @@
 | 8c | 55.8 | 2.1 | !! From the beach, tiny. His feet obey: toes in, the board stops dead, he flies on without it | Ski teacher: "Everybody, PIZZA!" (the same recording) | brakes squeal |
 | 8d | 57.9 | 0.9 | !! **Pause 2.** He is gone. The small one rides the same wave to the end, ten toes on the nose. Nobody looks | | a far plop |
 | 8e | 58.8 | 2.3 | Gary lays the flowers on the water, hat in hand. The bun with the yellow vest comes up right next to them | Gary: "Still tuna." | the sea |
-| 9a | 61.1 | 6.4 | !! **Evening.** Four thousand people climb back into the one minibus. He counts, hand on heads, the last head is Brody's. Door shut on "this". Banner **4,001** | Ski teacher: "Four thousand and one. Perfekt." / Brody: "I'm not with them!" / Ski teacher: "Day one, they all say this." | the sliding door from the first second |
+| 9a | 61.1 | 6.4 | !! **Evening.** Four thousand people climb back into the one minibus. He counts, hand on heads, the last head is Brody's. Door shut on "this". Banner **4,001** | Ski teacher: "Four thousand and one. Perfekt." / Brody: "I'm not with them!" / Ski teacher: "On day one, they all say this." | the sliding door from the first second |
 | 9b | 67.6 | 1.2 | **Pause 3.** Gary alone in his car. He looks at the empty seat | | the indicator ticks |
 | 9c | 68.8 | 3.9 | !! In the bus, close: Brody at the window, turns his head. Next to him Gary, hat, tiny yellow vest. Banner **4,002**. Gary looks into the lens, the only time | Brody: "What are you doing here?" / Gary: "Carpool." | the bus engine |
 | 9d | 72.7 | 1.5 | !! Wide, from the driver's mirror: the bus is full of water up to the windows. A bend in the road, a perfect wave runs down the aisle, on it the small one. End, no sting, no text | | wave in a tin can |

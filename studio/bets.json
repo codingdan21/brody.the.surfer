@@ -68,12 +68,12 @@
  {
   "film": "m-school-day",
   "by": "brody-consultant",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "platform": "instagram",
-  "shares_per_1000": 2.0,
-  "skipped": 21,
+  "shares_per_1000": 1.8,
+  "skipped": 22,
   "likes_per_1000": null,
-  "why": "Brief stage, no pictures yet (studio/brief-m-school-day.md). The 13 s clip (car park, then the full sea): everybody has a friend who says 'nobody here today', and 'Standing room.' can be sent alone. Our middle film 0.6 shares and 24.9 % skipped, best 3.0.",
+  "why": "Changed 24 Dec after the pictures (was 2.0 and 21 %). Brief stage, no pictures yet (studio/brief-m-school-day.md). The 13 s clip (car park, then the full sea): everybody has a friend who says 'nobody here today', and 'Standing room.' can be sent alone. Our middle film 0.6 shares and 24.9 % skipped, best 3.0.",
   "result": null
  },
  {
@@ -151,6 +151,94 @@
   "skipped": null,
   "likes_per_1000": 6.5,
   "why": "Brief stage. Dear Santa 6.9, short clips so far 4.4. The biggest picture and the best line come last. Wrong if the drop-in is not understood without sound.",
+  "result": null
+ },
+ {
+  "film": "m-ironing-board",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 0.9,
+  "skipped": 24,
+  "likes_per_1000": null,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "m-ironing-board",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 6.0,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "m-parents",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 1.4,
+  "skipped": 26,
+  "likes_per_1000": null,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "m-parents",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 8.0,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "shark-vlog",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 1.0,
+  "skipped": 23,
+  "likes_per_1000": null,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "shark-vlog",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.0,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "m-spots-cold",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 1.2,
+  "skipped": 22,
+  "likes_per_1000": null,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
+  "result": null
+ },
+ {
+  "film": "m-spots-cold",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 5.5,
+  "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
   "result": null
  }
 ]

@@ -1,0 +1,34 @@
+[
+ {
+  "key": "fa8f2611cd285311",
+  "who": "A",
+  "text": "Sorry!",
+  "speed": 1.08,
+  "feel": 0.5,
+  "act": "polite apology to a stranger he has just bumped into, quick, friendly"
+ },
+ {
+  "key": "8666debee2dd5972",
+  "who": "F",
+  "text": "Sorry.",
+  "speed": 0.9,
+  "feel": 0.4,
+  "act": "mumbled apology in passing, a bit embarrassed"
+ },
+ {
+  "key": "10232da71405a800",
+  "who": "J",
+  "text": "Sorry!",
+  "speed": 1.08,
+  "feel": 0.6,
+  "act": "hasty nervous apology, clearly spoken"
+ },
+ {
+  "key": "bb5c3f0675812a28",
+  "who": "L",
+  "text": "Sorry, sorry.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "cheerful double apology, squeezing past people in a cinema"
+ }
+]

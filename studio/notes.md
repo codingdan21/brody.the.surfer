@@ -1,5 +1,69 @@
+## 2026-12-24, Thursday round (studio head)
+- **NOBODY HERE TODAY (m-school-day):** all pictures built, the consultant's six changes are in, station 6 stays off. It is being filmed in the round's own workspace, not on GitHub (reserved until 13:30). Still open: four strangers saying "Sorry" (list in studio/scripts/m-school-day-todo.json, copy it to cbx/todo.json when no other voices are waiting); the 13 s clip for Instagram; post.py sends one file to all platforms, so clip and film need a video per platform.
+- **Shark Vlog** 48.6 to 44.4 s, **the cold spots** 42.4 to 38.3 s, dead silence cut in the finished films; the older versions are in git before today. Do not run tight.py on them.
+- **Calls to action, until Monday:** 25 none, 26 send, 27 none, 28 profile. For 29 to 31 Dec: 30 profile, 29 and 31 none (every second film, STUDIO.md). The numbers agent compares with that, not with four profile films in a row. m-spots-cold is also shorter and has a new comment.
+- **Just a tiny ding** is still missing on YouTube (upload limit on 22 Dec). One film a day: it needs a day without another YouTube film, no such day before 2 January.
+
 ## 2026-12-24, 11:05 (studio head, owner's chat): the owner asked for a CHRISTMAS SPECIAL today, posted directly
 - The other chat makes and posts it (working name m-naughty-list). Voices run and filming slot at GitHub are reserved for it from 11:15 to 13:30: please start no voice run and no filming in that time.
+## 2026-12-24, 12:05, m-school-day "Nobody Here Today" (all stills plus own test frames, before filming; sound not heard)
+Gut: "Oh no. They're the wave." I'd stay.
+Verdict: FILM IT, after the six changes below. Nothing gets rebuilt. All except the 3a time were tried on a copy and seen in test frames.
+What stays: 7a (guests on the wave, one with a cake), the police line-up, "Carpool." and the wave in the bus. More of that.
+Biggest problem: 4b, 24.8 to 25.3: he vanishes through closed wood in half a second. "Tuna." and "Still tuna." both hang on that hole.
+Times ten: 1. 4b: a real hole, the boards beside him slide .55 apart, the fall takes .75 s instead of .5. 2. 9b: Gary's flowers sit in the passenger seat with the seat belt on. An empty seat reads as a yellow box.
+3. 4a and 4c: camera changed, the banner covered Brody's eyes for 4.8 s and Gary's eyebrows. 4. 8a: the wave twice as big (1.5 + t * .15), or "All yours." only means the flowers.
+5. 8e: hat lower (left arm .5, -.2, 1.0), it hid the mouth while he spoke. 6. 3a: 2.4 to 2.0 s as long as the four "sorry" are not recorded, wind alone is no joke.
+Throw out: station 6, stays out. 83.4 s breaks our own limit of 78, and it is the only place that leaves the two friends. Kept as a possible clip of its own.
+Rules that collide: "many puns, whole session" against "dead silence is when you swipe". 75 s is the test: YouTube seconds watched against the tax film (74 s).
+Who sends it to whom: the Saturday surfer to the friend who drove: "Standing room."
+Bet after 7 days: Instagram (13 s clip) shares per 1,000 views 1.8, skipped 22 %; YouTube likes per 1,000 views 8.0. (Brief said 2.0 and 21 %: bets.json still has the old numbers.)
+
+## 2026-12-24, 10:55, Thursday round: the four films until Monday (finished films, watched before any notes; I cannot hear, sound judged from levels only)
+**The three texts that lied or begged:** ironing board counts as "none" but its caption says "Send this"; shark vlog ends on a burned-in FOLLOW FOR DAY 2 (0.8 s, no joke, and there is no day 2); the cold ones end on WHICH SPOT NEXT? and promise a video to the best comment. All fixed below without filming.
+**tools/tight.py must not run in this workspace:** long/ and sounds/ are missing, it would swap the real meme sounds for home-made ones. For the same reason no sound can be taken out of a finished mix. So: cuts straight in the finished film, only at the end or the start of a shot.
+
+### m-ironing-board (Fri 25 Dec)
+Gut: "I want that ironing board."
+Verdict: SHOW THE OWNER. Leave the film alone (he praised its dry lines on 22 Dec, and it is already tight).
+What stays: "...Fair.", the legs unfolding mid-turn, "Asking for a friend."
+Biggest problem: 24.0 to 24.6, the wave is empty before he rides in. Not worth touching: the sound runs through it.
+Times ten: only the texts. "Forty euros. The iron was included." and, under it, Brody: "My friend has decided on the blue one."
+Throw out: "Send this to the friend who shapes his own" and the 👇 question.
+Who sends it to whom: to the friend with the cheapest board in the car park.
+Bet after 7 days: Instagram shares per 1,000 views 0.9, skipped 24 %; YouTube likes per 1,000 views 6.0
+
+### m-parents (Sat 26 Dec)
+Gut: "Oh no. It's a surfboard."
+Verdict: SHOW THE OWNER. Leave the film alone, the best of the four.
+What stays: "He doesn't talk." "He listens.", third out of four, the tear on the board, "She absorbs everything."
+Biggest problem: 51.6 to 58.2, one picture of the teacher for 6.6 s. The plane into her hair saves it. Cutting there breaks the music and the ending.
+Times ten: a call to action from the teacher: "Send this to the father of a surfboard. He will say his is gifted, too."
+Throw out: the comment "Look again" (explains the joke in the background, and would be a second request).
+Who sends it to whom: to the friend whose board has a name. "This is you and your board."
+Bet after 7 days: Instagram shares per 1,000 views 1.4, skipped 26 %; YouTube likes per 1,000 views 8.0
+
+### shark-vlog (Sun 27 Dec)
+Gut: "Poor shark. I'd be his friend."
+Verdict: AGAIN, only in the cut. Done as a test copy, 48.6 to 44.4 s.
+What stays: "I was born in it.", "How real?" "Quite real.", "Don't make it weird.", every line, the head turning before "...How real?"
+Biggest problem: about 1.2 to 1.9 s of silence between two people five times (11.6, 14.9, 21.2, 31.0, 33.3). The owner called the first version of the film perfect on 20 Dec; on 23 Dec he said dead silence is when you swipe. The newer word counts, but no line and no joke goes.
+Times ten: 7 cuts (4.1 s), FOLLOW FOR DAY 2 painted out of the last 25 frames, comment by Gary: "We say good morning. That's all it is."
+Throw out: the follow line and "Would you be his friend? 👇".
+Who sends it to whom: to the friend who is too nice for the lineup.
+Bet after 7 days: Instagram shares per 1,000 views 1.0, skipped 23 %; YouTube likes per 1,000 views 7.0
+
+### m-spots-cold (Mon 28 Dec)
+Gut: "Cold. Funny. Bit slow in Ireland."
+Verdict: AGAIN, only in the cut. Done as a test copy, 42.4 to 38.3 s.
+What stays: the frozen man, "Ask me again in June.", the 1.7 s before "...In the car.", "I AM the wave."
+Biggest problem: 26.4 to 30.1, Ireland: a second of silence before and after one short line, and the real pause comes only then.
+Times ten: 6 cuts (4.1 s), WHICH SPOT NEXT? painted out, one reason to open the profile, by Gary: "In part one he asked to go home. We should have listened."
+Throw out: "Best one gets a video" (a promise nobody has planned).
+Who sends it to whom: to the friend who surfs in December and says it is not that cold.
+Bet after 7 days: Instagram shares per 1,000 views 1.2, skipped 22 %; YouTube likes per 1,000 views 5.5
+
+**Two rules collide:** STUDIO.md wants a call to action in every second film, the numbers test wants "profile" in all four films from 28 to 31 Dec. Proposal: every second film wins, so 28 and 30 Dec profile, 29 and 31 none; the numbers agent compares day with day. Shorter films also break his "same length" rule: he should know that before he reads the cold film.
 
 ## 2026-12-24, 10:10, in work in the owner's chat (studio head): do not touch
 - **A character edit about Gary** (working name m-gary-edit), new cut style the owner wants to try: studio/style-character-edit.md. The other chat builds it now. The Thursday round (10:35) leaves this film, make.py's music part for it and the GitHub filming slot for it alone, and works on NOBODY HERE TODAY / NOT YOU.

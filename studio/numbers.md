@@ -1,3 +1,39 @@
+# Short update, Thu 24 Dec 2026, 10:40 (GitHub data from 10:38 German time; vidIQ credits used today: 5, left: 90)
+
+**In one sentence:** The tax film has by far our best YouTube like rate (33 per 1,000), but that reading is from 2.3 hours after posting; everything else new is too early, and Tiny Ding never reached YouTube.
+
+| Film (length) | Platform | Age of the reading | Views | Skipped | Seconds watched | Shares per 1,000 | Likes per 1,000 |
+|---|---|---|---|---|---|---|---|
+| m-tax (74 s) | YouTube | **2.3 h**, too early | 966 | | missing | missing | **33.1** (32 likes) [22.8-46.4] |
+| m-tax | Instagram | 14.6 h | missing | missing | missing | missing | missing |
+| m-shark-scroll (18 s) | Instagram | 9.4 h, too early | 1,309 | 32.9 % | 10 | 0.8 (1 share) [0.0-4.2] | 26.0 (34 likes) |
+| m-shark-scroll | YouTube | 1.5 h | missing | | missing | missing | missing |
+| m-tiny-ding (43 s) | Instagram | 1.6 d | 2,187 | 20.6 % | 20 | 0 | 9.6 (21 likes) |
+
+- **Tax, YouTube:** the other 9 films (2 to 7 days old) have 4.8 in the middle, 7.6 at best, and 57 likes together. Too big for chance, but we have no early reading of any other film, so we do not know whether the rate falls with age. vidIQ had nothing newer than 22:22 last night: 31 likes at 929 views, then 32 at 966.
+- **Tax, Instagram:** not measured (the one call went to YouTube). Calculated only: since 20:28 last night the account gained about 2,400 views, 49 likes and 0 shares that belong to no film in our list. Most of it is probably the tax film. Not a film figure, do not use it for a bet.
+- **Shark scroll:** second highest skip rate of 12 Instagram films (only What Surfers Think is higher, 33.2 %). The bet says 19 %. Posted at 01:12 at night, which may spoil it. Its bet stays open until 31 Dec.
+- **Tiny Ding:** finished on Instagram, no new view since last night. On YouTube it failed on 22 Dec (upload limit) and nobody posted it again.
+- **Older films:** practically unchanged. It Was This Big gained 58 views and 1 like on YouTube.
+
+**Running tests**
+- *Clip or story:* too early to decide. Middle values, films from 1.6 days, posted lengths, shark scroll left out:
+
+| | Films | Views | Shares per 1,000 | Likes per 1,000 | Skipped |
+|---|---|---|---|---|---|
+| Instagram, clips up to 23 s | 5 | 3,214 | 1.0 | 11.8 | 24.0 % |
+| Instagram, films from 35 s | 6 | 2,005 | 0 | 15.0 | 25.4 % |
+| YouTube, clips up to 23 s | 4 | 1,280 | 0 | 4.7 | |
+| YouTube, films from 35 s (tax left out) | 5 | 1,321 | 0 | 6.5 | |
+
+- *Calls to action:* too early. Online: tax (question) and shark scroll (send), one film each. Size S (send) is planned for 12:00.
+- *Profile visits:* no new figure; still 116 for 16-23 Dec. The "588 profile views" in audience.json are accounts engaged. Followers: Instagram 1 to 2, YouTube 7 to 9 since last night, not tied to a film.
+- **Spoils the profile test below:** the first comment planned for Size S today says "It's all on our profile", and 24-27 Dec is meant to be the comparison without that. Change the comment, or start the comparison later.
+
+**Next:** read tax and shark scroll again on both platforms at the same age (2 days), then at 7 days. Bets: none is due, no film with a bet is 7 days old.
+
+---
+
 # Numbers, Wed 23 Dec 2026 (data from GitHub, today 20:13 German time, plus one vidIQ account call tonight; vidIQ credits used by me: 5, left: 95)
 
 **In one sentence:** It Was This Big is the only film that people clearly send around, no film clearly wins on YouTube likes, and real profile visits are 116 in 8 days (6.4 per 1,000 people reached), with 1 follower to show for it.

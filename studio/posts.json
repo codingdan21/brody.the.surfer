@@ -17,7 +17,20 @@
   }
  },
  "m-ironing-board": {
-  "cta": "none"
+  "cta": "none",
+  "instagram": {
+   "text": "“That's an ironing board.” Forty euros. The iron was included. 🏄‍♂️",
+   "comment": "My friend has decided on the blue one. (Brody)"
+  },
+  "youtube": {
+   "title": "He shaped his own board. To save money.",
+   "text": "Forty euros. The iron was included. 🏄‍♂️",
+   "comment": "My friend has decided on the blue one. (Brody)"
+  },
+  "tiktok": {
+   "text": "“That's an ironing board.” Forty euros. The iron was included. 🏄‍♂️",
+   "comment": "My friend has decided on the blue one. (Brody)"
+  }
  },
  "m-spots-short": {
   "cta": "profile",
@@ -74,6 +87,54 @@
   "tiktok": {
    "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
    "comment": "What is your one entry? Mine is Bodyboard. (Gary)"
+  }
+ },
+ "m-parents": {
+  "cta": "send",
+  "instagram": {
+   "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
+   "comment": "Third is a podium. (Brody)"
+  },
+  "youtube": {
+   "title": "“He doesn't talk.” “He listens.”",
+   "text": "Send this to the father of a surfboard. He will say his is gifted, too. (The teacher) 🎒",
+   "comment": "Third is a podium. (Brody)"
+  },
+  "tiktok": {
+   "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
+   "comment": "Third is a podium. (Brody)"
+  }
+ },
+ "shark-vlog": {
+  "cta": "none",
+  "instagram": {
+   "text": "“Nice costume, bro-dude!” “Thank you. I was born in it.” 🦈",
+   "comment": "We say good morning. That's all it is. (Gary)"
+  },
+  "youtube": {
+   "title": "A shark with a selfie stick wants friends",
+   "text": "“Nice costume, bro-dude!” “Thank you. I was born in it.” 🦈",
+   "comment": "We say good morning. That's all it is. (Gary)"
+  },
+  "tiktok": {
+   "text": "“Nice costume, bro-dude!” “Thank you. I was born in it.” 🦈",
+   "comment": "We say good morning. That's all it is. (Gary)"
+  }
+ },
+ "m-spots-cold": {
+  "cta": "profile",
+  "instagram": {
+   "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on our profile. (Gary)",
+   "comment": "The board is fine. It has the heating on. (Brody)"
+  },
+  "youtube": {
+   "title": "What it's like to surf... the cold ones",
+   "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on this channel. (Gary)",
+   "comment": "The board is fine. It has the heating on. (Brody)"
+  },
+  "tiktok": {
+   "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on our profile. (Gary)",
+   "comment": "The board is fine. It has the heating on. (Brody)"
   }
  }
 }
