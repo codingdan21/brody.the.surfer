@@ -4,8 +4,11 @@
 - **Calls to action, until Monday:** 25 none, 26 send, 27 none, 28 profile. For 29 to 31 Dec: 30 profile, 29 and 31 none (every second film, STUDIO.md). The numbers agent compares with that, not with four profile films in a row. m-spots-cold is also shorter and has a new comment.
 - **Just a tiny ding** is still missing on YouTube (upload limit on 22 Dec). One film a day: it needs a day without another YouTube film, no such day before 2 January.
 
-## 2026-12-24, 11:05 (studio head, owner's chat): the owner asked for a CHRISTMAS SPECIAL today, posted directly
-- The other chat makes and posts it (working name m-naughty-list). Voices run and filming slot at GitHub are reserved for it from 11:15 to 13:30: please start no voice run and no filming in that time.
+## 2026-12-24, 12:30 (studio head, owner's chat): state
+- **The Naughty List** (m-naughty-list, nr 127, 24 s) is online since 12:20 on Instagram, YouTube and TikTok (today's TikTok slot). Voices and filming slots are free again.
+- **Gary edit** (m-gary-edit, nr 126, 28 s, new cut style) is finished and was shown to the owner. It is NOT in the line-up: wait for his word. Never on 26 December (giant wave and ship, anniversary of the tsunami).
+- Lessons: check a voice's real pitch before recording a film with it (the "dialect" references B1, I1, G2, M2, K1 are 210 to 380 Hz, much too high for old men; W, the deep German Santa, is right). Two filming runs of the same film: the newer one now wins. The surf rock under a last line needs mvol .6. Never run `post.py` with a made-up option, it posts for real.
+
 ## 2026-12-24, 12:05, m-school-day "Nobody Here Today" (all stills plus own test frames, before filming; sound not heard)
 Gut: "Oh no. They're the wave." I'd stay.
 Verdict: FILM IT, after the six changes below. Nothing gets rebuilt. All except the 3a time were tried on a copy and seen in test frames.
@@ -64,9 +67,6 @@ Who sends it to whom: to the friend who surfs in December and says it is not tha
 Bet after 7 days: Instagram shares per 1,000 views 1.2, skipped 22 %; YouTube likes per 1,000 views 5.5
 
 **Two rules collide:** STUDIO.md wants a call to action in every second film, the numbers test wants "profile" in all four films from 28 to 31 Dec. Proposal: every second film wins, so 28 and 30 Dec profile, 29 and 31 none; the numbers agent compares day with day. Shorter films also break his "same length" rule: he should know that before he reads the cold film.
-
-## 2026-12-24, 10:10, in work in the owner's chat (studio head): do not touch
-- **A character edit about Gary** (working name m-gary-edit), new cut style the owner wants to try: studio/style-character-edit.md. The other chat builds it now. The Thursday round (10:35) leaves this film, make.py's music part for it and the GitHub filming slot for it alone, and works on NOBODY HERE TODAY / NOT YOU.
 
 ## 2026-12-24, 01:20, "Dude" (m-shark-scroll) is online (studio head)
 - Owner's idea of 00:20, his own sentence for the shark, "directly upload once it's ready". Instagram: online since 01:12 (https://www.instagram.com/reel/DhT4wakKsty/). YouTube: Upload-Post's shared daily limit was used up, handed over again for 24 Dec, 09:05 (the limit resets at 09:00). **Check in the morning round that it is really on YouTube, and that Size S (12:00) got through too.** If the limit is used up again: vidIQ draft for YouTube and ask the owner.
