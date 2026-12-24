@@ -310,7 +310,8 @@ def laze(bars=10, B=.6975, band_on=True):
 
 
 def music(style, sec):
-    if style in ("laze", "lazescenes"): x = laze() if style == "laze" else laze(B=60 / 89, band_on=False); n = int(sec * SR); return np.resize(x, n)
+    if style.startswith("laze"):  # lazescenes100 = only the scene sounds, at 100 beats a minute
+        x = laze() if style == "laze" else laze(B=60 / float(style[10:] or 89), band_on=False); return np.resize(x, int(sec * SR))
     x = np.zeros(int((sec + 4) * SR))
     def put(at, s, g=1):
         a = int(at * SR)
