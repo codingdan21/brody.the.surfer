@@ -6,7 +6,7 @@
 
 ## 2026-12-24, 12:30 (studio head, owner's chat): state
 - **The Naughty List** (m-naughty-list, nr 127, 24 s) is online since 12:20 on Instagram, YouTube and TikTok (today's TikTok slot). Voices and filming slots are free again.
-- **Gary edit** (m-gary-edit, nr 126, 28 s, new cut style) is finished and was shown to the owner. It is NOT in the line-up: wait for his word. Never on 26 December (giant wave and ship, anniversary of the tsunami).
+- **Gary edit** (m-gary-edit, nr 126, 28 s, new cut style) is finished and was shown to the owner. The owner said yes (12:46): it goes out on Sunday 27 December, 17:00, with the caption on the picture ("How life feels as a boogie boarder"). Shark Vlog moved to Saturday 2 January. Never put the Gary edit on 26 December (giant wave and ship, anniversary of the tsunami).
 - Lessons: check a voice's real pitch before recording a film with it (the "dialect" references B1, I1, G2, M2, K1 are 210 to 380 Hz, much too high for old men; W, the deep German Santa, is right). Two filming runs of the same film: the newer one now wins. The surf rock under a last line needs mvol .6. Never run `post.py` with a made-up option, it posts for real.
 
 ## 2026-12-24, 12:05, m-school-day "Nobody Here Today" (all stills plus own test frames, before filming; sound not heard)
