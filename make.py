@@ -393,6 +393,23 @@ def music(style, sec):
         x[:N] += (np.sin(2 * np.pi * 55 * T_) * .16 + np.sin(2 * np.pi * 110 * T_) * .1 + np.sin(2 * np.pi * 220 * T_) * .035) * lv
         x[:N] += (band(rng.standard_normal(N), 350, 2600) * .16 + band(rng.standard_normal(N), 2600, 8000) * .06) * (lv - .22) * (.8 + .2 * np.sin(2 * np.pi * 2.6 * T_))
         x = x[:N] * 1.5; x[-120:] *= np.linspace(1, 0, 120); return x  # stops on one frame, no fade
+    if style in ("sleigh", "sleighsurf"):  # The Naughty List: our own little winter tune on glass bells; when Santa sees the wave, the same tune becomes surf rock
+        fast = style == "sleighsurf"; q = .17 if fast else .27; t8 = lambda d: np.arange(int(d * SR)) / SR
+        tune = [71, 74, 79, 74, 76, 0, 72, 69, 66, 69, 74, 72, 71, 0, 67, 62, 71, 74, 79, 81, 83, 0, 79, 76, 74, 72, 69, 66, 67, 0, 0, 0]; root = [43, 48, 50, 43, 43, 40, 50, 43]
+        def shake(g): t = t8(.14); f = sum(np.sin(2 * np.pi * h * t + h) for h in (5230, 6170, 7480, 8810, 9930)); return (f * .16 + band(noise(.14), 5000, 14000) * .5) * np.exp(-t * 34) * (.6 + .4 * np.sin(2 * np.pi * 47 * t)) * .1 * g
+        def glass(n): t = t8(1.1); f = note(n + 12); return (np.sin(2 * np.pi * f * t) * np.exp(-t * 4) + .35 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 11) + .15 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 24)) * .16
+        for i in range(int(sec / q) + 1):
+            n = tune[i % 32]; b = root[i // 4 % 8]; put(i * q, shake(1.3 if i % 2 == 0 else .7))
+            if fast:
+                if n: put(i * q, twang(n, .5), .8); put(i * q + q / 2, twang(n, .3), .45); put(i * q, glass(n), .4)
+                put(i * q, bass(b + (0 if i % 2 == 0 else 12), .3), 1.2)
+                if i % 4 == 0: put(i * q, kick(), 1.2)
+                if i % 8 == 4 or i % 8 == 7: put(i * q, snare(), 1.1)
+            else:
+                if n: put(i * q, glass(n), .9)
+                if i % 4 == 0: put(i * q, pluck(note(b), .5, .5) * fade(.5, 1), .8)
+                if i % 4 == 2: put(i * q, pluck(note(b + 12), .3, .5) * fade(.3, 1), .4)
+        x *= .8 if fast else 1.0
     n = int(sec * SR); x = x[:n]; e = min(n, int(.12 * SR)); x[-e:] *= np.linspace(1, 0, e); return x
 
 
