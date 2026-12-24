@@ -12,8 +12,8 @@ const LINES = {
   board: ['W', 'Gary. One entry. Bodyboard.', { act: 'reading, then a small sad pause before the last word, like a doctor giving a diagnosis', vol: .9 }],
   again: ['G', "I'd do it again.", { act: 'bone dry, proud without showing it', vol: .85 }],
   ten: ['W', 'Ten minutes.', { act: 'quietly to his team, eyes on the wave, for the first time a man with a wish', vol: .85 }],
-  dropped: ['T', 'He dropped in on me!', { act: 'outraged, spitting water, wants a witness', vol: 1.2 }],
-  santa: ['G', 'Santa. One entry.', { act: 'flat like a ticket inspector, writing while he speaks', vol: .85 }],
+  dropped: ['T', 'He dropped in on me!', { act: 'outraged, spitting water, wants a witness', vol: 1.35 }],
+  santa: ['G', 'Santa. One entry.', { act: 'flat like a ticket inspector, writing while he speaks', vol: 1.15 }],
 }
 
 // ---- tools (the same as in m-gary-edit.js)
@@ -251,6 +251,6 @@ export default {
     S({ time: 'kalt', pre: .12, post: .2, sea: 0, lines: [say(LINES.car, { cap: [4, 6] })], sfx: [{ n: 'wind', at: 0, vol: .5 }, { n: 'squeal', at: 0, vol: .5, len: .16 }], init: car, tick: carTick }),
     S({ music: 'none', pre: 1.5, post: .16, lines: [LINES.january], sfx: [{ n: 'page', at: 0, vol: .8 }, { n: 'slide', at: .08, vol: 1.3 }], init: unroll, tick: unrollTick }),
     S({ music: 'sleigh', pre: .12, post: .1, subY: 1580, lines: [LINES.board, say(LINES.again, { beat: .2 })], sfx: [{ n: 'page', at: 0, vol: .6 }, { n: 'rumble', after: 0, at: -.05, vol: .7 }], init: note, tick: noteTick }),
-    S({ music: 'sleighsurf', pre: .74, post: .8, subY: 1600, lines: [LINES.ten, say(LINES.dropped, { beat: 1.36 }), say(LINES.santa, { beat: .18 })], sfx: [{ n: 'rumble', at: 0, vol: .7 }, { n: 'cheer', at: .1, vol: .35, len: .55 }, { n: 'whoosh', after: 0, at: .1, vol: .9 }, { n: 'big_splash', after: 0, at: .77, vol: 1 }, { n: 'scribble', after: 1, at: .3, vol: .7 }, { n: 'scribble', after: 1, at: .95, vol: .6 }, { n: 'page', after: 2, at: 0, vol: .9 }], init: big, tick: bigTick, over: bigOver }),
+    S({ music: 'sleighsurf', mvol: .6, pre: .74, post: .8, subY: 1600, lines: [LINES.ten, say(LINES.dropped, { beat: 1.36 }), say(LINES.santa, { beat: .18 })], sfx: [{ n: 'rumble', at: 0, vol: .7 }, { n: 'cheer', at: .1, vol: .35, len: .55 }, { n: 'whoosh', after: 0, at: .1, vol: .9 }, { n: 'big_splash', after: 0, at: .77, vol: .7, len: 1.0 }, { n: 'scribble', after: 1, at: .3, vol: .7 }, { n: 'scribble', after: 1, at: .95, vol: .6 }, { n: 'page', after: 2, at: 0, vol: .9 }], init: big, tick: bigTick, over: bigOver }),
   ],
 }
