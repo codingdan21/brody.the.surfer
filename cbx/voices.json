@@ -245,11 +245,10 @@
  },
  "W": {
   "f0": [
-   60,
-   350
+   75,
+   165
   ],
-  "desc": "Male, 70, very thick Austrian mountain accent speaking English, tired Father Christmas, deep, cosy, grumbling. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
-  "text": "Everybody asks for a barrel. I have a warehouse full of barrels.",
-  "same_as": "B1"
+  "desc": "Male, 62 years old, deep low chest voice, strong German accent speaking English, a train ticket inspector who happens to be Father Christmas, precise, polite, dry and joyless, hard consonants, slow. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Good evening. Tickets, please. You are on the list. This is not personal. It is only the list."
  }
 }
