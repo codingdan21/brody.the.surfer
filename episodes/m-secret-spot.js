@@ -106,7 +106,7 @@ export default {
       say('G', 'Nobody knows this place.', 'bone dry and flat, but quietly pleased, for once he has nothing to complain about', { speed: .98, feel: .2, loud: .92, beat: .22 }),
       say('T', 'Not a soul.', 'eyes closed, breathing in the sea air, blissful and soft, but every word clear', { speed: .98, feel: .5, loud: .95, beat: .45 }),
       say('G', 'Listen.', 'bone dry, hushed, one calm word, a bird watcher who wants everybody to be quiet', { speed: .93, feel: .2, loud: .92, beat: .25 }),
-      say('E', 'Everybody, PIZZA!', 'ski instructor shouting a happy order across a whole slope, long, loud, every word clear', { say: 'Everybody, pizza!', speed: 1, feel: .8, loud: 1.2, far: 1, beat: SHOUT }),
+      say('E', 'Everybody, PADDLE!', 'surf instructor shouting a happy order across a whole beach, long, loud, every word clear', { say: 'Everybody, paddle!', speed: 1, feel: .8, loud: 1.2, far: 1, beat: SHOUT }),
       say('G', 'Did you tell anyone?', 'bone dry, quiet, without moving his head, he already knows the answer', { speed: .97, feel: .15, loud: .92, beat: .3 }),
       say('T', 'No.', 'honest and quick, a clear and completely innocent denial', { speed: 1, feel: .5, beat: .28 }),
       say('T', 'I posted it.', 'smaller and quieter, he only understands it while he is saying it, guilty, clearly spoken', { speed: .98, feel: .5, loud: .85, beat: .6 }),

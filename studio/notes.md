@@ -1,3 +1,22 @@
+## 2026-12-25, 00:15, "That one friend" 1 + 2 and Gary with the new song (finished films, seen as frames before any brief; sound measured, not heard)
+**m-friend-sleeps, 15.3 s.** Gut: "That's my friend. Sent." Verdict: SHOW THE OWNER, then 28 Dec.
+1 s: he sleeps while he is dragged. 5 s: he even sleeps on a washing line. End: only a real bed wakes him. Send to the one who slept at the concert: "You. Next to the speaker."
+What stays: the wake-up (11.1 to 12.4), and the loop, which has no seam. Biggest problem: 5.1 to 7.7, without sound the loudspeaker reads as a frying pan with an egg in it (yellow cap). Not worth filming: that he sleeps and flies is clear.
+Minutes only: sound 1.5 dB down (peak is +0.3 dBFS). Text: "Send this to them. They'll see it when they wake up." Half of these friends are not a "him".
+**m-friend-confident, 15.4 s.** Gut: "Ha. Ha. Wait, why is he sad?" Verdict: AGAIN, one shot only.
+1 s: broken board round his neck, zero points, he is thrilled. 5 s: he parks the way he surfs. End: I had to think. Send to whoever parked last: "Your parking." The van sends it, not the end.
+Biggest problem: 11.5 to 12.1, the one perfect ride is half a second long and small, so the 10 and the shame come out of nowhere. The last laugh is the weakest.
+Throw out: the fish, 5.77 to 7.67 (what did he nail?). Its 4 beats go to the end; length and song stay, the clink moves to beat 16.
+Times ten, new last shot, beats 21 to 32: 21-24 he rides in, big. 25 card 10. 26 face falls. 27 he checks the board: nothing broken. 28 he turns the card to 0. 29-30 he pulls the board down over his own head, crack, collar. 31 arms up, thrilled. 32 Gary into the lens. That IS frame 1: the loop gets a cause. Worth the 20 minutes. If not: only cut the fish (13.4 s).
+**m-gary-cafe, 27.0 s.** Gut: "I want to be him." Verdict: SHOW THE OWNER.
+1 s: coffee, chaos, he doesn't care. 5 s: same rule, new disaster. End: the empty cup is the first thing that scares him. Send only to a bodyboarder: "You." The caption keeps my calm colleague out; it is the owner's, it stays.
+Biggest problem: 0.0 to 2.0, five things move in the first picture (against 0b and 0c). Nothing to do, no cut solves it.
+**Sunday: the NEW song.** Reason: four minutes after his yes the owner asked for real music, "not self made music by you"; the old one is ours. His yes was for the old version, so the swap needs a new yes. Without it the old one goes out.
+**Order:** 27 Gary (none), 28 sleeps (send), 29 I also surf (none), 30 secret spot on Instagram/TikTok + school day on YouTube (send), 31 The Edit (none), 1 Jan coffee (profile), **2 Jan shark vlog stays (none), 3 Jan confident (question)**, then slang (none), only for kids (send), the cold ones last. Not confident on the 2nd: three requests in a row (1, 2, 3 Jan), three clips under 17 s in a row on YouTube, and no time lost for the new end.
+**The "none" films are not none:** the first comments of I also surf and The Edit ask ("What was YOUR first board? 👇", "Tag the friend ... 👇"). New: "It's more of a turquoise. (Gary)" and "The wardrobe would like to stay anonymous. (Gary)". m-school-day still has Instagram and TikTok texts with the old clip: on the 30th YouTube only, or two films go out there.
+**Film 3: the late one.** "That one friend / who is 5 minutes away" (878 px at size 92, fits). First frame: bright empty beach, Gary in a deck chair, an empty chair beside him, his grey beard three metres long across the sand. His words against the picture, as in film 2. No countdown, no skeleton first, everybody has those.
+Bets after 7 days (Instagram shares per 1,000 / skipped; YouTube likes per 1,000): sleeps 2.8 / 21 %; 5.0. Confident with the new end 2.0 / 23 %; 6.0, as it is now 1.4; 4.5. Gary, new song 2.2 / 23 %; 5.5.
+
 ## 2026-12-24, 23:00, in work in the owner's chat (studio head)
 - Owner's idea (22:58): films that make you think "this reminds me of my friend, he is like this". We build a series from it: **one friend per film, one caption, one real song, changing scenes** (the Gary edit way). Scout: studio/research-friend-types.md. Consultant: studio/brief-friend-series.md. Tools: song finder for NCS, one video per platform in post.py.
 - Nothing is posted tonight.

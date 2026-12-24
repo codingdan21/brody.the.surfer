@@ -271,7 +271,7 @@
   "shares_per_1000": 2.8,
   "skipped": 21,
   "likes_per_1000": null,
-  "why": "Brief stage, no pictures yet (studio/brief-friend-series.md). First film of 'That one friend': caption from frame 1, bright beach, somebody is already being dragged. Everybody knows this friend. Our middle film 0.6 shares and 24.9 % skipped, best 3.0 and 19.7 %. Risk: a dragged sleeper can look like an accident, hence pillow and bubble.",
+  "why": "Brief stage, no pictures yet (studio/brief-friend-series.md). First film of 'That one friend': caption from frame 1, bright beach, somebody is already being dragged. Everybody knows this friend. Our middle film 0.6 shares and 24.9 % skipped, best 3.0 and 19.7 %. Risk: a dragged sleeper can look like an accident, hence pillow and bubble. Seen finished on 25 Dec: bet stays.",
   "result": null
  },
  {
@@ -282,29 +282,51 @@
   "shares_per_1000": null,
   "skipped": null,
   "likes_per_1000": 5.0,
-  "why": "Brief stage. Short clips so far 4.4, no line to quote, but the turn comes at the end and runs into the first picture.",
+  "why": "Brief stage. Short clips so far 4.4, no line to quote, but the turn comes at the end and runs into the first picture. Seen finished on 25 Dec: bet stays.",
   "result": null
  },
  {
   "film": "m-friend-confident",
   "by": "brody-consultant",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
+  "platform": "instagram",
+  "shares_per_1000": 2.0,
+  "skipped": 23,
+  "likes_per_1000": null,
+  "why": "Changed 25 Dec after the finished film (was 2.2 and 22 %). Counts for the version with the new last shot and without the fish; if it goes out as it is now: 1.4. First frame has three things to look at (collar, card, sun with plaster). The van is the moment to send.",
+  "result": null
+ },
+ {
+  "film": "m-friend-confident",
+  "by": "brody-consultant",
+  "date": "2026-12-25",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 6.0,
+  "why": "Changed 25 Dec after the finished film (was 5.5). Counts for the version with the new last shot (he breaks the good board over his own head and is happy again); as it is now: 4.5, the 10 and the shame are hard to follow.",
+  "result": null
+ },
+ {
+  "film": "m-gary-cafe",
+  "by": "brody-consultant",
+  "date": "2026-12-25",
   "platform": "instagram",
   "shares_per_1000": 2.2,
-  "skipped": 22,
+  "skipped": 23,
   "likes_per_1000": null,
-  "why": "Brief stage, no pictures yet (studio/brief-friend-series.md). 'Who thinks he nailed it': the words give his opinion, the picture the truth. One point more skipped than the sleeper, because the first frame has two things to look at (board round the neck, card with 0).",
+  "why": "Finished film, seen as frames, sound not heard. Gary edit with the NCS song; only counts if this version goes out instead of m-gary-edit. Full first picture, and the caption speaks to bodyboarders only.",
   "result": null
  },
  {
-  "film": "m-friend-confident",
+  "film": "m-gary-cafe",
   "by": "brody-consultant",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "platform": "youtube",
   "shares_per_1000": null,
   "skipped": null,
   "likes_per_1000": 5.5,
-  "why": "Brief stage. More happens than in the sleeper and the end is better: the only time he is good, he gives himself the zero. Short clips so far 4.4.",
+  "why": "Finished film. Best moment in the last second (empty cup, then the wave), real song. Only counts if this version goes out.",
   "result": null
  }
 ]
