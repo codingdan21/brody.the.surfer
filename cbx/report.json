@@ -1,53 +1,172 @@
 [
  {
-  "who": "G",
-  "text": "All yours.",
+  "who": "W",
+  "text": "Evening. Naughty list.",
   "own_voice": true,
   "before": [
    1.0,
-   "All yours.",
-   77,
-   1.06
+   "Evening. Naughty list.",
+   144,
+   1.98
   ],
   "after": [
    1.0,
-   "All yours.",
-   82,
-   1.02
+   "Evening. Naughty list.",
+   221,
+   2.02
   ]
  },
  {
-  "who": "E",
-  "text": "Day one. They all say this.",
+  "who": "W",
+  "text": "One more wave. Nine hundred and twelve times.",
+  "own_voice": true,
+  "before": [
+   0.615,
+   "One more wave, 912 times.",
+   276,
+   4.1
+  ],
+  "after": [
+   0.615,
+   "One more wave, 912 times.",
+   224,
+   4.13
+  ]
+ },
+ {
+  "who": "T",
+  "text": "And every time I meant it.",
   "own_voice": true,
   "before": [
    1.0,
-   "Day one, they all say this.",
-   302,
+   "and every time I meant it.",
+   163,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "And every time I meant it.",
+   140,
+   1.18
+  ]
+ },
+ {
+  "who": "W",
+  "text": "Back in ten minutes. She is still in the car.",
+  "own_voice": true,
+  "before": [
+   0.985,
+   "Back in 10 minutes, she's still in the car!",
+   332,
+   4.67
+  ],
+  "after": [
+   1.0,
+   "Back in 10 minutes, she is still in the car.",
+   291,
+   4.58
+  ]
+ },
+ {
+  "who": "W",
+  "text": "That was January.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That was January!",
+   149,
+   1.54
+  ],
+  "after": [
+   1.0,
+   "That was January!",
+   197,
+   1.44
+  ]
+ },
+ {
+  "who": "W",
+  "text": "Gary. One entry. Bodyboard.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Gary, one entry.  Bodyboard.",
+   104,
+   3.3
+  ],
+  "after": [
+   0.93,
+   "Darry, one entry, bodyboard.",
+   257,
+   3.3
+  ]
+ },
+ {
+  "who": "G",
+  "text": "I'd do it again.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'd do it again.",
+   89,
+   1.22
+  ],
+  "after": [
+   1.0,
+   "I'd do it again.",
+   83,
+   1.18
+  ]
+ },
+ {
+  "who": "W",
+  "text": "Ten minutes.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "10 minutes.",
+   224,
+   1.28
+  ],
+  "after": [
+   1.0,
+   "10 minutes.",
+   228,
+   1.28
+  ]
+ },
+ {
+  "who": "T",
+  "text": "He dropped in on me!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He dropped in on me.",
+   141,
+   1.57
+  ],
+  "after": [
+   1.0,
+   "He dropped in on me.",
+   130,
+   1.54
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Santa. One entry.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Santa, one entry.",
+   84,
    1.89
   ],
   "after": [
-   0.965,
-   "Day one, they all say this.",
-   349,
-   1.86
-  ]
- },
- {
-  "who": "E",
-  "text": "On day one, they all say this.",
-  "own_voice": true,
-  "before": [
    1.0,
-   "On day one, they all say this.",
-   232,
-   2.08
-  ],
-  "after": [
-   1.0,
-   "On day one, they all say this!",
-   222,
-   2.08
+   "Santa one entry",
+   86,
+   1.92
   ]
  }
 ]
