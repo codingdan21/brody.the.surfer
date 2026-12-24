@@ -82,4 +82,4 @@ export const beach = (w, p, { shore = -14, dir = 0, near = '#7fdcd6', far = '#1f
   b.sea = sea(p, { z0: shore + 6, shore, sh: 1, near, far, lite, haze, d0: 9, d1: 420, rip: .8, fr: .8 }); b.sea.position.y = .02; return b }
 export const beachTick = (b, u, { go = 0 } = {}) => { b.sea.material.uniforms.t.value = u; b.sand.material.map.offset.x = -go / b.tile }
 // the first camera of the series: [position, horizon row, fov]. Both men fit in; Gary's head lands between y 650 and 760 at about 4.5 to 6 m
-export const CAM = { near: [[0, 1.4, 5.2], 745, 52] }
+export const CAM = { near: [[.05, 1.4, 5.1], 775, 49] }
