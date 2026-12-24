@@ -66,7 +66,7 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
 ## Rhythm
 - **Monday, big round:** steps 1 to 4 for the week: two stories with their built-in clips, and two clips that are only clips.
 - **Thursday, small round:** numbers in short, consultant looks at everything that goes out until Monday, the producer repairs.
-- One film a day, 4 to 5 in advance, never more. Three or four of them new per week, the rest from the shelf.
+- One film a day, 4 to 5 in advance, never more. **A special film (holiday, owner's wish for today) replaces the planned film of the day, it never comes on top** (owner, 24 Dec: "We uploaded too much"). Three or four of them new per week, the rest from the shelf.
 - Every round ends with one short message to the owner: what the numbers say, the scripts or films to look at, and one question at most.
 
 ## The standard today (the newest verdicts, contradictions sorted out)
