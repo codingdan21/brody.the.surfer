@@ -237,10 +237,10 @@ def snare(): return band(noise(.16), 900, 7000) * fade(.16, 3) * .28
 def hat(): return band(noise(.04), 6000, 15000) * fade(.04, 3) * .13
 
 
-def laze(bars=10):
+def laze(bars=10, B=.6975, band_on=True):
     """m-gary-edit: our own laid-back off-beat groove, 86 a minute (one beat .6975 s = 20.925 frames), F with a flat seventh.
     Ten bars that run into their own beginning; bars 6 to 8 belong to the ship. The few scene sounds sit on the beat, inside the band."""
-    B = .6975; N = round(bars * 4 * B * SR); r = np.random.default_rng(86); dry = np.zeros(2 * N + 6 * SR); wet = np.zeros_like(dry)
+    N = round(bars * 4 * B * SR); r = np.random.default_rng(86); dry = np.zeros(2 * N + 6 * SR); wet = np.zeros_like(dry)
     chord = {"F": (65, 69, 72), "G": (67, 70, 74), "E": (67, 70, 75)}; form = "FGFEGFFFFE"
     line = {"F": ((.5, 41, .4), (1, 45, .4), (1.5, 48, .9), (3, 45, .4), (3.5, 43, .4)), "G": ((.5, 43, .4), (1, 46, .4), (1.5, 50, .9), (3, 46, .4), (3.5, 45, .4)), "E": ((.5, 39, .4), (1, 43, .4), (1.5, 46, .9), (3, 43, .4), (3.5, 41, .4))}
     q1, q2 = ((1.5, 72, .4), (2, 74, .4), (2.5, 77, 1.2)), ((.5, 79, .4), (1, 77, .4), (1.5, 74, .9), (3, 70, .8))
@@ -272,6 +272,7 @@ def laze(bars=10):
     def click(): t = T_(.05); return band(r.standard_normal(len(t)), 2000, 9000) * (np.exp(-t * 260) + .7 * (t > .018) * np.exp(-(t - .018).clip(0) * 300)) * .6
     for rep in (0, 1):
         for b in range(bars):
+            if not band_on: break  # only the few sounds of the scenes, for a version with a real song
             z = (rep * bars + b) * 4; c = chord[form[b]]; ship = b in (5, 6); still = b == 7; last = b == 8
             if still:  # the bow has stopped: nothing. Then three hits and the bass runs in
                 for k, n in enumerate((41, 43, 45)): put(dry, z + 3.5 + k / 6, low(n, .16), 1.0); put(dry, z + 3.5 + k / 6, [rim(), rim(), one()][k], .9)
@@ -309,7 +310,7 @@ def laze(bars=10):
 
 
 def music(style, sec):
-    if style == "laze": x = laze(); n = int(sec * SR); return np.resize(x, n)
+    if style in ("laze", "lazescenes"): x = laze() if style == "laze" else laze(B=60 / 89, band_on=False); n = int(sec * SR); return np.resize(x, n)
     x = np.zeros(int((sec + 4) * SR))
     def put(at, s, g=1):
         a = int(at * SR)
