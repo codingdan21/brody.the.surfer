@@ -1,3 +1,8 @@
+## 24 Dec 2026, 23:05: why films get views on Instagram (tools/openings.py)
+Swiped away in the first seconds against views: correlation -0.81 (14 films; rank -0.78), without best and worst film -0.60 (rank -0.64). Shares per 1,000 views do not go together with views yet (too few shares: 25 in all).
+The Naughty List: 220 views, **50 % swiped**, our worst value. Three films that day may have hurt as well, but the opening alone explains it: dark, full, no sentence. **So putting it up again would not help.** Dude: 33 % swiped, 1,681 views, but 45 likes (27 per 1,000, our best rate): people who stay, love it. Lesson: good film behind a bad door.
+YouTube first ten hours: Size S 946 views, 8 likes; The Naughty List 954 views, 3 likes.
+
 ## 24 Dec 2026, 13:20: three films in twelve hours (Instagram)
 Dude (01:12) 1.4K views, 40 likes · Size S (12:00) 1.6K, 8 likes · The Naughty List (12:20) 156, 0 likes after one hour. The third film of a day starts worst, like The Influencer on 19 Dec (250 views, three films that day). Two films a day did no visible harm (20 Dec: 3,645 and 9,473; 21 Dec: 1,990 and 2,698). Hint, not proof. Look again on 25 Dec, 10:12.
 Size S: many views, hardly any likes (5 per 1,000; middle film 12 to 15).

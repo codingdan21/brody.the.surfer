@@ -77,6 +77,12 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
    - *What stays the same?* There are three channels: the picture, the words, the sound. When the pictures change fast, the words or the song stay (Gary edit: one caption, one song, nine scenes; or one person goes on talking over changing pictures). Never all three at once.
    - *What can go?* Decoration, extra lights, particles, small texts, background jokes that compete with the core. The hidden detail (point 9) only where it does not pull the eye away. The producer looks at every still for one second, looks away and says what he saw; if it was not the core, something goes out.
    Only for new films; finished ones are not reworked.
+0c. **The first two seconds decide the reach** (measured 24 Dec 2026, 14 films on Instagram, `python3 tools/openings.py`, picture studio/openings.png). The more people swipe away at the start, the fewer views: correlation -0.81, still -0.60 without the best and the worst film. A hint from few films, not proof, but the strongest thing we have ever measured. 20 % swiped = 9,476 views (Nazare), 33 % = 1,681 (Dude), 50 % = 220 (The Naughty List).
+   What the good openings (20 to 25 %) share, and the two newest, best looking films (33 and 50 %) do not have:
+   - **One sentence on the picture from frame 1** that says who or what this is about ("Every drop-in ever:", "Never lend your board."). Big, short, readable on a phone at arm's length. Dude and The Naughty List had none.
+   - **One bright, simple picture**: one or two figures, plain sky or sea behind. No night, no snow, no lights, no crowd in the first two seconds. Spectacle comes after second 3.
+   - **Something already happens, and the first word comes by 0.4 s** (or the song starts at once and loud enough).
+   Goal for every film: at most 23 % swiped. The bet names the swipe rate first. Before filming: put the first frame beside studio/openings.png; does it look like the left or like the right half?
 1. **Simple story, deep jokes.** One person wants one thing. Words are dry, pictures take the words literally, a small background story is never mentioned.
 2. **A normal situation times ten, three times,** until it is impossible and everybody stays serious.
 3. **Every third joke is a picture.** Works without sound.
