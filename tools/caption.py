@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import sys
 W,H=1080,1920; F='/home/claude/brody.the.surfer/fonts/'
 import glob; font=[f for f in glob.glob(F+'*') if 'ilita' in f][0]
-lines=['How life feels','as a boogie boarder']; size=int(sys.argv[1]); top=int(sys.argv[2])
+lines=['That one friend','who thinks he nailed it']; size=int(sys.argv[1]); top=int(sys.argv[2])
 f=ImageFont.truetype(font,size); im=Image.new('RGBA',(W,H),(0,0,0,0)); sh=Image.new('RGBA',(W,H),(0,0,0,0)); y=top
 for l in lines:
     w=f.getlength(l); x=(W-w)/2; print(l,round(w),y)
