@@ -169,5 +169,64 @@
    "text": "“There's still room.” “Standing room.” 🚌",
    "comment": "What level are you? (Gary: sea level.)"
   }
+ },
+ "m-friend-sleeps": {
+  "cta": "send",
+  "instagram": {
+   "text": "Send this to him. He'll see it when he wakes up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
+   "comment": "He woke up once. We had just found him a bed. (Gary)"
+  },
+  "youtube": {
+   "title": "That one friend who can sleep anywhere",
+   "text": "He isn't tired. He's just good at it. (Gary) 😴\n\nSong: waera - harinezumi [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/harinezumi",
+   "comment": "That was my peg. (Gary)"
+  },
+  "tiktok": {
+   "text": "Send this to him. He'll see it when he wakes up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
+   "comment": "That was my peg. (Gary)"
+  }
+ },
+ "m-friend-confident": {
+  "cta": "question",
+  "instagram": {
+   "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Jim Yosef - Eclipse [NCS Release] @nocopyrightsounds #ncs",
+   "comment": "Which friend is missing? Three words. No names, he can read. (Gary)"
+  },
+  "youtube": {
+   "title": "That one friend who thinks he nailed it",
+   "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\nSong: Jim Yosef - Eclipse [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/eclispe",
+   "comment": "The sun is fine. It got a plaster. (Brody)"
+  },
+  "tiktok": {
+   "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Jim Yosef - Eclipse [NCS Release] @nocopyrightsounds #ncs",
+   "comment": "Parking up there is two euros an hour. He thinks that's fair. (Gary)"
+  }
+ },
+ "m-gary-cafe": {
+  "cta": "none",
+  "instagram": {
+   "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 sakuracloud - miffy cafe [NCS Release] @nocopyrightsounds #ncs",
+   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
+  },
+  "youtube": {
+   "title": "Everything is fine. Gary has coffee.",
+   "text": "Nine disasters, one cup, not a drop spilled. ☕\n\nSong: sakuracloud - miffy cafe [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/miffycafe",
+   "comment": "The ship is the 7:40. It's usually on time. (Gary)"
+  },
+  "tiktok": {
+   "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 sakuracloud - miffy cafe [NCS Release] @nocopyrightsounds #ncs",
+   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
+  }
+ },
+ "m-secret-spot": {
+  "cta": "send",
+  "instagram": {
+   "text": "Send this to the friend who posted it. 📍",
+   "comment": "It has a car park now. (Gary)"
+  },
+  "tiktok": {
+   "text": "He only told his followers. All of them. 📍",
+   "comment": "It has a car park now. (Gary)"
+  }
  }
 }
