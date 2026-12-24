@@ -1,11 +1,19 @@
 ## 2026-12-24, 13:05, in work in the owner's chat (studio head): do not touch
 - **m-only-for-kids** (nr 128, claim + drop, studio/brief-m-only-for-kids.md): the producer builds the pictures, the song is chosen by the owner. First choice: ANGELPLAYA, PSYCHOPATHIC [NCS Release], 146 beats a minute, drop at about 16 s, rules in MUSIC-NCS.md. Filming slot at GitHub needed between about 13:50 and 14:30.
+## 2026-12-24, m-school-day "Nobody Here Today" (finished film, 75.0 s, watched as frames before any notes; sound measured, not heard)
+Gut: "He became one of them. Send it." Verdict: SHOW THE OWNER, in the shorter cut (71.1 s), nothing filmed again.
+What stays: guests on the wave with a cake, the police line-up, 4,002 in the bus, the wave down the aisle as the last picture. More of that.
+Biggest problem: quiet tails after the punchlines, worst 46.2 to 47.9 (after "Early this year.") and 26.7 to 28.2 (after "Tuna."). Ten cuts, all at the end of a shot, frames at 30 fps: 181-191, 519-530, 667-675, 760-773, 816-832, 1212-1222, 1399-1413, 1481-1491, 1741-1753, 1874-1886. The silences that are jokes stay: number 7 on the wave, Gary and the empty seat.
+Picture and sound: no fault found in the frames checked; banner covers no eyes and counts right (0, 4, 40, 400, 4,000, 0, 4,001, 4,002). -14.6 LUFS, peak -3.5 dB. Whether the ski teacher's accent is understood needs an ear.
+Times ten / throw out: nothing goes. Next time the four strangers' "Sorry" over the dune (3a is only wind now), and the hole opens under Gary's line, not after it. Weakest third: 4a to 4c, "It's laminate." is the mildest joke.
+Instagram clip, 13.07 s: frames 0-231 + 360-521, seam at 7.70 (number 7 at the bus, hard cut to the empty dune), ends 0.6 s after "Standing room." and runs into the first picture. Post the clip there and the film on YouTube; post.py still needs a video per platform. Who sends it: the Saturday surfer to the friend who drove.
+Bet after 7 days, unchanged: Instagram (clip) shares per 1,000 views 1.8, skipped 22 %; YouTube likes per 1,000 views 8.0.
 
 ## 2026-12-24, Thursday round (studio head)
-- **NOBODY HERE TODAY (m-school-day):** all pictures built, the consultant's six changes are in, station 6 stays off. It is being filmed in the round's own workspace, not on GitHub (reserved until 13:30). Still open: four strangers saying "Sorry" (list in studio/scripts/m-school-day-todo.json, copy it to cbx/todo.json when no other voices are waiting); the 13 s clip for Instagram; post.py sends one file to all platforms, so clip and film need a video per platform.
+- **NOBODY HERE TODAY (m-school-day):** all pictures built, the consultant's six changes are in, station 6 stays off. **Finished:** fertig/m-school-day.mp4 (71 s, YouTube) and studio/clips/m-school-day-clip.mp4 (13 s, Instagram). Not in the line-up and no date yet; check it against the new standard 0b (one thing to look at) in the Monday round, and it needs one listen (ski teacher's accent, seams). Still open: four strangers saying "Sorry" (list in studio/scripts/m-school-day-todo.json, copy it to cbx/todo.json when no other voices are waiting); the 13 s clip for Instagram; post.py sends one file to all platforms, so clip and film need a video per platform.
 - **Shark Vlog** 48.6 to 44.4 s, **the cold spots** 42.4 to 38.3 s, dead silence cut in the finished films; the older versions are in git before today. Do not run tight.py on them.
-- **Calls to action, until Monday:** 25 none, 26 send, 27 none, 28 profile. For 29 to 31 Dec: 30 profile, 29 and 31 none (every second film, STUDIO.md). The numbers agent compares with that, not with four profile films in a row. m-spots-cold is also shorter and has a new comment.
-- **Just a tiny ding** is still missing on YouTube (upload limit on 22 Dec). One film a day: it needs a day without another YouTube film, no such day before 2 January.
+- **Calls to action, until Monday:** 25 none, 26 send, 27 none (Gary edit), 28 profile. For 29 to 31 Dec: 30 profile, 29 and 31 none (every second film, STUDIO.md). The numbers agent compares with that, not with four profile films in a row. m-spots-cold is also shorter and has a new comment.
+- **Just a tiny ding** is still missing on YouTube (upload limit on 22 Dec). One film a day: it needs a day without another YouTube film, no such day before 3 January.
 
 ## 2026-12-24, 12:30 (studio head, owner's chat): state
 - **The Naughty List** (m-naughty-list, nr 127, 24 s) is online since 12:20 on Instagram, YouTube and TikTok (today's TikTok slot). Voices and filming slots are free again.
