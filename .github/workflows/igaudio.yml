@@ -1,0 +1,15 @@
+name: Instagram songs
+on:
+  workflow_dispatch:
+    inputs: { q: { description: "Words, separated by commas (empty = trending)", default: "" } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python3 ig_audio.py "$Q" | tee ig_audio.txt
+        env: { UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}", Q: "${{ inputs.q }}" }
+      - run: |
+          git config user.name "studio"; git config user.email "studio@users.noreply.github.com"
+          git add ig_audio.txt && (git diff --cached --quiet || (git commit -m "Instagram songs" && git pull --rebase && git push))
