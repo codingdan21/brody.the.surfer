@@ -62,3 +62,5 @@
 - 24 Dec, 10:04, with a TikTok video attached (fan edit of one relaxed character from an animated surf film, reggae, no talking): "I wanna try a new content and cut style. Study this video, and try to make one with our characters for surfing."
 - 24 Dec, 11:02: "Also do a Christmas special today. Upload it directly"
 - 24 Dec, 12:44, about the Gary edit: "Add a relatable caption (how life feels like being a boogie boarder or so to garries edit. Should be visible and easy to read." -> burned in for the whole film: "How life feels / as a boogie boarder". Lesson: a film without words needs one big line on the picture that says who this is about.
+- 24 Dec, 12:46, about the Gary edit with the caption: "Yes, put it in the queue"
+- 24 Dec, 12:50, with an Instagram reel attached (longboarder, "Longboard is only for small waves", beat drop): "I like this video as well. Also are we connected to SoundCloud yet? I want to use more music from there, not self made music by you" and "Create one similar video in this style with sound cloud music that matches the original style"
