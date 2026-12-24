@@ -1,3 +1,7 @@
+## 24 Dec 2026, 13:20: three films in twelve hours (Instagram)
+Dude (01:12) 1.4K views, 40 likes · Size S (12:00) 1.6K, 8 likes · The Naughty List (12:20) 156, 0 likes after one hour. The third film of a day starts worst, like The Influencer on 19 Dec (250 views, three films that day). Two films a day did no visible harm (20 Dec: 3,645 and 9,473; 21 Dec: 1,990 and 2,698). Hint, not proof. Look again on 25 Dec, 10:12.
+Size S: many views, hardly any likes (5 per 1,000; middle film 12 to 15).
+
 # Short update, Thu 24 Dec 2026, 10:40 (GitHub data from 10:38 German time; vidIQ credits used today: 5, left: 90)
 
 **In one sentence:** The tax film has by far our best YouTube like rate (33 per 1,000), but that reading is from 2.3 hours after posting; everything else new is too early, and Tiny Ding never reached YouTube.
