@@ -228,5 +228,53 @@
    "text": "He only told his followers. All of them. 📍",
    "comment": "It has a car park now. (Gary)"
   }
+ },
+ "m-i-also-surf": {
+  "cta": "none",
+  "instagram": {
+   "text": "“What board is it?” “Blue.” 🟦 Everybody knows this guy.",
+   "comment": "It's more of a turquoise. (Gary)"
+  },
+  "youtube": {
+   "title": "“I also surf.” “What board is it?” “Blue.”",
+   "text": "Everybody knows this guy. 🟦",
+   "comment": "It's more of a turquoise. (Gary)"
+  },
+  "tiktok": {
+   "text": "“What board is it?” “Blue.” 🟦 Everybody knows this guy.",
+   "comment": "It's more of a turquoise. (Gary)"
+  }
+ },
+ "the-edit": {
+  "cta": "none",
+  "instagram": {
+   "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
+   "comment": "The wardrobe would like to stay anonymous. (Gary)"
+  },
+  "youtube": {
+   "title": "How it felt. How it looked.",
+   "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
+   "comment": "The wardrobe would like to stay anonymous. (Gary)"
+  },
+  "tiktok": {
+   "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
+   "comment": "The wardrobe would like to stay anonymous. (Gary)"
+  }
+ },
+ "m-slang": {
+  "cta": "none",
+  "instagram": {
+   "text": "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.",
+   "comment": "I understood “noodles”. (Gary)"
+  },
+  "youtube": {
+   "title": "“He sounds like a blender full of flip-flops.”",
+   "text": "Surf slang, lesson one. Cowabunga, noodles. 🤙",
+   "comment": "I understood “noodles”. (Gary)"
+  },
+  "tiktok": {
+   "text": "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.",
+   "comment": "I understood “noodles”. (Gary)"
+  }
  }
 }
