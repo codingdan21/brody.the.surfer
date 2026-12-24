@@ -197,6 +197,18 @@
    "youtube"
   ],
   "seconds": 24,
-  "cta": "send"
+  "cta": "send",
+  "reposts": [
+   {
+    "request_id": "0b63cbb7c9374be9abdbb98b3c0fbd73",
+    "platforms": [
+     "tiktok"
+    ],
+    "at": "now"
+   }
+  ],
+  "tiktok": "2026-12-24",
+  "tiktok_request": "0b63cbb7c9374be9abdbb98b3c0fbd73",
+  "removed": []
  }
 ]
