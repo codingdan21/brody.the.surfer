@@ -237,7 +237,79 @@ def snare(): return band(noise(.16), 900, 7000) * fade(.16, 3) * .28
 def hat(): return band(noise(.04), 6000, 15000) * fade(.04, 3) * .13
 
 
+def laze(bars=10):
+    """m-gary-edit: our own laid-back off-beat groove, 86 a minute (one beat .6975 s = 20.925 frames), F with a flat seventh.
+    Ten bars that run into their own beginning; bars 6 to 8 belong to the ship. The few scene sounds sit on the beat, inside the band."""
+    B = .6975; N = round(bars * 4 * B * SR); r = np.random.default_rng(86); dry = np.zeros(2 * N + 6 * SR); wet = np.zeros_like(dry)
+    chord = {"F": (65, 69, 72), "G": (67, 70, 74), "E": (67, 70, 75)}; form = "FGFEGFFFFE"
+    line = {"F": ((.5, 41, .4), (1, 45, .4), (1.5, 48, .9), (3, 45, .4), (3.5, 43, .4)), "G": ((.5, 43, .4), (1, 46, .4), (1.5, 50, .9), (3, 46, .4), (3.5, 45, .4)), "E": ((.5, 39, .4), (1, 43, .4), (1.5, 46, .9), (3, 43, .4), (3.5, 41, .4))}
+    q1, q2 = ((1.5, 72, .4), (2, 74, .4), (2.5, 77, 1.2)), ((.5, 79, .4), (1, 77, .4), (1.5, 74, .9), (3, 70, .8))
+    a1, a2 = ((1.5, 72, .4), (2, 74, .4), (2.5, 81, 1.2)), ((.5, 79, .4), (1, 77, .4), (1.5, 75, .9), (3, 74, .8))
+    tune = {0: q1, 1: q2, 2: a1, 3: a2, 4: ((0, 74, 2.2),), 8: tuple((p, n + 12, d) for p, n, d in q1), 9: a2}
+    T_ = lambda d: np.arange(int(d * SR)) / SR
+    def put(bus, beat, x, g=1.0, late=0.0): a = int((beat * B + late) * SR); bus[a:a + len(x)] += x[:len(bus) - a] * g
+    def shape(x, up, down): k, m = max(1, int(up * SR)), max(1, int(down * SR)); x = x.copy(); x[:k] *= np.linspace(0, 1, k); x[-m:] *= np.linspace(1, 0, m); return x
+    def low(n, d):  # warm, but with enough overtones that a phone still plays it
+        t = T_(d * B); f = note(n); return shape(np.tanh(1.7 * (np.sin(2 * np.pi * f * t) + .6 * np.sin(4 * np.pi * f * t) + .28 * np.sin(6 * np.pi * f * t))) * np.exp(-t * 1.5), .015, .05) * .3
+    def organ(n, d): t = T_(d); f = note(n); return shape(sum(np.sin(2 * np.pi * f * h * t) * g for h, g in ((1, 1), (2, .5), (3, .28), (4, .12))), .004, .03) * .05
+    def chop(c): x = sum(pluck(note(n), .13, .35)[:int(.09 * SR)] * .3 + organ(n, .09) * .55 for n in c); return band(shape(x, .001, .02), 500, 3500)
+    def reed(n, d):  # melodica: two pulse waves, a breath, vibrato that comes late
+        t = T_(d * B + .06); f = note(n) * 2 ** (np.sin(2 * np.pi * 5 * t) * .16 * np.clip((t - .25) / .3, 0, 1) / 12); x = 0
+        for cents in (-3, 3):
+            ph = 2 * np.pi * np.cumsum(f * 2 ** (cents / 1200)) / SR; x = x + sum(np.sin(h * ph) * np.sin(np.pi * h * .3) / h for h in range(1, 13))
+        b = band(r.standard_normal(len(t)), 1500, 5000) * np.exp(-t * 40) * .3
+        x = sosfilt(butter(2, 2500, "lowpass", fs=SR, output="sos"), x + b); return shape(x, .03, .07) * .085
+    def one(): t = T_(.24); return np.sin(2 * np.pi * (52 * t + 4 * (1 - np.exp(-t * 45)))) * np.exp(-t * 13) * .55
+    def rim(): t = T_(.07); return (np.sin(2 * np.pi * 820 * t) + .6 * np.sin(2 * np.pi * 1730 * t)) * np.exp(-t * 70) * .26 + band(r.standard_normal(len(t)), 1500, 6000) * np.exp(-t * 90) * .14
+    def tick(g): t = T_(.045); return band(r.standard_normal(len(t)), 7000, 15000) * np.exp(-t * 85) * .16 * g
+    def wood(f): t = T_(.12); return np.sin(2 * np.pi * f * t) * np.exp(-t * 42) * .26
+    # the scenes, quiet
+    def plank(f): t = T_(.32); return (np.sin(2 * np.pi * f * t * (1 + .02 * np.exp(-t * 60))) * np.exp(-t * 17) + .5 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 26)) * .34 + band(r.standard_normal(len(t)), 200, 1600) * np.exp(-t * 45) * .4
+    def crack(): t = T_(.3); return band(r.standard_normal(len(t)), 1800, 9000) * (np.exp(-t * 60) + .5 * (t > .045) * np.exp(-(t - .045).clip(0) * 55)) * .3 + np.sin(2 * np.pi * (900 * t - 1500 * t * t)) * np.exp(-t * 22) * .1
+    def chug(): t = T_(.13); return (np.sin(2 * np.pi * (98 * t + 1.5 * (1 - np.exp(-t * 60)))) * np.exp(-t * 30) * .5 + band(r.standard_normal(len(t)), 250, 1400) * np.exp(-t * 45) * .3)
+    def horn(): t = T_(2.4); return shape(np.tanh(1.4 * sum(np.sin(2 * np.pi * 87.31 * h * k * t) / h ** .8 for h in range(1, 7) for k in (1, 1.004))), .22, .9) * .13
+    def pour(): t = T_(.36); f = np.cumsum(620 + 900 * (t / .36) ** 1.3) / SR; return shape(band(r.standard_normal(len(t)), 700, 5000) * .1 + np.sin(2 * np.pi * f) * (.6 + .4 * np.sin(2 * np.pi * 23 * t)) * .07, .03, .05)
+    def click(): t = T_(.05); return band(r.standard_normal(len(t)), 2000, 9000) * (np.exp(-t * 260) + .7 * (t > .018) * np.exp(-(t - .018).clip(0) * 300)) * .6
+    for rep in (0, 1):
+        for b in range(bars):
+            z = (rep * bars + b) * 4; c = chord[form[b]]; ship = b in (5, 6); still = b == 7; last = b == 8
+            if still:  # the bow has stopped: nothing. Then three hits and the bass runs in
+                for k, n in enumerate((41, 43, 45)): put(dry, z + 3.5 + k / 6, low(n, .16), 1.0); put(dry, z + 3.5 + k / 6, [rim(), rim(), one()][k], .9)
+                continue
+            hush = lambda p: last and p >= 3  # the lamp cord: dark and mute
+            for i in range(8):
+                p = i / 2
+                if hush(p): continue
+                put(dry, z + p, tick((.5 if i % 2 == 0 else 1.0) * (.6 if ship else 1)), 1, .015 if i % 2 else 0)
+                if i % 2 and (not ship or p == 1.5): put(dry, z + p, chop(c), 4.6, .015)
+                if i % 2 and not ship:
+                    for s in (-.21, .29): put(dry, z + p + s, organ(c[0] - 12, .1) + organ(c[1] - 12, .1), 1.0)
+            if ship:  # one long note under everything, and an engine that comes nearer: the band is there until the bow stops
+                for h in (0, 2): put(dry, z + h, low(41, 1.9), (.7, .78, .88, 1.0)[(b - 5) * 2 + h // 2])
+                for k in range(16):
+                    g = ((b - 5) * 16 + k - 10) / 22
+                    if g > 0: put(dry, z + k / 4, chug(), .16 + 1.0 * g ** 1.5 * (1 if k % 2 == 0 else .7))
+            else:
+                for p, n, d in line[form[b]]:
+                    if not hush(p): put(dry, z + p, low(n, d), 1.0)
+                put(dry, z + 2, one(), 1.0); x = rim(); put(dry, z + 2, x, .95 if b != 0 else .8); put(wet, z + 2, x, .35)
+                if b % 2 and not last: put(dry, z + 3.75, wood(520), .8)
+                for p, n, d in tune.get(b, ()):
+                    x = reed(n, d if not (last and p + d > 3) else 3 - p); put(dry, z + p, x, 2.1 if not last else 1.5); put(wet, z + p, x, .55 if not last else .15)
+        z = rep * bars * 4
+        for p, f in ((3 + 1, 210), (5, 185), (6, 235), (6.5, 150)): put(dry, z + p, plank(f), .55)
+        for p in (14, 15, 16): put(dry, z + p, crack(), .5)
+        put(dry, z + 22, horn(), 1.0); put(dry, z + 30.5, pour(), 1.0); put(dry, z + 35, click(), .6)
+    e = np.zeros_like(wet); d = int(.75 * B * SR); x = wet.copy(); dark = butter(1, [300, 2200], "bandpass", fs=SR, output="sos")
+    for k in range(1, 6): x = sosfilt(dark, np.r_[np.zeros(d), x[:-d]]) * (.62 if k == 1 else .42); e += x
+    for z in (28, 68):  # where the ship stops and where it goes dark, the echo stops too
+        for a, b in ((z, z + 3.5), (z + 7, z + 8)): i, j = int(a * B * SR), int(b * B * SR); w = int(.03 * SR); e[i:i + w] *= np.linspace(1, 0, w); e[i + w:j] = 0
+    out = (dry + e)[N:2 * N]; w = int(.012 * SR); lv = np.sqrt(np.convolve(np.tile(out, 3) ** 2, np.ones(w) / w, "same"))[N:2 * N]  # a gentle hand on the loudest hits
+    out = out / np.maximum(1, lv / .42) ** .6; return out * .95
+
+
 def music(style, sec):
+    if style == "laze": x = laze(); n = int(sec * SR); return np.resize(x, n)
     x = np.zeros(int((sec + 4) * SR))
     def put(at, s, g=1):
         a = int(at * SR)
