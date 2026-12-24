@@ -1,3 +1,6 @@
+## 2026-12-24, 13:05, in work in the owner's chat (studio head): do not touch
+- **m-only-for-kids** (nr 128, claim + drop, studio/brief-m-only-for-kids.md): the producer builds the pictures, the song is chosen by the owner. First choice: ANGELPLAYA, PSYCHOPATHIC [NCS Release], 146 beats a minute, drop at about 16 s, rules in MUSIC-NCS.md. Filming slot at GitHub needed between about 13:50 and 14:30.
+
 ## 2026-12-24, Thursday round (studio head)
 - **NOBODY HERE TODAY (m-school-day):** all pictures built, the consultant's six changes are in, station 6 stays off. It is being filmed in the round's own workspace, not on GitHub (reserved until 13:30). Still open: four strangers saying "Sorry" (list in studio/scripts/m-school-day-todo.json, copy it to cbx/todo.json when no other voices are waiting); the 13 s clip for Instagram; post.py sends one file to all platforms, so clip and film need a video per platform.
 - **Shark Vlog** 48.6 to 44.4 s, **the cold spots** 42.4 to 38.3 s, dead silence cut in the finished films; the older versions are in git before today. Do not run tight.py on them.

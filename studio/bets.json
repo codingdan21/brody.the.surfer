@@ -240,5 +240,27 @@
   "likes_per_1000": 5.5,
   "why": "Thursday round, finished film watched; reasons in studio/notes.md.",
   "result": null
+ },
+ {
+  "film": "m-only-for-kids",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 2.2,
+  "skipped": 27,
+  "likes_per_1000": null,
+  "why": "Brief stage, no 3D pictures yet (studio/brief-m-only-for-kids.md). Claim, drop, turn. What Surfers Think, the same idea, had 1.6 shares and 33.5 % skipped. Risk: 3.4 s of black with a small strip. On the side: more than 1.6 plays per person, otherwise the loop did not work.",
+  "result": null
+ },
+ {
+  "film": "m-only-for-kids",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 4.5,
+  "why": "Brief stage. Short clips so far 4.4, no line to quote, but the turn comes at the end. Wrong if the kid is not recognised in one second.",
+  "result": null
  }
 ]
