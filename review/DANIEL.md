@@ -60,3 +60,4 @@
 - 00:20: "Also make one clip you can directly upload once it's ready. Film a 3rd person video of a shark fin swimming. It's going faster, then faster and circling a group of surfers. Tension builds up and then the shark jumps out but, twist, breaks the 4th wall to the viewer and says something like enough scrolling. Go out surfing (something like this but rework that idea with the agents)."
 - 00:22: "Shark should say: dude what are you doing. Stop scrolling and go catch a wave. Like this phrasing."
 - 24 Dec, 10:04, with a TikTok video attached (fan edit of one relaxed character from an animated surf film, reggae, no talking): "I wanna try a new content and cut style. Study this video, and try to make one with our characters for surfing."
+- 24 Dec, 11:02: "Also do a Christmas special today. Upload it directly"

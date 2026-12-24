@@ -1,3 +1,6 @@
+## 2026-12-24, 11:05 (studio head, owner's chat): the owner asked for a CHRISTMAS SPECIAL today, posted directly
+- The other chat makes and posts it (working name m-naughty-list). Voices run and filming slot at GitHub are reserved for it from 11:15 to 13:30: please start no voice run and no filming in that time.
+
 ## 2026-12-24, 10:10, in work in the owner's chat (studio head): do not touch
 - **A character edit about Gary** (working name m-gary-edit), new cut style the owner wants to try: studio/style-character-edit.md. The other chat builds it now. The Thursday round (10:35) leaves this film, make.py's music part for it and the GitHub filming slot for it alone, and works on NOBODY HERE TODAY / NOT YOU.
 
