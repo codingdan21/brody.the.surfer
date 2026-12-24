@@ -1,104 +1,121 @@
 [
  {
-  "who": "W",
-  "text": "Evening. Naughty list.",
+  "who": "T",
+  "text": "We've got the whole beach to ourselves.",
   "own_voice": true,
   "before": [
-   1.0,
-   "Evening. Naughty List.",
-   95,
-   1.82
+   0.975,
+   "We've got the whole beach to ourselves.",
+   208,
+   2.11
   ],
   "after": [
    1.0,
-   "Evening. Naughty list.",
-   91,
-   1.86
+   "We've got the whole beach to ourselves.",
+   155,
+   2.08
   ]
  },
  {
-  "who": "W",
-  "text": "One more wave. Nine hundred and twelve times.",
+  "who": "G",
+  "text": "Nobody knows this place.",
   "own_voice": true,
   "before": [
-   0.615,
-   "One more wave, 912 times.",
-   103,
-   3.49
+   1.0,
+   "Nobody knows this place.",
+   122,
+   1.79
   ],
   "after": [
-   0.615,
-   "One more wave, 912 times.",
-   111,
-   3.46
+   1.0,
+   "Nobody knows this place.",
+   85,
+   1.76
   ]
  },
  {
-  "who": "W",
-  "text": "Back in ten minutes. She is still in the car.",
+  "who": "T",
+  "text": "Not a soul.",
   "own_voice": true,
   "before": [
    1.0,
-   "Back in 10 minutes, she is still in the car.",
-   109,
-   3.62
+   "Not a soul.",
+   118,
+   0.99
   ],
   "after": [
    1.0,
-   "Back in 10 minutes, she is still in the car.",
-   99,
-   3.62
+   "Not a soul.",
+   127,
+   0.9
   ]
  },
  {
-  "who": "W",
-  "text": "That was January.",
+  "who": "G",
+  "text": "Listen.",
   "own_voice": true,
   "before": [
    1.0,
-   "That was January.",
-   111,
-   1.34
+   "Listen.",
+   71,
+   0.86
   ],
   "after": [
    1.0,
-   "That was January.",
-   94,
-   1.34
+   "Listen.",
+   82,
+   0.9
   ]
  },
  {
-  "who": "W",
-  "text": "Gary. One entry. Bodyboard.",
+  "who": "G",
+  "text": "Did you tell anyone?",
   "own_voice": true,
   "before": [
    1.0,
-   "Gary, one entry, bodyboard.",
-   84,
-   3.17
+   "Did you tell anyone?",
+   87,
+   1.47
   ],
   "after": [
    1.0,
-   "Gary, one entry, bodyboard.",
-   100,
-   3.14
+   "Did you tell anyone?",
+   80,
+   1.22
   ]
  },
  {
-  "who": "W",
-  "text": "Ten minutes.",
+  "who": "T",
+  "text": "No.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "No.",
+   116,
+   0.38
+  ],
+  "after": [
+   0.5,
+   "No.",
+   0,
+   0.42
+  ]
+ },
+ {
+  "who": "T",
+  "text": "I posted it.",
   "own_voice": true,
   "before": [
    1.0,
-   "10 minutes.",
-   112,
-   0.8
+   "I posted it.",
+   106,
+   0.83
   ],
   "after": [
    1.0,
-   "10 minutes.",
-   104,
-   0.8
+   "I posted it.",
+   135,
+   0.9
   ]
  }
 ]
