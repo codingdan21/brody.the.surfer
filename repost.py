@@ -17,6 +17,7 @@ if r.ok:
     done = json.loads(DONE.read_text("utf-8"))
     e = next(d for d in reversed(done) if d["name"] == name)
     e.setdefault("reposts", []).append({"request_id": r.json().get("request_id"), "platforms": targets, "at": at or "now"})
+    if "tiktok" in targets: import datetime as dt; e["tiktok"] = (at or dt.date.today().isoformat())[:10]; e["tiktok_request"] = r.json().get("request_id")  # that was today's TikTok film
     e["removed"] = [p for p in e.get("removed", []) if p not in targets]
     DONE.write_text(json.dumps(done, indent=1), "utf-8")
     print(f"{ep['title']} -> {targets} at {at or 'now'}")
