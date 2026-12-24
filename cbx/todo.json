@@ -1,1 +1,82 @@
-[]
+[
+ {
+  "key": "f1d3dac570c4a799",
+  "who": "W",
+  "text": "Evening. Naughty list.",
+  "speed": 0.92,
+  "act": "ticket inspector on a night train, flat, polite, has said it four hundred times today",
+  "feel": 0.3
+ },
+ {
+  "key": "1cbe401b8cdebd1b",
+  "who": "W",
+  "text": "One more wave. Nine hundred and twelve times.",
+  "speed": 0.92,
+  "act": "reading a form aloud, no opinion, tiny stop before the number",
+  "feel": 0.3
+ },
+ {
+  "key": "c6567d5c154adeac",
+  "who": "T",
+  "text": "And every time I meant it.",
+  "speed": 1.0,
+  "act": "honest, a little hurt, hand on his heart, really believes it",
+  "feel": 0.6
+ },
+ {
+  "key": "a882b81b2acedf16",
+  "who": "W",
+  "text": "Back in ten minutes. She is still in the car.",
+  "speed": 0.92,
+  "act": "reading the same form in the same flat voice, only the second sentence a little slower",
+  "feel": 0.3
+ },
+ {
+  "key": "d7c8c29fe35a777a",
+  "who": "W",
+  "text": "That was January.",
+  "speed": 0.92,
+  "act": "dry, calm, turning over a page",
+  "feel": 0.3
+ },
+ {
+  "key": "0b4ebebcc6de2f32",
+  "who": "W",
+  "text": "Gary. One entry. Bodyboard.",
+  "speed": 0.92,
+  "act": "reading, then a small sad pause before the last word, like a doctor giving a diagnosis",
+  "feel": 0.3
+ },
+ {
+  "key": "9456e4f95e866f6c",
+  "who": "G",
+  "text": "I'd do it again.",
+  "speed": 1.0,
+  "act": "bone dry, proud without showing it",
+  "feel": 0.3
+ },
+ {
+  "key": "8d569d337be56a5a",
+  "who": "W",
+  "text": "Ten minutes.",
+  "speed": 0.92,
+  "act": "quietly to his team, eyes on the wave, for the first time a man with a wish",
+  "feel": 0.3
+ },
+ {
+  "key": "71e3d68c37081ac3",
+  "who": "T",
+  "text": "He dropped in on me!",
+  "speed": 1.0,
+  "act": "outraged, spitting water, wants a witness",
+  "feel": 0.6
+ },
+ {
+  "key": "86e1e83c81fd6a49",
+  "who": "G",
+  "text": "Santa. One entry.",
+  "speed": 1.0,
+  "act": "flat like a ticket inspector, writing while he speaks",
+  "feel": 0.3
+ }
+]

@@ -242,5 +242,14 @@
   ],
   "desc": "Male, 19, squeaky cracking voice, thick American hillbilly accent, slight lisp, wildly over-excited, goofy. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
   "text": "Cowabunga! I bought a surfboard! It came with an iron!"
+ },
+ "W": {
+  "f0": [
+   60,
+   350
+  ],
+  "desc": "Male, 70, very thick Austrian mountain accent speaking English, tired Father Christmas, deep, cosy, grumbling. Very strong, exaggerated, comic accent, a cartoon character, but a real human voice. Close studio microphone, no music, no background noise.",
+  "text": "Everybody asks for a barrel. I have a warehouse full of barrels.",
+  "same_as": "B1"
  }
 }

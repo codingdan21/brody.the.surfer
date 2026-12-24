@@ -130,5 +130,27 @@
   "likes_per_1000": 5.0,
   "why": "Brief stage. Short clips so far 4.4, stories 6.5. No line to quote, but his only emotion comes in the last second. Wrong if people leave before the ship stops.",
   "result": null
+ },
+ {
+  "film": "m-naughty-list",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "instagram",
+  "shares_per_1000": 2.5,
+  "skipped": 21,
+  "likes_per_1000": null,
+  "why": "Brief stage, no pictures yet (studio/brief-m-naughty-list.md). Sharks in harness in the first frame, and 'Back in ten minutes. She is still in the car.' can be sent alone. Dear Santa 0.7 shares and 24.9 % skipped at 38 s. Risk: two men and a sheet of paper in shot 2, and a Christmas film is old on 27 Dec.",
+  "result": null
+ },
+ {
+  "film": "m-naughty-list",
+  "by": "brody-consultant",
+  "date": "2026-12-24",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 6.5,
+  "why": "Brief stage. Dear Santa 6.9, short clips so far 4.4. The biggest picture and the best line come last. Wrong if the drop-in is not understood without sound.",
+  "result": null
  }
 ]
