@@ -1,3 +1,7 @@
+## 2026-12-24, 23:00, in work in the owner's chat (studio head)
+- Owner's idea (22:58): films that make you think "this reminds me of my friend, he is like this". We build a series from it: **one friend per film, one caption, one real song, changing scenes** (the Gary edit way). Scout: studio/research-friend-types.md. Consultant: studio/brief-friend-series.md. Tools: song finder for NCS, one video per platform in post.py.
+- Nothing is posted tonight.
+
 ## 2026-12-24, 13:15, FROM THE OWNER: NOTHING MORE GOES ONLINE TODAY, on no platform
 "Don't upload anything else today. We uploaded too much." Three films on Instagram in 12 hours (Dude 01:12, Size S 12:00, The Naughty List 12:20). config.json has today as a pause day. From tomorrow again exactly one film a day; a special film takes the place of the planned one, it never comes on top.
 
