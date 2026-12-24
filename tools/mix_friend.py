@@ -20,6 +20,7 @@ if which == "sleeps":
     put(x, 11.489, fx("plop"), 1.5); put(x, 13.404, fx("thud"), .55)
 else:
     N = int(461 / 30 * sr); x = load("eclispe", float(sys.argv[3]), 461 / 30) * 10 ** (-5 / 20)
-    put(x, 4.32, horn(.12), .28); put(x, 4.52, horn(.16), .28); put(x, 9.12, clink(), .75)
+    put(x, 4.32, horn(.12), .28); put(x, 4.52, horn(.16), .28); put(x, 7.20, clink(), .75)
+    t = np.arange(int(.35 * sr)) / sr; cr = sum(np.r_[np.zeros(int(d * sr)), sosfilt(butter(2, [lo, hi], 'bandpass', fs=sr, output='sos'), rng.normal(size=t.size)) * np.exp(-t * k)][:t.size] * v for d, lo, hi, k, v in ((0, 300, 1400, 45, 1.6), (.018, 900, 4200, 70, 1.1), (.05, 1500, 6000, 90, .8), (.09, 700, 3000, 60, .6))); put(x, 13.92, cr / np.abs(cr).max(), 1.9)   # the board breaks round his neck
 f = int(.004 * sr); x[:, :f] *= np.linspace(0, 1, f); x[:, -f:] *= np.linspace(1, 0, f)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16)); print("levels per second", [round(rms(x[:, i * sr:(i + 1) * sr]), 1) for i in range(int(N / sr))])
