@@ -72,6 +72,7 @@ Picture of the problem in the first second -> naive sentence -> literal question
 Test for a situation: does a surfer live it himself, in the water or on the way there? Rental, shop and school are the life of the staff: shelf.
 Second version after Daniel, 21:28 (show the empty beach from above; show how they paddle away; the end was not clear):
 Dale sits down next to Brody. "Is this seat taken?" -> from above: an endless empty beach, two dots touching, two cars side by side. "There's two miles of beach." -> "I know. I looked at all of it. There was nobody there." -> "You feel it." He feels the water. The perfect wave passes. "Did you feel that one?" -> Brody paddles away, Dale paddles after him, stops when he stops. "You're right. It's better here." -> Gary: "Two people. Must be a good spot." A woman: "Three people. Must be a good spot." A man: "Four people." -> from above: the same empty beach, one pile. -> The next one: "Is this seat taken?" Dale: "There's two miles of beach." Brody looks at him.
+Last scene, Daniel's idea (22:05): from above, Brody paddles away and all of them follow like ducklings. "Stop following me." "That's following." "That's also following." "Still following!" It never ends, and the film starts again with Brody alone and happy: a loop with a reason.
 What we learned: the end has to give its reason in the film itself (why do they come?), and the last line is strongest when it is the first line, said by the wrong man.
 
 ### 1. "He rented a surfboard for one hour." (first to film: half a board on the counter explains itself)

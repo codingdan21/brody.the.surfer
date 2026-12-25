@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT)); im
 sr = 48000; out = sys.argv[1]; film = sys.argv[2] if len(sys.argv) > 2 else "m-empty-beach"; rng = np.random.default_rng(7)
 with sync_playwright() as p: ep = make.browser(p).evaluate("n=>load(n)", film)
 plan, v0 = make.plan_audio(ep); F = np.cumsum([0] + [q["frames"] for q in plan]); S = F / 30; N = int(F[-1] * sr / 30); L = [q["lines"] for q in plan]
-v = librosa.resample(np.asarray(v0, float), orig_sr=make.SR, target_sr=sr)[:N]; x = np.zeros((2, N)); x[:, :len(v)] += v
+v = librosa.resample(np.asarray(v0, float), orig_sr=make.SR, target_sr=sr)[:N]; x = np.zeros((2, N)); g = np.ones(len(v)); k4 = L[10][4]; i0, i1 = int((S[10] + k4["start"] - .15) * sr), min(len(v), int((S[10] + k4["end"] + .4) * sr)); far = sosfilt(butter(1, 2600, "lowpass", fs=sr, output="sos"), v); v = v.copy(); v[i0:i1] = .62 * (.45 * v[i0:i1] + .55 * far[i0:i1])   # the last line comes from far below
+x[:, :len(v)] += v
 bp = lambda y, lo, hi, o=2: sosfilt(butter(o, [lo, hi], "bandpass", fs=sr, output="sos"), y); lp = lambda y, hi: sosfilt(butter(2, hi, "lowpass", fs=sr, output="sos"), y); nz = lambda n: rng.normal(size=int(n)); nrm = lambda y: y / np.sqrt((y ** 2).mean())
 def put(t, y, vol=1., pan=0.):
     i = int(t * sr); y = y[:max(0, N - i)]
@@ -50,6 +51,14 @@ bonk(S[7] + .42, .60, -.4, .88); arrive(S[7] + b, .55, .60, 1.08, 4); arrive(S[7
 for k, u in enumerate((.06, .24, .36, .46, .55, .63, .70, .77, .84, .92, 1.02, 1.14)): put(S[8] + u, knock(.34 * (1 - .06 * k), 0, .86 + .045 * (k * 5 % 9))[0], 1, .5 * np.sin(k * 2.4))
 wind(S[8], S[9] - S[8], .034)
 arrive(S[9] + .55, .45, .62, 1.04)
+# until the end: he paddles, all of them paddle. He stops: one knock after the other. The camera rises, his voice gets smaller
+q = L[10]; a1, b1, a2, b2, end = q[1]["start"] - .12, q[1]["end"] + .22, q[2]["end"] + .02, q[2]["end"] + .42, float(S[11] - S[10])
+for a, b in ((0, a1), (b1, a2), (b2, end - .1)):
+    for k in range(int((b - a) / .24)): splash(S[10] + a + k * .24, .085, 0, .22, 420, 3600)
+    for k in range(int((b - a - .2) / .055)): splash(S[10] + a + .2 + k * .055 + .03 * rng.random(), .030 * (1 if a < b2 else max(.35, 1 - k * .02)), float(rng.uniform(-.8, .8)), .16, 380, 3000)
+for s0 in (a1, a2):
+    for k in range(9): put(S[10] + s0 + .10 + .085 * k, knock(.40 * .86 ** k, 0, .84 + .05 * (k * 5 % 7))[0], 1, .5 * np.sin(k * 2.1))
+wind(S[10] + q[3]["end"] - .35, end - q[3]["end"] + .35, .034)
 x[:, -240:] *= np.linspace(1, 0, 240); wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 db = lambda y: round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1)
 for i in range(len(plan)): print(i, f"{S[i]:.2f}", plan[i]["frames"], db(x[:, int(S[i] * sr):int(S[i + 1] * sr)]), [(l["text"][:22], round(l["start"], 2), round(l["end"], 2)) for l in L[i]])
