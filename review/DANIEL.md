@@ -92,3 +92,4 @@
 - 25 Dec, 14:00: "Then we stay with ncs songs I guess" -> MUSIC-NCS.md, only modern styles
 - 25 Dec, 14:01, after seeing the secret spot film again with the question about Sunday's TikTok through vidIQ: "It's good" -> scheduled
 - 25 Dec, 14:01: "But tonight the garry edit should be posted please" -> TikTok 19:00, as planned
+- 25 Dec, 14:37, on two different films tonight: "Noo, Instagram and tiktok always the same videos" -> Gary on both tonight, "only for kids" on both on 1 Jan. NO exceptions any more, also not when a song works on one platform only
