@@ -26,15 +26,16 @@ def bonk(at, vol=.62, pan=.2, f=1.):
 def splash(at, vol, pan, d=.22, lo=500, hi=4200):
     n = int(d * sr); e = np.minimum(1, np.arange(n) / (.02 * sr)) * np.exp(-np.arange(n) / sr * 14); put(at, bp(nz(n), lo, hi) * e, vol, pan)
 for k in range(5): splash(S[0] + .06 + k * .18, .05 + .025 * k, .8 - .13 * k)
-bonk(S[0] + .95); bonk(S[2] + .42, .40, .1, .97)
+bonk(S[0] + .95); bonk(S[2] + .25, .40, .1, .97)
 for k in range(5): splash(S[4] + .22 + k * .2, .05 + .025 * k, .8 - .12 * k)
 bonk(S[4] + 1.25, .62, .3, 1.02)
 for k in range(9): splash(S[5] + .02 + k * .062, .10, -.7 + .04 * k, .16, 350, 3000)
 bonk(S[5] + .5, .60, -.4, .88)
 # the wave: it lifts them without a sound, then it opens and runs away towards the beach
-n = int(4.6 * sr); q = np.arange(n) / sr; U = 1.05; e = np.exp(-((q - U) / .42) ** 2) * .5; put(S[3], nrm(lp(nz(n), 170)) * e, .16)
+n = int(5.2 * sr); q = np.arange(n) / sr; U = 1.45; e = np.exp(-((q - U) / .42) ** 2) * .5; put(S[3], nrm(lp(nz(n), 170)) * e, .16)
 r = np.clip((q - U - .15) / .5, 0, 1) ** 1.4 * np.exp(-np.clip(q - U - .75, 0, 9) * 1.25)
 for c, pan in ((0, -.35), (1, .35)): y = nz(n); put(S[3], nrm(bp(y, 90, 900)) * r, .085, pan); put(S[3], nrm(bp(y, 1200, 6500)) * r ** 1.5, .040, pan)
+for k in range(3): splash(S[3] + .46 + k * .30, .05, .45, .10, 700, 2600)   # he pats the water: is it this one?
 # from above: the last one paddles in, and a small knock when he arrives
 a = L[6][0]["start"]
 for k in range(int((a - .1) / .3)): splash(S[6] + .1 + k * .3, .035, .5, .25)
