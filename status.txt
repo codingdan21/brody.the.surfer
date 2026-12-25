@@ -4,11 +4,6 @@ tiktok: online https://www.tiktok.com/@brody.the.surfer/video/772218986343648796
 tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7722829711650589985
 == TikTok: m-gary-edit 2026-12-25 (186e946e)
 tiktok: waiting (queued),  retry at ?
-== m-naughty-list 2026-12-24 (7650b979)
-youtube: online https://www.youtube.com/watch?v=su7Mg7xUNus
-instagram: online https://www.instagram.com/reel/DhVFMqdP0Fz/
-== m-naughty-list 2026-12-24 (0b63cbb7)
-tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7722829711650589985
 == m-parents 2026-12-25 (734eeda2)
 youtube: waiting (queued),  retry at ?
 == m-only-for-kids 2026-12-25 (6f677451)
