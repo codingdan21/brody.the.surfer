@@ -1,6 +1,6 @@
 # How the films are doing (25 Dec 2026)
 
-**instagram**: followers 3, views 36615.0, reach 24532.0, shares 25.0, saves 13.0  
+**instagram**: followers 3, views 36719.0, reach 24603.0, shares 25.0, saves 14.0  
 **youtube**: followers 9, reach 0, shares 0, saves 0, average_view_duration_seconds 10  
 **tiktok**: followers 0, reach 341, shares 0  
 
@@ -22,21 +22,21 @@
 | the-influencer | story | 35 s | 2026-12-19 | youtube | 1220 |  | 2 | 1 | 0 |  | 0.0 |  | 15 s (43 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | youtube | 1318 |  | 3 | 1 | 0 |  | 0.0 |  | 16 s (70 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3651 |  | 42 | 1 | 0 | 0 | 0.0 | 22.6 | 16 s (68 %) | 1.66 |
-| m-spots | story | 19 s | 2026-12-20 | instagram | 9492 |  | 199 | 4 | 9 | 7 | 0.9 | 19.7 | 16 s (86 %) | 1.62 |
+| m-spots | story | 19 s | 2026-12-20 | instagram | 9494 |  | 199 | 4 | 9 | 7 | 0.9 | 19.7 | 16 s (86 %) | 1.62 |
 | m-spots | story | 19 s | 2026-12-20 | youtube | 1354 |  | 8 | 1 | 0 |  | 0.0 |  | 13 s (68 %) |  |
 | m-spots | story | 19 s | 2026-12-20 | tiktok | 257 |  | 2 | 1 | 0 |  | 0.0 |  | 7 s (35 %) | 1.00 |
-| m-this-big | meme | 23 s | 2026-12-21 | instagram | 1990 |  | 36 | 1 | 6 | 1 | 3.0 | 24.0 | 12 s (54 %) | 1.30 |
-| m-this-big | meme | 23 s | 2026-12-21 | youtube | 1234 |  | 5 | 1 | 0 |  | 0.0 |  |  |  |
+| m-this-big | meme | 23 s | 2026-12-21 | instagram | 1995 |  | 36 | 1 | 6 | 1 | 3.0 | 23.9 | 12 s (54 %) | 1.30 |
+| m-this-big | meme | 23 s | 2026-12-21 | youtube | 1234 |  | 5 | 1 | 0 |  | 0.0 |  | 13 s (57 %) |  |
 | m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2698 |  | 38 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
-| m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1300 |  | 9 | 1 | 0 |  | 0.0 |  |  |  |
+| m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1300 |  | 9 | 1 | 0 |  | 0.0 |  | 19 s (50 %) |  |
 | m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2192 |  | 22 | 1 | 0 | 0 | 0.0 | 20.7 | 20 s (46 %) | 1.26 |
 | m-tiny-ding | story | 43 s | 2026-12-22 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-wetsuit-s | story | 31 s | 2026-12-24 | youtube | 960 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
-| m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 2100 |  | 11 | 1 | 0 | 0 | 0.0 | 26.2 | 17 s (55 %) | 1.50 |
+| m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 2179 |  | 12 | 1 | 0 | 0 | 0.0 | 26.0 | 17 s (55 %) | 1.51 |
 | m-shark-scroll | meme | 18 s | 2026-12-24 | instagram | 1807 |  | 47 | 1 | 2 | 1 | 1.1 | 32.6 | 10 s (56 %) | 1.26 |
-| m-shark-scroll | meme | 18 s | 2026-12-24 | youtube | 1146 |  | 5 | 1 | 0 |  | 0.0 |  |  |  |
+| m-shark-scroll | meme | 18 s | 2026-12-24 | youtube | 1149 |  | 5 | 1 | 0 |  | 0.0 |  |  |  |
 | m-naughty-list | meme | 24 s | 2026-12-24 | youtube | 959 |  | 3 | 1 | 0 |  | 0.0 |  |  |  |
-| m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 256 |  | 2 | 1 | 0 | 0 | 0.0 | 49.3 | 10 s (40 %) | 1.25 |
+| m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 270 |  | 3 | 1 | 0 | 1 | 0.0 | 48.4 | 10 s (40 %) | 1.27 |
 | m-naughty-list | meme | 24 s | 2026-12-24 | tiktok | 74 |  | 1 | 1 | 0 |  | 0.0 |  | 3 s (12 %) |  |
 
 Plays per person above 1 = people watch it again or let it loop.
