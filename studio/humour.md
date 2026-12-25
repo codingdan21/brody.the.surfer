@@ -33,6 +33,31 @@ A second German channel with the same trick (a craftsman in old video-game look,
 - Everybody around him is stressed or ambitious; he is simply happy to be there.
 - He does not notice danger or competition, is kind to everyone, and in the end he has had the better day.
 
+## Real scenes, looked at closely (25 Dec, 21:30; Daniel, 21:23: "Do research on actual footage of the rooster and borat")
+Looked at: six scenes of the rooster (one Short, 40 s) and Borat's golf lesson (28 s), through a tool that watches the clip and writes down times, faces and movement, plus the timed subtitles of the rooster's hot-tub scene. We did not see them with our own eyes, so the tenths of a second are good estimates, not measurements (only the subtitle gaps are).
+
+**The rooster**
+- He needs 0.4 to 1 second longer than anybody else before he answers, and after the sentence his face simply stays there for about another second. In the hot tub there are about two seconds between his sentences, and once 17 seconds without a word while the picture tells the truth.
+- Eyelids always half closed, the look drifts away slowly, the body hangs loose. He almost does not move.
+- He never doubts. Every wrong idea is said like a fact, warm and thankful.
+- The best trick: he talks, and in the middle of the sentence we cut to what is really going on.
+- One sudden burst of movement in 40 seconds. It works because everything before it was slow.
+
+**Borat in the golf lesson (somebody teaches him a sport: our surf lesson)**
+- He does exactly what he is told, word for word, even when two orders contradict each other. The words are normal, the result is nonsense.
+- No middle gear: stiff like a doll, then suddenly full speed.
+- He means it. He helps, he hurries, he wants to do it right.
+- The teacher stays polite the whole time and works harder and harder. Then two and a half seconds of nothing, one tired sentence. The cut comes only after we have seen his face.
+
+**Rules for our films**
+1. The naive one waits 0.7 to 0.9 s before he answers. After a punchline the picture stays at least 0.8 s. Everywhere else: quick.
+2. He carries out the sentence. "You feel it" -> he lays his hand on the water and feels.
+3. While somebody says how it is, cut to the picture that shows how it really is.
+4. Still, still, still, then one big movement. One per film.
+5. The normal one stays polite and gets more tired. He never shouts. His last look is the end of the film.
+6. Brody has the rooster's eyelids, Dale has his calm. Dale's eyes are wide open: he is delighted, not sleepy.
+7. The naive one learns the wrong lesson: at the end he says the sentence of the other one and means it.
+
 ## Three roles, each readable in one second
 - **In the water Gary has no mug (Daniel, 25 Dec 20:56) and moves like a bodyboarder:** flat on his board, elbows on the nose, fins kicking behind him. The others sit, he lies.
 - **Gary, behind the counter or with the clipboard:** the dry one. Answers in one to four words.
@@ -45,7 +70,9 @@ Picture of the problem in the first second -> naive sentence -> literal question
 ## Scripts
 ### 0. "Two miles of empty beach." (filmed first; Daniel, 20:51: the humour is right, the rental is not every surfer's life)
 Test for a situation: does a surfer live it himself, in the water or on the way there? Rental, shop and school are the life of the staff: shelf.
-Dale paddles across an empty bay and sits down next to Brody. "Is this seat taken?" ... "There was nobody there." ... the perfect wave passes ... Gary: "Looked like something was going on." ... from above: one pile of fifteen surfers. "Sorry. This seat's taken."
+Second version after Daniel, 21:28 (show the empty beach from above; show how they paddle away; the end was not clear):
+Dale sits down next to Brody. "Is this seat taken?" -> from above: an endless empty beach, two dots touching, two cars side by side. "There's two miles of beach." -> "I know. I looked at all of it. There was nobody there." -> "You feel it." He feels the water. The perfect wave passes. "Did you feel that one?" -> Brody paddles away, Dale paddles after him, stops when he stops. "You're right. It's better here." -> Gary: "Two people. Must be a good spot." A woman: "Three people. Must be a good spot." A man: "Four people." -> from above: the same empty beach, one pile. -> The next one: "Is this seat taken?" Dale: "There's two miles of beach." Brody looks at him.
+What we learned: the end has to give its reason in the film itself (why do they come?), and the last line is strongest when it is the first line, said by the wrong man.
 
 ### 1. "He rented a surfboard for one hour." (first to film: half a board on the counter explains itself)
 Rental hut, one counter. Half a surfboard lands on it.

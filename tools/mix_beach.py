@@ -25,21 +25,31 @@ def bonk(at, vol=.62, pan=.2, f=1.):
     y, q = knock(vol, pan, f); put(at, y, 1, q); y, q = knock(vol * .32, pan, f * 1.07); put(at + .19, y, 1, q)
 def splash(at, vol, pan, d=.22, lo=500, hi=4200):
     n = int(d * sr); e = np.minimum(1, np.arange(n) / (.02 * sr)) * np.exp(-np.arange(n) / sr * 14); put(at, bp(nz(n), lo, hi) * e, vol, pan)
-for k in range(5): splash(S[0] + .06 + k * .18, .05 + .025 * k, .8 - .13 * k)
-bonk(S[0] + .95); bonk(S[2] + .25, .40, .1, .97)
-for k in range(5): splash(S[4] + .22 + k * .2, .05 + .025 * k, .8 - .12 * k)
-bonk(S[4] + 1.25, .62, .3, 1.02)
-for k in range(9): splash(S[5] + .02 + k * .062, .10, -.7 + .04 * k, .16, 350, 3000)
-bonk(S[5] + .5, .60, -.4, .88)
+# shots: 0 the question, 1 from above, 2 Dale close, 3 waiting, 4 the wave, 5 paddling away, 6 fifty yards further, 7 why they come, 8 from above, 9 the end
+def wind(at, d, vol):   # high above the beach: only wind, comes up with the camera and is gone with the cut
+    n = int(d * sr); q = np.arange(n) / n; e = np.clip((q - .15) / .5, 0, 1) ** 1.5 * np.minimum(1, (1 - q) * n / (.02 * sr))
+    for c, pan in ((0, -.5), (1, .5)): put(at, nrm(bp(nz(n), 140, 620) * (.7 + .3 * np.sin(2 * np.pi * .7 * q * d + c))) * e, vol, pan)
+def arrive(at, pan, vol=.62, f=1., k0=5):
+    for k in range(k0): splash(at - .9 + k * .18, .05 + .025 * k, pan * (1.6 - .15 * k) if abs(pan) < .6 else pan)
+    bonk(at, vol, pan, f)
+arrive(S[0] + .95, .2); wind(S[1], S[2] - S[1], .030); bonk(S[3] + .25, .40, .1, .97)
 # the wave: it lifts them without a sound, then it opens and runs away towards the beach
-n = int(5.2 * sr); q = np.arange(n) / sr; U = 1.45; e = np.exp(-((q - U) / .42) ** 2) * .5; put(S[3], nrm(lp(nz(n), 170)) * e, .16)
+n = int(5.2 * sr); q = np.arange(n) / sr; U = 1.45; e = np.exp(-((q - U) / .42) ** 2) * .5; put(S[4], nrm(lp(nz(n), 170)) * e, .16)
 r = np.clip((q - U - .15) / .5, 0, 1) ** 1.4 * np.exp(-np.clip(q - U - .75, 0, 9) * 1.25)
-for c, pan in ((0, -.35), (1, .35)): y = nz(n); put(S[3], nrm(bp(y, 90, 900)) * r, .085, pan); put(S[3], nrm(bp(y, 1200, 6500)) * r ** 1.5, .040, pan)
-for k in range(3): splash(S[3] + .46 + k * .30, .05, .45, .10, 700, 2600)   # he pats the water: is it this one?
-# from above: the last one paddles in, and a small knock when he arrives
-a = L[6][0]["start"]
-for k in range(int((a - .1) / .3)): splash(S[6] + .1 + k * .3, .035, .5, .25)
-bonk(S[6] + a - .32, .34, .15, 1.1)
+for c, pan in ((0, -.35), (1, .35)): y = nz(n); put(S[4], nrm(bp(y, 90, 900)) * r, .085, pan); put(S[4], nrm(bp(y, 1200, 6500)) * r ** 1.5, .040, pan)
+for k in range(3): splash(S[4] + .46 + k * .30, .05, .45, .10, 700, 2600)   # he pats the water: is it this one?
+# he paddles, Dale paddles. He stops, Dale stops. He paddles faster, Dale paddles faster
+for a, b, z, vol, pan, f in ((0, 1.05, .315, .115, -.1, 1.), (.12, 1.24, .315, .085, -.45, .8), (2.02, 3.7, .235, .15, .3, 1.), (2.18, 3.7, .235, .12, -.2, .8)):
+    for k in range(int((b - a) / z)): splash(S[5] + a + k * z, vol, pan, .24, 380 * f, 3400 * f)
+bonk(S[6] + .34, .62, .3, 1.02)
+# one after the other
+b, c = L[7][1]["start"] - .30, L[7][2]["start"] - .28
+for k in range(7): splash(S[7] + .02 + k * .06, .10, -.7 + .04 * k, .16, 350, 3000)
+bonk(S[7] + .42, .60, -.4, .88); arrive(S[7] + b, .55, .60, 1.08, 4); arrive(S[7] + c, -.45, .60, .94, 4)
+# from above: the pile. The knocks come faster and faster, then only wind
+for k, u in enumerate((.06, .24, .36, .46, .55, .63, .70, .77, .84, .92, 1.02, 1.14)): put(S[8] + u, knock(.34 * (1 - .06 * k), 0, .86 + .045 * (k * 5 % 9))[0], 1, .5 * np.sin(k * 2.4))
+wind(S[8], S[9] - S[8], .034)
+arrive(S[9] + .55, .45, .62, 1.04)
 x[:, -240:] *= np.linspace(1, 0, 240); wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 db = lambda y: round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1)
 for i in range(len(plan)): print(i, f"{S[i]:.2f}", plan[i]["frames"], db(x[:, int(S[i] * sr):int(S[i + 1] * sr)]), [(l["text"][:22], round(l["start"], 2), round(l["end"], 2)) for l in L[i]])
