@@ -10,3 +10,10 @@
 - Claude cannot hear: the owner's ears decide. Check for swearing.
 - No loudness normaliser under a drop: level only, limiter at the end. First bass hit on the frame of the cut, at most one frame off.
 - Famous songs only from the platform's own library when posting (Instagram: Reconnect Instagram in Upload-Post; TikTok: tiktok_music_id).
+
+## Which NCS songs (owner, 25 Dec: 09:46 "2013 YouTube edits", 14:00 "Then we stay with ncs songs I guess")
+We stay with NCS, but only with what sounds like today:
+- **Yes:** Brazilian phonk/funk, speed garage and garage, Jersey club, nu-jazz, lofi, future funk. Released 2024 or later.
+- **No:** house of any kind, drum & bass, dubstep, trap, anything called melodic or progressive.
+- Shortlist (pages checked, not downloaded, nobody has listened yet): la playa (laplaya, 130, Oct 2025, the beach), COM BOTA (combota, 115, happy, Feb 2026), whatdoyousee (nu-jazz, 130, Mar 2026, calm, for Gary), Watching You (watchingyou, garage, 140, happy, Sep 2026).
+- In use: harinezumi (sleeps), Feel Good Funk (nailed it). Out: Eclipse, miffy cafe, Funk It.

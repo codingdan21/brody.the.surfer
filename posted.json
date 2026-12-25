@@ -246,5 +246,14 @@
   "seconds_by": {
    "instagram": 13
   }
+ },
+ {
+  "name": "m-school-day",
+  "date": "2026-12-27",
+  "request_id": null,
+  "platforms": [],
+  "cta": "send",
+  "tiktok": "2026-12-27",
+  "tiktok_vidiq": "7de2431f-d63f-4c48-bd07-4dfe92621294"
  }
 ]

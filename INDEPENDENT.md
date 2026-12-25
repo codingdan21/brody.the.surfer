@@ -37,7 +37,7 @@ Worth it only if vidIQ disappoints: he wants it uncomplicated.
 
 ## The dates (owner, 25 Dec, 13:44: "Membership end on Jan 10")
 Until 9 Jan Upload-Post stays the safety net: whatever he has approved at vidIQ is noted with `vidiq.py --done` and pushed BEFORE that morning's timer (8:17 UTC), then post.py leaves it alone; everything else goes out as always.
-- **Sun 27 Dec, 17:00:** TikTok test through vidIQ, secret spot film. Draft 7de2431f-d63f-4c48-bd07-4dfe92621294, revision ff2daeca, publication ca446997-e2fb-469b-835c-81237cdaf94d. Only after his yes; then `python3 vidiq.py --done m-school-day tiktok 2026-12-27T17:00 7de2431f-d63f-4c48-bd07-4dfe92621294`, push.
+- **Sun 27 Dec, 17:00:** TikTok test through vidIQ, secret spot film. Draft 7de2431f-d63f-4c48-bd07-4dfe92621294, revision ff2daeca, publication ca446997-e2fb-469b-835c-81237cdaf94d. **Scheduled 25 Dec, 14:02, after his yes, and noted in posted.json.** Check at 17:20.
 - **Sat 2 Jan:** list for 4 to 10 Jan to him, Instagram and TikTok through vidIQ, one yes. (config.json `plan` ends on 6 Jan: fill it in Monday's round.)
 - **Fri 8 Jan:** all numbers saved once more (stats.yml), `route` to `vidiq` for all three from 10 Jan, timers of post.yml off, remind him to cancel if it renews by itself. No song from TikTok's library after 9 Jan.
 - **From Sun 10 Jan:** everything through vidIQ. Upload-Post's free plan (10 uploads a month, no TikTok, numbers included) may keep the daily numbers of Instagram and YouTube alive: check on 11 Jan.

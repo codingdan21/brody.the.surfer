@@ -89,3 +89,6 @@
 - 25 Dec, 13:44: "Membership end on Jan 10" (Upload-Post) -> dates in INDEPENDENT.md
 - 25 Dec, 13:45: "Is there an alternative to tiktok and Insta library where we can view and use trending songs for those platforms?" -> INDEPENDENT.md, songs
 - 25 Dec, 13:56: "Can you just download from SoundCloud? What do you need for an API?" -> INDEPENDENT.md, songs
+- 25 Dec, 14:00: "Then we stay with ncs songs I guess" -> MUSIC-NCS.md, only modern styles
+- 25 Dec, 14:01, after seeing the secret spot film again with the question about Sunday's TikTok through vidIQ: "It's good" -> scheduled
+- 25 Dec, 14:01: "But tonight the garry edit should be posted please" -> TikTok 19:00, as planned
