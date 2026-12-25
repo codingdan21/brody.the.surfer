@@ -1,0 +1,4 @@
+== profile default {'created_at': 'Wed, 16 Dec 2026 21:29:48 GMT'}
+   tiktok {"handle": "brody.the.surfer", "display_name": "brody.the.surfer", "capabilities": ["music", "location", "cover_image", "cover_timestamp", "draft", "video_privacy", "photo_privacy", "profile_analytics", "comments", "trend_search"], "reauth_required": false} | other fields: ['social_images']
+   instagram {"handle": "brody.the.surfer", "display_name": "brody.the.surfer", "capabilities": ["publish", "comments", "messages", "insights"], "reauth_required": false} | other fields: ['social_images']
+   youtube {"handle": "@brody.the.surfer", "display_name": "brody.the.surfer", "reauth_required": false} | other fields: ['social_images']
