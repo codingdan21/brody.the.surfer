@@ -5,7 +5,7 @@ import { V, PI, sin, cos, ramp, lin, pop, hit, M, B, add, bx, bl, cy, hs, canvas
 // Everything hangs on beats, in the brief's numbers (beat 1 = first frame): when the song changes, only BPM changes.
 // SOUNDS, laid in by hand (nothing in here makes a noise): van beep-beep = beat 10, clink on the sun = beat 16, crack of the board = beat 30.
 //   second of beat n = (n - 1) x 60 / BPM. At 125: beep-beep 4.32 s (second beep 4.52), clink 7.20 s, crack 13.92 s.
-export const BPM = 125
+export const BPM = 124
 export const CUT = [0, 4, 8, 12, 20, 32]        // in beats
 export const FIRST = [1, 5, 9, 13, 21]          // the brief's number of the first beat of each shot
 const F = CUT.map(n => Math.round(n * 1800 / BPM)), LEN = F.slice(1).map((f, i) => f - F[i])
