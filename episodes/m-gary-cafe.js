@@ -24,7 +24,7 @@ const canvas = (w, h, draw) => { const c = document.createElement('canvas'); c.w
 const many = (p, n, m, seg = 8) => { const q = new T.InstancedMesh(new T.SphereGeometry(1, seg, Math.max(4, seg - 2)), m, n), o = new T.Object3D(); q.frustumCulled = false; p.add(q); q.put = fn => { for (let i = 0; i < n; i++) { const a = fn(i); if (!a) o.scale.setScalar(0); else { o.position.set(a[0], a[1], a[2]); o.scale.set(a[3], a[4] ?? a[3], a[5] ?? a[3]); o.rotation.set(0, a[6] || 0, a[7] || 0) } o.updateMatrix(); q.setMatrixAt(i, o.matrix) } q.instanceMatrix.needsUpdate = true }; return q }
 
 // ---- the beat. Shots start on these frames; beat n lies on frame round(n x BT). This is the second version, cut to a real song
-const BT = 60 / 89 * 30, BEATS = [0, 3, 7, 10, 14, 17, 20, 32, 36, 40].map(n => Math.round(n * BT)), LEN = BEATS.slice(1).map((x, i) => x - BEATS[i]), AT = BEATS.slice(0, -1)   // 89 beats a minute: miffy cafe (sakuracloud, NCS)
+const BT = 60 / 94 * 30, BEATS = [0, 3, 7, 10, 14, 17, 20, 32, 36, 40].map(n => Math.round(n * BT)), LEN = BEATS.slice(1).map((x, i) => x - BEATS[i]), AT = BEATS.slice(0, -1)   // 94 beats a minute: harinezumi (waera, NCS), 25 Dec 2026
 const clock = i => ({ at: n => (Math.round(n * BT) - AT[i]) / 30, b: t => (AT[i] + t * 30) / BT })   // at(n): second of beat n inside the shot, b(t): beat at second t
 const hit = (b, n, k = 4) => b < n ? 0 : Math.exp(-(b - n) * k)   // a push on beat n that dies away
 const ramp = (b, a, z) => ease((b - a) / (z - a))
@@ -397,9 +397,9 @@ const S = (i, o) => ({ time: 'tag', freecam: true, cam: [[0, 1, 5], [0, 1, 0], 4
 const todo = i => S(i, {})
 export default {
   nr: 129, tight: true, loop: true, end: false, kind: 'meme', angle: 'character', feel: 'what is wrong here -> he does not care -> the ship -> he was waiting for it -> empty',
-  hook: '', title: 'Everything is fine. Gary has coffee.', caption: 'Every friend group has a Gary. He has seen your message. ☕', comment: "The ship is the 7:40. It's usually on time. (Gary)", tags: ['#surfing', '#bodyboarding', '#surfers', '#coffee'], tag: '', style: 'lazescenes',
+  hook: '', title: 'Everything is fine. Gary has coffee.', caption: 'Every friend group has a Gary. He has seen your message. ☕', comment: "The ship is the 7:40. It's usually on time. (Gary)", tags: ['#surfing', '#bodyboarding', '#surfers', '#coffee'], tag: '', style: 'lazescenes94',
   shots: [
-    S(0, { music: 'lazescenes', style: 'lazescenes', time: 'roehre', init: barrel, tick: barrelTick }),
+    S(0, { music: 'lazescenes94', style: 'lazescenes94', time: 'roehre', init: barrel, tick: barrelTick }),
     S(1, { time: 'mittag', init: rain, tick: rainTick }),
     S(2, { time: 'gewitter', init: storm, tick: stormTick }),
     S(3, { time: 'klippe', init: cliff, tick: cliffTick }),
