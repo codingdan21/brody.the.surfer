@@ -3,23 +3,14 @@ Profile 'default': tiktok (brody.the.surfer), instagram (brody.the.surfer), yout
 == TRENDING [400]
 {"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
 
-== reggae [400]
+== champion [400]
 {"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
 
-== laid back funk [400]
+== phonk [400]
 {"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
 
-== surf [400]
+== victory [400]
 {"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
 
-== ska [400]
-{"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
-
-== bossa nova [400]
-{"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
-
-== island [400]
-{"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
-
-== groove [400]
+== funk [400]
 {"success": false, "error": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) needs a newer Instagram connection. Open connect_url to reconnect this profile's Instagram account, or, if your users connect through your own app, send them a new connection link for this profile (POST /api/uploadposts/users/generate-jwt). Same Instagram account; posts, schedules and settings stay as they are.", "message": "Reconnect Instagram to enable this: Instagram music on Reels (audio_id) 
