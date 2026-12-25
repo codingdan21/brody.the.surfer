@@ -75,3 +75,4 @@
 - 23:31 "The insta version builds up to a busy crowd. But I am not sure what this should create for reaction? Also start first from a view where you don't see nobody: we got the whole beach for the two of us..."
 - 00:10 "The garry edit has a weird song now. I liked the one before, or find another that fits better and creates a better vibe. You should think, oh being Garry is such a vibe dude"
 - 00:10 "Everybody pizza , no one understands if the teacher didn't get introduced as a ski teacher"
+- 25 Dec, 09:46, on "That one friend who thinks he nailed it": "I feel like ncs is mostly mosic people used for 2013 YouTube edits. It's not up to date anymore. Change the song and use more trendy ones"
