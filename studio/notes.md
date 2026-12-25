@@ -1,3 +1,8 @@
+## 2026-12-25, 11:50: songs for TikTok (owner asked: can you download viral TikTok songs, which extension?)
+- No download of chart songs: they are licensed for use inside the app only. But **TikTok's Commercial Music Library works for our connection** (tt_audio.py, workflow "Instagram songs" with words starting "tt:", result tt_audio.txt): 100 trending songs per genre, attach with tiktok_music_id, tiktok_music_start/_end (ms), volume. Start point can be chosen, so cuts can sit on the beat. Known names in it: Sunset Lover (Petit Biscuit, 7473899426799716369), Dame Tu Querer (Ramon Chicharron, 6872206814969071617), Akon's Beautiful Day. Not built into post.py yet. The songs are only attached on TikTok, the file itself stays without them.
+- Real chart songs on TikTok: post_mode=MEDIA_UPLOAD puts the film into his TikTok drafts, he adds the sound in the app (caption has to be pasted by hand).
+- Instagram library: still needs his one reconnect.
+
 ## 2026-12-25, 10:25: dates are set
 28 Dec 20:00 sleeps, 29 I also surf, 30 Dec 21:00 secret spot (Instagram, TikTok) + long surf school film (YouTube), 31 The Edit, 1 Jan coffee spots, 2 Jan Shark Vlog, 3 Jan nailed it with song 1 (Feel Good Funk), 4 Jan slang, 5 Jan cold spots. m-only-for-kids still has no word from him. The Naughty List: 256 views after a day, 49 % swiped, stays online, no re-upload.
 **Music test over the next films (he liked the idea of testing):** one style per film, compare swiped and watch time: 28 Dec calm with bass drop (harinezumi), 3 Jan Brazilian funk (Feel Good Funk), 27 Dec our own laid-back groove (Gary).

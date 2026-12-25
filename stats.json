@@ -1471,5 +1471,28 @@
     "completion_rate": 3.61
    }
   }
+ },
+ "m-tax": {
+  "instagram": {
+   "now": {
+    "views": 2543,
+    "reach": 1828,
+    "likes": 51,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "reels_skip_rate": 19.1,
+    "avg_watch_seconds": 38.26,
+    "source": "vidIQ, 25 Dec 2026 11:44"
+   }
+  },
+  "youtube": {
+   "now": {
+    "views": 1400,
+    "likes": 29,
+    "comments": 0,
+    "source": "vidIQ, 25 Dec 2026 11:44"
+   }
+  }
  }
 }
