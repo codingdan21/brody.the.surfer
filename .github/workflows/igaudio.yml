@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q requests && case "$Q" in ttl:*) pip install -q librosa && (which ffmpeg || sudo apt-get install -yq ffmpeg >/dev/null) && python3 tt_listen.py "${Q#ttl:}" | tee tt_listen_audio.txt;; tt:*) python3 tt_audio.py "${Q#tt:}" | tee tt_audio.txt;; *) python3 ig_audio.py "$Q" | tee ig_audio.txt;; esac
+      - run: pip install -q requests && case "$Q" in ttb:*) pip install -q librosa && (which ffmpeg || sudo apt-get install -yq ffmpeg >/dev/null) && python3 tt_beat.py "${Q#ttb:}" | tee tt_beat_audio.txt;; ttl:*) pip install -q librosa && (which ffmpeg || sudo apt-get install -yq ffmpeg >/dev/null) && python3 tt_listen.py "${Q#ttl:}" | tee tt_listen_audio.txt;; tt:*) python3 tt_audio.py "${Q#tt:}" | tee tt_audio.txt;; *) python3 ig_audio.py "$Q" | tee ig_audio.txt;; esac
         env: { UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}", Q: "${{ inputs.q }}" }
       - run: |
           git config user.name "studio"; git config user.email "studio@users.noreply.github.com"
