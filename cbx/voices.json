@@ -250,5 +250,21 @@
   ],
   "desc": "Male, 62 years old, deep low chest voice, strong German accent speaking English, a train ticket inspector who happens to be Father Christmas, precise, polite, dry and joyless, hard consonants, slow. Natural, realistic human voice, close studio microphone, no music, no background noise.",
   "text": "Good evening. Tickets, please. You are on the list. This is not personal. It is only the list."
+ },
+ "V": {
+  "f0": [
+   60,
+   150
+  ],
+  "desc": "Male, 50 years old, extremely deep, dark, velvety and breathy voice of a very expensive perfume commercial, British, slow, whispering close to the microphone, deadly serious, full of meaning, long dramatic pauses. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Desire. Water. Silence. There is a moment, between the night and the sea, when a man becomes a man."
+ },
+ "Y": {
+  "f0": [
+   150,
+   300
+  ],
+  "desc": "Female, 29 years old, warm soft natural voice, British, tender and sincere, a little nervous, speaking quietly across a small table. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "I had such a lovely evening. I have wanted to tell you something for quite a long time, and I think tonight is the right night."
  }
 }
