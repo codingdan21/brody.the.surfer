@@ -86,3 +86,5 @@
 - 25 Dec, 13:34: "We can keep upload post for now since we pay for a membership there. But please work on a way to be independent of upload post for the future"
 - 25 Dec, 13:36, with a teaching reel about storytelling (stakes, big question, head fake, re-hook): "Can you watch this video and learn from it for our videos?" -> studio/style-story-loop.md, rule 0e
 - 25 Dec, 13:41: "What about agent reach (gut hub extension) to access the library from Instagram" -> no: reads only (INDEPENDENT.md)
+- 25 Dec, 13:44: "Membership end on Jan 10" (Upload-Post) -> dates in INDEPENDENT.md
+- 25 Dec, 13:45: "Is there an alternative to tiktok and Insta library where we can view and use trending songs for those platforms?" -> INDEPENDENT.md, songs

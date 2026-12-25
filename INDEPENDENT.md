@@ -35,5 +35,17 @@ Worth it only if vidIQ disappoints: he wants it uncomplicated.
 - **Composio:** posts to Instagram, no songs, nothing that vidIQ does not have.
 - **Agent Reach** (GitHub, asked by him 25 Dec, 13:41): only searches and reads (people, profiles, posts). No posting, no songs. On Instagram "experimental", works with a copy of the browser login, and its own readme recommends a second account because Instagram may restrict accounts that are read automatically. Not on brody.the.surfer.
 
-## Order when the membership ends
-Two weeks before: one film to TikTok through vidIQ as a test. One week before: Instagram and TikTok to `vidiq`, YouTube stays. If the week is clean: YouTube too, and the timers in post.yml and stats.yml off.
+## The dates (owner, 25 Dec, 13:44: "Membership end on Jan 10")
+Until 9 Jan Upload-Post stays the safety net: whatever he has approved at vidIQ is noted with `vidiq.py --done` and pushed BEFORE that morning's timer (8:17 UTC), then post.py leaves it alone; everything else goes out as always.
+- **Sun 27 Dec, 17:00:** TikTok test through vidIQ, secret spot film. Draft 7de2431f-d63f-4c48-bd07-4dfe92621294, revision ff2daeca, publication ca446997-e2fb-469b-835c-81237cdaf94d. Only after his yes; then `python3 vidiq.py --done m-school-day tiktok 2026-12-27T17:00 7de2431f-d63f-4c48-bd07-4dfe92621294`, push.
+- **Sat 2 Jan:** list for 4 to 10 Jan to him, Instagram and TikTok through vidIQ, one yes. (config.json `plan` ends on 6 Jan: fill it in Monday's round.)
+- **Fri 8 Jan:** all numbers saved once more (stats.yml), `route` to `vidiq` for all three from 10 Jan, timers of post.yml off, remind him to cancel if it renews by itself. No song from TikTok's library after 9 Jan.
+- **From Sun 10 Jan:** everything through vidIQ. Upload-Post's free plan (10 uploads a month, no TikTok, numbers included) may keep the daily numbers of Instagram and YouTube alive: check on 11 Jan.
+
+## Songs without the platforms' libraries (asked by him 25 Dec, 13:45)
+The song goes INTO the film, so all three platforms are the same.
+- **Thematic** (hellothematic.com): free account, one licence for YouTube, Instagram and TikTok, file to download. 100 points at the start, 30 per song (10 per vote, 5 per daily visit). The licence link must be in every caption. "Trending" means popular on Thematic, not on TikTok; mostly calm vlog songs. Needs his account.
+- **Epidemic Sound:** from 9.99 dollars a month (yearly), playlist "Trending on TikTok", no link in the caption. Costs money: his decision.
+- **Lickd:** real chart songs from 8 dollars each, made for YouTube; sources disagree about Instagram and TikTok. Not for us.
+- **To look only:** vidIQ trending sounds (10 credits). TikTok's public Creative Center shows no songs any more without a login (checked 25 Dec).
+- **Real chart songs:** only by hand in the app, film without music.
