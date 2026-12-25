@@ -1,61 +1,5 @@
 [
  {
-  "key": "1e5b624d19112f8b",
-  "who": "V",
-  "text": "Surfing. Pure freedom.",
-  "speed": 0.782,
-  "feel": 0.35,
-  "act": "whispering, extremely slow and deep, deadly serious, as if every word cost a thousand euros, perfume commercial"
- },
- {
-  "key": "c4c6b029db54f4d6",
-  "who": "V",
-  "text": "Just you. And the ocean.",
-  "speed": 0.782,
-  "feel": 0.35,
-  "act": "whispering, extremely slow and deep, deadly serious, as if every word cost a thousand euros, perfume commercial"
- },
- {
-  "key": "bd34edf0d89f5daa",
-  "who": "V",
-  "text": "Live in the moment.",
-  "speed": 0.782,
-  "feel": 0.35,
-  "act": "whispering, extremely slow and deep, deadly serious, as if every word cost a thousand euros, perfume commercial"
- },
- {
-  "key": "6bb1b019033b2831",
-  "who": "V",
-  "text": "Endless waves.",
-  "speed": 0.765,
-  "feel": 0.35,
-  "act": "whispering, extremely slow and deep, deadly serious, as if every word cost a thousand euros, perfume commercial"
- },
- {
-  "key": "c60e523e0c2c3e75",
-  "who": "V",
-  "text": "And one day, the perfect wave.",
-  "speed": 0.765,
-  "feel": 0.35,
-  "act": "whispering, extremely slow and deep, deadly serious, as if every word cost a thousand euros, perfume commercial"
- },
- {
-  "key": "7deffcb7db070fbc",
-  "who": "V",
-  "text": "Boogie boarding.",
-  "speed": 0.782,
-  "feel": 0.3,
-  "act": "the same deep perfume commercial voice, slow, deadly serious, one tiny hesitation before the first word"
- },
- {
-  "key": "9d0ecf386349ce4d",
-  "who": "V",
-  "text": "Nineteen ninety-nine.",
-  "speed": 0.8075,
-  "feel": 0.3,
-  "act": "the same deep perfume commercial voice, slow, deadly serious, naming the price as if it were a secret"
- },
- {
   "key": "de1ecb3d153ba771",
   "who": "T",
   "text": "Is there a space?",
@@ -126,5 +70,37 @@
   "speed": 0.98,
   "feel": 0.45,
   "act": "tender, sincere, a little nervous, quiet, across a table"
+ },
+ {
+  "key": "6e9c23e73f8a6264",
+  "who": "T",
+  "text": "Freedom.",
+  "speed": 0.9,
+  "feel": 0.35,
+  "act": "whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious"
+ },
+ {
+  "key": "dceeff5c39b04b85",
+  "who": "T",
+  "text": "Just me. And the ocean.",
+  "speed": 0.92,
+  "feel": 0.35,
+  "act": "whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious"
+ },
+ {
+  "key": "1c5a9f435a67b5e6",
+  "who": "T",
+  "text": "Living in the moment.",
+  "speed": 0.92,
+  "feel": 0.35,
+  "act": "whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious"
+ },
+ {
+  "key": "0e5218a14ecc6c7b",
+  "who": "T",
+  "text": "The perfect wave.",
+  "speed": 0.9,
+  "feel": 0.35,
+  "act": "whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious"
  }
 ]
