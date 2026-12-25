@@ -88,3 +88,4 @@
 - 25 Dec, 13:41: "What about agent reach (gut hub extension) to access the library from Instagram" -> no: reads only (INDEPENDENT.md)
 - 25 Dec, 13:44: "Membership end on Jan 10" (Upload-Post) -> dates in INDEPENDENT.md
 - 25 Dec, 13:45: "Is there an alternative to tiktok and Insta library where we can view and use trending songs for those platforms?" -> INDEPENDENT.md, songs
+- 25 Dec, 13:56: "Can you just download from SoundCloud? What do you need for an API?" -> INDEPENDENT.md, songs

@@ -49,3 +49,4 @@ The song goes INTO the film, so all three platforms are the same.
 - **Lickd:** real chart songs from 8 dollars each, made for YouTube; sources disagree about Instagram and TikTok. Not for us.
 - **To look only:** vidIQ trending sounds (10 credits). TikTok's public Creative Center shows no songs any more without a login (checked 25 Dec).
 - **Real chart songs:** only by hand in the app, film without music.
+- **SoundCloud** (asked 25 Dec, 13:56): an API key needs a paid Artist Pro account (since May 2026), and the API terms forbid saving songs; music in a video needs the artist's licence anyway. Possible without API: filter "To use commercially", he downloads by the artist's own button, sends file and link, we check the licence (CC BY or CC0). Little there: "brazilian funk instrumental chill" of the past year gave no result.
