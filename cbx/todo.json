@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "key": "8417416af0b44f8c",
+  "who": "T",
+  "text": "Gary! Nice sponge!",
+  "speed": 1.02,
+  "feel": 0.7,
+  "act": "shouting happily across a wave to his friend, mocking and laughing at him, hugely amused by himself, quick, every word clear, a long open O in the last word"
+ },
+ {
+  "key": "05cccd41aa0f0d10",
+  "who": "T",
+  "text": "Hey Gary! Nice sponge, mate!",
+  "speed": 1.02,
+  "feel": 0.75,
+  "act": "cocky surfer teasing his friend across the water, grinning, bursting with laughter, quick and clear"
+ },
+ {
+  "key": "083f63ab38e9debe",
+  "who": "G",
+  "text": "Nice board.",
+  "speed": 0.94,
+  "feel": 0.2,
+  "act": "bone dry, flat, completely unimpressed, with a tiny quiet satisfaction, slow and clear"
+ },
+ {
+  "key": "bbeac6d7489c8652",
+  "who": "G",
+  "text": "Nice board.",
+  "speed": 0.9,
+  "feel": 0.15,
+  "act": "deadpan, low, taking all the time in the world, as if he were commenting on the weather, clear"
+ }
+]
