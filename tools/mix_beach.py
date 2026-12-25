@@ -39,7 +39,7 @@ r = np.clip((q - U - .15) / .5, 0, 1) ** 1.4 * np.exp(-np.clip(q - U - .75, 0, 9
 for c, pan in ((0, -.35), (1, .35)): y = nz(n); put(S[4], nrm(bp(y, 90, 900)) * r, .085, pan); put(S[4], nrm(bp(y, 1200, 6500)) * r ** 1.5, .040, pan)
 for k in range(3): splash(S[4] + .46 + k * .30, .05, .45, .10, 700, 2600)   # he pats the water: is it this one?
 # he paddles, Dale paddles. He stops, Dale stops. He paddles faster, Dale paddles faster
-for a, b, z, vol, pan, f in ((0, 1.05, .315, .115, -.1, 1.), (.12, 1.24, .315, .085, -.45, .8), (2.02, 3.7, .235, .15, .3, 1.), (2.18, 3.7, .235, .12, -.2, .8)):
+for a, b, z, vol, pan, f in ((0, 1.05, .315, .115, -.1, 1.), (.12, 1.24, .315, .085, -.45, .8), (2.02, 3.35, .235, .15, .3, 1.), (2.18, 3.35, .235, .12, -.2, .8)):
     for k in range(int((b - a) / z)): splash(S[5] + a + k * z, vol, pan, .24, 380 * f, 3400 * f)
 bonk(S[6] + .34, .62, .3, 1.02)
 # one after the other
