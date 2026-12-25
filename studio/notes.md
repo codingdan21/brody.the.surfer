@@ -1,3 +1,8 @@
+## TONIGHT, 25 Dec (Daniel, 20:52: "Produce for tonight. Upload it at 23 pm if the other video from today is bad"). This replaces the older note below
+- The film for 23:00 is **m-empty-beach** ("Two miles of empty beach"), NOT m-in-my-dreams. Sent to him 21:15.
+- 22:45: read Gary's numbers. Below 1,500 Instagram views: at 22:58 `postnow.yml` with film=m-empty-beach (Instagram + TikTok). 1,500 or more: nothing tonight, m-empty-beach on Sat 26 Dec on Instagram instead of m-spots-short, everything else a day later.
+- Plan: m-in-my-dreams Mon 28 Dec on Instagram/TikTok and YouTube; m-empty-beach on YouTube Sat 26 Dec.
+
 ## Tonight, 25 Dec: decision at 22:45 (Daniel, 16:19: "Upload another story (the one you produce tonight) tonight at 23:00 pm if the boogie boarding clip didn't land")
 - Gary's edit went online 15:14 on Instagram and TikTok. **Landed = at least 1,500 Instagram views at 22:45** (our normal start after about 7 to 9 hours: Dude 1,309 after 9.4 h, Size S 1,763 after 3.3 h). TikTok does not count, it is too small still.
 - Below 1,500: `postnow.yml` with film m-in-my-dreams at 22:58, so it is online about 23:00 on both. Take it out of `parked`, put it in the YouTube plan for a later day. 26 Dec stays m-spots-short.
