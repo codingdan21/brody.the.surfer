@@ -20,7 +20,7 @@ Already connected to all three accounts, posting costs no credits, up to a year 
 | First comment (Gary's jokes) | automatic | by hand in the app |
 | Song from TikTok's library | yes | no: the song has to be in the film |
 | Song from Instagram's library | no | no |
-| Numbers every day | yes | YouTube free with our own key; Instagram and TikTok cost credits (10 per look) |
+| Numbers every day | yes | YouTube free with our own key; Instagram and TikTok cost credits (5 per look, 20 free ones a day) |
 | Trial reels | yes | yes |
 
 Not tested yet: a real post to TikTok through vidIQ (Instagram and YouTube worked with the tax film on 23 Dec).

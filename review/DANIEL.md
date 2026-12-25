@@ -93,3 +93,6 @@
 - 25 Dec, 14:01, after seeing the secret spot film again with the question about Sunday's TikTok through vidIQ: "It's good" -> scheduled
 - 25 Dec, 14:01: "But tonight the garry edit should be posted please" -> TikTok 19:00, as planned
 - 25 Dec, 14:37, on two different films tonight: "Noo, Instagram and tiktok always the same videos" -> Gary on both tonight, "only for kids" on both on 1 Jan. NO exceptions any more, also not when a song works on one platform only
+- 25 Dec, 14:39: "Take a song that is more like garry" and "I don't want to choose, you choose" -> harinezumi (waera, NCS, 94 bpm), the same file on Instagram and TikTok
+- 25 Dec, 14:46: "Do research on videos that are from very new channels but got instantly maaaaany views (talking millions, thousands). Learn from them" -> studio/research-new-channels.md, new series "Nice sponge, Gary."
+- 25 Dec, 14:52: "Why is our vidiq credits getting used up? What do we need them for?"

@@ -1,3 +1,8 @@
+## 2026-12-25, 15:00: new channels that exploded, and what we do now
+- Read studio/research-new-channels.md. The strongest finding: one channel, one duel format repeated 27 times, middle value 415,000 views against 34,000 for its single jokes.
+- **For Monday's round, first place: "Nice sponge, Gary." (studio/brief-nice-sponge.md), films 1 to 3 at once**; the toaster second. The consultant may change the jokes, not the repetition: that is the test.
+- vidIQ credits (owner asked, 14:52: "Why is our vidiq credits getting used up?"): only for looking things up, posting is free. Claim the 20 free ones every day we work (vidiq_daily_credits_claim), never below 20 without asking him.
+
 ## 2026-12-25, 13:55: Upload-Post stays, the way out is ready (owner, 13:34)
 - "We can keep upload post for now since we pay for a membership there." So the proposal of 13:40 below is off, the autopilot stays as it is.
 - INDEPENDENT.md, vidiq.py, config.json `route`: switch per platform, rehearsed, nothing posted. The vidIQ draft b0924dc5 is a test (text "TEST ONLY", no date): never publish it.

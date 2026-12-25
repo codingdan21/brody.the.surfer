@@ -177,9 +177,7 @@
   "time": "19:00",
   "min_age_days": 2,
   "season_end": "2026-12-26",
-  "plan": {
-   "2026-12-25": "m-gary-edit"
-  },
+  "plan": {},
   "same_as_instagram": true,
   "same_note": "25 Dec 2026, 12:38, Daniel: TikTok and Instagram should all be the same. plan.instagram decides for both; tiktok.plan is only for exceptions."
  },
