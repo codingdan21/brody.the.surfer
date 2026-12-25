@@ -1,172 +1,138 @@
 [
  {
-  "who": "G",
-  "text": "Two people. Must be a good spot.",
+  "who": "Z",
+  "text": "Where are we going?",
   "own_voice": true,
   "before": [
    1.0,
-   "Two people must be a good spot.",
-   75,
-   3.33
+   "Where are we going?",
+   198,
+   1.02
   ],
   "after": [
-   1.0,
-   "Two people must be a good spot.",
-   81,
-   3.33
+   0.901,
+   "Where are we going?",
+   233,
+   0.96
   ]
  },
  {
-  "who": "G",
-  "text": "Two people. Must be a good spot.",
+  "who": "T",
+  "text": "Stop following me.",
   "own_voice": true,
   "before": [
    1.0,
-   "Two people must be a good spot.",
-   127,
-   3.36
+   "Stop following me!",
+   104,
+   1.28
   ],
   "after": [
    1.0,
-   "Two people must be a good spot.",
-   101,
-   3.33
+   "stop following me",
+   110,
+   1.25
   ]
  },
  {
-  "who": "L",
-  "text": "Three people. Must be a good spot.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Three people. Must be a good spot.",
-   279,
-   1.98
-  ],
-  "after": [
-   0.918,
-   "Three people. Must be a good spot.",
-   364,
-   1.98
-  ]
- },
- {
-  "who": "L",
-  "text": "Three people. Must be a good spot.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Three people must be a good spot.",
-   251,
-   2.5
-  ],
-  "after": [
-   1.0,
-   "Three people! Must be a good spot.",
-   284,
-   2.46
-  ]
- },
- {
-  "who": "I",
-  "text": "Four people.",
-  "own_voice": true,
-  "before": [
-   0.947,
-   "For people.",
-   92,
-   1.06
-  ],
-  "after": [
-   0.947,
-   "for people.",
-   113,
-   0.99
-  ]
- },
- {
-  "who": "I",
-  "text": "Four people. Must be a good spot.",
+  "who": "T",
+  "text": "Stop following me.",
   "own_voice": false,
   "before": [
    1.0,
-   "Four people must be a good spot.",
-   126,
-   2.46
+   "Stop following me.",
+   187,
+   1.12
   ],
   "after": [
-   0.824,
-   "For approval, must be a good spot.",
-   130,
-   2.46
+   0.874,
+   "Stop following me.",
+   84,
+   1.22
   ]
  },
  {
-  "who": "H",
-  "text": "Morning. Is this seat taken?",
+  "who": "T",
+  "text": "That's following.",
   "own_voice": true,
   "before": [
    1.0,
-   "Morning. Is this seat taken?",
-   204,
-   1.95
+   "That's following.",
+   123,
+   0.99
   ],
   "after": [
-   0.93,
-   "Morning, is the seat taken?",
-   224,
-   1.95
+   1.0,
+   "That's following.",
+   121,
+   0.93
   ]
  },
  {
-  "who": "H",
-  "text": "Hi. Is this seat taken?",
+  "who": "T",
+  "text": "That's also following.",
   "own_voice": true,
   "before": [
-   1.0,
-   "Hi! Is this seat taken?",
-   246,
-   1.79
+   0.947,
+   "Ah, that's also following.",
+   121,
+   1.89
   ],
   "after": [
-   0.909,
-   "Hi, is the seat taken?",
-   226,
-   1.79
+   0.947,
+   "Ah, that's also following.",
+   119,
+   1.82
   ]
  },
  {
-  "who": "Z",
-  "text": "There's two miles of beach.",
+  "who": "T",
+  "text": "That's also following.",
   "own_voice": true,
   "before": [
-   1.0,
-   "There's two miles of beach.",
-   168,
-   1.73
+   0.985,
+   "That's also following.",
+   94,
+   1.47
   ],
   "after": [
    1.0,
-   "There's two miles of beach.",
-   176,
-   1.73
+   "That's also following.",
+   111,
+   1.44
   ]
  },
  {
-  "who": "Z",
-  "text": "There's two miles of beach.",
+  "who": "T",
+  "text": "Still following!",
+  "own_voice": true,
+  "before": [
+   0.65,
+   "STILL FOLLOWING!",
+   317,
+   1.06
+  ],
+  "after": [
+   0.993,
+   "STILL FOLLOWING",
+   202,
+   1.06
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Still following.",
   "own_voice": true,
   "before": [
    1.0,
-   "There's two miles of beach.",
-   118,
-   1.7
+   "still following.",
+   142,
+   1.31
   ],
   "after": [
-   1.0,
-   "There's two miles of beach.",
-   165,
-   1.7
+   0.895,
+   "still following.",
+   235,
+   1.22
   ]
  }
 ]
