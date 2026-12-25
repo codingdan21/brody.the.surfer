@@ -32,7 +32,7 @@ def wind(at, d, vol):   # high above the beach: only wind, comes up with the cam
 def arrive(at, pan, vol=.62, f=1., k0=5):
     for k in range(k0): splash(at - .9 + k * .18, .05 + .025 * k, pan * (1.6 - .15 * k) if abs(pan) < .6 else pan)
     bonk(at, vol, pan, f)
-arrive(S[0] + .95, .2); wind(S[1], S[2] - S[1], .030); bonk(S[3] + .25, .40, .1, .97)
+arrive(S[0] + .45, .2); wind(S[1], S[2] - S[1], .030); bonk(S[3] + .25, .40, .1, .97)
 # the wave: it lifts them without a sound, then it opens and runs away towards the beach
 n = int(5.2 * sr); q = np.arange(n) / sr; U = 1.45; e = np.exp(-((q - U) / .42) ** 2) * .5; put(S[4], nrm(lp(nz(n), 170)) * e, .16)
 r = np.clip((q - U - .15) / .5, 0, 1) ** 1.4 * np.exp(-np.clip(q - U - .75, 0, 9) * 1.25)
