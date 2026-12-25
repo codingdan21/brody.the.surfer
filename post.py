@@ -173,16 +173,19 @@ def tiktok_day(done, today, dry):
         if (today.date() - dt.date.fromisoformat(day_of(d, "instagram"))).days < tk.get("min_age_days", 2) or not (ROOT / "fertig" / f"{n}.json").exists():
             continue
         pool.append(d)
-    want = tk.get("plan", {}).get(today.date().isoformat())
+    day = today.date().isoformat(); same = tk.get("same_as_instagram") and day in CFG.get("plan", {}).get("instagram", {})
+    want = tk.get("plan", {}).get(day) or (CFG["plan"]["instagram"][day] if same else None)   # Daniel, 25 Dec: TikTok and Instagram get the same film on the same day
     if want and (any(d["name"] == want and (d.get("tiktok") or day_of(d, "tiktok")) for d in done) or not (ROOT / "fertig" / f"{want}.json").exists()):
         want = None
+        if same:
+            return print("TikTok: today's Instagram film is there already.")
     if not pool and not want:
         return print("TikTok: no proven film waiting.")
     pool.sort(key=lambda d: tiktok_views(d["name"]), reverse=True)
     best = pool[0] if pool else None
     if want:  # a day Daniel decided himself (config.json, tiktok.plan)
         best = next((d for d in done if d["name"] == want), None) or {"name": want, "date": today.date().isoformat(), "request_id": None, "platforms": [], "cta": posts().get(want, {}).get("cta", "none")}
-    h, m = map(int, tk.get("time", "19:00").split(":"))
+    h, m = map(int, (CFG["calendar"].get(today.strftime("%a"), ["", "20:00"])[1] if same and day not in tk.get("plan", {}) else tk.get("time", "19:00")).split(":"))
     when = max(today.replace(hour=h, minute=m, second=0, microsecond=0), today + dt.timedelta(minutes=15))
     print(f"TikTok {when:%d.%m. %H:%M}: {best['name']} ({tiktok_views(best['name'])[0]} Instagram views)")
     if dry:

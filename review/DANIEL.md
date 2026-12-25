@@ -81,3 +81,4 @@
 - 11:44: "Also can you download songs that are going viral on tiktok? What extension do you need to use the library there"
 - 11:49, on the coffee film: "Why you think this will be most viral one?"
 - 11:50: "Upload Gary's edit with a song from tiktok tonight. Or the boogy board video on Instagram. For YouTube, upload a story"
+- 25 Dec, 12:38: "Can we upload the Gary's edit with the tik Tok song on Instagram? Tiktok and Instagram should all be the same" and 12:39: "Why does tik Tok work and Instagram not, what did you use for accessing the tiktok library"

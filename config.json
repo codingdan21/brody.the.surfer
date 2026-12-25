@@ -173,9 +173,10 @@
   "min_age_days": 2,
   "season_end": "2026-12-26",
   "plan": {
-   "2026-12-25": "m-gary-edit",
-   "2026-12-26": "m-dear-santa"
-  }
+   "2026-12-25": "m-gary-edit"
+  },
+  "same_as_instagram": true,
+  "same_note": "25 Dec 2026, 12:38, Daniel: TikTok and Instagram should all be the same. plan.instagram decides for both; tiktok.plan is only for exceptions."
  },
  "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec.",
  "plan_note": "25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube.",
