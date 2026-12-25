@@ -1,3 +1,9 @@
+## State, 25 Dec 2026, 15:40
+- Gary's edit (m-gary-edit, harinezumi) online since 15:14 on Instagram and TikTok (posted early on Daniel's word with the new `postnow.yml`, input film; cancels what waits, never posts twice). YouTube tonight 21:00: m-parents.
+- **m-nice-sponge is off** (too crazy, not relatable). Its wave and tools live on in the next film.
+- **m-in-my-dreams** ("Surfing in my dreams / Surfing in real life", nr 134): new series, golden dream against dead dry truth. Sound: tools/mix_dreams.py (Montagem Toma drops on the cut to Gary). If it works, same title, next ones: surf trip, new board, wetsuit, surf camp, surfing with my girlfriend.
+- Never push cbx/todo.json while a voice run is going (25 Dec: 16 takes lost; the workflow now keeps them).
+
 ## 2026-12-25, 15:00: new channels that exploded, and what we do now
 - Read studio/research-new-channels.md. The strongest finding: one channel, one duel format repeated 27 times, middle value 415,000 views against 34,000 for its single jokes.
 - **For Monday's round, first place: "Nice sponge, Gary." (studio/brief-nice-sponge.md), films 1 to 3 at once**; the toaster second. The consultant may change the jokes, not the repetition: that is the test.

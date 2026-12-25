@@ -96,6 +96,9 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
    Goal for every film: at most 23 % swiped. The bet names the swipe rate first. Before filming: put the first frame beside studio/openings.png; does it look like the left or like the right half?
 0e. **One open question per film (owner's reel of 25 Dec, studio/style-story-loop.md):** after 3 seconds the viewer asks himself something, twice it looks like the answer and isn't, the answer comes in the last quarter and opens the question of the first picture again. Best tool: one odd object in frame 1 that nobody explains. A test over the next four new films against the ones without it (swiped away, plays per person, comments).
 0f. **Repeat what works (research of 25 Dec, studio/research-new-channels.md):** a format gets the same title, the same first sentence and the same skeleton at least five times before we judge it. Every week at least one film of a running series, next to the single ideas. And one line on the picture from the first frame that says who is meant.
+0g. **Relatable first (Daniel, 25 Dec 15:03).** Every scene of a normal film can really happen to a surfer. Push it one step, not ten. No magic, no freezing seas, no monsters. Test: does somebody who surfs say "that is me" at every single cut? Wild pictures only when the feeling under them is one everybody knows (Gary's calm).
+0h. **Dead dry (Daniel, 25 Dec 15:07).** Naive question, answer in three to five words, then silence. Nobody explains, nobody laughs, nobody shouts. "Is there a space?" "There was. In 1998."
+
 1. **Simple story, deep jokes.** One person wants one thing. Words are dry, pictures take the words literally, a small background story is never mentioned.
 2. **A normal situation times ten, three times,** until it is impossible and everybody stays serious.
 3. **Every third joke is a picture.** Works without sound.

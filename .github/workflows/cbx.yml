@@ -28,4 +28,6 @@ jobs:
       - run: |
           git config user.name "brody studio"; git config user.email "studio@users.noreply.github.com"
           git add cbx; git commit -m "Voices: new takes" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q || { git checkout --ours cbx/todo.json; git add cbx/todo.json; GIT_EDITOR=true git rebase --continue; }  # new lines were ordered while we rendered: keep the newer order list, never lose the takes
+            git push -q && exit 0; sleep 5; done; exit 1

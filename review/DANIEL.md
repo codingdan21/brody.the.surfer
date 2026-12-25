@@ -96,3 +96,9 @@
 - 25 Dec, 14:39: "Take a song that is more like garry" and "I don't want to choose, you choose" -> harinezumi (waera, NCS, 94 bpm), the same file on Instagram and TikTok
 - 25 Dec, 14:46: "Do research on videos that are from very new channels but got instantly maaaaany views (talking millions, thousands). Learn from them" -> studio/research-new-channels.md, new series "Nice sponge, Gary."
 - 25 Dec, 14:52: "Why is our vidiq credits getting used up? What do we need them for?"
+- 25 Dec, 14:52 "Can we use other tools to look things up?" 14:53 "Prudce one viral hit"
+- 25 Dec, 15:03 (about "Nice sponge, Gary", the frozen sea, and the Christmas film): **"Those videos get too crazy ... they aren't relatable anymore."** -> the frozen-sea film is off.
+- 25 Dec, 15:05: **"What is a surfers dream, what people do boogie boarding. What's the promise and marketing of surfing? Use that and show reality or make jokes about the whole surfer life kinda."**
+- 25 Dec, 15:06 "Great, garrys video is awesome" (How life feels as a boogie boarder, with harinezumi). 15:10 "Upload garry edit now" -> online 15:14 on both.
+- 25 Dec, 15:07: **"with that idea, built in dead dry humour like bau.ronny"**
+- 25 Dec, 15:26: **"Don't say surfing advertisement: something more relatable, like on Instagram, or expectations or what you dream at night"** -> "Surfing in my dreams / Surfing in real life".
