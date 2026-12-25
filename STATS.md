@@ -1,6 +1,6 @@
 # How the films are doing (25 Dec 2026)
 
-**instagram**: followers 3, views 36764.0, reach 24633.0, shares 25.0, saves 14.0  
+**instagram**: followers 3, views 36926.0, reach 24782.0, shares 25.0, saves 14.0  
 **youtube**: followers 9, reach 0, shares 0, saves 0, average_view_duration_seconds 10  
 **tiktok**: followers 0, reach 341, shares 0  
 
@@ -10,7 +10,7 @@
 | ransom | story | 59 s | 2026-12-16 | instagram | 2029 | 2027 | 38 | 0 | 0 | 2 | 0.0 | 26.3 | 26 s (44 %) | 1.37 |
 | shark | story | 49 s | 2026-12-17 | youtube | 1392 | 1391 | 9 | 1 | 0 |  | 0.0 |  | 21 s (43 %) |  |
 | shark | story | 49 s | 2026-12-17 | instagram | 1981 | 1980 | 41 | 1 | 2 | 0 | 1.0 | 23.7 | 23 s (48 %) | 1.42 |
-| m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3222 | 3222 | 38 | 1 | 2 | 0 | 0.6 | 26.7 | 11 s (92 %) | 1.75 |
+| m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3223 | 3222 | 38 | 1 | 2 | 0 | 0.6 | 26.8 | 11 s (92 %) | 1.75 |
 | m-other-beach | meme | 12 s | 2026-12-18 | youtube | 1919 | 1919 | 4 | 1 | 0 |  | 0.0 |  | 23 s (192 %) |  |
 | secret-spot | story | 44 s | 2026-12-18 | instagram | 1895 | 1895 | 30 | 1 | 0 | 0 | 0.0 | 25.9 | 20 s (45 %) | 1.38 |
 | secret-spot | story | 44 s | 2026-12-18 | youtube | 1363 | 1363 | 5 | 1 | 0 |  | 0.0 |  | 24 s (55 %) |  |
@@ -27,21 +27,21 @@
 | m-spots | story | 19 s | 2026-12-20 | tiktok | 257 |  | 2 | 1 | 0 |  | 0.0 |  | 7 s (35 %) | 1.00 |
 | m-this-big | meme | 23 s | 2026-12-21 | instagram | 1995 |  | 36 | 1 | 6 | 1 | 3.0 | 23.9 | 12 s (54 %) | 1.30 |
 | m-this-big | meme | 23 s | 2026-12-21 | youtube | 1234 |  | 5 | 1 | 0 |  | 0.0 |  | 13 s (57 %) |  |
-| m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2698 |  | 38 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
+| m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2699 |  | 38 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
 | m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1300 |  | 9 | 1 | 0 |  | 0.0 |  | 19 s (50 %) |  |
 | m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2192 |  | 22 | 1 | 0 | 0 | 0.0 | 20.7 | 20 s (46 %) | 1.26 |
 | m-tiny-ding | story | 43 s | 2026-12-22 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-tax | story | 74 s | 2026-12-23 | instagram | 2543 |  | 51 | 0 | 0 | 0 | 0.0 | 19.1 | 38 s (52 %) | 1.39 |
 | m-tax | story | 74 s | 2026-12-23 | youtube | 1400 |  | 29 | 0 |  |  | 0.0 |  |  |  |
 | m-wetsuit-s | story | 31 s | 2026-12-24 | youtube | 956 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
-| m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 2202 |  | 12 | 1 | 0 | 0 | 0.0 | 26.1 | 17 s (55 %) | 1.51 |
+| m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 2207 |  | 12 | 1 | 0 | 0 | 0.0 | 26.1 | 17 s (55 %) | 1.51 |
 | m-shark-scroll | meme | 18 s | 2026-12-24 | instagram | 1807 |  | 47 | 1 | 2 | 1 | 1.1 | 32.6 | 10 s (56 %) | 1.26 |
 | m-shark-scroll | meme | 18 s | 2026-12-24 | youtube | 1149 |  | 5 | 1 | 0 |  | 0.0 |  |  |  |
 | m-naughty-list | meme | 24 s | 2026-12-24 | youtube | 959 |  | 3 | 1 | 0 |  | 0.0 |  |  |  |
-| m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 274 |  | 3 | 1 | 0 | 1 | 0.0 | 48.1 | 10 s (41 %) | 1.27 |
+| m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 274 |  | 3 | 1 | 0 | 1 | 0.0 | 48.1 | 10 s (40 %) | 1.27 |
 | m-naughty-list | meme | 24 s | 2026-12-24 | tiktok | 74 |  | 1 | 1 | 0 |  | 0.0 |  | 3 s (12 %) |  |
-| m-gary-edit | meme | 26 s | 2026-12-25 | instagram | 0 |  | 0 | 1 | 0 | 0 |  | 0.0 |  |  |
-| m-gary-edit | meme | 26 s | 2026-12-25 | tiktok | 2 |  | 0 | 1 | 0 |  | 0.0 |  |  |  |
+| m-gary-edit | meme | 26 s | 2026-12-25 | instagram | 168 |  | 3 | 1 | 0 | 0 | 0.0 | 24.4 | 8 s (29 %) | 1.17 |
+| m-gary-edit | meme | 26 s | 2026-12-25 | tiktok | 42 |  | 2 | 1 | 0 |  | 0.0 |  | 4 s (16 %) |  |
 
 Plays per person above 1 = people watch it again or let it loop.
 
