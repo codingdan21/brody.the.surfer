@@ -103,3 +103,4 @@
 - 25 Dec, 15:07: **"with that idea, built in dead dry humour like bau.ronny"**
 - 25 Dec, 15:26: **"Don't say surfing advertisement: something more relatable, like on Instagram, or expectations or what you dream at night"** -> "Surfing in my dreams / Surfing in real life".
 - 25 Dec, 15:53 "How can we better reach our target audience?" 15:54: **"I feel like the videos you produce yourself are better than the ones made by GitHub. Please compare stats"** -> films are made in the workspace again, scene by scene. 16:09: sends the audience of "What it's like to surf" (96 % men, 18-34, USA and Australia; studio/numbers.md).
+- 25 Dec, 16:19: **"Upload another story (the one you produce tonight) tonight at 23:00 pm if the boogie boarding clip didn't land"** (the one = Surfing in my dreams / in real life, sent to him 16:17)
