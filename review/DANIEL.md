@@ -76,3 +76,4 @@
 - 00:10 "The garry edit has a weird song now. I liked the one before, or find another that fits better and creates a better vibe. You should think, oh being Garry is such a vibe dude"
 - 00:10 "Everybody pizza , no one understands if the teacher didn't get introduced as a ski teacher"
 - 25 Dec, 09:46, on "That one friend who thinks he nailed it": "I feel like ncs is mostly mosic people used for 2013 YouTube edits. It's not up to date anymore. Change the song and use more trendy ones"
+- 25 Dec, 10:18: "Can we just upload all three as test reels on Instagram?" (not possible under 200 followers) and 10:19: "Use the first then" = song 1, Feel Good Funk, for "thinks he nailed it"; answer to the question song 1 + dates 28 Dec sleeps, 30 Dec secret spot and long film, 3 Jan nailed it

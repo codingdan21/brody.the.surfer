@@ -1,3 +1,7 @@
+## 2026-12-25, 10:25: dates are set
+28 Dec 20:00 sleeps, 29 I also surf, 30 Dec 21:00 secret spot (Instagram, TikTok) + long surf school film (YouTube), 31 The Edit, 1 Jan coffee spots, 2 Jan Shark Vlog, 3 Jan nailed it with song 1 (Feel Good Funk), 4 Jan slang, 5 Jan cold spots. m-only-for-kids still has no word from him. The Naughty List: 256 views after a day, 49 % swiped, stays online, no re-upload.
+**Music test over the next films (he liked the idea of testing):** one style per film, compare swiped and watch time: 28 Dec calm with bass drop (harinezumi), 3 Jan Brazilian funk (Feel Good Funk), 27 Dec our own laid-back groove (Gary).
+
 ## 2026-12-25, 10:00: music has to sound like now
 - **OWNER, 09:46: NCS sounds like 2013 YouTube edits, use more trendy songs.** So no house, no dubstep, no melodic anything any more. vidIQ chart of 24 Dec: Brazilian funk (Imitadora Funk Slowed, Tseluy Funk, Jingle Bell Rock Brazil), slow piano (Chopin Nocturne No. 2) under comedy, sped-up saxophones.
 - **Three versions of "nailed it" sent for him to choose by ear:** 1 Feel Good Funk (124, March 2026; stored as fertig/), 2 Montagem Toma (130), 3 Mortals Funk Remix (115). 2 and 3 are only sped up or slowed down pictures: if he takes one, set BPM in the episode and film again. Mixes: tools/mix_friend.py.
