@@ -3,7 +3,8 @@
 import subprocess, sys, numpy as np
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
-ROOT = Path(__file__).resolve().parent.parent; OUT = Path("/tmp/sd"); OUT.mkdir(exist_ok=True); FREEZE, HOLD = 238, 50   # frame that stands still, for how many frames
+ROOT = Path(__file__).resolve().parent.parent; OUT = Path("/tmp/sd"); OUT.mkdir(exist_ok=True); PLAIN = "/tmp/ss/src.mp4"; FREEZE, HOLD = 238, 50   # PLAIN: m-secret-spot without its caption (git show 9fea936..: fertig/m-secret-spot.mp4 as filmed)
+#   # frame that stands still, for how many frames
 sh = lambda c: subprocess.run(c, shell=True, check=True, cwd=ROOT)
 def font(size): return ImageFont.truetype(str(ROOT / "fonts" / "Poppins-Bold.ttf"), size)
 def tag():
@@ -14,13 +15,17 @@ def bell():
     sr = 48000; N = int(HOLD / 30 * sr); x = np.zeros(N); rng = np.random.default_rng(2)
     for t0, v in ((.0, 1), (.27, .7), (.54, .9), (.80, .6)):
         t = np.arange(int(.5 * sr)) / sr; s = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in ((587, .6, 9), (845, .7, 10), (1420, .3, 15), (2210, .18, 22))) + .12 * rng.normal(size=t.size) * np.exp(-t * 90); i = int(t0 * sr); n = min(len(s), N - i); x[i:i + n] += v * s[:n]
-    x *= .30 / np.abs(x).max(); f = int(.01 * sr); x[-f:] *= np.linspace(1, 0, f); from scipy.io import wavfile; wavfile.write(OUT / "bell.wav", sr, (np.stack([x, x], 1) * 32767).astype(np.int16))
+    x *= .55 / np.abs(x).max(); f = int(.01 * sr); x[-f:] *= np.linspace(1, 0, f); from scipy.io import wavfile; wavfile.write(OUT / "bell.wav", sr, (np.stack([x, x], 1) * 32767).astype(np.int16))
 def build(sec):
-    tag(); bell(); a = FREEZE / 30; F = "fertig/m-school-day.mp4" if not (OUT / "old.mp4").exists() else str(OUT / "old.mp4"); sh(f"[ -f {OUT}/old.mp4 ] || cp {F} {OUT}/old.mp4"); F = OUT / "old.mp4"; n = round(sec * 30)
-    pre = f"-t {n / 30} -i fertig/m-secret-spot.mp4" if n else "-f lavfi -t 0.0333 -i color=black:s=1080x1920:r=30"
-    v = f"[1:v]trim=end_frame={FREEZE},setpts=PTS-STARTPTS[a];[1:v]trim=start_frame={FREEZE}:end_frame={FREEZE + 1},setpts=PTS-STARTPTS,loop={HOLD - 1}:1:0,setpts=N/30/TB[f0];[f0][2:v]overlay=0:0[f];[1:v]trim=start_frame={FREEZE},setpts=PTS-STARTPTS[b]"
-    s = f"[1:a]atrim=end={a},asetpts=PTS-STARTPTS[aa];[3:a]aresample=48000[ab];[1:a]atrim=start={a},asetpts=PTS-STARTPTS[ac]"
-    head = "[0:v]setpts=PTS-STARTPTS,fps=30[p];[0:a]aresample=48000,asetpts=PTS-STARTPTS[pa];" if n else ""; g = head + v + ";" + s + (";[p][pa][a][aa][f][ab][b][ac]concat=n=4:v=1:a=1[v][s]" if n else ";[a][aa][f][ab][b][ac]concat=n=3:v=1:a=1[v][s]")
-    sh(f'ffmpeg -y -loglevel error {pre} -i {F} -i {OUT}/tag.png -i {OUT}/bell.wav -filter_complex "{g}" -map "[v]" -map "[s]" -r 30 -c:v libx264 -crf 19 -preset fast -pix_fmt yuv420p -c:a aac -b:a 256k -movflags +faststart {OUT}/out.mp4')
+    """Piece by piece (one big filter ran out of memory): beach, bus, freeze frame with name tag, the rest. Sound is put together on its own."""
+    tag(); bell(); sh(f"[ -f {OUT}/old.mp4 ] || cp fertig/m-school-day.mp4 {OUT}/old.mp4"); F = OUT / "old.mp4"; n = round(sec * 30); a = FREEZE / 30; E = "-an -r 30 -c:v libx264 -crf 21 -preset fast -pix_fmt yuv420p -video_track_timescale 30000"
+    sh(f"ffmpeg -y -loglevel error -i {F} -frames:v {FREEZE} {E} {OUT}/2.mp4"); sh(f"ffmpeg -y -loglevel error -i {F} -vf \"select='eq(n,{FREEZE})'\" -vsync 0 -frames:v 1 {OUT}/f.png"); sh(f'ffmpeg -y -loglevel error -framerate 30 -loop 1 -i {OUT}/f.png -i {OUT}/tag.png -filter_complex "[0][1]overlay=0:0" -frames:v {HOLD} {E} {OUT}/3.mp4')
+    sh(f"ffmpeg -y -loglevel error -i {F} -vf \"select='gte(n,{FREEZE})',setpts=N/30/TB\" {E} {OUT}/4.mp4"); parts = ["2.mp4", "3.mp4", "4.mp4"]
+    if n: sh(f"ffmpeg -y -loglevel error -i {PLAIN} -frames:v {n} {E} {OUT}/1.mp4"); parts.insert(0, "1.mp4")
+    (OUT / "l.txt").write_text("".join(f"file '{OUT}/{p}'\n" for p in parts)); from scipy.io import wavfile
+    def wav(f): sh(f"ffmpeg -y -loglevel error -i {f} -ac 2 -ar 48000 {OUT}/w.wav"); return wavfile.read(OUT / "w.wav")[1]
+    y, c = wav(F), int(a * 48000); snd = [y[:c], wavfile.read(OUT / "bell.wav")[1][:HOLD * 1600], y[c:]]
+    if n: p = wav(PLAIN)[:n * 1600].astype(float); p[-480:] *= np.linspace(1, 0, 480)[:, None]; snd.insert(0, p.astype(np.int16))
+    wavfile.write(OUT / "s.wav", 48000, np.concatenate(snd)); sh(f"ffmpeg -y -loglevel error -f concat -safe 0 -i {OUT}/l.txt -i {OUT}/s.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart {OUT}/out.mp4")
 if sys.argv[1] == "tag": tag(); sh(f"ffmpeg -y -loglevel error -i fertig/m-school-day.mp4 -i {OUT}/tag.png -filter_complex \"[0:v]select='eq(n,{FREEZE})'[a];[a][1:v]overlay=0:0,scale=540:-1\" -vsync 0 -frames:v 1 {OUT}/tag_on.png")
 else: build(float(sys.argv[2]))

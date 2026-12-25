@@ -69,3 +69,9 @@
 - 24 Dec, 13:13: "Don't upload anything else today. We uploaded too much. Should i remove one, delete it and upload later. Will that help with getting more views / clip?"
 - 24 Dec, 22:57: "Now we have tokens again. Do we need to work on anything? Feel free to use them a lot for whatever you think is most important right now"
 - 24 Dec, 22:58: "If it's too early to act, it's okay. But you can also come up with better tools, new strategies, video ideas that might land viral. I also thought, video that you watch and think, hey this reminds me of my friend cause he is also like this, might get more shares"
+
+## 24/25 December 2026, night
+- 23:28 "One new thing: can you upload test reels? Then we could upload different versions and see what works best for us?"
+- 23:31 "The insta version builds up to a busy crowd. But I am not sure what this should create for reaction? Also start first from a view where you don't see nobody: we got the whole beach for the two of us..."
+- 00:10 "The garry edit has a weird song now. I liked the one before, or find another that fits better and creates a better vibe. You should think, oh being Garry is such a vibe dude"
+- 00:10 "Everybody pizza , no one understands if the teacher didn't get introduced as a ski teacher"

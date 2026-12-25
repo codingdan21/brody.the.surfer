@@ -156,18 +156,19 @@
  "m-school-day": {
   "cta": "send",
   "instagram": {
-   "video": "studio/clips/m-school-day-clip.mp4",
-   "text": "“There's still room.” “Standing room.” Send this to whoever told you it would be empty. 🚌",
-   "comment": "What level are you? (Gary: sea level.)"
+   "video": "fertig/m-secret-spot.mp4",
+   "text": "Send this to the friend who posted it. 📍",
+   "comment": "It has a car park now. (Gary)"
   },
   "youtube": {
-   "title": "Surfing with Gary, day 1: nobody here today",
-   "text": "One quiet morning, one surf school, 4,002 beginners. 🚌",
+   "title": "Surfing with Gary, day 1: nobody knows this place",
+   "text": "One secret spot, one surf school, 4,002 beginners. 🚌",
    "comment": "Which one were you: the bus, the wave or the police? (Gary)"
   },
   "tiktok": {
-   "text": "“There's still room.” “Standing room.” 🚌",
-   "comment": "What level are you? (Gary: sea level.)"
+   "video": "fertig/m-secret-spot.mp4",
+   "text": "He only told his followers. All of them. 📍",
+   "comment": "It has a car park now. (Gary)"
   }
  },
  "m-friend-sleeps": {
