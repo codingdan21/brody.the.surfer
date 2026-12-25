@@ -42,6 +42,10 @@ A second German channel with the same trick (a craftsman in old video-game look,
 Picture of the problem in the first second -> naive sentence -> literal question -> worse answer -> a detail every surfer knows -> money -> one ritual -> the accuser is guilty -> end on the driest line. 25 to 35 seconds, one place, one object.
 
 ## Scripts
+### 0. "Two miles of empty beach." (filmed first; Daniel, 20:51: the humour is right, the rental is not every surfer's life)
+Test for a situation: does a surfer live it himself, in the water or on the way there? Rental, shop and school are the life of the staff: shelf.
+Dale paddles across an empty bay and sits down next to Brody. "Is this seat taken?" ... "There was nobody there." ... the perfect wave passes ... Gary: "Looked like something was going on." ... from above: one pile of fifteen surfers. "Sorry. This seat's taken."
+
 ### 1. "He rented a surfboard for one hour." (first to film: half a board on the counter explains itself)
 Rental hut, one counter. Half a surfboard lands on it.
 Dale: Real nice board. Thank you. / Gary: Where's the rest of it? / Dale: It was a little long. / Brody: What did you do? / Dale: I carried it down the stairs. / Gary: All of it? / Dale: Most of it. / Brody: So you never even got in the water? / Dale: Oh, no. It's cold. / Dale (phone, forty photos of one tiny scratch): Now, this scratch was already there. I took a photo. / Gary looks, for a long time: That's correct. / Dale: So do I get my deposit back? / Gary: Half. / Dale: That's fair. (leaves) / Brody: Who rents him a nine-foot board? / Gary turns the form round: Your signature. / Brody: He said he had experience. / Gary reads: Experience: Nebraska.
