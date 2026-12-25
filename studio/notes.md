@@ -1,3 +1,6 @@
+## 2026-12-25, 13:20: Instagram library still locked
+He reconnected Instagram, but through the Instagram login; capabilities are still publish, comments, messages, insights, no "audio" (workflow "Instagram songs", word "connection"). Meta's Audio API needs the **Facebook login** and a Facebook Page linked to the Instagram account. As soon as "audio" is in the list: search "dame tu querer", put instagram.music = {"id": ...} and video studio/clips/m-gary-tiktok.mp4 into posts.json for m-gary-edit (its beat grid fits from the start of the song too: first beat 0.04 s, bass comes in at 10.7 s), and tonight Gary goes to Instagram, "only for kids" moves to 26 Dec on both.
+
 ## 2026-12-25, 12:05: tonight, the owner's choice
 TikTok 19:00 Gary's edit (studio/clips/m-gary-tiktok.mp4, cut to 90 bpm, without music of its own) with **"Dame Tu Querer" by Ramon Chicharron** attached from TikTok's library (posts.json, tiktok.music). First time we do this: check afterwards that the song really plays and starts on the beat. Instagram 21:00 "only for kids", YouTube 21:00 Parents' evening. Santa on TikTok moves to 26 Dec; all other Instagram films one day later. How to find a song: workflow "Instagram songs" with "tt:GENRE" (list), "ttl:GENRE" (tempo, groove, loudness of the previews), "ttb:ID GENRE" (exact beat grid).
 

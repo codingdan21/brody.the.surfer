@@ -92,6 +92,8 @@ def build(ep, user, platforms):
             data.append((f"{p}_first_comment", o["comment"]))
         if p == "tiktok" and platforms == ["tiktok"] and o.get("music"):   # song from TikTok's Commercial Music Library (tt_audio.py, tt_beat.py), only there; the file has no music of its own then
             m = o["music"]; data += [("tiktok_music_id", m["id"]), ("tiktok_music_start", str(m["start"])), ("tiktok_music_end", str(m["end"])), ("tiktok_music_volume", str(m.get("volume", 100))), ("tiktok_original_sound_volume", str(m.get("original", 50)))]
+        if p == "instagram" and platforms == ["instagram"] and o.get("music"):   # song from Instagram's own library (ig_audio.py); it always plays from its beginning, no start point possible
+            m = o["music"]; data += [("instagram_audio_id", str(m["id"])), ("instagram_audio_volume", str(m.get("volume", 100))), ("instagram_video_volume", str(m.get("original", 50)))]
         if p == "instagram" and o.get("trial"):   # trial reel: strangers only (from 200 followers, see STUDIO.md). "auto" = shared with everyone if it does well within 72 h, anything else = we decide in the app
             data.append(("share_mode", "TRIAL_REELS_SHARE_TO_FOLLOWERS_IF_LIKED" if o["trial"] == "auto" else "TRIAL_REELS_DONT_SHARE_TO_FOLLOWERS"))
     return data
