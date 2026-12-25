@@ -126,7 +126,9 @@
    "instagram",
    "youtube"
   ],
-  "seconds": 38
+  "seconds": 38,
+  "tiktok": "2026-12-25",
+  "tiktok_request": "0a9f460fe0484299a9883563a30a0507"
  },
  {
   "name": "m-tiny-ding",
@@ -210,5 +212,31 @@
   "tiktok": "2026-12-24",
   "tiktok_request": "0b63cbb7c9374be9abdbb98b3c0fbd73",
   "removed": []
+ },
+ {
+  "name": "m-spots-short",
+  "date": "2026-12-25",
+  "request_id": "9629790418d345f0bb4bad5df448d866",
+  "platforms": [
+   "instagram"
+  ],
+  "seconds": null,
+  "cta": "profile",
+  "seconds_by": {
+   "instagram": null
+  }
+ },
+ {
+  "name": "m-parents",
+  "date": "2026-12-25",
+  "request_id": "734eeda29c134a2999c952a2a9e1507f",
+  "platforms": [
+   "youtube"
+  ],
+  "seconds": null,
+  "cta": "send",
+  "seconds_by": {
+   "youtube": null
+  }
  }
 ]
