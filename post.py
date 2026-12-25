@@ -18,6 +18,11 @@ DONE = ROOT / "posted.json"
 KEY = {"Authorization": f"Apikey {os.environ.get('UPLOAD_POST_KEY', '')}"}
 
 
+def route(p):
+    """Which way a platform takes: "upload-post" (this program), "vidiq" (Claude, see INDEPENDENT.md) or "off". config.json, route. Exactly one way per platform, so nothing goes out twice."""
+    return CFG.get("route", {}).get(p, "upload-post")
+
+
 def find_profile():
     """The Upload-Post profile that holds our Instagram account, whatever it is called."""
     r = requests.get(f"{API}/uploadposts/users", headers=KEY, timeout=60)
@@ -126,6 +131,9 @@ def seconds(file):
 
 
 def send(ep, data, file=None):
+    other = [p for k, p in data if k == "platform[]" and route(p) != "upload-post"]
+    if other:
+        sys.exit(f"{', '.join(other)} does not go through Upload-Post any more (config.json, route): nothing posted.")
     with (ROOT / (file or f"fertig/{ep['name']}.mp4")).open("rb") as f:
         r = requests.post(f"{API}/upload", headers=KEY, data=data, files={"video": (f"{ep['name']}.mp4", f, "video/mp4")}, timeout=900)
     print("Upload-Post answered:", r.status_code, r.text[:800])
@@ -156,6 +164,8 @@ def tiktok_day(done, today, dry):
     tk = CFG.get("tiktok", {})
     if tk.get("mode") != "best_first":
         return
+    if route("tiktok") != "upload-post":
+        return print(f"TikTok: goes out through {route('tiktok')}, not from here.")
     if tk.get("hold"):
         return print("TikTok: on hold (config.json).")
     if any(d.get("tiktok") == today.date().isoformat() for d in done):
@@ -229,7 +239,9 @@ def plan_day(done, today, dry):
         n = q.get(day)
         if not n:
             continue
-        if any(d["name"] == n and day_of(d, p) for d in done) or any(day_of(d, p) == day for d in done):
+        if route(p) != "upload-post":
+            print(f"{p} {today:%d.%m.}: {n} goes out through {route(p)}, not from here.")
+        elif any(d["name"] == n and day_of(d, p) for d in done) or any(day_of(d, p) == day for d in done):
             print(f"{p} {today:%d.%m.}: already handed over.")
         elif not (ROOT / "fertig" / f"{n}.json").exists() or blocked(n) or n in CFG.get("parked", []):
             print(f"{p} {today:%d.%m.}: {n} is not ready, nothing posted.")
@@ -305,6 +317,7 @@ def main(now, dry, ahead=0, film=None):
     if dry:
         return
     user, platforms = find_profile()
+    platforms = [p for p in platforms if route(p) == "upload-post"]
     if CFG.get("tiktok", {}).get("mode") == "best_first":
         platforms = [p for p in platforms if p != "tiktok"]  # TikTok only gets films that already proved themselves
     cuts, request_id, sent, more, by = videos(ep, platforms), None, [], [], {}

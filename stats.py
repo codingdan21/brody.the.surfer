@@ -38,7 +38,11 @@ def main(today=None):
                 if p not in found or (x.get("post_metrics") and not found[p].get("post_metrics")):
                     found[p] = x
         base = c
-        for p, x in (found or {q: {} for q in S.get(d["name"], {}) if d.get("vidiq")}).items():  # went out through vidIQ: the numbers agent writes them into stats.json
+        by_vidiq = {p for m in d.get("reposts", []) if m.get("vidiq") for p in m.get("platforms", [])} | ({"tiktok"} if d.get("tiktok_vidiq") else set())
+        for q in S.get(d["name"], {}):
+            if q not in found and (q in by_vidiq or d.get("vidiq")):
+                found[q] = {}
+        for p, x in found.items():  # went out through vidIQ: the numbers agent writes them into stats.json
             c = {**base, **({"seconds": d["seconds_by"][p]} if (d.get("seconds_by") or {}).get(p) else {})}
             on = day_of(d, p) or d["date"]; age = (today - dt.date.fromisoformat(on)).days  # the platforms may get a film on different days
             m = x.get("post_metrics") or {}

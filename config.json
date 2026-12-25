@@ -13,6 +13,11 @@
   "bluesky",
   "linkedin"
  ],
+ "route": {
+  "instagram": "upload-post",
+  "youtube": "upload-post",
+  "tiktok": "upload-post"
+ },
  "timezone": "Europe/Berlin",
  "calendar": {
   "Mon": [

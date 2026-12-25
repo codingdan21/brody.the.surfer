@@ -83,3 +83,6 @@
 - 11:50: "Upload Gary's edit with a song from tiktok tonight. Or the boogy board video on Instagram. For YouTube, upload a story"
 - 25 Dec, 12:38: "Can we upload the Gary's edit with the tik Tok song on Instagram? Tiktok and Instagram should all be the same" and 12:39: "Why does tik Tok work and Instagram not, what did you use for accessing the tiktok library"
 - 25 Dec, 13:27: "This is all too complicated. I want a direct API to Instagram via a connection to Claude. We are way too depending on upload post. It literally also makes a connector to Instagram"
+- 25 Dec, 13:34: "We can keep upload post for now since we pay for a membership there. But please work on a way to be independent of upload post for the future"
+- 25 Dec, 13:36, with a teaching reel about storytelling (stakes, big question, head fake, re-hook): "Can you watch this video and learn from it for our videos?" -> studio/style-story-loop.md, rule 0e
+- 25 Dec, 13:41: "What about agent reach (gut hub extension) to access the library from Instagram" -> no: reads only (INDEPENDENT.md)

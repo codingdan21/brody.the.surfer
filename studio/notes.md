@@ -1,3 +1,9 @@
+## 2026-12-25, 13:55: Upload-Post stays, the way out is ready (owner, 13:34)
+- "We can keep upload post for now since we pay for a membership there." So the proposal of 13:40 below is off, the autopilot stays as it is.
+- INDEPENDENT.md, vidiq.py, config.json `route`: switch per platform, rehearsed, nothing posted. The vidIQ draft b0924dc5 is a test (text "TEST ONLY", no date): never publish it.
+- Agent Reach (his question, 13:41) cannot do it: reads only, no songs.
+- His reel on storytelling: studio/style-story-loop.md, STUDIO.md 0e. **For Monday's round: "Why did he bring a toaster?"** (friend series, first film with one open question).
+
 ## 2026-12-25, 13:40: away from Upload-Post (owner, 13:27: "too complicated. I want a direct API to Instagram via a connection to Claude. We are way too depending on upload post")
 - **vidIQ already is that connection** (Instagram, TikTok, YouTube all canPublish on 25 Dec; the tax film went out through it; posting costs 0 credits; publishAt up to a year ahead; trial reels possible). Missing there: first comments, songs from the TikTok or Instagram library.
 - Composio (his new connector) uses the Instagram Login as well: no song library either. Meta: audio needs the Facebook Login or the newer "Unified Login"; no connector gets round that.

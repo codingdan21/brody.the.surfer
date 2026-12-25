@@ -94,6 +94,7 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
    - **One bright, simple picture**: one or two figures, plain sky or sea behind. No night, no snow, no lights, no crowd in the first two seconds. Spectacle comes after second 3.
    - **Something already happens, and the first word comes by 0.4 s** (or the song starts at once and loud enough).
    Goal for every film: at most 23 % swiped. The bet names the swipe rate first. Before filming: put the first frame beside studio/openings.png; does it look like the left or like the right half?
+0e. **One open question per film (owner's reel of 25 Dec, studio/style-story-loop.md):** after 3 seconds the viewer asks himself something, twice it looks like the answer and isn't, the answer comes in the last quarter and opens the question of the first picture again. Best tool: one odd object in frame 1 that nobody explains. A test over the next four new films against the ones without it (swiped away, plays per person, comments).
 1. **Simple story, deep jokes.** One person wants one thing. Words are dry, pictures take the words literally, a small background story is never mentioned.
 2. **A normal situation times ten, three times,** until it is impossible and everybody stays serious.
 3. **Every third joke is a picture.** Works without sound.
