@@ -34,6 +34,7 @@ A second German channel with the same trick (a craftsman in old video-game look,
 - He does not notice danger or competition, is kind to everyone, and in the end he has had the better day.
 
 ## Three roles, each readable in one second
+- **In the water Gary has no mug (Daniel, 25 Dec 20:56) and moves like a bodyboarder:** flat on his board, elbows on the nose, fins kicking behind him. The others sit, he lies.
 - **Gary, behind the counter or with the clipboard:** the dry one. Answers in one to four words.
 - **Brody, the one with the ego:** knows everything better, is guilty in the end.
 - **Dale, new:** 48, farmer from Nebraska, checked shirt, cap, rubber boots, has never seen the sea. Friendly, thankful, always content. Introduces himself in one line: "I'm from Nebraska." Voice Z. He loses nothing, ever. He never becomes stupid: he is careful and correct, only about the wrong thing.
