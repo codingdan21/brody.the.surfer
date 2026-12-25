@@ -214,19 +214,6 @@
   "removed": []
  },
  {
-  "name": "m-spots-short",
-  "date": "2026-12-25",
-  "request_id": "9629790418d345f0bb4bad5df448d866",
-  "platforms": [
-   "instagram"
-  ],
-  "seconds": 16,
-  "cta": "profile",
-  "seconds_by": {
-   "instagram": 16
-  }
- },
- {
   "name": "m-parents",
   "date": "2026-12-25",
   "request_id": "734eeda29c134a2999c952a2a9e1507f",
