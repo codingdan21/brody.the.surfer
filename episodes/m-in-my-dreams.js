@@ -138,7 +138,7 @@ export default {
     A({ pre: .12, post: .16, init: ad3, tick: t3, over: promise(['Living', 0, 0, 1560, 92], ['in the moment', 0, .3, 1670, 54]), lines: [say('T', 'Living in the moment.', DREAM, { speed: .92, feel: .35 })] }),
     S({ time: 'kerze', pre: .4, post: .7, subY: 1560, init: dinner, tick: tDin, over: head(1), lines: [say('Y', 'I love you.', 'tender, sincere, a little nervous, quiet, across a table', { speed: .98, feel: .45 }), say('T', 'Six foot on Thursday.', 'absent-minded, flat, reading it from his phone, not looking up, quietly satisfied', { speed: .98, feel: .3, beat: .7 })] }),
     S({ time: 'mittag', pre: .9, post: 1.15, subY: 1590, init: flatSea(), tick: tFlat, over: g => { head(1)(g); tag(g, 'Thursday') }, lines: [say('T', 'They said six foot.', 'flat, disappointed, staring at the horizon, dry, quiet', { speed: .98, feel: .25 }), say('G', "Four. I'm standing.", DR + ', a pause after the first word', { speed: .95, feel: .15, beat: .65 })] }),
-    A({ pre: .3, post: .3, init: wave(0), tick: tDream, over: promise(['The perfect wave', 0, 0, 575, 56]), lines: [say('T', 'The perfect wave.', DREAM, { speed: .9, feel: .35 })], min: 2.2 }),
+    A({ pre: .3, post: .3, init: wave(0), tick: tDream, over: promise(['The perfect wave', 0, 0, 1630, 60]), lines: [say('T', 'The perfect wave.', DREAM, { speed: .9, feel: .35 })], min: 2.2 }),
     S({ min: 2.77, init: wave(1), tick: tGary, over: head(1) }),
     S({ pre: .45, post: .95, subY: 1590, init: flatSea(1), tick: tEnd, over: head(1), lines: [say('T', "That doesn't count.", 'flat, stubborn, a sore loser who stays calm, dry, final', { speed: 1, feel: .3 }), say('G', "Nobody's counting.", DR + ', calm, content, the last word on the matter', { speed: .95, feel: .15, beat: .6 })] }),
   ],
