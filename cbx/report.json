@@ -1,19 +1,223 @@
 [
  {
-  "who": "E",
-  "text": "Paddle! Paddle! Paddle!",
-  "own_voice": false,
+  "who": "T",
+  "text": "Is there a space?",
+  "own_voice": true,
   "before": [
    1.0,
-   "Paddle! Paddle! Paddle!",
-   320,
+   "Is there a space?",
+   129,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "Is there a space?",
+   121,
+   0.96
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Who's next?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Who's next?",
+   126,
+   0.8
+  ],
+  "after": [
+   1.0,
+   "Who's next?",
+   134,
+   0.77
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Six foot on Thursday.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Six foot on Thursday.",
+   186,
    1.79
   ],
   "after": [
-   -0.197,
-   "Pedal, pedal, pedal.",
-   282,
+   0.903,
+   "6 foot on Thursday.",
+   116,
    1.79
+  ]
+ },
+ {
+  "who": "T",
+  "text": "They said six foot.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "They said six foot.",
+   107,
+   1.44
+  ],
+  "after": [
+   1.0,
+   "They said six foot.",
+   123,
+   1.41
+  ]
+ },
+ {
+  "who": "T",
+  "text": "That doesn't count.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That doesn't count.",
+   97,
+   1.25
+  ],
+  "after": [
+   1.0,
+   "That doesn't count.",
+   109,
+   1.25
+  ]
+ },
+ {
+  "who": "G",
+  "text": "There was. In nineteen ninety-eight.",
+  "own_voice": true,
+  "before": [
+   0.513,
+   "There was, in 1998,",
+   97,
+   3.26
+  ],
+  "after": [
+   0.513,
+   "There was, in 1998,",
+   93,
+   3.23
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Four. I'm standing.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Four. I'm standing.",
+   87,
+   3.17
+  ],
+  "after": [
+   0.75,
+   "Four. I'm standing.",
+   81,
+   3.26
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Nobody's counting.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nobody's counting.",
+   80,
+   1.41
+  ],
+  "after": [
+   1.0,
+   "Nobody's counting",
+   81,
+   1.28
+  ]
+ },
+ {
+  "who": "Y",
+  "text": "I love you.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I love you.",
+   197,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "I love you.",
+   237,
+   0.9
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Freedom.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "FREEDOM",
+   128,
+   0.7
+  ],
+  "after": [
+   1.0,
+   "FREEDOM",
+   112,
+   0.67
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Just me. And the ocean.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Just me and the ocean.",
+   119,
+   2.98
+  ],
+  "after": [
+   1.0,
+   "Just me and the ocean.",
+   122,
+   2.98
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Living in the moment.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "living in the moment.",
+   117,
+   1.18
+  ],
+  "after": [
+   0.97,
+   "Iving in the moment.",
+   114,
+   1.15
+  ]
+ },
+ {
+  "who": "T",
+  "text": "The perfect wave.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "The perfect wave.",
+   117,
+   1.54
+  ],
+  "after": [
+   1.0,
+   "the perfect wave.",
+   107,
+   1.54
   ]
  }
 ]
