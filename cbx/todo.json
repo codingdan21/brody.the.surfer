@@ -1,1 +1,226 @@
-[]
+[
+ {
+  "key": "1d86502a38c4c8ce",
+  "who": "Z",
+  "text": "Real nice board. Thank you.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony"
+ },
+ {
+  "key": "b7a6fda8686efcf0",
+  "who": "G",
+  "text": "Where's the rest of it?",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "394b183464b850ca",
+  "who": "Z",
+  "text": "It was a little long.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, as if he had improved it"
+ },
+ {
+  "key": "037525b1e6591337",
+  "who": "T",
+  "text": "What did you do?",
+  "speed": 1.0,
+  "feel": 0.45,
+  "act": "shocked but quiet, staring at a broken surfboard, slow"
+ },
+ {
+  "key": "3923850ae8714b63",
+  "who": "Z",
+  "text": "I carried it down the stairs.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, proud of how careful he was"
+ },
+ {
+  "key": "2ff5c995f7c504c0",
+  "who": "G",
+  "text": "All of it?",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "dfc0b71b50adbdaa",
+  "who": "Z",
+  "text": "Most of it.",
+  "speed": 0.93,
+  "feel": 0.3,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, honest, after thinking about it"
+ },
+ {
+  "key": "37795ba1fceeadbe",
+  "who": "T",
+  "text": "So you never even got in the water?",
+  "speed": 1.02,
+  "feel": 0.4,
+  "act": "slowly understanding, disbelief, quiet"
+ },
+ {
+  "key": "946361f8e19ab0ec",
+  "who": "Z",
+  "text": "Oh, no. It's cold.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, as if this were obvious"
+ },
+ {
+  "key": "ca5aec89489e4fa4",
+  "who": "Z",
+  "text": "Now, this scratch was already there. I took a photo.",
+  "speed": 0.9579000000000001,
+  "feel": 0.35,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, correct and helpful, a man who reads every form"
+ },
+ {
+  "key": "eb545b8ab23aac89",
+  "who": "G",
+  "text": "That's correct.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear, like an official who has checked it"
+ },
+ {
+  "key": "59e0695862f990a1",
+  "who": "Z",
+  "text": "So do I get my deposit back?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony"
+ },
+ {
+  "key": "2e3382b3b66122f2",
+  "who": "G",
+  "text": "Half.",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear, one single word, final"
+ },
+ {
+  "key": "ca9266b070440148",
+  "who": "Z",
+  "text": "That's fair.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, truly content"
+ },
+ {
+  "key": "72a509f458434791",
+  "who": "T",
+  "text": "Who rents him a nine-foot board?",
+  "speed": 1.03,
+  "feel": 0.45,
+  "act": "annoyed, blaming somebody else, talking to his colleague"
+ },
+ {
+  "key": "da588ffb41606d07",
+  "who": "G",
+  "text": "Your signature.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "90897663d80af98c",
+  "who": "T",
+  "text": "He said he had experience.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "defending himself, smaller, quieter"
+ },
+ {
+  "key": "c6b741599ff58393",
+  "who": "G",
+  "text": "Experience: Nebraska.",
+  "speed": 0.95,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear, reading it out from a form, a tiny pause after the first word"
+ },
+ {
+  "key": "361d0b54961d9e4e",
+  "who": "Z",
+  "text": "How long does it take to learn surfing?",
+  "speed": 0.9486000000000001,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony"
+ },
+ {
+  "key": "0d7d3395a75c31d8",
+  "who": "G",
+  "text": "Ten years.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "ac3e0917adba419d",
+  "who": "Z",
+  "text": "I've got till four.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, looking at his watch"
+ },
+ {
+  "key": "045b2ec75a667fef",
+  "who": "G",
+  "text": "Photo package.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear, naming a product he sells every day"
+ },
+ {
+  "key": "2f191d51dcc18505",
+  "who": "T",
+  "text": "Look like it's dangerous.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "bored professional photographer giving an instruction"
+ },
+ {
+  "key": "2d21520ca5609fa2",
+  "who": "Z",
+  "text": "Four thousand people like it.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, reading it from his phone, pleasantly surprised"
+ },
+ {
+  "key": "f846ae5c3927951f",
+  "who": "T",
+  "text": "I've surfed for fifteen years. I've got sixty.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "hurt, quiet, trying to stay cool"
+ },
+ {
+  "key": "3b52a031560284a8",
+  "who": "Z",
+  "text": "Sixty thousand?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, impressed"
+ },
+ {
+  "key": "08b9288935aa2ca3",
+  "who": "T",
+  "text": "Sixty.",
+  "speed": 0.95,
+  "feel": 0.3,
+  "act": "very small, looking away, dry"
+ },
+ {
+  "key": "fdfec14d49b53b63",
+  "who": "G",
+  "text": "Look like it's dangerous.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear, giving an instruction to a customer"
+ }
+]

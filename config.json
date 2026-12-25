@@ -143,7 +143,9 @@
   "the-van",
   "where-gary-goes",
   "m-spots-2",
-  "m-in-my-dreams"
+  "m-in-my-dreams",
+  "m-spots-cold",
+  "m-slang"
  ],
  "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful. 21 Dec: m-this-big and m-dear-santa are being reworked and go out by hand today; m-spots-2 is split into three memes; m-paddle-out is being rebuilt as a story. New memes (Teahupo'o, wave pool bill, surf camp, ONE wave, surf edit) wait for Daniel's OK.",
  "pause": [
@@ -195,25 +197,21 @@
    "2026-12-31": "m-friend-confident",
    "2027-01-01": "m-only-for-kids",
    "2027-01-02": "m-i-also-surf",
-   "2027-01-03": "m-spots-cold",
-   "2027-01-04": "the-edit",
-   "2027-01-05": "m-slang",
-   "2027-01-06": "shark-vlog"
+   "2027-01-03": "the-edit",
+   "2027-01-04": "shark-vlog"
   },
   "youtube": {
    "2026-12-25": "m-parents",
    "2026-12-26": "m-school-day",
    "2026-12-27": "shark-vlog",
    "2026-12-28": "m-i-also-surf",
-   "2026-12-29": "m-slang",
-   "2026-12-30": "m-ironing-board",
-   "2026-12-31": "the-edit",
-   "2027-01-01": "m-spots-cold",
-   "2027-01-02": "m-spots-short",
-   "2027-01-03": "m-gary-edit",
-   "2027-01-04": "m-friend-sleeps",
-   "2027-01-05": "m-friend-confident",
-   "2027-01-06": "m-only-for-kids"
+   "2026-12-29": "m-ironing-board",
+   "2026-12-30": "the-edit",
+   "2026-12-31": "m-spots-short",
+   "2027-01-01": "m-gary-edit",
+   "2027-01-02": "m-friend-sleeps",
+   "2027-01-03": "m-friend-confident",
+   "2027-01-04": "m-only-for-kids"
   }
  }
 }

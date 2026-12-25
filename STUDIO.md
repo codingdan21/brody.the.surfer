@@ -98,6 +98,8 @@ What the owner says goes word for word into `review/DANIEL.md` the same day. If 
 0f. **Repeat what works (research of 25 Dec, studio/research-new-channels.md):** a format gets the same title, the same first sentence and the same skeleton at least five times before we judge it. Every week at least one film of a running series, next to the single ideas. And one line on the picture from the first frame that says who is meant.
 0g. **Relatable first (Daniel, 25 Dec 15:03).** Every scene of a normal film can really happen to a surfer. Push it one step, not ten. No magic, no freezing seas, no monsters. Test: does somebody who surfs say "that is me" at every single cut? Wild pictures only when the feeling under them is one everybody knows (Gary's calm).
 0h. **Dead dry (Daniel, 25 Dec 15:07).** Naive question, answer in three to five words, then silence. Nobody explains, nobody laughs, nobody shouts. "Is there a space?" "There was. In 1998."
+0i. **The stranger test (Daniel, 25 Dec 20:38).** Nobody knows our characters. Every film must work for somebody who sees us for the first time: who is who and what is wrong in the first line or picture, no guest gulls, crabs or sharks, no joke that needs another film. Details, joke mechanics and scripts: **studio/humour.md, read it before writing any line.**
+
 
 1. **Simple story, deep jokes.** One person wants one thing. Words are dry, pictures take the words literally, a small background story is never mentioned.
 2. **A normal situation times ten, three times,** until it is impossible and everybody stays serious.
