@@ -18,6 +18,7 @@
  },
  "m-ironing-board": {
   "cta": "none",
+  "cover": 6.4,
   "instagram": {
    "text": "“That's an ironing board.” Forty euros. The iron was included. 🏄‍♂️",
    "comment": "My friend has decided on the blue one. (Brody)"
@@ -34,6 +35,7 @@
  },
  "m-spots-short": {
   "cta": "profile",
+  "cover": 3.5,
   "time": "12:00",
   "instagram": {
    "text": "“My coffee has bigger waves.” ☕ Nazaré, second attempt. The first one lasted seven words. It's on our profile.",
@@ -59,6 +61,7 @@
  },
  "m-gary-edit": {
   "cta": "none",
+  "cover": 1.1,
   "instagram": {
    "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
    "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)",
@@ -94,6 +97,7 @@
  },
  "m-parents": {
   "cta": "send",
+  "cover": 5.0,
   "instagram": {
    "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
    "comment": "Third is a podium. (Brody)"
@@ -110,6 +114,7 @@
  },
  "shark-vlog": {
   "cta": "none",
+  "cover": 12.4,
   "instagram": {
    "text": "“Nice costume, bro-dude!” “Thank you. I was born in it.” 🦈",
    "comment": "We say good morning. That's all it is. (Gary)"
@@ -142,6 +147,7 @@
  },
  "m-only-for-kids": {
   "cta": "send",
+  "cover": 3.3,
   "instagram": {
    "text": "It's true. The adults are too scared. 🟧 Send this to the surfer who keeps saying it.\n\n🎵 ANGELPLAYA - PSYCHOPATHIC [NCS Release] @nocopyrightsounds #ncs",
    "comment": "She starts kindergarten next year. I'm in her beginners' group. (Gary)"
@@ -158,10 +164,12 @@
  },
  "m-school-day": {
   "cta": "send",
+  "cover": 38.0,
   "instagram": {
    "video": "fertig/m-secret-spot.mp4",
    "text": "Send this to the friend who posted it. 📍",
-   "comment": "It has a car park now. (Gary)"
+   "comment": "It has a car park now. (Gary)",
+   "cover": 8.0
   },
   "youtube": {
    "title": "Surfing with Gary, day 1: nobody knows this place",
@@ -171,11 +179,13 @@
   "tiktok": {
    "video": "fertig/m-secret-spot.mp4",
    "text": "He only told his followers. All of them. 📍",
-   "comment": "It has a car park now. (Gary)"
+   "comment": "It has a car park now. (Gary)",
+   "cover": 8.0
   }
  },
  "m-friend-sleeps": {
   "cta": "send",
+  "cover": 7.7,
   "instagram": {
    "text": "Send this to them. They'll see it when they wake up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
    "comment": "He woke up once. We had just found him a bed. (Gary)"
@@ -192,6 +202,7 @@
  },
  "m-friend-confident": {
   "cta": "question",
+  "cover": 4.4,
   "instagram": {
    "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Syn Cole, Nakama - Feel Good Funk [NCS Release] @nocopyrightsounds #ncs",
    "comment": "Which friend is missing? Three words. No names, he can read. (Gary)"
@@ -235,6 +246,7 @@
  },
  "m-i-also-surf": {
   "cta": "none",
+  "cover": 8.6,
   "instagram": {
    "text": "“What board is it?” “Blue.” 🟦 Everybody knows this guy.",
    "comment": "It's more of a turquoise. (Gary)"
@@ -251,6 +263,7 @@
  },
  "the-edit": {
   "cta": "none",
+  "cover": 26.9,
   "instagram": {
    "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
    "comment": "The wardrobe would like to stay anonymous. (Gary)"
@@ -283,6 +296,7 @@
  },
  "m-in-my-dreams": {
   "cta": "send",
+  "cover": 13.9,
   "instagram": {
    "text": "Send this to the friend who also got a \"space\" at 5:40 am. 🌅\n\n🎵 MXZI, SK3TCH01, X972 - Montagem Toma [NCS Release] @nocopyrightsounds #ncs",
    "comment": "There was one in 2003 as well, but it was raining. (Gary)"

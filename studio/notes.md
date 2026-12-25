@@ -1,3 +1,7 @@
+## Done, 25 Dec 23:05: m-empty-beach is online (Gary's edit had 223 Instagram views at 22:46, below 1,500)
+- Instagram https://www.instagram.com/reel/DhYzh8IMGRJ/ , TikTok https://www.tiktok.com/@brody.the.surfer/video/7723365880503094561 . First film with a chosen cover (second 45.9). YouTube Sat 26 Dec.
+- Every film in the queue has a cover now (studio/posts.json "cover"), rule 0j in STUDIO.md. Open: covers for YouTube Shorts.
+
 ## TONIGHT, 25 Dec (Daniel, 20:52: "Produce for tonight. Upload it at 23 pm if the other video from today is bad"). This replaces the older note below
 - The film for 23:00 is **m-empty-beach** ("Two miles of empty beach"), NOT m-in-my-dreams. Fourth version, sent 22:26 (56 s, with Daniel's last scene from above: everyone follows Brody, a loop); before that 22:03 (46.5 s): his three notes from 21:28, and Dale is in the picture from the first frame. First word now at 0.6 s instead of 1.2 s. Bet: swiped away below 25 % on Instagram; risk: 46 s, our three biggest films are 12 to 23 s long.
 - 22:45: read Gary's numbers. Below 1,500 Instagram views: at 22:58 `postnow.yml` with film=m-empty-beach (Instagram + TikTok). 1,500 or more: nothing tonight, m-empty-beach on Sat 26 Dec on Instagram instead of m-spots-short, everything else a day later.
