@@ -3,7 +3,7 @@ import datetime as dt, json, statistics
 from pathlib import Path
 
 import requests
-from post import API, KEY, find_profile
+from post import API, KEY, day_of, find_profile
 
 ROOT = Path(__file__).parent
 GROUPS = {"story": [("up to 32 s", 0, 32), ("33 to 54 s", 33, 54), ("55 to 78 s", 55, 78), ("over 78 s", 79, 9999)],
@@ -40,6 +40,7 @@ def main(today=None):
         base = c
         for p, x in (found or {q: {} for q in S.get(d["name"], {}) if d.get("vidiq")}).items():  # went out through vidIQ: the numbers agent writes them into stats.json
             c = {**base, **({"seconds": d["seconds_by"][p]} if (d.get("seconds_by") or {}).get(p) else {})}
+            on = day_of(d, p) or d["date"]; age = (today - dt.date.fromisoformat(on)).days  # the platforms may get a film on different days
             m = x.get("post_metrics") or {}
             e = S.setdefault(d["name"], {}).setdefault(p, {})
             if m:
@@ -50,7 +51,7 @@ def main(today=None):
             rate = f"{1000 * (m.get('shares') or 0) / v:.1f}" if v else ""
             w = m.get("avg_watch_seconds"); w = f"{w:.0f} s ({100 * w / c['seconds']:.0f} %)" if w and c.get("seconds") else ""
             d7 = (e.get("day7") or {}).get("views")
-            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {d['date']} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} | {w} | {f"{v / m['reach']:.2f}" if m.get("reach") else ""} |")
+            L.append(f"| {d['name']} | {c.get('kind', '')} | {c.get('seconds', '')} s | {on} | {p} | {f'{v:g}' if m else ''} | {'' if d7 is None else f'{d7:g}'} | {g('likes')} | {g('comments')} | {g('shares')} | {g('saves')} | {rate} | {g('reels_skip_rate')} | {w} | {f"{v / m['reach']:.2f}" if m.get("reach") else ""} |")
             if e.get("day7") and c.get("seconds"):
                 name = next(n for n, a, b in GROUPS[c.get("kind", "story")] if a <= c["seconds"] <= b)
                 week.setdefault((p, c.get("kind", "story"), name), []).append(e["day7"])

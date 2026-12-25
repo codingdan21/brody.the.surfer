@@ -165,7 +165,9 @@ def tiktok_day(done, today, dry):
             continue
         if tk.get("ready") and n not in tk["ready"]:  # Daniel, 23 Dec: only films in the new style
             continue
-        if (today.date() - dt.date.fromisoformat(d["date"])).days < tk.get("min_age_days", 2) or not (ROOT / "fertig" / f"{n}.json").exists():
+        if not day_of(d, "instagram"):  # on YouTube first: wait for the Instagram numbers
+            continue
+        if (today.date() - dt.date.fromisoformat(day_of(d, "instagram"))).days < tk.get("min_age_days", 2) or not (ROOT / "fertig" / f"{n}.json").exists():
             continue
         pool.append(d)
     if not pool:
@@ -195,14 +197,58 @@ def blocked(name):
     return bool(re.search(r"Verdict:\s*\**\s*(FIX FIRST|DROP)", t)) and not re.search(r"^(Fixed|Post anyway):", t, re.M)
 
 
+def day_of(d, p):
+    """The day a posted film went to platform p (None = it is not there). Instagram and YouTube may get the same film on different days."""
+    if p in d.get("platforms", []) and p not in d.get("removed", []):
+        return d["date"]
+    for m in d.get("reposts", []):
+        if p in m.get("platforms", []):
+            return m["at"][:10] if str(m.get("at", ""))[:2] == "20" else d["date"]
+
+
+def plan_day(done, today, dry):
+    """Daniel, 25 Dec 2026: Instagram and YouTube reward different films, so each has its own order: config.json, plan = {"instagram": {"2026-12-25": "film"}, "youtube": {...}}.
+    One film per platform and day, never the same film twice on a platform."""
+    day, now, jobs = today.date().isoformat(), dt.datetime.now(today.tzinfo), {}
+    for p, q in CFG["plan"].items():
+        n = q.get(day)
+        if not n:
+            continue
+        if any(d["name"] == n and day_of(d, p) for d in done) or any(day_of(d, p) == day for d in done):
+            print(f"{p} {today:%d.%m.}: already handed over.")
+        elif not (ROOT / "fertig" / f"{n}.json").exists() or blocked(n) or n in CFG.get("parked", []):
+            print(f"{p} {today:%d.%m.}: {n} is not ready, nothing posted.")
+        else:
+            jobs.setdefault(n, []).append(p)
+    h, m = map(int, CFG["calendar"].get(today.strftime("%a"), ["", "20:00"])[1].split(":"))
+    when = today.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(hours=h, minutes=m); late = when < now + dt.timedelta(minutes=10)
+    user, have = (None, None) if dry or not jobs else find_profile()
+    for n, ps in jobs.items():
+        ep = json.loads((ROOT / "fertig" / f"{n}.json").read_text("utf-8")); ps = [p for p in ps if have is None or p in have]
+        for file, group in (videos(ep, ps) if ps else {}).items():
+            print(f"{'+'.join(group)}: {n} [{seconds(file)} s]:", "now" if late else f"{when:%a %d.%m.%Y %H:%M}")
+            if dry:
+                continue
+            r = send(ep, build(ep, user, group) + ([] if late else [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])]), file)
+            if not r.ok:
+                continue
+            rid, e = r.json().get("request_id"), next((d for d in done if d["name"] == n), None)
+            if e is None:
+                e = {"name": n, "date": day, "request_id": rid, "platforms": group, "seconds": seconds(file), "cta": posts().get(n, {}).get("cta", "none")}; done.append(e)
+            else:
+                e.setdefault("reposts", []).append({"request_id": rid, "platforms": group, "at": when.strftime("%Y-%m-%dT%H:%M")}); e["removed"] = [p for p in e.get("removed", []) if p not in group]
+            e.setdefault("seconds_by", {}).update({p: seconds(file) for p in group})
+            DONE.write_text(json.dumps(done, indent=1), "utf-8")   # after every upload, so nothing can go out twice
+
+
 def main(now, dry, ahead=0, film=None):
     """ahead: hand over the film of a later day (0 = today)."""
     done, zone = json.loads(DONE.read_text("utf-8")), ZoneInfo(CFG["timezone"])
     names, today = [d["name"] for d in done], dt.datetime.now(zone)
     if ahead:
         today = (today + dt.timedelta(days=ahead)).replace(hour=0, minute=0, second=0, microsecond=0)
-    ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names and i["name"] not in CFG.get("parked", []) and not blocked(i["name"]) and (film or not CFG.get("lineup") or i["name"] in CFG["lineup"])), key=lambda i: i["nr"])
-    if not ready:
+    ready = sorted((i for i in (json.loads(p.read_text("utf-8")) for p in (ROOT / "fertig").glob("*.json")) if i["name"] not in names and i["name"] not in CFG.get("parked", []) and not blocked(i["name"]) and (film or not any(i["name"] in q.values() for q in CFG.get("plan", {}).values())) and (film or not CFG.get("lineup") or i["name"] in CFG["lineup"])), key=lambda i: i["nr"])
+    if not ready and not CFG.get("plan"):
         return print("No finished episode waiting.")
     slot = CFG["calendar"].get(today.strftime("%a"))
     if not slot and today.date().isoformat() in CFG.get("dates", {}).values():
@@ -211,6 +257,8 @@ def main(now, dry, ahead=0, film=None):
         tiktok_day(done, today, dry)  # its own queue, one a day, independent of the new films
     if not film and today.date().isoformat() in CFG.get("pause", []):
         return print(f"{today:%d.%m.} is paused: the films go out by hand that day.")  # Daniel picks the films himself
+    if not now and not film and any(today.date().isoformat() in q for q in CFG.get("plan", {}).values()):
+        return plan_day(done, today, dry)
     if not now and not slot:
         return catch_up(done, today, dry)
     if not now and any(d["date"] == today.date().isoformat() for d in done):

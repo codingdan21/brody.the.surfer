@@ -48,6 +48,9 @@ Every second film gets one, never two at once, and always as a joke of somebody 
 
 Where it stands (spoken, last picture, caption, first comment) is noted too. Everything goes into `studio/posts.json` (cta, texts per platform, time); post.py writes the cta into posted.json, STATS.md compares them (table "Which call to action works?"). What counts: Instagram shares, comments and profile visits per day; YouTube likes and comments. After four films of one kind the numbers agent says what stays. One change at a time.
 
+## Two platforms, two orders (owner, 25 Dec 2026)
+config.json, `plan`: Instagram and YouTube each have their own list, one film per platform and day (post.py plan_day). A film listed there never goes out by any other automatic way. Instagram: short, bright, one sentence, films people watch twice. YouTube: 30 s and longer, dialogue, somebody official or an animal meets the surfer. When new films come in, sort them into both lists by these two rules, not by one. The time comes from `calendar`.
+
 ## Trial reels: from 200 followers (owner asked 24 Dec 2026, 23:28)
 Instagram shows a trial reel only to people who don't follow us. It needs a public professional account with **200 followers** (Help Center as of November 2026; the guide of Upload-Post still says 1,000). On 24 Dec we have **3**, so not yet. Until then every normal post is the same thing: almost everybody who sees it is a stranger. So we test one thing at a time across different films, first the first two seconds.
 - **The Monday round reads the followers** (audience.json, profile.instagram.followers). At 200: tell the owner, then start.

@@ -116,19 +116,7 @@
  "dates": {
   "m-tiny-ding": "2026-12-22",
   "m-tax": "2026-12-23",
-  "m-wetsuit-s": "2026-12-24",
-  "m-spots-short": "2027-01-01",
-  "m-ironing-board": "2026-12-25",
-  "m-parents": "2026-12-26",
-  "shark-vlog": "2027-01-02",
-  "m-spots-cold": "2027-01-05",
-  "m-i-also-surf": "2026-12-29",
-  "m-slang": "2027-01-04",
-  "the-edit": "2026-12-31",
-  "m-gary-edit": "2026-12-27",
-  "m-friend-sleeps": "2026-12-28",
-  "m-school-day": "2026-12-30",
-  "m-friend-confident": "2027-01-03"
+  "m-wetsuit-s": "2026-12-24"
  },
  "note_length": "18 Dec 2026, Daniel (23:44): short also works, length is Claude's call. The 10 s meme spread fastest (1.8 plays per person, loops). Now: 3 stories (any length, two-part allowed) + 2 memes a week (any length, loop-friendly); test lengths and let the numbers decide. From 19 Dec also a Saturday meme: 6 posts a week (Monday free, except Part 1 of a two-part story).",
  "hashtags_note": "Every post: these three plus the film's own two tags (fertig/NAME.json 'tags'). Instagram allows 5. No generic tags like #comedy or #animation.",
@@ -183,5 +171,36 @@
   "min_age_days": 2,
   "season_end": "2026-12-26"
  },
- "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec."
+ "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec.",
+ "plan_note": "25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films.",
+ "plan": {
+  "instagram": {
+   "2026-12-25": "m-spots-short",
+   "2026-12-26": "m-school-day",
+   "2026-12-27": "m-friend-sleeps",
+   "2026-12-28": "m-parents",
+   "2026-12-29": "m-ironing-board",
+   "2026-12-30": "m-friend-confident",
+   "2026-12-31": "m-gary-edit",
+   "2027-01-01": "m-i-also-surf",
+   "2027-01-02": "m-spots-cold",
+   "2027-01-03": "the-edit",
+   "2027-01-04": "m-slang",
+   "2027-01-05": "shark-vlog"
+  },
+  "youtube": {
+   "2026-12-25": "m-parents",
+   "2026-12-26": "m-school-day",
+   "2026-12-27": "shark-vlog",
+   "2026-12-28": "m-i-also-surf",
+   "2026-12-29": "m-slang",
+   "2026-12-30": "m-ironing-board",
+   "2026-12-31": "the-edit",
+   "2027-01-01": "m-spots-cold",
+   "2027-01-02": "m-spots-short",
+   "2027-01-03": "m-gary-edit",
+   "2027-01-04": "m-friend-sleeps",
+   "2027-01-05": "m-friend-confident"
+  }
+ }
 }
