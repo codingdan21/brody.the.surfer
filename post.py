@@ -90,6 +90,8 @@ def build(ep, user, platforms):
             data = [x for x in data if x[0] != "youtube_title"] + [("youtube_title", f"{o['title']} 🏄 #shorts"[:100])]
         if o.get("comment"):
             data.append((f"{p}_first_comment", o["comment"]))
+        if p == "tiktok" and platforms == ["tiktok"] and o.get("music"):   # song from TikTok's Commercial Music Library (tt_audio.py, tt_beat.py), only there; the file has no music of its own then
+            m = o["music"]; data += [("tiktok_music_id", m["id"]), ("tiktok_music_start", str(m["start"])), ("tiktok_music_end", str(m["end"])), ("tiktok_music_volume", str(m.get("volume", 100))), ("tiktok_original_sound_volume", str(m.get("original", 50)))]
         if p == "instagram" and o.get("trial"):   # trial reel: strangers only (from 200 followers, see STUDIO.md). "auto" = shared with everyone if it does well within 72 h, anything else = we decide in the app
             data.append(("share_mode", "TRIAL_REELS_SHARE_TO_FOLLOWERS_IF_LIKED" if o["trial"] == "auto" else "TRIAL_REELS_DONT_SHARE_TO_FOLLOWERS"))
     return data
@@ -159,7 +161,7 @@ def tiktok_day(done, today, dry):
     seen, pool = set(), []
     for d in done:
         n = d["name"]
-        if n in seen or d.get("removed") or CFG.get("seasonal", []).count(n) and today.date().isoformat() > tk.get("season_end", "2026-12-26"):
+        if n in seen or d.get("removed") or n in tk.get("plan", {}).values() and tk["plan"].get(today.date().isoformat()) != n or CFG.get("seasonal", []).count(n) and today.date().isoformat() > tk.get("season_end", "2026-12-26"):
             continue
         seen.add(n)
         if any(e["name"] == n and (e.get("tiktok") or "tiktok" in e.get("platforms", [])) for e in done):
@@ -171,10 +173,15 @@ def tiktok_day(done, today, dry):
         if (today.date() - dt.date.fromisoformat(day_of(d, "instagram"))).days < tk.get("min_age_days", 2) or not (ROOT / "fertig" / f"{n}.json").exists():
             continue
         pool.append(d)
-    if not pool:
+    want = tk.get("plan", {}).get(today.date().isoformat())
+    if want and (any(d["name"] == want and (d.get("tiktok") or day_of(d, "tiktok")) for d in done) or not (ROOT / "fertig" / f"{want}.json").exists()):
+        want = None
+    if not pool and not want:
         return print("TikTok: no proven film waiting.")
     pool.sort(key=lambda d: tiktok_views(d["name"]), reverse=True)
-    best = pool[0]
+    best = pool[0] if pool else None
+    if want:  # a day Daniel decided himself (config.json, tiktok.plan)
+        best = next((d for d in done if d["name"] == want), None) or {"name": want, "date": today.date().isoformat(), "request_id": None, "platforms": [], "cta": posts().get(want, {}).get("cta", "none")}
     h, m = map(int, tk.get("time", "19:00").split(":"))
     when = max(today.replace(hour=h, minute=m, second=0, microsecond=0), today + dt.timedelta(minutes=15))
     print(f"TikTok {when:%d.%m. %H:%M}: {best['name']} ({tiktok_views(best['name'])[0]} Instagram views)")
@@ -184,8 +191,10 @@ def tiktok_day(done, today, dry):
     if "tiktok" not in platforms:
         return print("TikTok is not connected at Upload-Post yet.")
     ep = json.loads((ROOT / "fertig" / f"{best['name']}.json").read_text("utf-8"))
-    r = send(ep, build(ep, user, ["tiktok"]) + [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])])
+    r = send(ep, build(ep, user, ["tiktok"]) + [("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])], next(iter(videos(ep, ["tiktok"]))))
     if r.ok:
+        if best not in done:
+            done.append(best)
         best["tiktok"] = today.date().isoformat(); best["tiktok_request"] = r.json().get("request_id")
         DONE.write_text(json.dumps(done, indent=1), "utf-8")
 

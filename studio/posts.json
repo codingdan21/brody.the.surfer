@@ -70,7 +70,16 @@
   },
   "tiktok": {
    "text": "Every friend group has a Gary. He has seen your message. ☕",
-   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
+   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)",
+   "video": "studio/clips/m-gary-tiktok.mp4",
+   "music": {
+    "id": "6872206814969071617",
+    "name": "Dame Tu Querer, Ramon Chicharron (TikTok Commercial Music Library, 90.0 bpm)",
+    "start": 10700,
+    "end": 37367,
+    "volume": 100,
+    "original": 65
+   }
   }
  },
  "m-naughty-list": {

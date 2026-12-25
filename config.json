@@ -110,7 +110,8 @@
   "m-gary-edit",
   "m-friend-sleeps",
   "m-school-day",
-  "m-friend-confident"
+  "m-friend-confident",
+  "m-only-for-kids"
  ],
  "lineup_note": "22 Dec (Daniel): never more than 4-5 films in advance; the next ones are decided from the numbers and comments. Only films listed here (or posted by name) go out; everything else stays on the shelf until it is reworked to the new standard (review/STANDARD-2026-12-22.md).",
  "dates": {
@@ -164,29 +165,35 @@
    "m-naughty-list",
    "m-friend-sleeps",
    "m-school-day",
-   "m-friend-confident"
+   "m-friend-confident",
+   "m-only-for-kids"
   ],
   "mode": "best_first",
   "time": "19:00",
   "min_age_days": 2,
-  "season_end": "2026-12-26"
+  "season_end": "2026-12-26",
+  "plan": {
+   "2026-12-25": "m-gary-edit",
+   "2026-12-26": "m-dear-santa"
+  }
  },
  "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec.",
- "plan_note": "25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films.",
+ "plan_note": "25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube.",
  "plan": {
   "instagram": {
-   "2026-12-25": "m-spots-short",
-   "2026-12-26": "m-school-day",
-   "2026-12-27": "m-friend-sleeps",
-   "2026-12-28": "m-parents",
-   "2026-12-29": "m-ironing-board",
-   "2026-12-30": "m-friend-confident",
-   "2026-12-31": "m-gary-edit",
-   "2027-01-01": "m-i-also-surf",
-   "2027-01-02": "m-spots-cold",
-   "2027-01-03": "the-edit",
-   "2027-01-04": "m-slang",
-   "2027-01-05": "shark-vlog"
+   "2026-12-25": "m-only-for-kids",
+   "2026-12-26": "m-spots-short",
+   "2026-12-27": "m-school-day",
+   "2026-12-28": "m-friend-sleeps",
+   "2026-12-29": "m-parents",
+   "2026-12-30": "m-ironing-board",
+   "2026-12-31": "m-friend-confident",
+   "2027-01-01": "m-gary-edit",
+   "2027-01-02": "m-i-also-surf",
+   "2027-01-03": "m-spots-cold",
+   "2027-01-04": "the-edit",
+   "2027-01-05": "m-slang",
+   "2027-01-06": "shark-vlog"
   },
   "youtube": {
    "2026-12-25": "m-parents",
@@ -200,7 +207,8 @@
    "2027-01-02": "m-spots-short",
    "2027-01-03": "m-gary-edit",
    "2027-01-04": "m-friend-sleeps",
-   "2027-01-05": "m-friend-confident"
+   "2027-01-05": "m-friend-confident",
+   "2027-01-06": "m-only-for-kids"
   }
  }
 }

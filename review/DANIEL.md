@@ -77,3 +77,7 @@
 - 00:10 "Everybody pizza , no one understands if the teacher didn't get introduced as a ski teacher"
 - 25 Dec, 09:46, on "That one friend who thinks he nailed it": "I feel like ncs is mostly mosic people used for 2013 YouTube edits. It's not up to date anymore. Change the song and use more trendy ones"
 - 25 Dec, 10:18: "Can we just upload all three as test reels on Instagram?" (not possible under 200 followers) and 10:19: "Use the first then" = song 1, Feel Good Funk, for "thinks he nailed it"; answer to the question song 1 + dates 28 Dec sleeps, 30 Dec secret spot and long film, 3 Jan nailed it
+- 25 Dec, 11:43: "What do you think: which video will go most viral accourding to our statistics so far? Reorder accordingly" and "Do that analysis different for YouTube and Instagram"
+- 11:44: "Also can you download songs that are going viral on tiktok? What extension do you need to use the library there"
+- 11:49, on the coffee film: "Why you think this will be most viral one?"
+- 11:50: "Upload Gary's edit with a song from tiktok tonight. Or the boogy board video on Instagram. For YouTube, upload a story"
