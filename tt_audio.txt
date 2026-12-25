@@ -1,0 +1,88 @@
+Profile 'default': tiktok (brody.the.surfer), instagram (brody.the.surfer), youtube (@brody.the.surfer)
+
+== TikTok all genres [200] 100
+1 | 7584037896080902145 | Sunset in Girona | Noah Preminger & Max Light | 281 s | JAZZ
+2 | 7234215160234854402 | Vacuum cleaner, vacuum, sucking sound, buzz(1434918) | Yoh | 10 s | ALL
+3 | 7380331732421462057 | 寻找丢失 ESPECIALLY (QUARTET) | Opensound | 138 s | ALL
+4 | 7483184408318429200 | S'enfuir par les toits | Skabe | 138 s | ROCK
+5 | 7125577970760861697 | 相思種籽 | 田希仁 | 209 s | POP
+6 | 6877432066993031169 | Crystal Music Box | 瓜瓜龙儿歌 | 21 s | EASY_LISTENING
+7 | 7399687928785635345 | SHADOWS FALL | DJ Daniel Havij | 107 s | ALL
+8 | 7413011603664259088 | Double Apple | David Cutter Music | 104 s | HIP_HOP/RAP
+9 | 7146278648327194625 | 70's hard rock song(1306599) | Purple Sound | 101 s | ROCK,ALTERNATIVE_ROCK
+10 | 6873614852321970177 | Forest Glamping-Refreshing Ukulele and Pi(859667) | Imo-Kenpi-House | 198 s | ALL
+11 | 6872206814969071617 | Dame Tu Querer | Ramon Chicharron | 216 s | LATIN
+12 | 6953565401447942146 | Red Room | Hiatus Kaiyote | 232 s | R&B/SOUL
+13 | 7620563545625233424 | AKON'S BEAUTIFUL DAY | Akon | 157 s | HIP_HOP/RAP,TRAP_RAP
+14 | 7315927291699595266 | 禁止区 | shimtone | 171 s | POP
+15 | 7429355940480239617 | All Yours - Instrumental | Tyler Herwig | 149 s | POP
+16 | 7482874811062831120 | Jazz Blue | Wallvas | 180 s | JAZZ
+17 | 7317226577933895682 | 天気の良い日は街へ | 田中芳典 | 159 s | ALL
+18 | 7540730590665197585 | Zamba Tuya | Daniel Frascoli | 161 s | LATIN
+19 | 7711300610381596678 | Afternoon Jazz | Ember | 204 s | JAZZ
+20 | 7190448576097421314 | System sound character telop subtitle h 1(1387432) | studio chemchemi | None s | ALL
+21 | 7067448353474217985 | Stalking | Piano Amor | 66 s | ELECTRONIC
+22 | 7021219591007242242 | Classic deep house(1102303) | Yorm | 153 s | ALL
+23 | 7667576607158323217 | Tokyo Midnight | ChilliZone | 173 s | HIP_HOP/RAP
+24 | 6742509535413405697 | Tid Lee Red | The Baker's Basement | 151 s | FOLK
+25 | 6789981456291596289 | Never Let You Go | Suzi Shelton | 184 s | POP
+26 | 6886904305425598465 | Plenty of Time | The Albatross | 232 s | ROCK
+27 | 7441629136533866512 | Diggin Deeper | Will Harrison | 183 s | COUNTRY
+28 | 6974528238496253953 | Piano jingle H for chapters, scene changes, etc.(1026311) | harryfaoki | 4 s | ALL
+29 | 7264091307885824002 | T.D.C | DJ WEEZY | 133 s | HIP_HOP/RAP
+30 | 6817665493348911105 | Cute puzzle BGM (with speed up) | moshimo sound design | 64 s | ALL
+31 | 6925827115989125122 | Simple BGM for distribution, ukulele and piano(947166) | Kids Sound | 102 s | ALL
+32 | 7076440953078155266 | Late Spring | BCD Studio | 63 s | CHILL_BEATS,HIP_HOP/RAP
+33 | 7697523583236655105 | A Little Cloud of Trouble | FLOW MUSIC LAB | 209 s | ROCK
+34 | 6843894170503874562 | Esa Niña | Grupo Los Muchachos | 166 s | LATIN
+35 | 6862308330207971329 | Rindu Terpendam | Wahyu OS | 234 s | POP
+36 | 7543634173431646224 | R.A.P | Zawezo | 229 s | ALL
+37 | 7405070490777159697 | In the Urban Shadows | Shiba Beats | 204 s | HIP_HOP/RAP,ALTERNATIVE_HIP_HOP
+38 | 7033745558778972162 | Mari-Mari | Benyamin S | 208 s | ALL
+39 | 6739949072859269121 | Whimsical Waltz | Benoit Grey | 114 s | POP
+40 | 6974562940284307457 | Energetic EDM with pop melody(1031666) | NakaPanda | 113 s | ELECTRONIC
+
+== TikTok ELECTRONIC [200] 100
+1 | 7399687928785635345 | SHADOWS FALL | DJ Daniel Havij | 107 s | ELECTRONIC,TRANCE
+2 | 7067448353474217985 | Stalking | Piano Amor | 66 s | ELECTRONIC
+3 | 6974562940284307457 | Energetic EDM with pop melody(1031666) | NakaPanda | 113 s | ELECTRONIC
+4 | 7439319997111797777 | Top G | oomiee | 166 s | ELECTRONIC
+5 | 6902470349850413058 | Gotta Be | Seemann | 302 s | ELECTRONIC
+6 | 6817377803952982017 | Puzzle game style loop music | Ai stock music. | 250 s | ELECTRONIC,TRANCE
+7 | 7473899426799716369 | Sunset Lover | Petit Biscuit | 238 s | ELECTRONIC,TROPICAL_HOUSE
+8 | 7420803669141374977 | LENS FLARE | Louis La Roche | 228 s | ELECTRONIC
+9 | 6757053905722411009 | Off The Ground | Anderson .Paak | 288 s | ELECTRONIC
+10 | 7475592702593665040 | Ultra Titan - Dj Version | Kgod the destroyer | 145 s | ELECTRONIC,TECHNO
+11 | 7664670418251188225 | Power Resistance | Wbsound | 192 s | ELECTRONIC
+12 | 7085455225082890242 | Sunrise | BCD Studio | 31 s | ELECTRONIC
+13 | 7475592705713391633 | Ultra Titan - Radio Version | Kgod the destroyer | 163 s | ELECTRONIC,TECHNO
+14 | 6774139262104242177 | Summer Festival Energy | TimTaj | 156 s | ELECTRONIC
+15 | 7475592684482381841 | Ultra Titan - Special TV Version | Kgod the destroyer | 125 s | ELECTRONIC,TECHNO
+16 | 7195367272267909121 | Where Did You Go | Date Night | 185 s | ELECTRONIC
+17 | 7023375770634422273 | Presentation | FlyFlyMusic | 156 s | ELECTRONIC,TROPICAL_HOUSE
+18 | 7085455224067868674 | Swaggy Christmas | BCD Studio | 45 s | ELECTRONIC
+19 | 7637538304901416961 | Allnightlong | Benny Bellson | 192 s | ELECTRONIC
+20 | 7624589892191602689 | Muscle Drive | Wbsound | 208 s | ELECTRONIC
+21 | 7244681450854959105 | New Bossa Vibe, Pt. 5 | Marcio Nigro | 167 s | ELECTRONIC
+22 | 7586682322754914320 | Last Door | Epic Inspiration & Neodigital | 204 s | ELECTRONIC
+23 | 7647229123379972097 | Take Me (To The Moon) | Ian Asher & D A N N Y | 158 s | ELECTRONIC
+24 | 7537710717740058641 | The Fade Between Words | Night Loop Music & Nuvyn | 164 s | ELECTRONIC
+25 | 6774139258178373633 | Where the Party at Tonight | TimTaj | 154 s | ELECTRONIC
+26 | 7405696840789821441 | Drumbal | Azucares | 180 s | ELECTRONIC
+27 | 7335962337742292994 | Kiss & Kiss | Lula Gammidge | 141 s | ELECTRONIC
+28 | 7658496861292759057 | All Day, All Week (Extended Instrumental) | Soul Heads | 302 s | ELECTRONIC
+29 | 7555609945065670673 | Watch Me - Instrumental Version | Amphabian | 166 s | ELECTRONIC
+30 | 7090752172941379585 | Dancer | BCD Studio | 43 s | ELECTRONIC
+31 | 7591536296716535809 | Menina super dimais | Djamilton | 126 s | ELECTRONIC
+32 | 7696189668509534209 | Is It Over Now? | Elderbrook | 219 s | ELECTRONIC
+33 | 7115024563980732417 | Hey It's Me | BCD Studio | 88 s | ELECTRONIC
+34 | 7157050843752040450 | Halloween. hip hop.(1326718) | table_1 | 121 s | ELECTRONIC
+35 | 7280976752053504002 | THE DEATH | Sworra | 120 s | ELECTRONIC,EDM
+36 | 7390164599813654545 | Bon Bon | Fcukers | 210 s | ELECTRONIC
+37 | 7658496660813350929 | All Day, All Week (Extended Mix) | Soul Heads | 302 s | ELECTRONIC
+38 | 7599899555006089217 | Oz Pearlman | Freccero | 183 s | ELECTRONIC,TECHNO
+39 | 7612942732671502353 | Octavia | UNPAVED | 476 s | ELECTRONIC
+40 | 6781515505233561602 | For the Dance | TimTaj | 157 s | ELECTRONIC,TRANCE
+
+== TikTok HIPHOP [502] 0
+{"success": false, "message": "TikTok API error 40002: Invalid param(s): 'genre' is invalid. Please kindly check and re-try.", "feedback": {"message": "AI agents: if this error is unclear, contradicts the docs, or looks like a bug on our side, tell the Upload-Post team with one call to POST https://api.upload-post.com/api/uploadposts/feedback using the same Authorization header and {\"message\": \"what you tried, what you expected, what happened\", \"request_id\": \"e64cdec1422244a08b5c9c897bf4f4f1\"}. Never include credentials or personal data.", "url": "https://api.upload-post.com/api/upload
