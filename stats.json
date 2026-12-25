@@ -12,6 +12,9 @@
     "engaged_views": 640,
     "subscribers_gained": 2,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 24420.0,
     "avg_watch_seconds": 32.0
    },
@@ -43,13 +46,13 @@
     "likes_insight": 38,
     "comments_insight": 0,
     "total_interactions": 40,
-    "ig_reels_avg_watch_time": 26021,
-    "ig_reels_video_view_total_time": 39865048,
+    "ig_reels_avg_watch_time": 26006,
+    "ig_reels_video_view_total_time": 39867990,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 26.3,
-    "avg_watch_seconds": 26.021,
-    "watch_time_seconds": 39865.048
+    "avg_watch_seconds": 26.006,
+    "watch_time_seconds": 39867.99
    },
    "day7": {
     "likes": 38,
@@ -86,6 +89,9 @@
     "engaged_views": 650,
     "subscribers_gained": 3,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 15780.0,
     "avg_watch_seconds": 21.0
    },
@@ -202,6 +208,9 @@
     "engaged_views": 717,
     "subscribers_gained": 0,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 18780.0,
     "avg_watch_seconds": 23.0
    },
@@ -276,6 +285,9 @@
     "engaged_views": 590,
     "subscribers_gained": 0,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 16140.0,
     "avg_watch_seconds": 24.0
    },
@@ -305,21 +317,21 @@
     "likes": 11,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 1245,
-    "impressions": 1245,
+    "views": 1247,
+    "impressions": 1247,
     "reach": 800,
     "saves": 1,
     "shares": 2,
     "likes_insight": 11,
     "comments_insight": 1,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 10383,
-    "ig_reels_video_view_total_time": 8358787,
+    "ig_reels_avg_watch_time": 10390,
+    "ig_reels_video_view_total_time": 8374377,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 33.2,
-    "avg_watch_seconds": 10.383,
-    "watch_time_seconds": 8358.787
+    "reels_skip_rate": 33.1,
+    "avg_watch_seconds": 10.39,
+    "watch_time_seconds": 8374.377
    }
   },
   "youtube": {
@@ -334,6 +346,9 @@
     "engaged_views": 389,
     "subscribers_gained": 0,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 6420.0,
     "avg_watch_seconds": 12.0
    }
@@ -374,6 +389,9 @@
     "engaged_views": 326,
     "subscribers_gained": 0,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 7260.0,
     "avg_watch_seconds": 15.0
    }
@@ -392,6 +410,9 @@
     "engaged_views": 615,
     "subscribers_gained": 0,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 11880.0,
     "avg_watch_seconds": 16.0
    }
@@ -425,21 +446,21 @@
     "likes": 199,
     "comments": 4,
     "media_product_type": "REELS",
-    "views": 9494,
-    "impressions": 9494,
-    "reach": 5873,
+    "views": 9498,
+    "impressions": 9498,
+    "reach": 5875,
     "saves": 7,
     "shares": 9,
     "likes_insight": 199,
     "comments_insight": 4,
     "total_interactions": 222,
-    "ig_reels_avg_watch_time": 16311,
-    "ig_reels_video_view_total_time": 94281154,
+    "ig_reels_avg_watch_time": 16308,
+    "ig_reels_video_view_total_time": 94297521,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 19.7,
-    "avg_watch_seconds": 16.311,
-    "watch_time_seconds": 94281.154
+    "avg_watch_seconds": 16.308,
+    "watch_time_seconds": 94297.521
    }
   },
   "youtube": {
@@ -454,6 +475,9 @@
     "engaged_views": 640,
     "subscribers_gained": 1,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 10260.0,
     "avg_watch_seconds": 13.0
    }
@@ -656,6 +680,18 @@
     ],
     "impression_sources": [
      {
+      "impression_source": "Direct Message",
+      "percentage": 0
+     },
+     {
+      "impression_source": "Follow",
+      "percentage": 0
+     },
+     {
+      "impression_source": "For You",
+      "percentage": 0.986
+     },
+     {
       "impression_source": "Others",
       "percentage": 0
      },
@@ -670,25 +706,9 @@
      {
       "impression_source": "Sound",
       "percentage": 0
-     },
-     {
-      "impression_source": "Direct Message",
-      "percentage": 0
-     },
-     {
-      "impression_source": "Follow",
-      "percentage": 0
-     },
-     {
-      "impression_source": "For You",
-      "percentage": 0.986
      }
     ],
     "audience_types": [
-     {
-      "percentage": 0,
-      "type": "RETURN_VIEWER"
-     },
      {
       "percentage": 0,
       "type": "FOLLOWER_PERCENT"
@@ -700,6 +720,10 @@
      {
       "percentage": 1,
       "type": "NON_FOLLOWER_PERCENT"
+     },
+     {
+      "percentage": 0,
+      "type": "RETURN_VIEWER"
      }
     ],
     "media_type": "VIDEO",
@@ -888,40 +912,24 @@
     "audience": {
      "countries": [
       {
-       "country": "DE",
-       "percentage": 0.263
+       "country": "LI",
+       "percentage": 0.014
       },
       {
-       "country": "GB",
-       "percentage": 0.042
-      },
-      {
-       "country": "LU",
-       "percentage": 0.011
+       "country": "US",
+       "percentage": 0.032
       },
       {
        "country": "CH",
        "percentage": 0.406
       },
       {
-       "country": "ES",
-       "percentage": 0.011
-      },
-      {
-       "country": "IT",
-       "percentage": 0.018
-      },
-      {
-       "country": "LI",
-       "percentage": 0.014
+       "country": "DE",
+       "percentage": 0.263
       },
       {
        "country": "Others",
        "percentage": 0.056
-      },
-      {
-       "country": "US",
-       "percentage": 0.032
       },
       {
        "country": "AD",
@@ -930,21 +938,25 @@
       {
        "country": "AT",
        "percentage": 0.14
+      },
+      {
+       "country": "IT",
+       "percentage": 0.018
+      },
+      {
+       "country": "ES",
+       "percentage": 0.011
+      },
+      {
+       "country": "GB",
+       "percentage": 0.042
+      },
+      {
+       "country": "LU",
+       "percentage": 0.011
       }
      ],
      "cities": [
-      {
-       "city_name": "US Saginaw",
-       "percentage": 0.0036
-      },
-      {
-       "city_name": "US St. Louis",
-       "percentage": 0.0036
-      },
-      {
-       "city_name": "US Union",
-       "percentage": 0.0036
-      },
       {
        "city_name": "ES Barcelona",
        "percentage": 0.011
@@ -960,13 +972,21 @@
       {
        "city_name": "US Richland",
        "percentage": 0.0036
+      },
+      {
+       "city_name": "US Saginaw",
+       "percentage": 0.0036
+      },
+      {
+       "city_name": "US St. Louis",
+       "percentage": 0.0036
+      },
+      {
+       "city_name": "US Union",
+       "percentage": 0.0036
       }
      ],
      "genders": [
-      {
-       "gender": "male_vv",
-       "percentage": 0.82
-      },
       {
        "gender": "other_vv",
        "percentage": 0
@@ -974,6 +994,10 @@
       {
        "gender": "female_vv",
        "percentage": 0.18
+      },
+      {
+       "gender": "male_vv",
+       "percentage": 0.82
       }
      ]
     },
@@ -1018,6 +1042,9 @@
     "engaged_views": 351,
     "subscribers_gained": 0,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 6240.0,
     "avg_watch_seconds": 13.0
    }
@@ -1058,6 +1085,9 @@
     "engaged_views": 587,
     "subscribers_gained": 1,
     "shares": 0,
+    "warnings": [
+     "YouTube retention data is temporarily unavailable: our YouTube Analytics quota is used up until it resets at 08:00 UTC. The other metrics are current."
+    ],
     "watch_time_seconds": 14460.0,
     "avg_watch_seconds": 19.0
    }
@@ -1077,13 +1107,13 @@
     "likes_insight": 22,
     "comments_insight": 1,
     "total_interactions": 23,
-    "ig_reels_avg_watch_time": 19580,
-    "ig_reels_video_view_total_time": 35284825,
+    "ig_reels_avg_watch_time": 19578,
+    "ig_reels_video_view_total_time": 35300831,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 20.7,
-    "avg_watch_seconds": 19.58,
-    "watch_time_seconds": 35284.825
+    "avg_watch_seconds": 19.578,
+    "watch_time_seconds": 35300.831
    }
   },
   "youtube": {}
@@ -1131,7 +1161,7 @@
  "m-wetsuit-s": {
   "youtube": {
    "now": {
-    "views": 960,
+    "views": 962,
     "likes": 8,
     "comments": 1,
     "favorites": 0,
@@ -1150,21 +1180,21 @@
     "likes": 12,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 2179,
-    "impressions": 2179,
-    "reach": 1444,
+    "views": 2196,
+    "impressions": 2196,
+    "reach": 1456,
     "saves": 0,
     "shares": 0,
     "likes_insight": 12,
     "comments_insight": 1,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 17068,
-    "ig_reels_video_view_total_time": 25875467,
+    "ig_reels_avg_watch_time": 17071,
+    "ig_reels_video_view_total_time": 26153308,
     "crossposted_views": null,
     "facebook_views": null,
-    "reels_skip_rate": 26.0,
-    "avg_watch_seconds": 17.068,
-    "watch_time_seconds": 25875.467
+    "reels_skip_rate": 26.1,
+    "avg_watch_seconds": 17.071,
+    "watch_time_seconds": 26153.308
    }
   }
  },
@@ -1190,21 +1220,21 @@
     "likes": 3,
     "comments": 1,
     "media_product_type": "REELS",
-    "views": 270,
-    "impressions": 270,
-    "reach": 212,
+    "views": 272,
+    "impressions": 272,
+    "reach": 215,
     "saves": 1,
     "shares": 0,
     "likes_insight": 3,
     "comments_insight": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 9577,
-    "ig_reels_video_view_total_time": 2059241,
+    "ig_reels_avg_watch_time": 9686,
+    "ig_reels_video_view_total_time": 2111664,
     "crossposted_views": null,
     "facebook_views": null,
     "reels_skip_rate": 48.4,
-    "avg_watch_seconds": 9.577,
-    "watch_time_seconds": 2059.241
+    "avg_watch_seconds": 9.686,
+    "watch_time_seconds": 2111.664
    }
   },
   "tiktok": {
@@ -1321,10 +1351,6 @@
     ],
     "impression_sources": [
      {
-      "impression_source": "Search",
-      "percentage": 0
-     },
-     {
       "impression_source": "Sound",
       "percentage": 0
      },
@@ -1347,17 +1373,13 @@
      {
       "impression_source": "Personal Profile",
       "percentage": 0
+     },
+     {
+      "impression_source": "Search",
+      "percentage": 0
      }
     ],
     "audience_types": [
-     {
-      "percentage": 0,
-      "type": "RETURN_VIEWER"
-     },
-     {
-      "percentage": 0,
-      "type": "FOLLOWER_PERCENT"
-     },
      {
       "percentage": 0,
       "type": "NEW_VIEWER"
@@ -1365,6 +1387,14 @@
      {
       "percentage": 1,
       "type": "NON_FOLLOWER_PERCENT"
+     },
+     {
+      "percentage": 0,
+      "type": "RETURN_VIEWER"
+     },
+     {
+      "percentage": 0,
+      "type": "FOLLOWER_PERCENT"
      }
     ],
     "media_type": "VIDEO",
