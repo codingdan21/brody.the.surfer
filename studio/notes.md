@@ -1,3 +1,8 @@
+## 2026-12-25, 13:40: away from Upload-Post (owner, 13:27: "too complicated. I want a direct API to Instagram via a connection to Claude. We are way too depending on upload post")
+- **vidIQ already is that connection** (Instagram, TikTok, YouTube all canPublish on 25 Dec; the tax film went out through it; posting costs 0 credits; publishAt up to a year ahead; trial reels possible). Missing there: first comments, songs from the TikTok or Instagram library.
+- Composio (his new connector) uses the Instagram Login as well: no song library either. Meta: audio needs the Facebook Login or the newer "Unified Login"; no connector gets round that.
+- **Proposal, waits for his yes:** from 26 Dec everything through vidIQ (one week lined up at once, he confirms the list once), Upload-Post autopilot off at the same moment so nothing goes out twice, songs only inside the film so all platforms are the same. Tonight's three posts stay as handed over.
+
 ## 2026-12-25, 13:20: Instagram library still locked
 He reconnected Instagram, but through the Instagram login; capabilities are still publish, comments, messages, insights, no "audio" (workflow "Instagram songs", word "connection"). Meta's Audio API needs the **Facebook login** and a Facebook Page linked to the Instagram account. As soon as "audio" is in the list: search "dame tu querer", put instagram.music = {"id": ...} and video studio/clips/m-gary-tiktok.mp4 into posts.json for m-gary-edit (its beat grid fits from the start of the song too: first beat 0.04 s, bass comes in at 10.7 s), and tonight Gary goes to Instagram, "only for kids" moves to 26 Dec on both.
 
