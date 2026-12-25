@@ -1,1 +1,66 @@
-[]
+[
+ {
+  "key": "10de7d5ea51460e2",
+  "who": "Z",
+  "text": "Where are we going?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, looking forward to it"
+ },
+ {
+  "key": "c83102a2150aad41",
+  "who": "T",
+  "text": "Stop following me.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "annoyed, through his teeth, still trying to stay polite, clear"
+ },
+ {
+  "key": "b22e07862c8419da",
+  "who": "T",
+  "text": "Stop following me.",
+  "speed": 1.0,
+  "feel": 0.65,
+  "act": "very annoyed, tired, calling over his shoulder, clear"
+ },
+ {
+  "key": "a62c136362b576ec",
+  "who": "T",
+  "text": "That's following.",
+  "speed": 1.0,
+  "feel": 0.45,
+  "act": "annoyed, dry, controlled, like explaining it to a child, clear"
+ },
+ {
+  "key": "78c298453a6b7019",
+  "who": "T",
+  "text": "That's also following.",
+  "speed": 1.0,
+  "feel": 0.6,
+  "act": "more annoyed, losing patience, out of breath from paddling, clear"
+ },
+ {
+  "key": "c71f6536a0fab606",
+  "who": "T",
+  "text": "That's also following.",
+  "speed": 1.0,
+  "feel": 0.45,
+  "act": "annoyed, dry, controlled, exhausted, clear"
+ },
+ {
+  "key": "97ca396a05f1460b",
+  "who": "T",
+  "text": "Still following!",
+  "speed": 1.0,
+  "feel": 0.75,
+  "act": "angry and desperate, shouting over the water, clear"
+ },
+ {
+  "key": "f8d7c1510da49b63",
+  "who": "T",
+  "text": "Still following.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "annoyed, giving up, exhausted, clear"
+ }
+]
