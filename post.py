@@ -116,8 +116,9 @@ def videos(ep, platforms):
 def seconds(file):
     try:
         return round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(ROOT / file)], capture_output=True, text=True).stdout))
-    except Exception:
-        return None
+    except Exception:  # GitHub's posting machine has no ffprobe: the film's own card knows its length
+        card = ROOT / "fertig" / (Path(file).stem + ".json")
+        return json.loads(card.read_text("utf-8")).get("seconds") if card.exists() else None
 
 
 def send(ep, data, file=None):

@@ -220,10 +220,10 @@
   "platforms": [
    "instagram"
   ],
-  "seconds": null,
+  "seconds": 16,
   "cta": "profile",
   "seconds_by": {
-   "instagram": null
+   "instagram": 16
   }
  },
  {
@@ -233,10 +233,10 @@
   "platforms": [
    "youtube"
   ],
-  "seconds": null,
+  "seconds": 69,
   "cta": "send",
   "seconds_by": {
-   "youtube": null
+   "youtube": 69
   }
  }
 ]
