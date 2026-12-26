@@ -2,7 +2,7 @@ import { props, T, TIMES, mix, ease, clamp } from '../web/world.js'
 import { kevin, dude } from '../web/travel.js'
 import { foamie } from '../web/school.js'
 import { V, PI, sin, cos, ramp, lin, M, B, add, bx, bl, cy, rod, span, hs, mod, canvas, many, stage, eye, pose, reach, mixA, mats, sea, beach, beachTick } from '../web/friend.js'
-import { light, life, stands, walks, lies, peel, dale, swing, newBoard, walt, carry, cam, title, hump, amp, mouth, blink, stand } from '../web/duo.js'
+import { light, life, stands, walks, lies, peel, dale, swing, newBoard, pile, patch, walt, carry, cam, title, hump, amp, mouth, blink, stand } from '../web/duo.js'
 // "First time surfing" (Daniel, 26 Dec 2026, 11:05: "Build in similar vibes characters like borat", 16:26: "Yes start filming. But dale should wear kook clothes, a loose wetsuit with holes. Blue sun screen protection all over his face").
 // Everybody has taken a friend surfing for the first time, or was that friend. Brody says what everybody says. Dale does exactly what was said. He is never stupid, he is polite and thorough, and at the end he is right.
 // Every scene from another side: front, down at his feet, close, from the side, low over the water, long lens to the land, next to him on the wave, from above, out of the kiosk.
@@ -40,6 +40,32 @@ const SUN = [['#c98d62', '#2a1d15', '#ff8a1f', '#4fc3c7'], ['#f1c6a8', '#7a4a2a'
 const sunner = (w, k, x, z, yaw) => { const [s, h, c, tw] = SUN[k], f = dude({ skin: s, lid: s, hair: h, suit: c, name: 'S' + k }); w.P.add(f.root); w.temp.push(f.root); bl(f.head, .285, h, 0, .11, -.04, .90, 1.0, .95); const q = bx(w.P, 1.0, .02, 2.2, tw, x, .012, z); q.rotation.y = yaw; const r = bx(w.P, 1.0, .021, .18, '#ffffff', x, .013, z); r.rotation.y = yaw; return { f, x, z, yaw } }
 const suns = (s, t, turn, n) => { const l = life(t, { n, shift: 0, lid: .30, K: [[-9, 0], ...turn] }); pose(s.f, { prone: 1, pitch: -PI / 2 + .62, x: s.x, y: .20, z: s.z, yaw: s.yaw, lL: [.55, .10, .35], lR: [.55, .10, .08], aL: [-.75, .30, .10], aR: [-.75, .30, .10], neck: .20, h: [l.h[0] + .20, l.h[1] * 1.3, l.h[2]], lid: l.lid, brow: [.02, .02] }); mouth(s.f, 0) }
 
+// ================= 0: the wetsuit (Daniel, 26 Dec, 22:47: "introduce the scene with: first time surfing, I rented a wetsuit. Shows dale put on his wetsuit in the first scene. Trying to zip the suit and ripping it off", 22:48: "Brody more dead dry satire")
+const rack = (p, x, z) => { const g = new T.Group(); p.add(g); g.position.set(x, 0, z); for (const s of [-1, 1]) cy(g, .03, .035, 1.95, '#b98a55', s * 1.0, .975, 0, 12); rod(g, V(-1.05, 1.9, 0), V(1.05, 1.9, 0), .024, '#b98a55'); const C = ['#1f2937', '#2b6cb0', '#0f766e', '#7c2d12']; for (let i = 0; i < 4; i++) { const q = new T.Group(); g.add(q); q.position.set(-.72 + i * .48, 1.86, 0); q.rotation.y = .25 * (hs(i) - .5); const m = M(C[i], .9); bl(q, .15, m, 0, -.36, 0, 1, 1.75, .42); for (const s of [-1, 1]) { const a = cy(q, .042, .05, .52, m, s * .17, -.42, 0, 10); a.rotation.z = s * .14; const l = cy(q, .05, .068, .72, m, s * .072, -.92, 0, 10); l.rotation.z = s * .05 } }
+  bx(g, 1.5, .40, .05, '#ff8a3c', 0, 2.22, 0); add(g, new T.PlaneGeometry(1.44, .35), B('#ffffff', { map: canvas(720, 176, (c, X, Y) => { c.fillStyle = '#ff8a3c'; c.fillRect(0, 0, X, Y); c.fillStyle = '#ffffff'; c.font = '118px Lilita'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('RENTAL', X / 2, Y / 2 + 6) }) }), 0, 2.22, .03); return g }
+const change = w => { strand(w, -5.2); surfWaves(w); w.T.root.visible = w.d.root.visible = w.nb.visible = w.kb.visible = false; rack(w.P, -.60, -2.0).scale.setScalar(.80); w.d1 = dale({ suit: 1 }); w.d0 = dale({ suit: 0 }); for (const f of [w.d1, w.d0]) { w.P.add(f.root); w.temp.push(f.root) } w.pl = pile(w.P) }
+const HOLD = f => [reach(f, 'L', .235, .08, .16, 1, [.1, .5, 1.5, .1], .05), reach(f, 'R', -.235, .08, .16, 1, [.1, .5, 1.5, .1], .05)]
+const tA = (w, t, i) => { const [a] = i.L, D = a.end + .22; beachTick(w.bc, t); w.wv.set(t, -4 + 2.4 * t); cam(w, [.10, 1.40, 6.15 - .22 * t], 900, 34, [.10, 1.16, 0]); const f = t < D ? w.d1 : w.d0, dr = clamp((t - D) / .20) ** 2; w.d1.root.visible = t < D; w.d0.root.visible = w.pl.visible = t >= D; w.pl.set(dr); w.pl.position.set(.32, 0, .04)
+  const q = 1 - ramp(t, a.end - .75, a.end - .30), ph = t * 8.6, wr = sin(ph), jp = .055 * Math.abs(sin(ph / 2)) * q, H = HOLD(f).map((h, k) => [h[0] + .05 * q * wr * (k ? -1 : 1), h[1], h[2] + .10 * q * Math.abs(wr), h[3]]), go = ramp(t, D - .16, D + .10), arms = H.map(h => mixA(h, [.22, .42, .42, .1], go))
+  stands(f, t, { ...DL, x: .32 + .035 * wr * q, z: .04, y: jp, yaw: .10 * wr * q, say: [i, 'Z'], K: [[-9, .10, .34], [a.start + .30, .0, .02], [D + .85, .02, .62], [D + 1.45, .0, .0]], sway: .4, rest: arms, talk: arms, beat: .25, over: l => ({ t: [l.t[0] + .10 * q, l.t[1], l.t[2] + .11 * wr * q] }) })
+  if (f.slv) f.slv.forEach((s, k) => { s.g.rotation.set(-.10 + .22 * sin(ph + k), 0, (k ? 1 : -1) * (.10 + .20 * Math.abs(wr) * q)); s.e.rotation.set(-.15 + .30 * sin(ph - .8 + k), 0, (k ? 1 : -1) * .12 * wr) }) }
+// close: the zip. It goes up, it gets stuck, he is patient. Then he is strong
+const zipSet = w => { strand(w, -4.4); surfWaves(w); w.T.root.visible = w.kb.visible = w.nb.visible = false; w.pa = patch(1.15); w.P.add(w.pa); w.fl = many(w.P, 26, M('#353b49', .95), 6) }
+const RIP = 1.50
+const pull = (f, to) => { const c = f.cord, p = c.getWorldPosition(V(0, 0, 0)), d = f.torso.worldToLocal(to.clone()).sub(f.torso.worldToLocal(p.clone())).normalize(); c.quaternion.setFromUnitVectors(V(0, -1, 0), d) }
+const tB = (w, t, i) => { const f = w.d; beachTick(w.bc, t); w.wv.set(t + 3, 0 + 2.4 * t); const sh = t > RIP ? .5 * Math.exp(-(t - RIP) * 7) * sin((t - RIP) * 42) : 0; cam(w, [.34, 1.62, 3.05 - .10 * Math.min(t, RIP)], 930 + 60 * sh, 34, [.02, 1.47, 0])
+  const g1 = hump(t, .18, .52, .16), g2 = hump(t, .62, .92, .14), g3 = ramp(t, .98, RIP - .04) * (t < RIP ? 1 : 0), st = Math.max(.55 * g1, .78 * g2, g3), done = ramp(t, RIP, RIP + .10), up = .30 + .235 * ramp(t, -.2, .30); f.cord.position.y = up; f.wax.visible = t >= RIP; w.pa.visible = t >= RIP
+  const A = reach(f, 'R', ...[-.10 - .03 * st, up + .12 + .12 * st, .34 + .10 * st].map(v => Math.round(v * 40) / 40), 1, [1.0, .2, 1.9, .2], .06), OUT = [1.02, .62, 1.35, .2], back = ramp(t, RIP + .02, RIP + .30) * (1 - ramp(t, RIP + .30, RIP + .75)), jit = .03 * g3 * sin(t * 60)
+  stands(f, t, { ...DL, x: 0, z: 0, yaw: .12, sway: .4, K: [[-9, .0, .40], [RIP + .16, .0, .0], [RIP + .62, -.50, .20], [RIP + 1.15, -.04, .42]], lid: mix(.13, .72, st * (1 - done)), brow: [.02 - .05 * st, .04], rest: [mixA([.03, .10, .10, 0], reach(f, 'L', .06, .10, .27, 1, [.5, .2, 1.4, .4]), 1 - done), mixA([A[0] + jit, A[1], A[2] + jit, A[3]], OUT, done)], over: l => ({ t: [l.t[0] + .24 * st - .26 * back, l.t[1] - .16 * st + .18 * back, l.t[2] + .12 * st], h: [l.h[0] + .08 * st - .12 * back, l.h[1], l.h[2] + .04 * jit] }) })
+  const h = f.j.hR.getWorldPosition(V(0, 0, 0)); if (t < RIP) pull(f, h); else swing(f, t, .8 * Math.exp(-(t - RIP) * 2.2)); w.pa.position.copy(h).add(V(-.01, .10, .05)); w.pa.rotation.set(.12 * sin(t * 6), .1, .35 + .20 * sin(t * 7) * Math.exp(-(t - RIP) * 1.6)); mouth(f, 0)
+  const c = f.wax.getWorldPosition(V(0, 0, 0)); w.fl.put(k => { const s = t - RIP; if (s < 0 || s > .8) return; const a = hs(k) * PI * 2, v = .5 + 1.3 * hs(k + 9); return [c.x + cos(a) * v * s, c.y + sin(a) * v * s + .5 * s - 2.6 * s * s, c.z + .1 + .6 * hs(k + 4) * s, .008 + .010 * hs(k + 7)] }) }
+// the critic
+const tC = (w, t, i) => { const [a, b, c] = i.L; clock1(w, t); w.wv.set(t + 6, 2 + 2.2 * t); cam(w, [1.05 - .05 * t, 1.18, 5.0 - .05 * t], 985, 34, [.02, 1.27, 0]); const dp = c.start + .10, on = ramp(t, b.end - .05, b.end + .35), off = ramp(t, dp - .10, dp + .25), ONC = reach(w.d, 'R', -.115, .46, .24, 1, [.9, .1, 1.9, .3])
+  brody(w, t, i, { x: -.50, z: .05, yaw: .42, sway: .6, K: [[-9, .32, .0], [.10, .34, .42], [a.start - .24, .36, -.02], [b.end + .10, .34, .26], [c.start - .12, .34, .0], [c.end + .18, -.40, .0]], lid: .52, brow: [-.012, -.006], beat: .25, rest: [[.10, .15, .28, 0], [.12, .34, .55, .1]] }); carry(w.kb, w.T, -1, .96, .10)
+  stands(w.d, t, { ...DL, x: .50, z: .0, yaw: -.16, sway: .5, say: [i, 'Z'], K: [[-9, -.50, .0], [a.end + .02, -.10, .50], [b.start - .10, -.55, -.02], [b.end + .02, -.05, .46], [dp + .25, -.05, .75], [c.end - .10, -.55, .0]], rest: [STR[0], mixA(mixA([.86, .12, 1.45, .2], ONC, on), [.10, .16, .20, 0], off)], beat: .2 }); swing(w.d, t)
+  const h = w.d.j.hR.getWorldPosition(V(0, 0, 0)), g = Math.max(0, t - dp); w.nb.visible = false; if (t < dp) { w.pa.position.copy(h).add(V(-.01, .09, .06)); w.pa.rotation.set(0, .1, .3) } else { const p = w.d.torso.localToWorld(V(-.115, .46, .24)), y = Math.max(.03, p.y - 2.2 * g * g - .25 * g), air = y > .04; w.pa.position.set(p.x + .07 * sin(Math.min(g, .7) * 9), y, .24 + .10 * Math.min(g, .7)); w.pa.rotation.set(-Math.min(1.5, g * 2.2), .1, .3 + (air ? .5 * sin(g * 8) : 0)) } }
+const critic = w => { strand(w, -4.4); surfWaves(w); w.pa = patch(1.15); w.P.add(w.pa) }
+
 // ================= 1: on the sand. The first sentence of every surf lesson
 const F0 = w => { strand(w, -4.4); surfWaves(w); w.nb.position.set(1.18, 1.03, -.35); w.nb.rotation.set(-.10, -.16, -.05) }
 const t0 = (w, t, i) => { const [a] = i.L; clock1(w, t); w.wv.set(t, -6 + 2.6 * t); cam(w, [.16, 1.62, 6.35 - .12 * t], 850, 34, [.10, 1.1, 0])
@@ -62,9 +88,9 @@ const t3 = (w, t, i) => { const [a] = i.L; clock1(w, t); const z = 1.30 - metres
   const q = hop(w.d, t, { x: .15, z, yaw: PI, K: [[-9, 0]] }); onHead(w, t, PI, q); tied(w, tail(w.nb, -1.0))
   walks(w.T, t, { x: -.75, z: zb, yaw: PI, s: 1.02 * t, n: 1, say: [i, 'T'], lid: .34, K: [[-9, .0], [a.start + .05, .40], [a.end + .45, .10]] }); carry(w.kb, w.T, 1, .96, .10) }
 // they stop. Through the hole you see what he waxed
-const t4 = (w, t, i) => { const [a] = i.L; clock1(w, t); w.wv.set(t + 10, 4 + 2.2 * t); cam(w, [.40, 1.52, 4.55 - .10 * t], 1010, 34, [.14, 1.25, 0])
-  stands(w.d, t, { ...DL, x: .46, z: .05, yaw: .10, say: [i, 'Z'], K: [[-9, -.62], [a.start + .50, -.15, .44], [a.end - .30, -.62, .0], [a.end + .75, -.10, .0]], sway: .3, rest: [[2.58, .34, .95, 0], [2.58, .34, .95, 0]] }); onHead(w, t, .10, { up: 0 }); tied(w)
-  brody(w, t, i, { x: -.44, z: -.05, yaw: .46, K: [[-9, .34], [a.end + .10, .36, .26], [a.end + .72, -.40, -.02]], lid: mix(.34, .20, ramp(t, a.end, a.end + .3)), rest: [[.10, .15, .28, 0], [.12, .34, .55, .1]] }); carry(w.kb, w.T, -1, .96, .10) }
+const t4 = (w, t, i) => { const [a, b] = i.L; clock1(w, t); w.wv.set(t + 10, 4 + 2.2 * t); cam(w, [.36, 1.52, 4.55 - .08 * t], 960, 34, [.06, 1.29, 0])
+  stands(w.d, t, { ...DL, x: .46, z: .05, yaw: .10, say: [i, 'Z'], K: [[-9, -.62], [a.start + .50, -.15, .44], [a.end - .30, -.62, .0], [b.end + .16, -.05, -.52], [b.end + .95, -.55, .0]], sway: .3, rest: [[2.58, .34, .95, 0], [2.58, .34, .95, 0]] }); onHead(w, t, .10, { up: 0 }); tied(w)
+  brody(w, t, i, { x: -.44, z: -.05, yaw: .40, sway: .5, K: [[-9, .34], [a.end + .08, .36, .24], [b.start - .16, .05, .0]], lid: .50, brow: [-.012, -.006], beat: .2, rest: [[.10, .15, .28, 0], [.12, .34, .55, .1]] }); carry(w.kb, w.T, -1, .96, .10) }
 
 // ================= 3: in the water, very low. The wave comes. He should paddle
 const SW = -.50
@@ -82,9 +108,9 @@ const t6 = (w, t, i) => { const [a] = i.L; clock1(w, t); const z = -4 + 3.6 * t,
   walks(w.T, t, { x: -2.1, z: z - 2.0 - .5 * t, y: -.42, yaw: 0, s: 3.0 * t, n: 1, say: [i, 'T'], lid: .10, brow: [.01, .06], K: [[-9, 1.0]], aL: [2.3 + .4 * sin(t * 12), .45, .35, 0], aR: [2.3 - .4 * sin(t * 12), .45, .35, 0] }) }
 // "Stand up." He stands up. The board goes on alone
 const shin = w => { strand(w, .9); w.bc.sand.position.y = -.42; surfWaves(w, { z0: -34 }); splash(w, 420) }
-const t7 = (w, t, i) => { const [a] = i.L; clock1(w, t); w.wv.set(t + 5, -3 + 2.2 * t); cam(w, [-.10, 1.50, 4.6 - .08 * t], 800, 34, [.06, 1.1, 0]); w.nb.position.set(.92 + .08 * t, .02 + .02 * sin(t * 6), -1.5 + 2.2 * t); w.nb.rotation.set(-PI / 2 + .04 * sin(t * 5), PI + .10 * sin(t * 2) + .12, .05 * sin(t * 6), 'YXZ')
-  daleS(w, t, i, { x: .10, z: .1, y: -.40, yaw: 0, sway: .3, K: [[-9, .02, -.03], [a.end + .30, -.55]], lid: .10 }); tied(w); w.kb.visible = false
-  const hd = ramp(t, a.end - .15, a.end + .35), A = k => mixA([2.35, .62, 1.95, .1], [.10, .15, .22, 0], hd); stands(w.T, t, { n: 1, x: -1.05, z: -3.1, y: -.85, yaw: .25, lid: mix(.12, .75, hd), K: [[-9, .10], [a.end, .10, .38]], rest: [A(0), A(1)], sway: 1.2 })
+const t7 = (w, t, i) => { const [a, b] = i.L; clock1(w, t); w.wv.set(t + 5, -3 + 2.2 * t); cam(w, [-.10, 1.50, 4.6 - .08 * t], 800, 34, [.06, 1.1, 0]); w.nb.position.set(.92 + .08 * t, .02 + .02 * sin(t * 6), -1.5 + 2.2 * t); w.nb.rotation.set(-PI / 2 + .04 * sin(t * 5), PI + .10 * sin(t * 2) + .12, .05 * sin(t * 6), 'YXZ')
+  daleS(w, t, i, { x: .10, z: .1, y: -.40, yaw: 0, sway: .3, K: [[-9, .02, -.03], [b.end + .10, -.75]], lid: .10 }); tied(w); w.kb.visible = false
+  stands(w.T, t, { n: 1, x: -.72, z: -1.9, y: -.66, yaw: .28, say: [i, 'T'], lid: .52, brow: [-.012, -.006], beat: .2, K: [[-9, .14], [a.end + .06, .14, .24], [b.start - .14, .16, .0]], rest: [[.10, .15, .22, 0], [.10, .15, .22, 0]], sway: .8 })
   w.dr.put(q => { const s = t + .35 - hs(q) * .55, x = .10 + (hs(q + 3) - .5) * 3.6, f = Math.exp(-t * 1.1); return q % 3 ? [x, -.02 + .05 * hs(q + 9), .9 * hs(q + 5) + 1.9 * t * (.4 + hs(q + 7)) - .9, (.05 + .09 * hs(q + 11)) * f + .012] : s < 0 || s > .8 ? 0 : [.10 + (hs(q + 3) - .5) * (.4 + 1.2 * s), 1.2 * s * (1 + hs(q + 4)) - 2.6 * s * s, .15 + (hs(q + 6) - .3) * s, .014 + .02 * hs(q + 8)] }) }
 
 // ================= 4: the last advice
@@ -141,19 +167,22 @@ const t14 = (w, t, i) => { const [a] = i.L, F = .98; beachTick(w.bc, t); swing(w
 
 const head = title([['First time'], ['surfing']], 292, 112), none = () => {}   // once he looks where he wants to go, the picture stays free: only the kiosk has a sign
 const S = o => ({ music: null, set: 'none', time: 'tag1', sea: 0, freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], push: 0, punch: 0, pre: .2, post: .2, subY: 1590, lines: [], sfx: [], over: head, init: w => { strand(w, -4.4); surfWaves(w) }, ...o })
-const Z1 = 'calm, polite, completely serious, states a plain fact, natural, clear', Z2 = 'warm, unhurried, sincere, a little proud, never joking, clear', T2 = 'relaxed, a bit dry, like he says it every day, clear', SH = 'loud, fast, urgent, outdoors, clear'
+const Z1 = 'calm, polite, completely serious, states a plain fact, natural, clear', Z2 = 'warm, unhurried, sincere, a little proud, never joking, clear', DD = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', T2 = 'relaxed, a bit dry, like he says it every day, clear', SH = 'loud, fast, urgent, outdoors, clear'
 export default {
   nr: 137, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'I have said this -> oh no, he takes it literally -> he is right',
   hook: '', title: 'First time surfing.', caption: 'He did everything I said.', comment: 'The vanilla was very good. (Dale)', tags: ['#surfing', '#surflesson', '#learntosurf'], tag: '',
   shots: [
+    S({ pre: .30, post: 1.75, init: change, tick: tA, lines: [say('Z', 'First time surfing. I rented a wetsuit.', 'proud, sincere, tells a friend good news, never joking, clear', { speed: 1, feel: .5 })] }),
+    S({ min: 2.90, init: zipSet, tick: tB }),
+    S({ pre: .85, post: .50, init: critic, tick: tC, lines: [say('T', "That's a hole lot of wetsuit.", DD, { speed: 1, feel: .2 }), say('Z', 'Thank you.', 'warm, polite, takes it as a compliment, serious, clear', { speed: 1, feel: .35, beat: .40 }), say('T', "You'll grow into it.", DD, { speed: 1, feel: .2, beat: .75 })] }),
     S({ pre: .30, post: .55, init: F0, tick: t0, lines: [say('T', 'Put the leash on your back foot.', T2, { speed: 1, feel: .5 })] }),
     S({ min: 1.10, init: FX, tick: t1 }),
     S({ pre: .55, post: .55, tick: t2, lines: [say('Z', "They're next to each other.", Z1, { speed: 1, feel: .35 })] }),
     S({ pre: .85, post: .75, init: w => { strand(w, -4.4); surfWaves(w) }, tick: t3, lines: [say('T', 'Did you wax?', T2, { speed: 1, feel: .5 })] }),
-    S({ pre: .30, post: 1.15, tick: t4, lines: [say('Z', 'Yes. It hurt.', Z1, { speed: 1, feel: .35 })] }),
+    S({ pre: .30, post: 1.05, tick: t4, lines: [say('Z', 'Yes. It hurt.', Z1, { speed: 1, feel: .35 }), say('T', 'The board, Dale.', DD, { speed: 1, feel: .2, beat: .60 })] }),
     S({ time: 'tag2', pre: .35, post: .60, init: inSea, tick: t5, lines: [say('T', 'Paddle! Paddle! Paddle!', SH, { speed: 1, feel: .85 }), say('Z', "I didn't bring one.", Z1, { speed: 1, feel: .35, beat: .42 })] }),
     S({ time: 'tag2', pre: .30, post: .30, init: slam, tick: t6, lines: [say('T', 'Stand up! Stand up!', SH, { speed: 1, feel: .85 })] }),
-    S({ time: 'tag2', pre: .60, post: .70, init: shin, tick: t7, lines: [say('Z', "I'm standing.", Z2, { speed: 1, feel: .35 })] }),
+    S({ time: 'tag2', pre: .60, post: .60, init: shin, tick: t7, lines: [say('Z', "I'm standing.", Z2, { speed: 1, feel: .35 }), say('T', 'Textbook.', DD, { speed: 1, feel: .2, beat: .55 })] }),
     S({ time: 'tag2', pre: .80, post: 1.10, init: shin, tick: t8, lines: [say('T', 'Just look where you want to go.', 'exhausted, flat, almost gives up, clear', { speed: 1, feel: .5 })] }),
     S({ over: none, time: 'land1', min: 1.70, init: w => coast(w), tick: t9 }),
     S({ over: none, time: 'tag2', min: 2.37, init: ocean, tick: t10 }),

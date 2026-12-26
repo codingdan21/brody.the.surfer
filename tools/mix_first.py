@@ -29,6 +29,23 @@ def thud(at, vol, pan=0.): n = int(.16 * sr); t = np.arange(n) / sr; put(at, .8 
 def slap(at, vol, pan=0.): n = int(.12 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 500, 5200)) * np.exp(-t * 60) + .6 * np.sin(2 * np.pi * (190 * t - 260 * t * t)) * np.exp(-t * 34), vol, pan)
 def ding(at, vol): n = int(1.5 * sr); t = np.arange(n) / sr; put(at, sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in ((2093, 1, 3.6), (4190, .5, 6), (5650, .35, 9), (8200, .2, 14))) * np.minimum(1, t / .001), vol, .15)
 def lick(at, vol, pan=0.): n = int(.20 * sr); t = np.arange(n) / sr; f = np.interp(t, [0, .2], [900, 2100]); put(at, (one(bp(nz(n), 700, 3600)) * .6 + .25 * np.sin(2 * np.pi * np.cumsum(f) / sr)) * np.sin(np.pi * t / .2) ** 2, vol, pan)
+# ---- the opening: the wetsuit (three shots before the lesson) ----
+RIP = 1.50
+def rubber(at, d, f0, f1, vol, pan=0.): n = int(d * sr); t = np.arange(n) / sr; f = np.linspace(f0, f1, n) * (1 + .06 * np.sin(2 * np.pi * 23 * t)); w = 2 * np.pi * np.cumsum(f) / sr; put(at, (np.sin(w) + .5 * np.sin(2 * w) + .25 * np.sin(3 * w) + .5 * one(bp(nz(n), 900, 3200))) * np.sin(np.linspace(0, np.pi, n)) ** 1.4, vol, pan)
+def teeth(at, d, r0, r1, vol, pan=0.):   # a zip: tooth after tooth
+    k = np.linspace(0, 1, 400); ph = np.cumsum(r0 + (r1 - r0) * k) * d / 400
+    for z in range(1, int(ph[-1]) + 1): u = float(np.interp(z, ph, k)) * d; n = int(.011 * sr); q = np.arange(n) / sr; put(at + u, one(bp(nz(n), 1800, 7500)) * np.exp(-q * 420), vol * (.7 + .3 * rng.random()), pan)
+def rip(at, vol, pan=0.):
+    n = int(.42 * sr); t = np.arange(n) / sr; g = np.repeat(rng.random(int(n / 260) + 1) ** 2.2, 260)[:n]; y = bp(nz(n), 700, 6500) * (.35 + 1.3 * g) + .5 * bp(nz(n), 160, 700); put(at, one(y) * np.minimum(1, t / .004) * np.exp(-np.maximum(0, t - .20) * 16), vol, pan)
+surf(0, 3, .015); A0 = L[0][0]
+for z in range(9):   # he wiggles into it
+    a = .10 + z * np.pi / 8.6
+    if a < A0["end"] - .45: rubber(S[0] + a, .17, 210 + 40 * (z % 2), 330 + 60 * (z % 3), .020, .15 * (-1) ** z); cloth(S[0] + a + .04, .035, .1, .16)
+D0 = S[0] + A0["end"] + .22; cloth(D0, .10, 0, .20); thud(D0 + .19, .46); cloth(D0 + .20, .12, 0, .26); slap(D0 + .20, .10)
+teeth(S[1] + .20, .26, 60, 90, .10); teeth(S[1] + .62, .26, 70, 110, .12); rubber(S[1] + 1.0, RIP - 1.02, 190, 520, .055); teeth(S[1] + 1.02, RIP - 1.06, 26, 60, .13)
+rip(S[1] + RIP, .42, -.1); slap(S[1] + RIP, .16); cloth(S[1] + RIP + .34, .05, -.4)
+dp = S[2] + L[2][2]["start"] + .10; cloth(dp, .03, .2, .2); cloth(dp + .66, .10, .1, .16); thud(dp + .66, .14, .1)
+S0, L0 = S, L; S, L = S[3:], L[3:]   # from here on shot 0 is the first sentence of the lesson
 surf(0, 1, .013); surf(1, 5, .020); surf(5, 6, .016); surf(7, 9, .018); surf(9, 10, .010); surf(12, 14, .013); surf(14, 15, .012)
 # 1: the leash in his hand, his toes
 cloth(S[1] + .10, .04, -.2); cloth(S[1] + .40, .05, .2); cloth(S[1] + .90, .04, 0)
@@ -48,8 +65,8 @@ splash(S[5] + L[5][0]["start"] + .1, .06, -.6); splash(S[5] + L[5][0]["start"] +
 # 6: white water
 roar(S[6], S[7] - S[6] + .12, .115, lambda q: np.minimum(1, q / .05) * (1 - .25 * q) * np.minimum(1, (1 - q) / .06), 90, 5200)
 # 7: it runs out, he stands there
-roar(S[7], 1.9, .060, lambda q: (1 - q) ** 2.2, 700, 9000); slap(S[7] + L[7][0]["end"] + .33, .09, -.5)
-for z in range(5): splash(S[7] + .3 + .41 * z, .020, .3 * (-1) ** z, .07, 1500, 6000)
+roar(S[7], 1.9, .060, lambda q: (1 - q) ** 2.2, 700, 9000);
+for z in range(9): splash(S[7] + .3 + .41 * z, .020, .3 * (-1) ** z, .07, 1500, 6000)
 # 8: hand on the shoulder, wet
 slap(S[8] + .22, .10, .1); cloth(S[8] + .24, .05, .1)
 # 9 to 12: he looks at it
@@ -68,5 +85,6 @@ lick(S[13] + .20, .05, -.3); lick(S[13] + L[13][1]["end"] + .38, .07, -.3)
 lick(S[14] + .27, .06, .3); roar(S[14] + .10, 1.0, .020, lambda q: q ** 2, 80, 1100); roar(S[14] + .98, 1.7, .070, lambda q: (1 - q) ** 1.8 * np.minimum(1, q / .02), 70, 1800, -.3); thud(S[14] + 1.02, .20, -.4)
 for z in range(5): splash(S[14] + 1.25 + .16 * z, .030, -.4, .12, 700, 4000)
 x[:, -240:] *= np.linspace(1, 0, 240)
+S, L = S0, L0
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
