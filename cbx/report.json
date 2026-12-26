@@ -1,223 +1,70 @@
 [
  {
   "who": "T",
-  "text": "Morning. Any space left?",
+  "text": "Surfing in my dreams.",
   "own_voice": true,
   "before": [
    1.0,
-   "Morning. Any space left?",
-   148,
-   2.08
+   "Surfing in my dreams.",
+   144,
+   2.37
   ],
   "after": [
    1.0,
-   "Morning. Any space left?",
-   137,
-   2.08
-  ]
- },
- {
-  "who": "G",
-  "text": "You're late.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You're late.",
-   89,
-   0.96
-  ],
-  "after": [
-   1.0,
-   "You're late.",
-   79,
-   0.93
-  ]
- },
- {
-  "who": "G",
-  "text": "You're late.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You're late.",
-   79,
-   2.08
-  ],
-  "after": [
-   1.0,
-   "You're late.",
-   80,
-   2.11
+   "Surfing in my dreams",
+   135,
+   2.34
   ]
  },
  {
   "who": "T",
-  "text": "It's five forty in the morning.",
+  "text": "Surfing in my dreams.",
   "own_voice": true,
   "before": [
    1.0,
-   "It's five 40 in the morning.",
-   185,
+   "Surfing in my dreams.",
+   162,
+   1.63
+  ],
+  "after": [
+   1.0,
+   "surfing in my dreams.",
+   124,
+   1.66
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Surfing in real life.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Surfing in real life.",
+   137,
    1.38
   ],
   "after": [
-   0.909,
-   "It's 5 40 in the morning.",
-   135,
+   1.0,
+   "Surfing in Real Life",
+   107,
    1.34
   ]
  },
  {
-  "who": "G",
-  "text": "They came yesterday.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "They came yesterday.",
-   84,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "They came yesterday.",
-   83,
-   1.18
-  ]
- },
- {
-  "who": "G",
-  "text": "They came yesterday.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "They came yesterday.",
-   87,
-   1.5
-  ],
-  "after": [
-   1.0,
-   "They came yesterday.",
-   83,
-   1.54
-  ]
- },
- {
-  "who": "G",
-  "text": "It's about six foot deep.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's about six foot deep.",
-   96,
-   2.94
-  ],
-  "after": [
-   1.0,
-   "It's about six foot deep.",
-   84,
-   3.1
-  ]
- },
- {
-  "who": "G",
-  "text": "It's about six foot deep.",
-  "own_voice": true,
-  "before": [
-   0.872,
-   "It's about 6 foot deep.",
-   67,
-   2.56
-  ],
-  "after": [
-   1.0,
-   "It's about six foot deep.",
-   74,
-   2.53
-  ]
- },
- {
   "who": "T",
-  "text": "I'm going home.",
+  "text": "Surfing in real life.",
   "own_voice": true,
   "before": [
    1.0,
-   "I'm going home.",
+   "Surfing in real life.",
    187,
-   0.86
+   1.44
   ],
   "after": [
    1.0,
-   "I'm going home.",
-   160,
-   0.86
-  ]
- },
- {
-  "who": "T",
-  "text": "Did I miss something?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Did I miss something?",
-   183,
-   1.09
-  ],
-  "after": [
-   1.0,
-   "Did I miss something?",
-   156,
-   1.09
-  ]
- },
- {
-  "who": "G",
-  "text": "No.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "No.",
-   78,
-   0.74
-  ],
-  "after": [
-   1.0,
-   "No.",
-   80,
-   0.61
-  ]
- },
- {
-  "who": "G",
-  "text": "Nope.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Nope.",
-   85,
-   0.74
-  ],
-  "after": [
-   1.0,
-   "Nope.",
-   87,
-   0.61
-  ]
- },
- {
-  "who": "T",
-  "text": "Thought so.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Thought so.",
-   147,
-   0.77
-  ],
-  "after": [
-   1.0,
-   "Thought so.",
-   125,
-   0.61
+   "Surfing in real life",
+   135,
+   1.22
   ]
  }
 ]
