@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "key": "96b3887495168c42",
+  "who": "T",
+  "text": "Is that our van?",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "casual, squinting into the distance, mildly curious, natural, clear"
+ },
+ {
+  "key": "30e9002f32b5d35c",
+  "who": "T",
+  "text": "Is that our van?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "slow, dry, not really worried, clear"
+ },
+ {
+  "key": "83dd1dcb68de1293",
+  "who": "G",
+  "text": "It's fine.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "bone dry, waves it off, flat, matter of fact, clear"
+ },
+ {
+  "key": "cd35528e99d99894",
+  "who": "G",
+  "text": "It's fine.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "an older man, calm, deadpan, a short pause in his voice, clear"
+ }
+]

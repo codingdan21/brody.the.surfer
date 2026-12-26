@@ -9,7 +9,7 @@ import { life, stands, walks, sits, lies, peel, tag, hump, amp, mouth, blink, st
 // Second version, 26 Dec 2026 (Daniel, 10:00): clear ending, several camera angles in every scene, natural movement, Gary without a cup and with a normal voice, a beach song on the wave.
 const say = (who, text, act, o) => [who, text, { act, ...o }]
 const DREAM = 'whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious'
-const G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', G2 = 'casual and conversational, a little amused, natural like in a real conversation, clear', NT = 'natural, like talking to a friend, clear'
+const GX = 'an older man, bone dry, completely flat, quiet, matter of fact, no smile, normal speed, clear', G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', G2 = 'casual and conversational, a little amused, natural like in a real conversation, clear', NT = 'natural, like talking to a friend, clear'
 const D0 = 'dreamy, blissful, slow, half asleep, deeply happy, every word clear', R0 = 'flat, tired, disappointed, dry, very matter of fact, every word clear'
 const BEAT = 60 / 103
 await new FontFace('Thin', 'url(/fonts/Poppins-Light.ttf)').load().then(f => document.fonts.add(f)).catch(() => 0)
@@ -152,9 +152,9 @@ const GE = { n: 2, lid: .40, rest: [[.12, .36, .50, .1], [.08, .16, .25, 0]] }
 const tEnd1 = (w, t, i) => { beachTick(w.bc, t + 12); const [a] = i.L; cam(w, [.95, 1.72, 4.7 - .05 * t], 760, 36, [.02, 1.2, -1]); stands(w.T, t, { x: -.38, z: .6, yaw: PI - .22, n: 1, say: [i, 'T'], K: [[-9, .1], [a.start + .3, -.35]], lid: .3, rest: [[.1, .15, .25], [.12, .34, .55, .1]] }); carry(w.kb, w.T, -1, .93, .10)
   const s = 1.15 * Math.min(t, 1.15), k = 1 - ramp(t, .95, 1.25), z = -5.6 + s; walks(w.G, t, { x: .55, z, yaw: -.12, s, n: 2, amt: k, K: [[-9, -.05]], lid: .4, stride: .9, aL: [.12, .36, .50, .1] }); holds(w); wet1(w, t) }
 const tEnd2 = (w, t, i) => { beachTick(w.bc, t + 15); const [a] = i.L; w.T.root.visible = w.kb.visible = false; cam(w, [-.35, 1.40, -.35 - .08 * t], 940, 34, [.52, 1.16, -4.2]); stands(w.G, t, { x: .55, z: -4.3, yaw: -.20, say: [i, 'G'], K: [[-9, -.05], [.28, 1.35, 0], [1.02, -.05, .02]], ...GE, fid: [[.10, 'R', 'nose', .70]] }); holds(w); wet1(w, t) }
-const tEnd3 = (w, t, i) => { beachTick(w.bc, t + 18); const [a] = i.L, go = Math.max(0, t - a.end - .02), s = 1.2 * Math.max(0, go - .1), kk = ramp(t, a.end, a.end + .35), Y = mix(PI - .9, .35, ramp(t, a.end - .15, a.end + .55)); eye(w, [.15, 1.50, 5.5], 860, 36, { focus: [0, .9, 0] })
+const tEnd3 = (w, t, i) => { beachTick(w.bc, t + 18); const [a] = i.L, go = Math.max(0, t - a.end - .02), s = 1.2 * Math.max(0, go - .1), kk = ramp(t, a.end, a.end + .35), Y = mix(PI - .9, .35, ramp(t, a.end - .15, a.end + .55)); const [, d] = i.L, z1 = ramp(t, a.end + .45, d.start + .15); eye(w, [mix(.15, .50, z1), mix(1.50, 1.42, z1), mix(5.5, 3.35, z1) - .06 * Math.max(0, t - d.start)], mix(860, 1015, z1), 36, { focus: [.2 * z1, .9, .3 * z1] })
   walks(w.T, t, { x: -.42 - s * .9, z: .9 + s * .9, yaw: Y - 1.1 * kk, s, amt: kk, n: 1, say: [i, 'T'], K: [[-9, .15], [a.end, -.1, .05]], lid: .42, aR: [.12, .34, .55, .1] }); carry(w.kb, w.T, -1, .93, .10)
-  const lk = ramp(t, a.end + .55, a.end + .95), o = { x: .50, z: .55, yaw: -.35, K: [[-9, -.45], [a.end + .1, -.75]], ...GE }, l = stands(w.G, t, o); if (lk > 0) { const h = toLens(w, w.G, lk, l.h); stands(w.G, t, { ...o, lid: mix(.40, DRY, lk), over: () => ({ h }) }) } holds(w); wet1(w, t) }
+  const lk = ramp(t, a.end + .55, a.end + .95), o = { x: .50, z: .55, yaw: -.35, say: [i, 'G'], K: [[-9, -.45], [a.end + .1, -.75]], ...GE }, l = stands(w.G, t, o); if (lk > 0) { const h = toLens(w, w.G, lk, l.h); h[0] += lk * (.02 * sin(t * 1.9) - .05 * l.a); h[2] += lk * .03 * sin(t * 1.3); stands(w.G, t, { ...o, lid: mix(.40, DRY, lk), over: () => ({ h }) }); mouth(w.G, .55 * amp(i, 'G', t)) } holds(w); wet1(w, t) }
 
 // ---- words on the picture. The title in our own letters, the advert in thin ones
 const head = k => g => { g.save(); g.font = '112px Lilita'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; [['Surfing', 292, '#ffffff'], k ? ['in real life', 410, '#ffffff'] : ['in my dreams', 410, '#ffe58a']].forEach(([s, y, c]) => { g.lineWidth = 25; g.strokeStyle = '#0c1c2e'; g.strokeText(s, 540, y + 3); g.fillStyle = c; g.fillText(s, 540, y) }); g.restore() }
@@ -193,6 +193,6 @@ export default {
     S({ min: BEAT * 2.5, init: home, tick: tHome4, over: head(1) }),
     S({ pre: .55, post: .45, subY: 1590, init: drip, tick: tEnd1, over: head(1), lines: [say('T', 'Did I miss something?', 'casual, a little suspicious, ' + NT, { speed: 1, feel: .45 })] }),
     S({ pre: 1.22, post: .28, subY: 1590, init: drip, tick: tEnd2, over: head(1), lines: [say('G', 'No.', 'kind, a bit too quick, hiding something, natural, clear', { speed: 1, feel: .4 })] }),
-    S({ pre: .22, post: 1.75, subY: 1590, init: drip, tick: tEnd3, over: head(1), lines: [say('T', 'Thought so.', 'content, relieved, sure of himself, ' + NT, { speed: 1, feel: .45 })] }),
+    S({ pre: .22, post: .62, subY: 1590, init: drip, tick: tEnd3, over: head(1), lines: [say('T', 'Thought so.', 'content, relieved, sure of himself, ' + NT, { speed: 1, feel: .45 }), say('G', "Don't tell him.", GX, { speed: 1, feel: .2, beat: 1.25 })] }),
   ],
 }

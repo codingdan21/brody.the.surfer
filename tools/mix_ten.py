@@ -23,37 +23,38 @@ def surf(k0, k1, vol, breath=1.):   # far surf: a long roar that swells with eve
 def step(at, vol, pan=0., f=1.): n = int(.13 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 220 * f, 1900 * f)) * np.minimum(1, t / .004) * np.exp(-t * 34), vol, pan)
 def splash(at, vol, pan=0., d=.22, lo=420, hi=3800): n = int(d * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), lo, hi)) * np.minimum(1, t / .008) * np.exp(-t * 16), vol, pan)
 def cloth(at, vol, pan=0., d=.22): n = int(d * sr); put(at, one(bp(nz(n), 700, 3000)) * np.sin(np.linspace(0, np.pi, n)) ** 2, vol, pan)
-surf(0, 5, .020); surf(6, 7, .020); surf(7, 8, .012, .4); surf(8, 9, .026); surf(10, 11, .026); surf(17, 18, .020)
+surf(0, 5, .020); surf(5, 6, .010); surf(6, 8, .020); surf(8, 9, .012, .4); surf(9, 10, .026); surf(11, 12, .026); surf(18, 19, .020)
 for z in range(3): step(S[0] + .02 + z * .22, .10, .5)                                # flip-flops
 cloth(S[1] + L[1][0]["start"] - .10, .035, .4); cloth(S[2] + .02, .035, .3)
-# the windscreen: one more ticket
-n = int((S[6] - S[5]) * sr); put(S[5], nrm(bp(nz(n), 150, 700)) * edge(n), .006)
+# the ticket: paper out of the pad, a slap on the glass, a pat; then the pen again
 def slap(at, vol): n = int(.12 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 500, 6000)) * np.exp(-t * 70) + .7 * np.sin(2 * np.pi * (170 * t - 250 * t * t)) * np.exp(-t * 34), vol, .05)
-cloth(S[5] + .16, .05, .2, .26); slap(S[5] + .42, .42); cloth(S[5] + .62, .035, .4)
-g0 = S[6] + L[6][0]["end"]
+cloth(S[5] + .02, .06, .3, .24); slap(S[5] + .31, .40); slap(S[5] + .50, .16)
+for z in range(7): n = int(.055 * sr); put(S[5] + 1.12 + z * .125 + .03 * rng.random(), one(bp(nz(n), 2200, 8000)) * np.sin(np.linspace(0, np.pi, n)), .030, .15)   # he writes the next one
+step(S[5] + 1.45, .035, .5); step(S[5] + 1.66, .035, .5); step(S[5] + 1.78, .030, .7); step(S[6] + .04, .05, -.3)   # both turn round
+g0 = S[7] + L[7][0]["end"]
 for z in range(6): step(g0 + .02 + z * .25, .10 * .88 ** z, .3 + .1 * z)
 # from the sea: her paddling is close, the two are far away
-for z in range(int((S[8] - S[7]) / .45)): splash(S[7] + .08 + z * .449, .12, .35 * (-1) ** z, .24, 380, 3400)
-k = [L[7][0], L[7][1]]; i0, i1 = int((S[7] + k[0]["start"] - .05) * sr), int((S[7] + k[1]["end"] + .15) * sr); y = v[i0:i1]; x[:, i0:i1] += -y + .92 * (.72 * y + .28 * bp(y, 300, 3200))   # a little further away, still clear
+for z in range(int((S[9] - S[8]) / .45)): splash(S[8] + .08 + z * .449, .12, .35 * (-1) ** z, .24, 380, 3400)
+k = [L[8][0], L[8][1]]; i0, i1 = int((S[8] + k[0]["start"] - .05) * sr), int((S[8] + k[1]["end"] + .15) * sr); y = v[i0:i1]; x[:, i0:i1] += -y + .92 * (.72 * y + .28 * bp(y, 300, 3200))   # a little further away, still clear
 # Jo on her wave, and later old Walt on his longboard: for one bar each it is a surf film. The same bar both times, that is the joke
 def film_bar(k, frm):
     song = librosa.load(str(ROOT / "sounds/songs/glowing.mp3"), sr=sr, mono=False, offset=frm, duration=float(S[k + 1] - S[k]))[0]; m = song.shape[1]; e = np.ones(m); e[:240] = np.linspace(0, 1, 240); e[-200:] = np.linspace(1, 0, 200); i = int(S[k] * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * e[:m] * .50
     n = int((S[k + 1] - S[k]) * sr); put(S[k], nrm(bp(nz(n), 160, 3000)) * edge(n, .004), .028)
-film_bar(9, 47.670); film_bar(11, 47.670)   # the same line for both: "Now look at you, just killing it"
-for a, d in ((S[8] + .1, 2.0), (S[10] + .55, 2.2)):                                   # far behind them a wave breaks, nobody hears it
+film_bar(10, 47.670); film_bar(12, 47.670)   # the same line for both: "Now look at you, just killing it"
+for a, d in ((S[9] + .1, 2.0), (S[11] + .55, 2.2)):                                   # far behind them a wave breaks, nobody hears it
     n = int(d * sr); q = np.arange(n) / n; put(a, nrm(bp(nz(n), 90, 1200)) * np.sin(np.pi * q) ** 2, .024)
 # evening: the sea has stopped
-n = int((S[17] - S[12]) * sr); t = np.arange(n) / sr; put(S[12], nrm(bp(nz(n), 260, 1300)) * (.4 + .35 * np.sin(2 * np.pi * .21 * t)) * edge(n), .008)
-n = int(.36 * sr); t = np.arange(n) / sr; f = np.interp(t, [0, .36], [700, 2300]); zp = np.sign(np.sin(2 * np.pi * np.cumsum(np.interp(t, [0, .36], [70, 190])) / sr)); put(S[12] + .06, one(bp(zp * .5 + .5 * nz(n) * (zp > 0), 900, 7000)) * np.sin(np.pi * t / .36) ** .6, .085, -.2)   # his zip
-cloth(S[12] + L[12][0]["end"] + .05, .05, -.2, .35); cloth(S[12] + L[12][0]["end"] + .18, .045, .3, .35)
+n = int((S[18] - S[13]) * sr); t = np.arange(n) / sr; put(S[13], nrm(bp(nz(n), 260, 1300)) * (.4 + .35 * np.sin(2 * np.pi * .21 * t)) * edge(n), .008)
+n = int(.36 * sr); t = np.arange(n) / sr; f = np.interp(t, [0, .36], [700, 2300]); zp = np.sign(np.sin(2 * np.pi * np.cumsum(np.interp(t, [0, .36], [70, 190])) / sr)); put(S[13] + .06, one(bp(zp * .5 + .5 * nz(n) * (zp > 0), 900, 7000)) * np.sin(np.pi * t / .36) ** .6, .085, -.2)   # his zip
+cloth(S[13] + L[13][0]["end"] + .05, .05, -.2, .35); cloth(S[13] + L[13][0]["end"] + .18, .045, .3, .35)
 def quack(at, vol, f0=300.):
     n = int(.17 * sr); t = np.arange(n) / sr; f = f0 * (1.12 - 1.1 * t); ph = 2 * np.pi * np.cumsum(f) / sr; s = sum(np.sin(h * ph) / h ** .35 for h in range(1, 24)); y = bp(s, 900, 1500, 1) + .7 * bp(s, 2200, 3100, 1); put(at, one(y) * np.sin(np.pi * np.minimum(1, t / .17)) ** .5, vol, .05)
 def snore(at, vol, up=True):   # Moss, asleep on his board
     n = int((.85 if up else .7) * sr); t = np.arange(n) / sr; T0 = n / sr; f = 27 + 7 * t / T0; pl = np.maximum(0, np.sin(2 * np.pi * np.cumsum(f) / sr)) ** 6; y = bp(nz(n), 260, 1500) * (pl if up else .25 + .12 * pl) + (.5 * lp(nz(n), 420) * pl if up else 0); put(at, one(y) * np.sin(np.pi * t / T0) ** .9, vol, .12)
-snore(S[13] + .10, .07); snore(S[14] + .06, .36); snore(S[14] + 1.02, .13, False)
-quack(S[13] + .62, .13); quack(S[14] + 1.22, .34); quack(S[14] + 1.44, .26, 285.)
-for z in range(3): step(S[15] + .02 + z * .20, .10, .5, .8)
-for z in range(6): splash(S[15] + .5 + .37 * z + .1 * rng.random(), .018, .5, .06, 1500, 6000)   # she drips
+snore(S[14] + .10, .07); snore(S[15] + .06, .36); snore(S[15] + 1.02, .13, False)
+quack(S[14] + .62, .13); quack(S[15] + 1.22, .34); quack(S[15] + 1.44, .26, 285.)
+for z in range(3): step(S[16] + .02 + z * .20, .10, .5, .8)
+for z in range(6): splash(S[16] + .5 + .37 * z + .1 * rng.random(), .018, .5, .06, 1500, 6000)   # she drips
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
