@@ -1,7 +1,7 @@
 import { props, T, TIMES, mix, ease, clamp } from '../web/world.js'
 import { kevin, dude } from '../web/travel.js'
 import { beginner, bake, herd, boardGeo, flat, wet, BOARDS } from '../web/school.js'
-import { V, PI, sin, cos, ramp, lin, hit, M, B, add, bx, bl, cy, rod, hs, mod, canvas, many, stage, eye, pose, reach, mixA, toLens, DRY, mats, sea, beach, beachTick } from '../web/friend.js'
+import { V, PI, sin, cos, ramp, lin, hit, M, B, add, bx, bl, cy, rod, span, hs, mod, canvas, many, stage, eye, pose, reach, mixA, toLens, DRY, mats, sea, beach, beachTick } from '../web/friend.js'
 import { life, stands, walks, sits, lies, peel, tag, hump, amp, mouth, blink, stand, seat, SITL } from '../web/duo.js'
 // "Surfing in my dreams / Surfing in real life" (Daniel, 25 Dec 2026, 15:05: "What's a surfer's dream? ... show reality", 15:07 "dead dry humour like bau.ronny", 15:26 "more relatable: expectations, or what you dream at night").
 // He dreams in gold and in slow motion and whispers to himself; a hard cut shows the truth. The truth is grey, still, and answers in three words. At the end the dream is real, but it is Gary's.
@@ -10,6 +10,7 @@ import { life, stands, walks, sits, lies, peel, tag, hump, amp, mouth, blink, st
 const say = (who, text, act, o) => [who, text, { act, ...o }]
 const DREAM = 'whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious'
 const G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', G2 = 'casual and conversational, a little amused, natural like in a real conversation, clear', NT = 'natural, like talking to a friend, clear'
+const D0 = 'dreamy, blissful, slow, half asleep, deeply happy, every word clear', R0 = 'flat, tired, disappointed, dry, very matter of fact, every word clear'
 const BEAT = 60 / 103
 await new FontFace('Thin', 'url(/fonts/Poppins-Light.ttf)').load().then(f => document.fonts.add(f)).catch(() => 0)
 
@@ -50,17 +51,19 @@ const park = w => { const p = w.P = stage(w, 4); w.scene.fog = new T.Fog('#b9b0b
   const vg = VC.slice(0, 5).map((c, i) => { const v = props.van(c, i % 2 ? '#f4efe2' : '#efe6d2', i % 3 ? 2 + i % 2 : 0); v.rotation.y = -PI / 2; const h = new T.Group(); h.add(v); return bake(h, .5, 0) }); w.vans = herd(p, vg, 60); w.vans.put(i => { const row = Math.floor(i / 12), c = i % 12 - 5.5; return [c * 2.12 + (row % 2) * .5, 0, -5.2 - row * 5.6, (hs(i) - .5) * .05] })
   const v = w.van = props.van('#3fa7b5', '#f4efe2', 2); p.add(v); w.gl = v.children.filter(o => Math.abs(o.position.y - 1.56) < .01 && Math.abs(o.position.x - .65) < .01 && o.position.z > 0)[0]; w.gl.visible = false
   bx(v, .85, .52, .02, B('#141a20'), .65, 1.56, .866).castShadow = false; for (const [a, b, x, y] of [[.95, .05, .65, 1.83], [.95, .06, .65, 1.29], [.05, .58, .2, 1.56], [.05, .58, 1.1, 1.56]]) bx(v, a, b, .05, '#c9d2d6', x, y, .88)
-  for (const k of ['lL', 'lR', 'aL', 'aR']) w.T.j[k].visible = false; w.temp.push({ removeFromParent() { for (const k of ['lL', 'lR', 'aL', 'aR']) w.T.j[k].visible = true } }) }
+  { const s = M('#efb487', .7), m = w.am = {}; m.up = cy(p, .062, .056, 1, s, 0, 0, 0, 16); m.lo = cy(p, .046, .056, 1, s, 0, 0, 0, 16); m.el = bl(p, .060, s, 0, 0, 0); m.ha = new T.Group(); p.add(m.ha); bl(m.ha, .060, s, 0, .045, 0, 1, 1.15, .62); m.fi = new T.Group(); m.fi.position.y = .08; m.ha.add(m.fi); for (let i = 0; i < 4; i++) bl(m.fi, .017, s, -.040 + i * .027, .045, 0, 1, 2.6, 1); bl(m.ha, .018, s, .062, .05, .01, 1, 2.0, 1).rotation.z = -.6 }
+  const hid = w.T.torso.children.filter(o => o !== w.T.neck && o.visible); hid.forEach(o => { o.visible = false }); for (const k of ['lL', 'lR', 'aL', 'aR']) w.T.j[k].visible = false; w.temp.push({ removeFromParent() { hid.forEach(o => { o.visible = true }); for (const k of ['lL', 'lR', 'aL', 'aR']) w.T.j[k].visible = true } }) }
 const VX = -1.08
 const GPARK = { x: .62, z: 1.15, yaw: -.55, n: 2, lid: .36, rest: [[-.18, .62, 1.55, .1], [.06, .16, .22, 0]] }   // left hand on his hip
 const thumb = [[-.18, .62, 1.55, .1], [.55, .45, 2.05, .25]]                                                     // over his shoulder: back there
 const garyParks = (w, t, i, K, o = {}) => stands(w.G, t, { ...GPARK, K, say: [i, 'G'], ...o })
-const leans = (w, t, i, K, o = {}) => { const f = w.T, l = life(t, { K, n: 1, say: [i, 'T'], lid: .34, shift: 0, ...o }), e = [.9 + .05 * sin(t * 1.3), .35, 1.3]; pose(f, { ...l, x: w.van.position.x + .60, y: 0, z: .52, yaw: .45, pitch: .42 + .02 * sin(t * 1.6), aL: e, aR: [e[0] + .25 * l.g, .35, 1.3 - .2 * l.g], neck: -.2, h: [l.h[0] - .08, l.h[1], l.h[2]] }); mouth(f, amp(i, 'T', t)); f.root.position.y = -.24; f.root.updateMatrixWorld(true) }
+const leans = (w, t, i, K, o = {}) => { const f = w.T, l = life(t, { K, n: 1, say: [i, 'T'], lid: .34, shift: 0, ...o }), e = [.9 + .05 * sin(t * 1.3), .35, 1.3]; pose(f, { ...l, x: w.van.position.x + .60, y: 0, z: .52, yaw: .45, pitch: .42 + .02 * sin(t * 1.6), aL: e, aR: [e[0] + .25 * l.g, .35, 1.3 - .2 * l.g], neck: -.2, h: [l.h[0] - .08, l.h[1], l.h[2]] }); mouth(f, amp(i, 'T', t)); f.root.position.y = -.24; f.root.updateMatrixWorld(true); armOut(w, t, l.g, l.a) }
+const armOut = (w, t, g, a) => { const x = w.van.position.x, m = w.am, E = V(x + .50, 1.325, .93), up = g, tap = Math.max(0, sin(t * 15)) * (sin(t * 2.1 + .6) > .2 ? 1 : 0) * (1 - g), H = V(x + mix(.60, .73, up) + .02 * sin(t * 1.3), mix(1.03, 1.14, up) + .012 * tap + .08 * a * up, mix(.99, 1.13, up)); span(m.up, V(x + .44, 1.40, .72), E); m.el.position.copy(E); span(m.lo, E, H); m.ha.position.copy(H); m.ha.quaternion.copy(m.lo.quaternion); m.fi.rotation.x = -.35 * tap + .3 * up }
 const engine = (w, t, x = VX) => { w.van.position.set(x, .004 * sin(t * 70), 0) }
 // a: from above: a full car park, one more van rolls in
 const tPark0 = (w, t, i) => { const e = 1 - (1 - lin(t, -.4, 1.0)) ** 2; engine(w, t, mix(-5.4, VX, e)); w.van.rotation.z = .03 * hump(t, .75, .9, .12); w.van.wheels.forEach(q => { q.rotation.z = -w.van.position.x / .36 }); eye(w, [1.6, 5.6 - .25 * t, 10.5], 90, 40, { yaw: .10, focus: [0, 0, 1] }); garyParks(w, t, i, [[-9, -.9], [.25, -.35]]); leans(w, t, i, [[-9, .2]]) }
 // b: the two of them. c: only Brody. d: only Gary, behind him all the vans
-const tPark1 = (w, t, i) => { engine(w, t); eye(w, [.12, 1.5, 7.4 - .05 * t], 970, 30, { focus: [0, 1.4, 1] }); const [a, b] = i.L; leans(w, t, i, [[-9, .25], [b.start - .12, .42]]); garyParks(w, t, i, [[-9, .1], [a.start + .25, -.15], [b.end + .15, .15, .05]]) }
+const tPark1 = (w, t, i) => { engine(w, t); eye(w, [.12, 1.5, 7.4 - .05 * t], 970, 30, { focus: [0, 1.4, 1] }); const [a, b] = i.L; leans(w, t, i, [[-9, .25], [b.start - .12, .42]]); garyParks(w, t, i, [[-9, .1], [a.start + .25, -.15], [b.end + .15, .15, .05]], { fid: [[.15, 'R', 'belly', 1.1]] }) }
 const tPark2 = (w, t, i) => { engine(w, t); cam(w, [.38, 1.62, 3.95], 1050, 32, [-.36, 1.5, .7]); const [a] = i.L; leans(w, t, i, [[-9, .35], [a.start + .55, .10, .06], [a.end - .1, .38]], { lid: .22, brow: [.03, .04] }); garyParks(w, t, i, [[-9, -.15]]) }
 const tPark3 = (w, t, i) => { engine(w, t); cam(w, [-.60, 1.42, 4.75 - .06 * t], 960, 34, [.60, 1.2, 1.1]); const [a] = i.L; leans(w, t, i, [[-9, .4]]); garyParks(w, t, i, [[-9, -.12], [a.start - .05, .35], [a.end + .12, -.10]], { talk: thumb, lid: .42 }) }
 
@@ -68,7 +71,7 @@ const tPark3 = (w, t, i) => { engine(w, t); cam(w, [-.60, 1.42, 4.75 - .06 * t],
 const camSea = (w, t) => eye(w, [0, 2.0, 6.6 - .05 * t], 610, 36, { focus: [0, .8, 0] })
 const brodySits = (w, t, o) => sits(w.T, w.kb, t, { n: 1, ...o })
 const ad2 = w => { const p = w.P = stage(w, 4); w.scene.fog = null; w.se = sea(p, GOLDSEA); w.sd = disc(p, 0, 9.5, -120, 6.4); w.kb = kevin(1); p.add(w.kb) }
-const t2 = (w, t) => { w.se.material.uniforms.t.value = t * .5; const u = t * .6, c = [mix(-.9, .2, ramp(t, -.3, 2.6)), mix(2.3, 1.75, ramp(t, -.3, 2.6)), 7.0 - .45 * t]; cam(w, c, 610, 36, [0, .8, 0]); brodySits(w, u, { lid: .78, K: [[-9, .25, -.14]], brow: [.005, .05] }) }
+const t2 = (w, t) => { w.se.material.uniforms.t.value = t * .5; const u = t * .6, c = [mix(-.9, .2, ramp(t, -.3, 2.6)), mix(2.3, 1.75, ramp(t, -.3, 2.6)), 7.0 - .45 * t]; cam(w, c, 610, 36, [0, .8, 0]); const sw = sin(t * 1.5 - .6); brodySits(w, u, { lid: .78, K: [[-9, .25, -.14], [.9, .05, -.20]], brow: [.005, .05], rest: [[.50 + .30 * sw, .42 + .12 * cos(t * 1.5), .35, 0], [.55, .20, .62]] }) }
 
 // thirty people. Body and right arm are separate, so that everybody can raise a hand
 const N = 30, PEOPLE = Array.from({ length: N }, (_, i) => { const row = [0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4][i], in_ = [[-.98, -.60, .60, .98], 5, 6, 6, 9][row], k = [0, 4, 9, 15, 21][row], j = i - k
@@ -86,7 +89,7 @@ const t2d = (w, t) => { w.se.material.uniforms.t.value = t + 4; cam(w, [.55, 1.3
 
 // ================= advert 3: "Live in the moment." His face, eyes closed
 const ad3 = w => { const p = w.P = stage(w, 2); w.scene.fog = null; w.se = sea(p, GOLDSEA); w.sd = disc(p, 9, 5.0, -90, 6) }
-const t3 = (w, t) => { w.se.material.uniforms.t.value = t * .5; const f = w.T, c = [mix(.5, -.12, ramp(t, -.2, 2.6)), 1.72, 3.0 - .16 * t], l = life(t * .6, { n: 1, K: [[-9, .12, mix(-.30, -.18, ramp(t, 0, 1.8))]] }); cam(w, c, 1130, 34, [0, 1.7, 0], .01 * sin(t)); pose(f, { x: 0, y: -.02 + .012 * sin(t * 1.6), z: 0, yaw: -.45, aL: [.05, .15, .1], aR: [.05, .15, .1], t: l.t, h: l.h, lid: 1, brow: [.008, .08] }); mouth(f, 0) }
+const t3 = (w, t) => { w.se.material.uniforms.t.value = t * .5; const f = w.T, c = [mix(.5, -.12, ramp(t, -.2, 2.6)), 1.72, 3.0 - .16 * t], l = life(t * .6, { n: 1, K: [[-9, .12, mix(-.30, -.18, ramp(t, 0, 1.8))]] }); cam(w, c, 1130, 34, [0, 1.7, 0], .01 * sin(t)); pose(f, { x: 0, y: -.03 + .035 * ramp(t, .0, 1.1) - .025 * ramp(t, 1.3, 2.0), z: 0, yaw: -.45, aL: [.05, .15 + .16 * hump(t, .1, 1.0, .7), .1], aR: [.05, .15 + .16 * hump(t, .1, 1.0, .7), .1], t: [l.t[0] - .07 * hump(t, .1, 1.0, .7), l.t[1], l.t[2]], h: l.h, lid: 1, brow: [.008, .08] }); mouth(f, 0) }
 
 // ================= truth 3: dinner. She says it. He reads the forecast
 const lady = () => { const f = dude({ skin: '#f1c6a8', lid: '#dba98b', hair: '#5a2b1a', brow: '#5a2b1a', suit: '#a81f3a', bun: true, name: 'Y' }); wet(f, '#b3203a'); f.lips.material = M('#c4283c', .5); for (const s of [-1, 1]) bl(f.head, .1, '#5a2b1a', s * .215, -.10, -.07, .55, 2.5, 1.0); bl(f.head, .17, '#5a2b1a', 0, -.12, -.17, 1.35, 1.9, .75); for (const s of [-1, 1]) bl(f.head, .024, '#ffd76a', s * .235, -.24, .06); return f }
@@ -113,7 +116,7 @@ const flatPose = (w, t, i, KB, KG, o = {}, g = {}) => { w.se.material.uniforms.t
 // a: from far above. b: the two. c: only him
 const tFlat1 = (w, t, i) => { eye(w, [.05, 7.6, 11.4 - .15 * t], -760, 34, { yaw: .02, focus: [0, 0, 0] }); flatPose(w, t, i, [[-9, .05]], [[-9, .1]]) }
 const tFlat2 = (w, t, i) => { const [l] = i.L; eye(w, [.05, 1.12, 5.4 - .04 * t], 830, 33, { focus: [0, .7, 0] }); const pat = hump(t, l.start + .45, l.end + .05, .18); flatPose(w, t, i, [[-9, .05], [.12, .72, .05], [l.end + .25, .55, .32]], [[-9, .15, -.02], [.10, -.30, -.12], [l.start + .42, .12, .16], [l.end - .1, -.42, -.14]], {}, { arms: [mixA([1.62, .3, 1.15, .3], [1.25 + .20 * sin(t * 16) * pat, .75, .35, 0], pat), [1.62, .3, 1.15, .3]] }) }
-const tFlat3 = (w, t, i) => { const [l] = i.L; cam(w, [.25, 1.30, 3.15], 800, 34, [-.46, 1.0, 0]); const sigh = hump(t, .02, .22, .22); flatPose(w, t, i, [[-9, .55, .28], [l.start - .12, .28, -.02], [l.end - .02, .45, .22]], [[-9, -.3]], { up: .1 + .012 * sigh, lean: .04 - .06 * sigh, lid: .46 }) }
+const tFlat3 = (w, t, i) => { const [l] = i.L; cam(w, [.25, 1.30, 3.15], 800, 34, [-.46, 1.0, 0]); const sigh = hump(t, .02, .22, .22); flatPose(w, t, i, [[-9, .55, .28], [l.start - .12, .28, -.02], [l.end - .02, .45, .22]], [[-9, -.3]], { up: .1 + .012 * sigh, lean: .04 - .06 * sigh, lid: .46, talk: [[.80, .50, .95, .1], [.80, .50, .95, .1]], beat: 1.4 }) }
 
 // ================= the perfect wave: in his dream he rides it. Then the same wave, the same light, and it is Gary
 const GOLD = { deep: '#2c6a72', mid: '#c98d4e', glow: '#ffe9ae', foam: '#fffaf0', shade: '#eab583', flat0: '#dd8744' }
@@ -123,8 +126,12 @@ const drops = w => { w.dr = many(w.P, 220, M('#fff8e4', .5, { emissive: '#ffd48a
 const spray = (w, u, x, y, z, k = 1) => w.dr.put(q => { const s = mod(hs(q) + u * (1.6 + hs(q + 2)), 1), r = (.012 + .03 * hs(q + 5)) * (1 - s * .6) * k; return [x - .1 - s * (1.0 + 1.6 * hs(q + 1)) * k, y + 2.0 * s * (1 - s) * (.4 + 1.2 * hs(q + 3)) * 1.1 * k, z + .1 + (hs(q + 7) - .35) * 1.0 * s, r] })
 const wave = w => { const p = w.P = stage(w, 5); w.scene.fog = null; w.se = sea(p, { ...GOLDSEA, z0: 40 }); w.sd = disc(p, 5, 9.4, -90, 6); w.wv = peel(p, { H: 3.5, L: 4.4, ...GOLD }); w.kb = kevin(1); w.kb.scale.setScalar(1.12); p.add(w.kb); w.bb = sponge(); p.add(w.bb); w.G.root.visible = w.bb.visible = false; drops(w) }
 // he rides, in slow motion, eyes closed; the camera glides with him
-const tDream = (w, t) => { const u = t * .45, f = w.T, px = u * 4.2 - 2; w.se.material.uniforms.t.value = u; w.wv.set(u, px); const q = w.wv.at(2.5 + .25 * sin(u * 2.2), .30 + .05 * sin(u * 3)), c = [q.x + mix(2.6, .6, ramp(t, 0, 3)), 1.35, q.z + 7.6 - .3 * t]; cam(w, c, 1090, 38, [q.x + .15, q.y + .8, q.z], -.03)
-  const b = .06 * sin(u * 3.2), sq = k => [.12, .40, .52].map((v, j) => v + (j === 1 ? 0 : b * k)); pose(f, { x: q.x, z: q.z, yaw: .30, roll: -.05, lL: sq(1), lR: sq(.6), aL: [.25 + .08 * sin(u * 2.7), 1.28 + .14 * sin(u * 3.1), .30], aR: [.30 + .08 * sin(u * 2.3 + 1), 1.20 + .12 * sin(u * 2.9 + 2), .35], t: [.10 + b, .06, .07 * sin(u * 3.2)], h: [-.22 + .03 * sin(u * 2), .32, .03 * sin(u * 2.6)], lid: .82, brow: [.006, .06] }); mouth(f, 0); stand(f, q.y + .12); w.kb.position.set(q.x, q.y + .07, q.z); w.kb.rotation.set(-PI / 2 + .20, PI / 2 + PI, .05 * sin(u * 3.2), 'YXZ'); spray(w, u, q.x - .3, q.y, q.z) }
+const tDream = (w, t) => { const u = t * .45, f = w.T, px = u * 4.2 - 2; w.se.material.uniforms.t.value = u; w.wv.set(u, px); const e = w.wv.at(2.5, .30), q = w.wv.at(2.5 + .25 * sin(u * 2.2), .30 + .05 * sin(t * 2.4 + 1)), c = [e.x + mix(2.6, .6, ramp(t, 0, 3)), 1.35, e.z + 7.6 - .3 * t]; cam(w, c, 1090, 38, [e.x + .15, e.y + .8, e.z], -.03)
+  const c1 = sin(t * 2.4 + 1), c2 = sin(t * 2.4), b = .15 * c2, sq = k => [.12, .40, .58].map((v, j) => v + (j === 1 ? 0 : b * k)); pose(f, { x: q.x, z: q.z, yaw: .30, roll: -.05 + .06 * c2, lL: sq(1), lR: sq(.6), aL: [.25 + .20 * c2, 1.26 - .22 * c1, .34 + .1 * c1], aR: [.30 - .18 * c2, 1.20 + .22 * c1, .35 - .1 * c1], t: [.10 + .6 * b, .06 + .09 * c1, -.10 * c2], h: [-.22 + .03 * sin(u * 2), .32, .03 * sin(u * 2.6)], lid: .82, brow: [.006, .06] }); mouth(f, 0); stand(f, q.y + .12); w.kb.position.set(q.x, q.y + .07, q.z); w.kb.rotation.set(-PI / 2 + .20, PI / 2 + PI, -.08 * c2, 'YXZ'); spray(w, u, q.x - .3, q.y, q.z) }
+
+// the very first picture (Daniel, 26 Dec, 11:06: "Improve the first seconds"): he comes out of the golden barrel, and says what this film is about
+const tOpen = (w, t) => { const u = t * .55 + 1.2, f = w.T, px = u * 4.4; w.se.material.uniforms.t.value = u; w.wv.set(u, px); const c1 = sin(t * 2.7 + .5), c2 = sin(t * 2.7 - .5), q = w.wv.at(2.75 - .12 * t, .21 + .05 * c1), b = .16 * c2, sq = k => [.16, .40, .66].map((v, j) => v + (j === 1 ? 0 : b * k)); cam(w, [q.x + 3.9 - .9 * t, 1.25, q.z + 6.4 - .35 * t], 1165, 38, [q.x - .22, q.y + .6, q.z], -.045)
+  pose(f, { x: q.x, z: q.z, yaw: .62, roll: -.05 + .07 * c2, lL: sq(1), lR: sq(.6), aL: [.35 + .22 * c2, 1.20 - .24 * c1, .34 + .12 * c1], aR: [.30 - .20 * c2, 1.34 + .22 * c1, .30 - .10 * c1], t: [.12 + .6 * b, .02 + .10 * c1, -.11 * c2], h: [-.22 + .05 * c1, .10 + .10 * sin(t * 1.1), .07 * c2], lid: .84, brow: [.006, .06] }); mouth(f, .10); stand(f, q.y + .12); w.kb.position.set(q.x, q.y + .07, q.z); w.kb.rotation.set(-PI / 2 + .20, PI / 2 + PI, -.10 * c2, 'YXZ'); spray(w, u * 1.3, q.x - .3, q.y, q.z, 1.2) }
 
 // ================= real life: he walks home. Behind him comes the perfect wave
 const shoreAt = -5.2, evening = w => { const p = w.P = stage(w, 6); w.scene.fog = null; w.bc = beach(w, p, { shore: shoreAt, near: '#d97a34', far: '#f0a04c', lite: '#ffeebc', haze: '#ffcf86' }); w.bc.sand.material.color.set('#ffcf9c'); w.sd = disc(p, 9, 8.5, -120, 7); w.kb = kevin(1); w.kb.scale.setScalar(1.05); p.add(w.kb); w.bb = sponge(); p.add(w.bb) }
@@ -144,13 +151,15 @@ const holds = (w, y = .86) => carry(w.bb, w.G, 1, y, .02, .22)
 const GE = { n: 2, lid: .40, rest: [[.12, .36, .50, .1], [.08, .16, .25, 0]] }
 const tEnd1 = (w, t, i) => { beachTick(w.bc, t + 12); const [a] = i.L; cam(w, [.95, 1.72, 4.7 - .05 * t], 760, 36, [.02, 1.2, -1]); stands(w.T, t, { x: -.38, z: .6, yaw: PI - .22, n: 1, say: [i, 'T'], K: [[-9, .1], [a.start + .3, -.35]], lid: .3, rest: [[.1, .15, .25], [.12, .34, .55, .1]] }); carry(w.kb, w.T, -1, .93, .10)
   const s = 1.15 * Math.min(t, 1.15), k = 1 - ramp(t, .95, 1.25), z = -5.6 + s; walks(w.G, t, { x: .55, z, yaw: -.12, s, n: 2, amt: k, K: [[-9, -.05]], lid: .4, stride: .9, aL: [.12, .36, .50, .1] }); holds(w); wet1(w, t) }
-const tEnd2 = (w, t, i) => { beachTick(w.bc, t + 15); const [a] = i.L; w.T.root.visible = w.kb.visible = false; cam(w, [-.35, 1.40, -.35 - .08 * t], 940, 34, [.52, 1.16, -4.2]); stands(w.G, t, { x: .55, z: -4.3, yaw: -.20, say: [i, 'G'], K: [[-9, -.05], [.28, 1.35, 0], [1.02, -.05, .02]], ...GE }); holds(w); wet1(w, t) }
+const tEnd2 = (w, t, i) => { beachTick(w.bc, t + 15); const [a] = i.L; w.T.root.visible = w.kb.visible = false; cam(w, [-.35, 1.40, -.35 - .08 * t], 940, 34, [.52, 1.16, -4.2]); stands(w.G, t, { x: .55, z: -4.3, yaw: -.20, say: [i, 'G'], K: [[-9, -.05], [.28, 1.35, 0], [1.02, -.05, .02]], ...GE, fid: [[.10, 'R', 'nose', .70]] }); holds(w); wet1(w, t) }
 const tEnd3 = (w, t, i) => { beachTick(w.bc, t + 18); const [a] = i.L, go = Math.max(0, t - a.end - .02), s = 1.2 * Math.max(0, go - .1), kk = ramp(t, a.end, a.end + .35), Y = mix(PI - .9, .35, ramp(t, a.end - .15, a.end + .55)); eye(w, [.15, 1.50, 5.5], 860, 36, { focus: [0, .9, 0] })
   walks(w.T, t, { x: -.42 - s * .9, z: .9 + s * .9, yaw: Y - 1.1 * kk, s, amt: kk, n: 1, say: [i, 'T'], K: [[-9, .15], [a.end, -.1, .05]], lid: .42, aR: [.12, .34, .55, .1] }); carry(w.kb, w.T, -1, .93, .10)
   const lk = ramp(t, a.end + .55, a.end + .95), o = { x: .50, z: .55, yaw: -.35, K: [[-9, -.45], [a.end + .1, -.75]], ...GE }, l = stands(w.G, t, o); if (lk > 0) { const h = toLens(w, w.G, lk, l.h); stands(w.G, t, { ...o, lid: mix(.40, DRY, lk), over: () => ({ h }) }) } holds(w); wet1(w, t) }
 
 // ---- words on the picture. The title in our own letters, the advert in thin ones
 const head = k => g => { g.save(); g.font = '112px Lilita'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; [['Surfing', 292, '#ffffff'], k ? ['in real life', 410, '#ffffff'] : ['in my dreams', 410, '#ffe58a']].forEach(([s, y, c]) => { g.lineWidth = 25; g.strokeStyle = '#0c1c2e'; g.strokeText(s, 540, y + 3); g.fillStyle = c; g.fillText(s, 540, y) }); g.restore() }
+// the first two pictures: only the title, bigger. s: how big
+const big = (k, s) => (g, t, i) => { g.save(); const z = s(t, i); g.translate(540, 351); g.scale(z, z); g.translate(-540, -351); head(k)(g); g.restore() }
 const thin = (g, s, y, size, k, gap = .26) => { g.save(); g.globalAlpha = clamp(k); g.font = `${size}px Thin`; g.letterSpacing = `${size * gap}px`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.shadowColor = 'rgba(60,20,0,.8)'; g.shadowBlur = 30; g.fillStyle = '#ffffff'; g.fillText(s.toUpperCase(), 540 + size * gap / 2, y); g.fillText(s.toUpperCase(), 540 + size * gap / 2, y); g.restore() }
 // parts: [text, line on the picture, size]; shown from the moment the voice reaches it
 const promise = (...parts) => (g, t, i) => { head(0)(g); parts.forEach(([s, n, at, y, size]) => { const l = i.L[n]; thin(g, s, y, size, (t - l.start - (l.end - l.start) * at + .05) / .22) }) }
@@ -161,8 +170,8 @@ export default {
   nr: 134, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'so beautiful -> that is me -> that is me too -> the dream is real, but it is the bodyboarder who lives it',
   hook: '', title: 'Surfing in my dreams. Surfing in real life.', caption: 'Nobody told me about the car park.', comment: "He asked. I said no. (Gary)", tags: ['#surfing', '#bodyboarding'], tag: '',
   shots: [
-    A({ pre: .2, post: .22, init: ad1, tick: t1, over: promise(['Freedom', 0, 0, 1560, 92]), lines: [say('T', 'Freedom.', DREAM, { speed: .9, feel: .35 })], min: 1.75 }),
-    S({ time: 'frueh', min: 1.05, subY: 1490, init: park, tick: tPark0, over: early }),
+    A({ pre: .12, post: .22, init: wave, tick: tOpen, over: big(0, () => 1.26), lines: [say('T', 'Surfing in my dreams.', D0, { speed: .97, feel: .4 })] }),
+    A({ time: 'frueh', pre: .16, post: .26, init: park, tick: tPark0, over: big(1, (t, i) => mix(1.26, 1, ramp(t, i.L[0].end + .05, i.L[0].end + .24)) + .22 * Math.exp(-t * 14)), lines: [say('T', 'Surfing in real life.', R0, { speed: 1, feel: .3 })] }),
     S({ time: 'frueh', pre: .10, post: .22, subY: 1490, init: park, tick: tPark1, over: early, lines: [say('T', 'Morning. Any space left?', 'tired, early in the morning, friendly, hopeful, ' + NT, { speed: 1, feel: .45 }), say('G', "You're late.", G1, { speed: 1.05, feel: .35, beat: .28 })] }),
     S({ time: 'frueh', pre: .14, post: .10, subY: 1490, init: park, tick: tPark2, over: early, lines: [say('T', "It's five forty in the morning.", 'surprised, a little annoyed, ' + NT, { speed: 1, feel: .5 })] }),
     S({ time: 'frueh', pre: .26, post: .50, subY: 1490, init: park, tick: tPark3, over: early, lines: [say('G', 'They came yesterday.', G1, { speed: 1.05, feel: .35 })] }),

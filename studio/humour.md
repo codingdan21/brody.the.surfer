@@ -93,6 +93,18 @@ Why: every surfer has stood in a car park for an hour looking at good waves and 
 Camera: 1 from the sea side (both faces, van), 2 over their shoulders (the wave), 3 close on the windscreen, 4 wide from the side, 5 long lens, the two big in front and Dale small behind, 6 from high above: a car park full of people with coffee, an empty sea, 7 like 1.
 Call to action: "Send this to the one who is still checking the waves." Cover: both with coffee, a perfect wave behind them, "We're going in in ten minutes".
 
+### Next with Dale: "Look where you want to go." (Daniel, 26 Dec, 11:05: characters in the vibe of Borat; about 40 s)
+Everybody has taken a friend surfing for the first time, or was that friend. Brody says the things everybody says. Dale does exactly what was said. He is never stupid, he is polite and thorough. Title on the picture: **"First time surfing"**, nothing else to read.
+1. Beach, both next to the board. Brody: "Leash on your back foot." Dale looks down at both his feet for a long time. Dale: "They're both at the front."
+2. Close. Brody: "We just watch the waves first." Cut: the sun is going down, both in the same pose, Brody asleep. Dale: "I've seen all of them."
+3. In the water, from the side. Brody shouts: "Paddle! Paddle! Paddle!" From behind: Dale on the beach, running to the van. Cut: Dale is back with a canoe paddle. Dale: "They only had one."
+4. Knee-deep. Brody: "Now stand up!" Dale stands up. Next to the board. Dale: "Good. And now?"
+5. Close, Brody, very tired: "Just look where you want to go." Dale turns his head, slowly, away from the sea. Long lens over his shoulder: far up the beach an ice cream kiosk.
+6. A perfect wave. Dale stands on it like a rock, his head turned to the kiosk. From above: the track of the board, dead straight, over the waves, up the sand, past the towels, to the counter.
+7. At the counter, still on the board, wet. Dale: "One vanilla, please." Behind him Brody, small, in the water, with his mouth open.
+8. Loop: Brody at the next lesson, to the camera: "Leash on your back foot."
+Why it works for strangers: every line is explained by the picture after it. Why surfers send it: every one of them has said these sentences. Movement: Dale does everything a moment too late and very carefully; Brody gets more tired from scene to scene (hands on hips, rubs his nose, sits down).
+
 ### 1. "He rented a surfboard for one hour." (first to film: half a board on the counter explains itself)
 Rental hut, one counter. Half a surfboard lands on it.
 Dale: Real nice board. Thank you. / Gary: Where's the rest of it? / Dale: It was a little long. / Brody: What did you do? / Dale: I carried it down the stairs. / Gary: All of it? / Dale: Most of it. / Brody: So you never even got in the water? / Dale: Oh, no. It's cold. / Dale (phone, forty photos of one tiny scratch): Now, this scratch was already there. I took a photo. / Gary looks, for a long time: That's correct. / Dale: So do I get my deposit back? / Gary: Half. / Dale: That's fair. (leaves) / Brody: Who rents him a nine-foot board? / Gary turns the form round: Your signature. / Brody: He said he had experience. / Gary reads: Experience: Nebraska.

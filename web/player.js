@@ -12,7 +12,7 @@ window.load = async name => {
   ep = (await import(`/episodes/${name}.js`)).default
   return { nr: ep.nr, title: ep.title, caption: ep.caption, kind: ep.kind || 'story', comment: ep.comment || '', angle: ep.angle || '', hook: ep.hook || '', feel: ep.feel || '', look: ep.look || '', markY: ep.markY || 0, loop: !!ep.loop, tags: ep.tags || [], shots: ep.shots.map(s => ({ ...s, init: 0, tick: 0, lines: (s.lines || []).map(([who, text, o]) => ({ who, text: text.replaceAll('*', ''), ...o })) })) }
 }
-window.start = p => { plan = p; reseed(ep.nr); w = new World(W, H); let t = 0; starts = plan.map(s => { const a = t; t += s.frames; return a }); cur = -1; return t }
+window.start = p => { plan = p; reseed(ep.nr); { const z = window.SMALL || 1; w = new World(W * z, H * z) } let t = 0; starts = plan.map(s => { const a = t; t += s.frames; return a }); cur = -1; return t }
 
 function wrap(text, max) { const r = ['']; for (const x of text.split(' ')) { const t = (r.at(-1) + ' ' + x).trim(); if (g.measureText(t).width > max && r.at(-1)) r.push(x); else r[r.length - 1] = t } return r }
 function words(lines, y, size, font, fill, tilt = 0, pop = 1, gap = 1.12, stroke = .2) {
@@ -41,7 +41,7 @@ function banner(text, t, alpha = 1) {
   g.fillStyle = '#ffffff'; L.forEach((l, i) => { const w = g.measureText(l).width + 64; g.beginPath(); g.roundRect(W / 2 - w / 2, y0 + i * h - 6, w, h + 12, 24); g.fill() }); g.fillStyle = '#10212e'; L.forEach((l, i) => g.fillText(l, W / 2, y0 + i * h + h / 2 + 3)); g.restore()
 }
 window.frame = i => {
-  let n = starts.findLastIndex(a => a <= i); const s = ep.shots[n], p = plan[n], f = i - starts[n], t = f / FPS, dt = 1 / FPS, T = i / FPS
+  let n = starts.findLastIndex(a => a <= i); window.__fr = { i, n }; const s = ep.shots[n], p = plan[n], f = i - starts[n], t = f / FPS, dt = 1 / FPS, T = i / FPS
   const info = { dur: p.frames / FPS, L: p.lines, k: t / (p.frames / FPS), go: (a, b) => ease((t - a) / (b - a)) }
   const step = (t, dt) => {
     const amp = { T: 0, G: 0 }; for (const l of p.lines) { const e = Math.floor((t - l.start) * FPS); if (e >= 0 && e < l.env.length) amp[l.who] = l.env[e] }
@@ -52,7 +52,7 @@ window.frame = i => {
   const a = s.cam, b = s.cam2, k = ease(info.k), sh = s.shake?.(t) || 0
   const push = s.push ?? .07, punch = Math.exp(-t * 14) * (s.punch ?? .05); const pull = v => v.map((c, q) => c + (a[1][q] - c) * (push * k - punch))
   if (!s.freecam) w.view((b ? a[0].map((v, q) => mix(v, b[0][q], k)) : pull(a[0]).map((v, q) => v + Math.sin(T * (1.1 + q * .3)) * .006 + Math.sin(T * 61 + q) * sh)).map((v, q) => (s.look || ep.look) === 'vlog' ? v + Math.sin(T * (1.7 + q * .6) + q) * .035 + Math.sin(T * (4.3 + q) + q * 2) * .012 : v), b ? a[1].map((v, q) => mix(v, b[1][q], k)) : a[1], b ? mix(a[2], b[2], k) : a[2])
-  w.render(); g.drawImage(w.r.domElement, 0, 0)
+  w.render(); g.drawImage(w.r.domElement, 0, 0, W, H)
   if ((s.look || ep.look) === 'vlog') { // phone-camera look: warm grade, soft vignette
     g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,190,120,.35)'; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over'
     const v = g.createRadialGradient(W / 2, H * .45, H * .25, W / 2, H * .5, H * .75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,5,0,.5)'); g.fillStyle = v; g.fillRect(0, 0, W, H); g.restore() }

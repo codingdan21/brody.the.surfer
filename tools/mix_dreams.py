@@ -42,7 +42,9 @@ def water(sec, vol):
     n = int(sec * sr); t = np.arange(n) / sr; y = np.stack([bp(rng.normal(size=n), 250, 1500) for _ in (0, 1)]); y *= .55 + .45 * np.sin(2 * np.pi * .55 * t + 1) * np.sin(2 * np.pi * .23 * t); e = np.minimum(1, np.minimum(t, sec - t) / .01); return y / np.sqrt((y ** 2).mean()) * e * vol
 sec = lambda i: (F[i + 1] - F[i]) / 30
 PAD = .070
-for i, ch, root in ((0, (57, 61, 64, 68), 45), (5, (54, 57, 61, 68), 42), (9, (52, 56, 59, 66), 40)): put(S[i], dream(sec(i), ch, root) * PAD)
+# the first picture: the song from the wave, loud and warm; then the hard cut to an engine
+o = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=sec(0))[0]; o[:, -150:] *= np.linspace(1, 0, 150); put(0, o, .30); put(0, water(sec(0), .02))
+for i, ch, root in ((5, (54, 57, 61, 68), 42), (9, (52, 56, 59, 66), 40)): put(S[i], dream(sec(i), ch, root) * PAD)
 L = [q["lines"] for q in plan]
 def hum(n0, y): return y / (np.abs(y).max() + 1e-9)
 def step(at, vol, pan=0., f=1.):   # a bare foot on sand
