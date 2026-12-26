@@ -274,5 +274,13 @@
   ],
   "desc": "Male, 48 years old, farmer from Nebraska, strong friendly rural Midwestern American accent, very polite, calm, warm, unhurried, sincerely delighted by everything, never ironic, completely sure of himself. Natural, realistic human voice, close studio microphone, no music, no background noise.",
   "text": "Well, good morning, folks. My name is Dale. I drove two days to get here, and I have to say, this is a real nice ocean you have."
+ },
+ "JO": {
+  "f0": [
+   140,
+   300
+  ],
+  "desc": "Female, 74 years old, warm bright English grandmother from Cornwall, clear and brisk, polite, cheerful and completely matter of fact, a woman who swims in the sea every morning, never ironic. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Good morning, dear. I come down here every day, summer and winter. It does wonders for my knees. Now, would you hold my handbag for a moment?"
  }
 }
