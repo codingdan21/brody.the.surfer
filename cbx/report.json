@@ -1,138 +1,325 @@
 [
  {
-  "who": "Z",
-  "text": "Where are we going?",
+  "who": "JO",
+  "text": "Morning, boys. Going in?",
   "own_voice": true,
   "before": [
-   1.0,
-   "Where are we going?",
-   198,
-   1.02
+   0.971,
+   "Morning boys, goin' in.",
+   262,
+   1.82
   ],
   "after": [
-   0.901,
-   "Where are we going?",
-   233,
-   0.96
-  ]
- },
- {
-  "who": "T",
-  "text": "Stop following me.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Stop following me!",
-   104,
-   1.28
-  ],
-  "after": [
-   1.0,
-   "stop following me",
-   110,
-   1.25
-  ]
- },
- {
-  "who": "T",
-  "text": "Stop following me.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Stop following me.",
-   187,
-   1.12
-  ],
-  "after": [
-   0.874,
-   "Stop following me.",
-   84,
-   1.22
-  ]
- },
- {
-  "who": "T",
-  "text": "That's following.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That's following.",
-   123,
-   0.99
-  ],
-  "after": [
-   1.0,
-   "That's following.",
-   121,
-   0.93
-  ]
- },
- {
-  "who": "T",
-  "text": "That's also following.",
-  "own_voice": true,
-  "before": [
-   0.947,
-   "Ah, that's also following.",
-   121,
-   1.89
-  ],
-  "after": [
-   0.947,
-   "Ah, that's also following.",
-   119,
+   0.971,
+   "Morning boys, goin' in.",
+   214,
    1.82
   ]
  },
  {
   "who": "T",
-  "text": "That's also following.",
+  "text": "Let's give it ten minutes.",
   "own_voice": true,
   "before": [
-   0.985,
-   "That's also following.",
-   94,
-   1.47
+   1.0,
+   "Let's give it 10 minutes.",
+   129,
+   1.28
   ],
   "after": [
    1.0,
-   "That's also following.",
-   111,
+   "Let's give it 10 minutes.",
+   137,
+   1.25
+  ]
+ },
+ {
+  "who": "JO",
+  "text": "What's wrong with that one?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "What's wrong with that one?",
+   251,
+   1.66
+  ],
+  "after": [
+   1.0,
+   "What's wrong with that one?",
+   225,
+   1.66
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Wind.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Wind.",
+   90,
+   0.48
+  ],
+  "after": [
+   1.0,
+   "Wind",
+   91,
+   0.51
+  ]
+ },
+ {
+  "who": "JO",
+  "text": "There is no wind.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "There is no wind.",
+   254,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "There is no wind.",
+   224,
+   0.9
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Not yet.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Not yet.",
+   97,
+   0.74
+  ],
+  "after": [
+   1.0,
+   "Not yet.",
+   88,
+   0.8
+  ]
+ },
+ {
+  "who": "JO",
+  "text": "How long have you been here?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "How long have you been here?",
+   183,
+   1.12
+  ],
+  "after": [
+   1.0,
+   "How long have you been here?",
+   215,
+   1.12
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Ten minutes.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "10 minutes.",
+   139,
+   0.9
+  ],
+  "after": [
+   1.0,
+   "10 minutes",
+   132,
+   0.9
+  ]
+ },
+ {
+  "who": "JO",
+  "text": "Well, I'll pop in.",
+  "own_voice": true,
+  "before": [
+   0.931,
+   "Well, I'll pop in.",
+   334,
+   1.44
+  ],
+  "after": [
+   1.0,
+   "Well, I'll pop in.",
+   227,
    1.44
   ]
  },
  {
   "who": "T",
-  "text": "Still following!",
+  "text": "Nobody out.",
   "own_voice": true,
   "before": [
-   0.65,
-   "STILL FOLLOWING!",
-   317,
-   1.06
+   1.0,
+   "Nobody out.",
+   108,
+   1.02
   ],
   "after": [
-   0.993,
-   "STILL FOLLOWING",
-   202,
+   1.0,
+   "Nobody out.",
+   118,
    1.06
   ]
  },
  {
-  "who": "T",
-  "text": "Still following.",
+  "who": "G",
+  "text": "Must be a reason.",
   "own_voice": true,
   "before": [
    1.0,
-   "still following.",
-   142,
-   1.31
+   "must be a reason.",
+   88,
+   1.92
   ],
   "after": [
-   0.895,
-   "still following.",
-   235,
-   1.22
+   1.0,
+   "must be a reason.",
+   81,
+   1.86
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Tide's too high.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Tides too high.",
+   136,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "Tides too high.",
+   149,
+   1.09
+  ]
+ },
+ {
+  "who": "G",
+  "text": "It's dropping.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It's dropping.",
+   71,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "It's dropping.",
+   79,
+   0.93
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Then it's too low.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Then it's too low.",
+   135,
+   1.79
+  ],
+  "after": [
+   1.0,
+   "Then it's too low.",
+   138,
+   1.7
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Okay. Now.",
+  "own_voice": false,
+  "before": [
+   0.984,
+   "Okay, now.",
+   205,
+   1.5
+  ],
+  "after": [
+   0.5,
+   "Okay.  Now.",
+   401,
+   1.54
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Good thing we waited.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Good thing we waited.",
+   102,
+   0.99
+  ],
+  "after": [
+   1.0,
+   "Good thing we waited.",
+   96,
+   0.96
+  ]
+ },
+ {
+  "who": "T",
+  "text": "How was it?",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "How was it?",
+   154,
+   0.7
+  ],
+  "after": [
+   0.5,
+   "How was it?",
+   0,
+   0.64
+  ]
+ },
+ {
+  "who": "JO",
+  "text": "Lovely. I had it all to myself.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Lovely. I had it all to myself.",
+   271,
+   2.3
+  ],
+  "after": [
+   1.0,
+   "Lovely. I had it all to myself.",
+   216,
+   2.3
+  ]
+ },
+ {
+  "who": "T",
+  "text": "You should come tomorrow. It's going to be really good.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You should come tomorrow. It's going to be really good.",
+   133,
+   2.56
+  ],
+  "after": [
+   1.0,
+   "You should come tomorrow.  It's going to be really good.",
+   119,
+   2.59
   ]
  }
 ]
