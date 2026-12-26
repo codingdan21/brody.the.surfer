@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "key": "aa00e9554fb0bcd4",
+  "who": "T",
+  "text": "Surfing in my dreams.",
+  "speed": 0.97,
+  "feel": 0.4,
+  "act": "dreamy, blissful, slow, half asleep, deeply happy, every word clear"
+ },
+ {
+  "key": "6749b6b77dab7f8b",
+  "who": "T",
+  "text": "Surfing in my dreams.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "like a man in a commercial, warm, slow, in love with the sea, clear"
+ },
+ {
+  "key": "4972e318d35abb2e",
+  "who": "T",
+  "text": "Surfing in real life.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "flat, tired, disappointed, dry, very matter of fact, every word clear"
+ },
+ {
+  "key": "621904fe562f529d",
+  "who": "T",
+  "text": "Surfing in real life.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "dry, exhausted, early in the morning, clear"
+ }
+]
