@@ -17,3 +17,4 @@ We stay with NCS, but only with what sounds like today:
 - **No:** house of any kind, drum & bass, dubstep, trap, anything called melodic or progressive.
 - Shortlist (pages checked, not downloaded, nobody has listened yet): la playa (laplaya, 130, Oct 2025, the beach), COM BOTA (combota, 115, happy, Feb 2026), whatdoyousee (nu-jazz, 130, Mar 2026, calm, for Gary), Watching You (watchingyou, garage, 140, happy, Sep 2026).
 - In use: harinezumi (sleeps), Feel Good Funk (nailed it). Out: Eclipse, miffy cafe, Funk It.
+- 26 Dec: beach feeling wanted ("more surfer beach vibes"). In use: Down For Anything (downforanything, Daniel Levi, Indie Dance, 103, happy/relaxing; bass comes in at 37.440 s after a break, clean words). Next in line: Glowing (glowing, Netrum & Halvorsen, Indie Dance, 107, Sep 2026), Paper Walls (paperwalls, 151, has an instrumental). Montagem Toma is out for waves.

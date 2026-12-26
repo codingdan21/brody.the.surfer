@@ -1,3 +1,8 @@
+## Sat 26 Dec, 10:45
+- m-in-my-dreams, second version (46 s, 24 shots, new ending, new song, Gary without cup), sent to Daniel 10:45. Tonight 23:00 Instagram + TikTok if he does not object.
+- web/duo.js: life() = natural movement for everybody, peel() = a real peeling wave, jo() = the new character. Use them in every new film.
+- Next: "Let's give it ten minutes" (Jo instead of Dale). Voices are there.
+
 ## Sat 26 Dec, 09:40
 - Tonight 23:00 Instagram + TikTok: m-in-my-dreams (config.json "times"), YouTube 19:00: m-empty-beach. m-spots-short moved to Mon 28 Dec. Read both at 09:30 on Sunday.
 - Next script waiting for Daniel's word: "We're going in in ten minutes" (studio/humour.md).

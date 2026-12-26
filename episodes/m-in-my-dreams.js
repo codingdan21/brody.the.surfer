@@ -9,7 +9,7 @@ import { life, stands, walks, sits, lies, peel, tag, hump, amp, mouth, blink, st
 // Second version, 26 Dec 2026 (Daniel, 10:00): clear ending, several camera angles in every scene, natural movement, Gary without a cup and with a normal voice, a beach song on the wave.
 const say = (who, text, act, o) => [who, text, { act, ...o }]
 const DREAM = 'whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious'
-const G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', NT = 'natural, like talking to a friend, clear'
+const G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', G2 = 'casual and conversational, a little amused, natural like in a real conversation, clear', NT = 'natural, like talking to a friend, clear'
 const BEAT = 60 / 103
 await new FontFace('Thin', 'url(/fonts/Poppins-Light.ttf)').load().then(f => document.fonts.add(f)).catch(() => 0)
 
@@ -175,7 +175,7 @@ export default {
     S({ time: 'kerze', pre: .28, post: .16, subY: 1560, init: dinner, tick: tDin2, over: head(1), lines: [say('T', 'Six foot on Thursday.', 'absent-minded, flat, reading it from his phone, not looking up, quietly satisfied', { speed: .98, feel: .3 })] }),
     S({ time: 'kerze', min: 1.45, init: dinner, tick: tDin3, over: head(1) }),
     S({ time: 'mittag', pre: .50, post: .20, subY: 1590, init: flatSea, tick: tFlat1, over: thursday, lines: [say('T', 'They said six foot.', 'flat, disappointed, staring at the horizon, dry, quiet', { speed: .98, feel: .25 })] }),
-    S({ time: 'mittag', pre: .36, post: .55, subY: 1590, init: flatSea, tick: tFlat2, over: thursday, lines: [say('G', "It's about six foot deep.", G1 + ', helpful', { speed: 1.05, feel: .35 })] }),
+    S({ time: 'mittag', pre: .36, post: .55, subY: 1590, init: flatSea, tick: tFlat2, over: thursday, lines: [say('G', "It's about six foot deep.", G2, { speed: 1.05, feel: .45 })] }),
     S({ time: 'mittag', pre: .42, post: .45, subY: 1590, init: flatSea, tick: tFlat3, over: thursday, lines: [say('T', "I'm going home.", 'disappointed, giving up, quiet, ' + NT, { speed: 1, feel: .45 })] }),
     A({ pre: .45, post: .3, init: wave, tick: tDream, over: promise(['The perfect wave', 0, 0, 1630, 60]), lines: [say('T', 'The perfect wave.', 'soft, dreamy, slow, deeply moved by himself, every word clear, the last word long and voiced', { speed: .9, feel: .35 })], min: 2.33 }),
     S({ min: BEAT * 4, init: home, tick: tHome1, over: head(1) }),
