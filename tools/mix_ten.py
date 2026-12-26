@@ -23,12 +23,12 @@ def surf(k0, k1, vol, breath=1.):   # far surf: a long roar that swells with eve
 def step(at, vol, pan=0., f=1.): n = int(.13 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 220 * f, 1900 * f)) * np.minimum(1, t / .004) * np.exp(-t * 34), vol, pan)
 def splash(at, vol, pan=0., d=.22, lo=420, hi=3800): n = int(d * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), lo, hi)) * np.minimum(1, t / .008) * np.exp(-t * 16), vol, pan)
 def cloth(at, vol, pan=0., d=.22): n = int(d * sr); put(at, one(bp(nz(n), 700, 3000)) * np.sin(np.linspace(0, np.pi, n)) ** 2, vol, pan)
-surf(0, 5, .020); surf(5, 6, .010); surf(6, 8, .020); surf(8, 9, .012, .4); surf(9, 10, .026); surf(11, 12, .026); surf(18, 19, .020)
+surf(0, 5, .020); surf(5, 6, .017); surf(6, 8, .020); surf(8, 9, .012, .4); surf(9, 10, .026); surf(11, 12, .026); surf(18, 19, .020)
 for z in range(3): step(S[0] + .02 + z * .22, .10, .5)                                # flip-flops
 cloth(S[1] + L[1][0]["start"] - .10, .035, .4); cloth(S[2] + .02, .035, .3)
 # the ticket: paper out of the pad, a slap on the glass, a pat; then the pen again
 def slap(at, vol): n = int(.12 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 500, 6000)) * np.exp(-t * 70) + .7 * np.sin(2 * np.pi * (170 * t - 250 * t * t)) * np.exp(-t * 34), vol, .05)
-cloth(S[5] + .02, .06, .3, .24); slap(S[5] + .31, .40); slap(S[5] + .50, .16)
+cloth(S[5] + .02, .06, .3, .24); slap(S[5] + .31, .55); slap(S[5] + .50, .24)
 for z in range(7): n = int(.055 * sr); put(S[5] + 1.12 + z * .125 + .03 * rng.random(), one(bp(nz(n), 2200, 8000)) * np.sin(np.linspace(0, np.pi, n)), .030, .15)   # he writes the next one
 step(S[5] + 1.45, .035, .5); step(S[5] + 1.66, .035, .5); step(S[5] + 1.78, .030, .7); step(S[6] + .04, .05, -.3)   # both turn round
 g0 = S[7] + L[7][0]["end"]

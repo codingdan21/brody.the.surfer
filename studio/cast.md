@@ -10,6 +10,7 @@ Daniel, 26 Dec 2026, 11:05: "Build in similar vibes characters like borat, chick
 | **Moss** (no voice yet) | the relaxed surfing rooster | long hair, headband, half asleep, always lying or floating | Nothing bothers him and everything goes well for him. He never notices that he has just won, been rescued or slept through a storm. | a bird, stoned, a wise guru |
 | **Walt, 78** (says nothing) | the old man who shreds | white beard, red and cream striped swimsuit, three-metre wooden longboard | On land slow and silent. On a wave the best surfer in the film: cross-steps, hands behind his back, headstand. Nobody but us sees it. He never comments on it. | words, showing off, looking into the camera |
 | **Jo, 74** (voice JO) | kindness that hurts | short white hair, straw handbag | Simply goes in while everybody talks. Tells the truth so kindly that nobody can be angry. | sarcasm |
+| **The warden** (says nothing) | thorough, never angry | navy uniform, yellow vest, cap with a checked band, red pad | Writes the next ticket. Whatever happens around him. | a real police badge, a villain |
 
 ## What each of them is good for
 - **Dale**: sayings surfers use without thinking. "Send it." "I'm just going to have a look." "It was firing." "You can have the next one." "Park and ride." His next film is only this.
@@ -20,4 +21,4 @@ Daniel, 26 Dec 2026, 11:05: "Build in similar vibes characters like borat, chick
 ## First appearance
 "Let's give it ten minutes" (m-ten-minutes): Jo talks, Walt rides behind them at 1:00 pm, Moss drifts past at 7:00 pm with a duck on his belly.
 
-In the code: `jo()`, `walt()`, `longboard()`, `moss()` in web/duo.js. Walt: `f.beard` can be turned (wind, headstand).
+In the code: `jo()`, `warden()`, `walt()`, `longboard()`, `moss()` in web/duo.js. Walt: `f.beard` can be turned (wind, headstand).
