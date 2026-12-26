@@ -29,7 +29,7 @@ def thud(at, vol, pan=0.): n = int(.16 * sr); t = np.arange(n) / sr; put(at, .8 
 def slap(at, vol, pan=0.): n = int(.12 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 500, 5200)) * np.exp(-t * 60) + .6 * np.sin(2 * np.pi * (190 * t - 260 * t * t)) * np.exp(-t * 34), vol, pan)
 def ding(at, vol): n = int(1.5 * sr); t = np.arange(n) / sr; put(at, sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in ((2093, 1, 3.6), (4190, .5, 6), (5650, .35, 9), (8200, .2, 14))) * np.minimum(1, t / .001), vol, .15)
 def lick(at, vol, pan=0.): n = int(.20 * sr); t = np.arange(n) / sr; f = np.interp(t, [0, .2], [900, 2100]); put(at, (one(bp(nz(n), 700, 3600)) * .6 + .25 * np.sin(2 * np.pi * np.cumsum(f) / sr)) * np.sin(np.pi * t / .2) ** 2, vol, pan)
-surf(0, 5, .021); surf(5, 6, .016); surf(7, 9, .018); surf(9, 10, .010); surf(12, 14, .013); surf(14, 15, .012)
+surf(0, 1, .013); surf(1, 5, .020); surf(5, 6, .016); surf(7, 9, .018); surf(9, 10, .010); surf(12, 14, .013); surf(14, 15, .012)
 # 1: the leash in his hand, his toes
 cloth(S[1] + .10, .04, -.2); cloth(S[1] + .40, .05, .2); cloth(S[1] + .90, .04, 0)
 for a, f in ((.42, 520.), (.86, 610.)):   # one foot, the other foot
@@ -53,7 +53,7 @@ for z in range(5): splash(S[7] + .3 + .41 * z, .020, .3 * (-1) ** z, .07, 1500, 
 # 8: hand on the shoulder, wet
 slap(S[8] + .22, .10, .1); cloth(S[8] + .24, .05, .1)
 # 9 to 12: he looks at it
-g0, g1 = S[9], S[12] + STOP; song = librosa.load(str(ROOT / "sounds/songs/paperwalls.mp3"), sr=sr, mono=False, offset=51.270 - float(S[10] - S[9]), duration=float(g1 - g0))[0]; m = song.shape[1]; e = np.ones(m) * .52; a = int((S[10] - S[9]) * sr); e[:a] = np.linspace(.0, 1, a) ** .5 * .46; e[-120:] *= np.linspace(1, 0, 120); i = int(g0 * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * e[:m]
+g0, g1 = S[9], S[12] + STOP; song = librosa.load(str(ROOT / "sounds/songs/paperwalls.mp3"), sr=sr, mono=False, offset=51.270 - float(S[10] - S[9]), duration=float(g1 - g0))[0]; m = song.shape[1]; e = np.ones(m) * .43; a = int((S[10] - S[9]) * sr); e[:a] = np.linspace(.0, 1, a) ** .5 * .38; e[-120:] *= np.linspace(1, 0, 120); i = int(g0 * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * e[:m]
 roar(S[10], S[11] - S[10], .030, lambda q: np.ones_like(q), 160, 3000)
 i1 = (24 - 17) / 13.8; roar(S[11] + i1, S[12] + STOP - S[11] - i1, .040, lambda q: np.minimum(1, q / .04), 1800, 9000)   # the board on the sand
 slap(S[12] + STOP - .01, .34); ding(S[12] + STOP, .15)

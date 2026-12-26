@@ -1,0 +1,3 @@
+// the very first sentence of "First time surfing" again: "Leash on your back foot." was hard to understand with the sea under it
+const two = [['relaxed, a bit dry, like he says it every day, clear', .5], ['patient surf teacher, friendly, casual, natural, every word clear', .4], ['friendly teacher, clear, a little slower, stresses the word back', .5]]
+export default { nr: 137, hook: '', title: 'voices', caption: '', comment: '', tags: [], shots: [{ music: null, set: 'none', time: 'dawn', cam: [[0, 1, 5], [0, 1, 0], 44], tick() {}, lines: two.map(([act, feel]) => ['T', 'Put the leash on your back foot.', { act, speed: 1, feel }]) }] }
