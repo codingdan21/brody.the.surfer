@@ -1,104 +1,70 @@
 [
  {
-  "who": "G",
-  "text": "Best day of my life.",
+  "who": "T",
+  "text": "Is that our van?",
   "own_voice": true,
   "before": [
    1.0,
-   "Best day of my life.",
-   97,
-   1.73
+   "Is that our van?",
+   110,
+   0.99
   ],
   "after": [
    1.0,
-   "Best day of my life",
-   88,
-   1.63
-  ]
- },
- {
-  "who": "G",
-  "text": "Best day of my life.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Best day of my life.",
-   89,
-   2.3
-  ],
-  "after": [
-   1.0,
-   "best day of my life.",
-   82,
-   1.98
-  ]
- },
- {
-  "who": "G",
-  "text": "I'd want to know.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I'd want to know.",
+   "Is that our van?",
    116,
-   1.18
-  ],
-  "after": [
-   1.0,
-   "I'd want to know.",
-   89,
-   1.18
-  ]
- },
- {
-  "who": "G",
-  "text": "I'd want to know.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I'd want to know.",
-   88,
-   1.09
-  ],
-  "after": [
-   1.0,
-   "I'd want to know.",
-   77,
-   1.15
-  ]
- },
- {
-  "who": "G",
-  "text": "Don't tell him.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Don't tell him.",
-   111,
-   1.06
-  ],
-  "after": [
-   1.0,
-   "Don't tell him.",
-   96,
    1.02
   ]
  },
  {
-  "who": "G",
-  "text": "Don't tell him.",
+  "who": "T",
+  "text": "Is that our van?",
   "own_voice": true,
   "before": [
    1.0,
-   "Don't tell him.",
-   78,
-   1.06
+   "Is that our van?",
+   111,
+   1.18
   ],
   "after": [
    1.0,
-   "Don't tell him.",
-   83,
-   1.06
+   "Is that our van?",
+   118,
+   1.18
+  ]
+ },
+ {
+  "who": "G",
+  "text": "It's fine.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It's fine.",
+   98,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "It's fine.",
+   91,
+   0.86
+  ]
+ },
+ {
+  "who": "G",
+  "text": "It's fine.",
+  "own_voice": true,
+  "before": [
+   0.972,
+   "It's fine.",
+   68,
+   0.7
+  ],
+  "after": [
+   1.0,
+   "It's fine.",
+   77,
+   0.8
   ]
  }
 ]
