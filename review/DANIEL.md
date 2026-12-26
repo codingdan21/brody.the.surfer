@@ -115,3 +115,4 @@
 - 26 Dec, 09:32 (about "Two miles of empty beach"): **"Yesterdays video landed like a hit. It's a great direction!"** -> this is the house style now: studio/humour.md.
 - 26 Dec, 09:35, why it works for him: **"It's hilarious, relatable and has fun plots and jokes and different camera angles"** -> checklist in studio/humour.md, every new script has to pass it.
 - 26 Dec, 09:55 (script "We're going in in ten minutes"): **"Great, but make dale a different person"** -> new character for this film. 09:56: "Share surfing in my dreams here" -> sent.
+- 26 Dec, 10:00 (about "Surfing in my dreams / in real life"): **"The last clip with that doesn't count is not clear what you mean. Also implement different camera angles. Remove the song from riding the wave. Make it another song which gives more surfer beach vibes. Also garry feels weird. Talks weird. Give both more natural movements"** -> the old version does not go out; new version for tonight.
