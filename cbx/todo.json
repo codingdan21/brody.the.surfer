@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "key": "f99c92312722e7e6",
+  "who": "Z",
+  "text": "First time surfing. I rented a wetsuit.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, a little proud, natural, clear"
+ },
+ {
+  "key": "6c1cce4c93070a3b",
+  "who": "Z",
+  "text": "First time surfing. I rented a wetsuit.",
+  "speed": 0.93,
+  "feel": 0.5,
+  "act": "proud, sincere, tells a friend good news, never joking, clear"
+ },
+ {
+  "key": "242b91d92f38d78e",
+  "who": "T",
+  "text": "It's too big. And it's full of holes.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "relaxed, a bit dry, looks him up and down, natural, clear"
+ },
+ {
+  "key": "108e6169057c4725",
+  "who": "T",
+  "text": "It's too big. And it's full of holes.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "dry, slow, a little worried, a short pause between the two sentences, clear"
+ },
+ {
+  "key": "9182cff8ea5519bc",
+  "who": "Z",
+  "text": "Yes. I rented the whole thing.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, states a plain fact, natural, clear"
+ },
+ {
+  "key": "88d34171c7cfd3b8",
+  "who": "Z",
+  "text": "Yes. I rented the whole thing.",
+  "speed": 0.93,
+  "feel": 0.5,
+  "act": "proud, sincere, stresses the word whole, never joking, clear"
+ }
+]
