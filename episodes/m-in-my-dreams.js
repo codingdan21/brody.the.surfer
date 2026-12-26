@@ -9,7 +9,7 @@ import { life, stands, walks, sits, lies, peel, tag, hump, amp, mouth, blink, st
 // Second version, 26 Dec 2026 (Daniel, 10:00): clear ending, several camera angles in every scene, natural movement, Gary without a cup and with a normal voice, a beach song on the wave.
 const say = (who, text, act, o) => [who, text, { act, ...o }]
 const DREAM = 'whispering dreamily to himself, half asleep, slow and breathy, deeply moved by himself, completely serious'
-const GX = 'an older man, bone dry, completely flat, quiet, matter of fact, no smile, normal speed, clear', G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', G2 = 'casual and conversational, a little amused, natural like in a real conversation, clear', NT = 'natural, like talking to a friend, clear'
+const GX = 'an older man telling a friend a simple fact, dry, calm, deadpan, a little slower, clear', G1 = 'an older man talking to a friend, relaxed, natural rhythm, dry but warm, normal speed, clear', G2 = 'casual and conversational, a little amused, natural like in a real conversation, clear', NT = 'natural, like talking to a friend, clear'
 const D0 = 'dreamy, blissful, slow, half asleep, deeply happy, every word clear', R0 = 'flat, tired, disappointed, dry, very matter of fact, every word clear'
 const BEAT = 60 / 103
 await new FontFace('Thin', 'url(/fonts/Poppins-Light.ttf)').load().then(f => document.fonts.add(f)).catch(() => 0)
@@ -193,6 +193,6 @@ export default {
     S({ min: BEAT * 2.5, init: home, tick: tHome4, over: head(1) }),
     S({ pre: .55, post: .45, subY: 1590, init: drip, tick: tEnd1, over: head(1), lines: [say('T', 'Did I miss something?', 'casual, a little suspicious, ' + NT, { speed: 1, feel: .45 })] }),
     S({ pre: 1.22, post: .28, subY: 1590, init: drip, tick: tEnd2, over: head(1), lines: [say('G', 'No.', 'kind, a bit too quick, hiding something, natural, clear', { speed: 1, feel: .4 })] }),
-    S({ pre: .22, post: .62, subY: 1590, init: drip, tick: tEnd3, over: head(1), lines: [say('T', 'Thought so.', 'content, relieved, sure of himself, ' + NT, { speed: 1, feel: .45 }), say('G', "Don't tell him.", GX, { speed: 1, feel: .2, beat: 1.25 })] }),
+    S({ pre: .22, post: .62, subY: 1590, init: drip, tick: tEnd3, over: head(1), lines: [say('T', 'Thought so.', 'content, relieved, sure of himself, ' + NT, { speed: 1, feel: .45 }), say('G', "Don't tell him.", GX, { speed: 1, feel: .35, beat: 1.25 })] }),
   ],
 }
