@@ -175,7 +175,7 @@ def tiktok_day(done, today, dry):
         return print(f"TikTok: goes out through {route('tiktok')}, not from here.")
     if tk.get("hold"):
         return print("TikTok: on hold (config.json).")
-    if any(d.get("tiktok") == today.date().isoformat() for d in done):
+    if any(d.get("tiktok") == today.date().isoformat() for d in done):   # after a swap (unplan.py) this mark is gone and the new film can go
         return print("TikTok: today's film is already handed over.")
     seen, pool = set(), []
     for d in done:
