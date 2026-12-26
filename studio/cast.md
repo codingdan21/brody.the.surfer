@@ -18,7 +18,11 @@ Daniel, 26 Dec 2026, 11:05: "Build in similar vibes characters like borat, chick
 - **Walt**: background gag in any film where the two explain why it can't be surfed today. The viewer sees him first and writes it in the comments. Later one film of his own.
 - **Jo**: ends discussions.
 
+## How Dale looks (Daniel, 26 Dec, 16:26, 16:35, 16:39: "Love the dale look, perfect!!!")
+A wetsuit two sizes too big and on backwards: the zip and its long yellow cord hang in front, sleeves and legs crumpled, holes with skin in them, a wax strip still stuck in the hole on his chest. Blue sunscreen on his FACE only, rubbed on by hand: finger streaks, uneven edges, bare skin round the eyes, on the ears, chin and neck, his right hand still blue. Green cap, yellow soft board with the price tag ($99). In the code: `dale()`, `swing()` (the cord), `newBoard()` in web/duo.js. Do not change it.
+
 ## First appearance
 "Let's give it ten minutes" (m-ten-minutes): Jo talks, Walt rides behind them at 1:00 pm, Moss drifts past at 7:00 pm with a duck on his belly.
+"First time surfing" (m-first-time): Dale's own film. Walt sells the ice cream.
 
 In the code: `jo()`, `warden()`, `walt()`, `longboard()`, `moss()` in web/duo.js. Walt: `f.beard` can be turned (wind, headstand).

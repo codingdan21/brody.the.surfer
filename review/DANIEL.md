@@ -126,3 +126,4 @@
 - 26 Dec, 12:55: "Dang why you getting so good at it?"
 - 26 Dec, 16:26 (Dale's film "First time surfing"): **"Yes start filming. But dale should wear kook clothes, a loose wetsuit with holes. Blue sun screen protection all over his face."** -> web/duo.js `dale()`.
 - 26 Dec, 16:31: **"Let's give it ten minutes goes out tonight. Then surfing vs in my dreams. We also didn't publish the body board clip with music and the light house yet"** -> tonight m-ten-minutes, 27 Dec m-in-my-dreams, 28 Dec m-only-for-kids (the lighthouse); m-spots-short (Gary's coffee) is out of the plan.
+- 26 Dec, 16:35 (first pictures of Dale): **"Dale looks great. Maybe only put blue to the face and not covering the whole head. You should see that is put onto his skin. Now it could also be some clothing or so"** -> painted on by hand. 16:39: **"Love the dale look, perfect!!!"**

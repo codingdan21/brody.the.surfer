@@ -146,7 +146,7 @@ export default {
   nr: 137, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'I have said this -> oh no, he takes it literally -> he is right',
   hook: '', title: 'First time surfing.', caption: 'He did everything I said.', comment: 'The vanilla was very good. (Dale)', tags: ['#surfing', '#surflesson', '#learntosurf'], tag: '',
   shots: [
-    S({ pre: .30, post: .55, init: F0, tick: t0, lines: [say('T', 'Leash on your back foot.', T2, { speed: 1, feel: .5 })] }),
+    S({ pre: .30, post: .55, init: F0, tick: t0, lines: [say('T', 'Put the leash on your back foot.', T2, { speed: 1, feel: .5 })] }),
     S({ min: 1.10, init: FX, tick: t1 }),
     S({ pre: .55, post: .55, tick: t2, lines: [say('Z', "They're next to each other.", Z1, { speed: 1, feel: .35 })] }),
     S({ pre: .85, post: .75, init: w => { strand(w, -4.4); surfWaves(w) }, tick: t3, lines: [say('T', 'Did you wax?', T2, { speed: 1, feel: .5 })] }),
