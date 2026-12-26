@@ -1,53 +1,274 @@
 [
  {
-  "who": "T",
-  "text": "Put the leash on your back foot.",
+  "who": "Z",
+  "text": "First time surfing. I rented a wetsuit.",
   "own_voice": true,
   "before": [
    1.0,
-   "Put the leash on your back foot.",
-   195,
-   1.25
+   "First time surfing, I rented a wetsuit.",
+   133,
+   2.43
   ],
   "after": [
    1.0,
-   "Put the leash on your back foot.",
-   146,
-   1.18
+   "First time surfing. I rented a wetsuit.",
+   176,
+   2.46
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "First time surfing. I rented a wetsuit.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "First time surfing, I rented a wetsuit.",
+   130,
+   2.02
+  ],
+  "after": [
+   1.0,
+   "First time surfing, I rented a wetsuit.",
+   151,
+   1.95
   ]
  },
  {
   "who": "T",
-  "text": "Put the leash on your back foot.",
+  "text": "It's too big. And it's full of holes.",
   "own_voice": true,
   "before": [
    1.0,
-   "Put the leash on your back foot.",
-   140,
-   1.66
+   "It's too big, and it's full of holes.",
+   111,
+   4.0
   ],
   "after": [
-   0.902,
-   "with the leash on your back foot.",
-   117,
-   1.66
+   1.0,
+   "It's too big, and it's full of holes.",
+   127,
+   4.0
   ]
  },
  {
   "who": "T",
-  "text": "Put the leash on your back foot.",
+  "text": "It's too big. And it's full of holes.",
   "own_voice": true,
   "before": [
    1.0,
-   "Put the leash on your back foot.",
+   "It's too big, and it's full of holes.",
+   164,
+   3.01
+  ],
+  "after": [
+   1.0,
+   "It's too big, and it's full of holes.",
+   166,
+   3.04
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Yes. I rented the whole thing.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Yes. I rented the whole thing.",
+   101,
+   2.56
+  ],
+  "after": [
+   1.0,
+   "Yes. I rented the whole thing.",
+   132,
+   2.5
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Yes. I rented the whole thing.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Yes, I rented the whole thing.",
+   96,
+   1.7
+  ],
+  "after": [
+   1.0,
+   "Yes, I rented the whole thing.",
+   120,
+   1.7
+  ]
+ },
+ {
+  "who": "T",
+  "text": "That's a hole lot of wetsuit.",
+  "own_voice": true,
+  "before": [
+   0.936,
+   "Ah, that's a whole lot of wetsuit.",
+   97,
+   2.53
+  ],
+  "after": [
+   0.936,
+   "Ah, that's a whole lot of wetsuit.",
+   124,
+   2.46
+  ]
+ },
+ {
+  "who": "T",
+  "text": "That's a hole lot of wetsuit.",
+  "own_voice": true,
+  "before": [
+   0.978,
+   "That's a whole lot of wetsuit.",
+   103,
+   1.44
+  ],
+  "after": [
+   0.889,
+   "That's a whole lotta wetsuit.",
+   109,
+   1.5
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Thank you.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Thank you.",
+   151,
+   0.64
+  ],
+  "after": [
+   1.0,
+   "Thank you.",
+   197,
+   0.61
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Thank you.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Thank you.",
+   112,
+   0.61
+  ],
+  "after": [
+   1.0,
+   "Thank you.",
+   148,
+   0.54
+  ]
+ },
+ {
+  "who": "T",
+  "text": "You'll grow into it.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You'll grow into it.",
+   127,
+   1.22
+  ],
+  "after": [
+   1.0,
+   "You'll grow into it.",
+   116,
+   1.15
+  ]
+ },
+ {
+  "who": "T",
+  "text": "You'll grow into it.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You'll grow into it.",
+   102,
+   1.63
+  ],
+  "after": [
+   1.0,
+   "You'll grow into it.",
    125,
-   1.28
+   1.6
+  ]
+ },
+ {
+  "who": "T",
+  "text": "The board, Dale.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "The board, Dale.",
+   126,
+   0.83
+  ],
+  "after": [
+   0.87,
+   "The Boredale",
+   117,
+   0.83
+  ]
+ },
+ {
+  "who": "T",
+  "text": "The board, Dale.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "The board, Dale.",
+   96,
+   1.15
   ],
   "after": [
    1.0,
-   "Put the leash on your back foot.",
-   113,
-   1.28
+   "The board, Dale.",
+   104,
+   1.09
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Textbook.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Textbook.",
+   115,
+   0.61
+  ],
+  "after": [
+   0.5,
+   "Textbook",
+   0,
+   0.61
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Textbook.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Textbook.",
+   121,
+   0.9
+  ],
+  "after": [
+   0.5,
+   "Textbook",
+   0,
+   0.93
   ]
  }
 ]
