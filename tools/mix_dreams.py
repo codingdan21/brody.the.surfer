@@ -1,7 +1,7 @@
-"""Sound of "Surfing in my dreams / in real life" (25 Dec 2026): python3 tools/mix_dreams.py VOICES.wav OUT.wav [FILM]
-VOICES = the sound of the filmed episode (only voices). A dream = a soft chord that opens slowly and is cut off dead on the hard cut; real life = almost nothing.
-The perfect wave: Montagem Toma (NCS, 130) builds up for one bar inside the dream and drops exactly on the cut to Gary. The only cut on which the music does not stop, because this time it is real.
-Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md)."""
+"""Sound of "Surfing in my dreams / in real life", second version (26 Dec 2026): python3 tools/mix_dreams.py - OUT.wav [FILM]
+A dream = a soft chord that opens slowly and is cut off dead on the hard cut; real life = almost nothing.
+The perfect wave: Down For Anything (Daniel Levi, NCS, 103) breathes under the dream and drops exactly on the cut to real life, when Gary gets the wave. It stops dead when Brody turns round.
+Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
 import sys, threading, http.server, functools, numpy as np, librosa
 from pathlib import Path
 from scipy.io import wavfile
@@ -42,23 +42,41 @@ def water(sec, vol):
     n = int(sec * sr); t = np.arange(n) / sr; y = np.stack([bp(rng.normal(size=n), 250, 1500) for _ in (0, 1)]); y *= .55 + .45 * np.sin(2 * np.pi * .55 * t + 1) * np.sin(2 * np.pi * .23 * t); e = np.minimum(1, np.minimum(t, sec - t) / .01); return y / np.sqrt((y ** 2).mean()) * e * vol
 sec = lambda i: (F[i + 1] - F[i]) / 30
 PAD = .070
-for i, ch, root in ((0, (57, 61, 64, 68), 45), (2, (54, 57, 61, 68), 42), (4, (52, 56, 59, 66), 40)): put(S[i], dream(sec(i), ch, root) * PAD)
-# the perfect wave: chord, then the song builds up for one bar and drops on the cut
-bar = 4 * 60 / 130; song = librosa.load(str(ROOT / "sounds/songs/montagemtoma.mp3"), sr=sr, mono=False, offset=14.769 - bar, duration=bar + sec(8) + .1)[0]; m = int((bar + sec(8)) * sr); song = song[:, :m].copy()
-song[:, :int(bar * sr)] *= 10 ** (2 / 20); song[:, :2400] *= np.linspace(0, 1, 2400); song[:, -180:] *= np.linspace(1, 0, 180)
-d = dream(sec(7), (49, 56, 59, 64), 37, 1.5) * PAD; k = np.linspace(0, 1, d.shape[1]); d *= 1 - .55 * k; put(S[7], d); put(S[8] - bar, song, .52)
+for i, ch, root in ((0, (57, 61, 64, 68), 45), (5, (54, 57, 61, 68), 42), (9, (52, 56, 59, 66), 40)): put(S[i], dream(sec(i), ch, root) * PAD)
+L = [q["lines"] for q in plan]
+def hum(n0, y): return y / (np.abs(y).max() + 1e-9)
+def step(at, vol, pan=0., f=1.):   # a bare foot on sand
+    n = int(.16 * sr); t = np.arange(n) / sr; put(at, hum(0, bp(rng.normal(size=n), 260 * f, 2400 * f)) * np.sin(np.pi * np.minimum(1, t / .16)) ** 2, vol, pan)
+def splash(at, vol, pan=0., d=.22, lo=420, hi=3800):
+    n = int(d * sr); t = np.arange(n) / sr; put(at, hum(0, bp(rng.normal(size=n), lo, hi)) * np.minimum(1, t / .008) * np.exp(-t * 16), vol, pan)
+def cloth(at, vol, pan=0., d=.22):
+    n = int(d * sr); put(at, hum(0, bp(rng.normal(size=n), 700, 3000)) * np.sin(np.linspace(0, np.pi, n)) ** 2, vol, pan)
+# the perfect wave: chord and song together, the song like from far away; on the cut it is there. DROP = the bass comes in
+DROP, a, b = 37.440, sec(16), float(S[21] - S[17]); song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=DROP - a, duration=a + b + .1)[0]; k = int(a * sr); n = int((a + b) * sr); song = song[:, :n].copy()
+far = np.stack([lp(q, 700, 2) for q in song]); w = np.ones(n); w[:k] = np.linspace(0, 1, k) ** 3 * .55; song = far * (1 - w) * .8 + song * w; song[:, :k] *= np.linspace(.15, .8, k); song[:, -150:] *= np.linspace(1, 0, 150)
+d = dream(sec(16), (49, 56, 59, 64), 37, 1.5) * PAD; d *= 1 - .5 * np.linspace(0, 1, d.shape[1]); put(S[16], d); put(S[16], song, .50)
+roar = np.stack([bp(rng.normal(size=int((S[20] - S[17]) * sr)), 180, 2600) for _ in (0, 1)]); roar /= np.sqrt((roar ** 2).mean()); q = np.ones(roar.shape[1]) * .5; q[int((S[18] - S[17]) * sr):] = 1.; put(S[17], roar * q, .022)   # the wave itself
 # real life
-def idle(s): t = np.arange(int(s * sr)) / sr; y = bp(np.sign(np.sin(2 * np.pi * 27 * t + .8 * np.sin(2 * np.pi * 6.7 * t))) + .25 * rng.normal(size=t.size), 45, 420); return y / np.abs(y).max() * np.minimum(1, np.minimum(t, s - t) / .01)
-put(S[1], idle(sec(1)), .085, -.35)                                        # his engine is running
-put(S[3], water(sec(3), .016)); T0 = S[3] + plan[3]["lines"][0]["end"] + .22
-for q in range(30):                                                        # thirty wet sleeves
-    n = int(.20 * sr); e = np.sin(np.linspace(0, np.pi, n)) ** 2; put(T0 + .06 + .28 * rng.random(), bp(rng.normal(size=n), 500 + 500 * rng.random(), 2600 + 1500 * rng.random()) * e, .040, rng.random() * 1.4 - .7)
+def idle(s, e0=1.): t = np.arange(int(s * sr)) / sr; y = bp(np.sign(np.sin(2 * np.pi * np.cumsum(np.interp(t, [0, 1.0, 1.1], [34 * e0, 27, 27])) / sr + .8 * np.sin(2 * np.pi * 6.7 * t))) + .25 * rng.normal(size=t.size), 45, 420); return y / np.abs(y).max() * np.minimum(1, np.minimum(t, s - t) / .01)
+put(S[1], idle(float(S[5] - S[1]), 1.5), .070, -.3)                         # his engine is running
+n = int(.30 * sr); t = np.arange(n) / sr; f = 2450 + 130 * np.sin(2 * np.pi * 21 * t) - 700 * t; put(S[1] + .74, (np.sin(2 * np.pi * np.cumsum(f) / sr) + .4 * np.sin(4 * np.pi * np.cumsum(f) / sr)) * np.sin(np.pi * t / .30) ** 1.5, .032, -.1)   # old brakes
+cloth(S[4] + L[4][0]["start"] - .10, .05, .1)
+put(S[6], water(float(S[9] - S[6]), .016))
+for z in range(30): cloth(S[7] + .16 + .06 + .34 * rng.random(), .055, rng.random() * 1.4 - .7, .20)   # thirty wet sleeves
+splash(S[7] + .30, .06, -.4); splash(S[7] + .42, .05, .5)
 def room(s): n = int(s * sr); y = lp(rng.normal(size=n), 420); y = y / np.sqrt((y ** 2).mean()); t = np.arange(n) / sr; return y * np.minimum(1, np.minimum(t, s - t) / .01)
-put(S[5], room(sec(5)), .0065)
+put(S[10], room(float(S[13] - S[10])), .0065)
 def clink(f): t = np.arange(int(.7 * sr)) / sr; return sum(a * np.sin(2 * np.pi * f * h * t) * np.exp(-t * d) for h, a, d in ((1, .5, 9), (1.61, .3, 13), (2.4, .2, 18)))
-put(S[5] + .12, clink(2350), .035, .5); put(S[5] + plan[5]["lines"][0]["end"] + .35, clink(2890), .028, -.6)
-put(S[6], water(sec(6), .012)); put(S[6] + .45, librosa.resample(np.asarray(make.fx("plop"), float), orig_sr=make.SR, target_sr=sr), .16, .4)
-put(S[9], water(sec(9), .012))
+put(S[10] + .12, clink(2350), .035, .5); put(S[12] + .62, clink(2890), .055, -.4)
+put(S[13], water(float(S[16] - S[13]), .013)); splash(S[13] + .20, .05, .2, .3, 300, 2200)
+for z in range(4): splash(S[14] + L[14][0]["start"] + .50 + z * .19, .055, .45, .16, 600, 3400)   # he pats the water: here
+splash(S[15] + L[15][0]["end"] + .15, .045, -.2)
+for z in range(5): step(S[20] + .02 + z * .23, .05 * (.9 ** z), 0)
+# the end: only small waves and wet feet
+sh = lambda s: water(s, .015); put(S[21], sh(float(S[24] - S[21])))
+for z in range(3): splash(S[21] + .10 + z * .36, .06, .4, .18, 300, 2600)
+cloth(S[22] + .30, .03, 0); cloth(S[22] + 1.04, .03, 0)
+for z in range(4): step(S[23] + L[23][0]["end"] + .15 + z * .27, .055 * (.8 ** z), -.3 - .15 * z)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): print(i, f"{S[i]:.2f}", "dB", round(rms(x[:, at[i]:at[i + 1]]), 1))
