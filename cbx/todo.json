@@ -1,1 +1,210 @@
-[]
+[
+ {
+  "key": "328cece1848df63a",
+  "who": "T",
+  "text": "Leash on your back foot.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "patient surf teacher, friendly, casual, natural, clear"
+ },
+ {
+  "key": "e831e7d682173bca",
+  "who": "T",
+  "text": "Leash on your back foot.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "relaxed, a bit dry, like he says it every day, clear"
+ },
+ {
+  "key": "23f48d0671ca0076",
+  "who": "Z",
+  "text": "They're next to each other.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, states a plain fact, natural, clear"
+ },
+ {
+  "key": "f33ade34f3fceaf6",
+  "who": "Z",
+  "text": "They're next to each other.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "puzzled but polite, slow, looks down at his own feet, serious, clear"
+ },
+ {
+  "key": "f5f6b4fbe4136527",
+  "who": "T",
+  "text": "Did you wax?",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "patient surf teacher, friendly, casual, natural, clear"
+ },
+ {
+  "key": "799ed3e496449a81",
+  "who": "T",
+  "text": "Did you wax?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "relaxed, a bit dry, like he says it every day, clear"
+ },
+ {
+  "key": "6b6773428ff14d81",
+  "who": "Z",
+  "text": "Yes. It hurt.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, states a plain fact, natural, clear"
+ },
+ {
+  "key": "81ca39c0089ca1d8",
+  "who": "Z",
+  "text": "Yes. It hurt.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "honest, a little brave about it, serious, a short pause between the two sentences, clear"
+ },
+ {
+  "key": "119638628330ac3b",
+  "who": "T",
+  "text": "Paddle! Paddle! Paddle!",
+  "speed": 1.0,
+  "feel": 0.7,
+  "act": "shouting across the water, urgent, excited, natural, clear"
+ },
+ {
+  "key": "485b064cc442c013",
+  "who": "T",
+  "text": "Paddle! Paddle! Paddle!",
+  "speed": 1.0,
+  "feel": 0.85,
+  "act": "loud, fast, urgent, outdoors, clear"
+ },
+ {
+  "key": "867fef56ba0803ea",
+  "who": "Z",
+  "text": "I didn't bring one.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, states a plain fact, natural, clear"
+ },
+ {
+  "key": "b26d69817818df3d",
+  "who": "Z",
+  "text": "I didn't bring one.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "apologetic, calm, polite, serious, clear"
+ },
+ {
+  "key": "a3a3579a8b98eb88",
+  "who": "T",
+  "text": "Stand up! Stand up!",
+  "speed": 1.0,
+  "feel": 0.7,
+  "act": "shouting across the water, urgent, excited, natural, clear"
+ },
+ {
+  "key": "163efe92b4c3cdb4",
+  "who": "T",
+  "text": "Stand up! Stand up!",
+  "speed": 1.0,
+  "feel": 0.85,
+  "act": "loud, fast, urgent, outdoors, clear"
+ },
+ {
+  "key": "64d3d6cda6fabd74",
+  "who": "Z",
+  "text": "I'm standing.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, unhurried, sincere, a little proud, never joking, clear"
+ },
+ {
+  "key": "ff91ab59f9c0d006",
+  "who": "Z",
+  "text": "I'm standing.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "proud, calm, reports that the job is done, serious, clear"
+ },
+ {
+  "key": "6b01e51805200767",
+  "who": "T",
+  "text": "Just look where you want to go.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "very tired, patient to the end, quiet, slow, natural, clear"
+ },
+ {
+  "key": "32be6adebc275b3c",
+  "who": "T",
+  "text": "Just look where you want to go.",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "exhausted, flat, almost gives up, clear"
+ },
+ {
+  "key": "6d64d2fbf6acb854",
+  "who": "Z",
+  "text": "One vanilla, please.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, unhurried, sincere, a little proud, never joking, clear"
+ },
+ {
+  "key": "b99a95bb868ab574",
+  "who": "Z",
+  "text": "One vanilla, please.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "polite, content, ordinary, as in a shop, clear"
+ },
+ {
+  "key": "fc996afe4efabdcd",
+  "who": "T",
+  "text": "How did you do that?",
+  "speed": 1.0,
+  "feel": 0.5,
+  "act": "out of breath, stunned, quiet, natural, clear"
+ },
+ {
+  "key": "3eb2519e425eee12",
+  "who": "T",
+  "text": "How did you do that?",
+  "speed": 1.0,
+  "feel": 0.6,
+  "act": "amazed, out of breath, serious, clear"
+ },
+ {
+  "key": "54cf76a3d7a26a86",
+  "who": "Z",
+  "text": "I looked where I wanted to go.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, states a plain fact, natural, clear"
+ },
+ {
+  "key": "b4723386fc2f4c45",
+  "who": "Z",
+  "text": "I looked where I wanted to go.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "warm, unhurried, sincere, a little proud, never joking, clear"
+ },
+ {
+  "key": "613d17827f12b057",
+  "who": "Z",
+  "text": "Make it two.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, unhurried, sincere, a little proud, never joking, clear"
+ },
+ {
+  "key": "907de4660e129189",
+  "who": "Z",
+  "text": "Make it two.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "dry, kind, turns back to the counter, matter of fact, clear"
+ }
+]
