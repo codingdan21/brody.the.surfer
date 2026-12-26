@@ -193,6 +193,8 @@ def tiktok_day(done, today, dry):
             continue
         pool.append(d)
     day = today.date().isoformat(); same = tk.get("same_as_instagram") and day in CFG.get("plan", {}).get("instagram", {})
+    if tk.get("same_as_instagram") and not same and day not in tk.get("plan", {}):   # nothing planned on Instagram yet: TikTok waits too, it never picks another film by itself
+        return print("TikTok: no Instagram film planned today, so nothing goes out.")
     want = tk.get("plan", {}).get(day) or (CFG["plan"]["instagram"][day] if same else None)   # Daniel, 25 Dec: TikTok and Instagram get the same film on the same day
     if want and (any(d["name"] == want and (d.get("tiktok") or day_of(d, "tiktok")) for d in done) or not (ROOT / "fertig" / f"{want}.json").exists()):
         want = None
