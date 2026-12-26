@@ -75,6 +75,17 @@ Dale sits down next to Brody. "Is this seat taken?" -> from above: an endless em
 Last scene, Daniel's idea (22:05): from above, Brody paddles away and all of them follow like ducklings. "Stop following me." "That's following." "That's also following." "Still following!" It never ends, and the film starts again with Brody alone and happy: a loop with a reason.
 What we learned: the end has to give its reason in the film itself (why do they come?), and the last line is strongest when it is the first line, said by the wrong man.
 
+### Next: "We're going in in ten minutes." (surf check in the car park; pitched to Daniel 26 Dec, 09:40; about 40 s)
+Why: every surfer has stood in a car park for an hour looking at good waves and waiting for better ones. The viewer sees the perfect wave behind them, they do not. Sister of the empty beach: there "Two people. Must be a good spot.", here "Nobody out. Must be a reason."
+1. Morning. Brody and Gary lean on the van, coffee, backs to the sea... no: they look at it, we see it behind them. A perfect empty wave. / Dale with a board: Morning. Are you going in? / Brody: In ten minutes. It's getting better.
+2. Behind them the most beautiful wave we have. / Dale: Better than that one? / Gary, does not turn his head: Wind's wrong.
+3. Dale: How long have you been here? / Brody: Ten minutes. / Cut: the windscreen, twelve parking tickets.
+4. Dale: Can I go in? / Brody: You'd be wasting it. / Dale goes. Brody: Nobody out. / Gary: Must be a reason.
+5. They talk about the wind. Behind them, small: Dale, upright like a man waiting for a bus, in one perfect wave after the other. They see nothing. (the one big picture of the film)
+6. Sunset. Brody zips up his suit: Okay. Now. / They turn round. The sea is a lake. One duck.
+7. Dale comes back: It was okay. / Brody, long look at the lake: ...Tomorrow. / Gary: Early. / Brody: We'll have a look first. / Morning again, same place, same coffee: loop.
+Call to action: "Send this to the one who is still checking the waves." Cover: both with coffee, a perfect wave behind them, "We're going in in ten minutes".
+
 ### 1. "He rented a surfboard for one hour." (first to film: half a board on the counter explains itself)
 Rental hut, one counter. Half a surfboard lands on it.
 Dale: Real nice board. Thank you. / Gary: Where's the rest of it? / Dale: It was a little long. / Brody: What did you do? / Dale: I carried it down the stairs. / Gary: All of it? / Dale: Most of it. / Brody: So you never even got in the water? / Dale: Oh, no. It's cold. / Dale (phone, forty photos of one tiny scratch): Now, this scratch was already there. I took a photo. / Gary looks, for a long time: That's correct. / Dale: So do I get my deposit back? / Gary: Half. / Dale: That's fair. (leaves) / Brody: Who rents him a nine-foot board? / Gary turns the form round: Your signature. / Brody: He said he had experience. / Gary reads: Experience: Nebraska.

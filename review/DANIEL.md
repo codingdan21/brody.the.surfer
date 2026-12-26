@@ -112,3 +112,4 @@
 - 25 Dec, 21:59 (new version of "Two miles of empty beach"): **"If you are happy I am happy. This should be in line with all of your research and knowledge"** -> checked against our numbers, opening made faster, approved by us.
 - 25 Dec, 22:05: **"End the video with one extension from top where Brody paddles and everyone follows. You here Brody talking and being annoyed. This repeats until the end"** -> last scene of "Two miles of empty beach".
 - 25 Dec, 22:35 "Perfect" (Two miles of empty beach with the last scene). 22:58: **"Also for future. Set a good thumb nail for the videos that are reason to click"** -> STUDIO.md rule 0j, a cover for every film in the queue.
+- 26 Dec, 09:32 (about "Two miles of empty beach"): **"Yesterdays video landed like a hit. It's a great direction!"** -> this is the house style now: studio/humour.md.

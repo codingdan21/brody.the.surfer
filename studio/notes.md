@@ -1,3 +1,7 @@
+## Sat 26 Dec, 09:40
+- Tonight 23:00 Instagram + TikTok: m-in-my-dreams (config.json "times"), YouTube 19:00: m-empty-beach. m-spots-short moved to Mon 28 Dec. Read both at 09:30 on Sunday.
+- Next script waiting for Daniel's word: "We're going in in ten minutes" (studio/humour.md).
+
 ## Done, 25 Dec 23:05: m-empty-beach is online (Gary's edit had 223 Instagram views at 22:46, below 1,500)
 - Instagram https://www.instagram.com/reel/DhYzh8IMGRJ/ , TikTok https://www.tiktok.com/@brody.the.surfer/video/7723365880503094561 . First film with a chosen cover (second 45.9). YouTube Sat 26 Dec.
 - Every film in the queue has a cover now (studio/posts.json "cover"), rule 0j in STUDIO.md. Open: covers for YouTube Shorts.
