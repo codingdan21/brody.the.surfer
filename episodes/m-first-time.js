@@ -167,14 +167,14 @@ const t14 = (w, t, i) => { const [a] = i.L, F = .98; beachTick(w.bc, t); swing(w
 
 const head = title([['First time'], ['surfing']], 292, 112), none = () => {}   // once he looks where he wants to go, the picture stays free: only the kiosk has a sign
 const S = o => ({ music: null, set: 'none', time: 'tag1', sea: 0, freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], push: 0, punch: 0, pre: .2, post: .2, subY: 1590, lines: [], sfx: [], over: head, init: w => { strand(w, -4.4); surfWaves(w) }, ...o })
-const Z1 = 'calm, polite, completely serious, states a plain fact, natural, clear', Z2 = 'warm, unhurried, sincere, a little proud, never joking, clear', DD = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', T2 = 'relaxed, a bit dry, like he says it every day, clear', SH = 'loud, fast, urgent, outdoors, clear'
+const Z1 = 'calm, polite, completely serious, states a plain fact, natural, clear', Z2 = 'warm, unhurried, sincere, a little proud, never joking, clear', DD = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', DB = 'deadpan, bored, slow, monotone, like a tired critic, clear', T2 = 'relaxed, a bit dry, like he says it every day, clear', SH = 'loud, fast, urgent, outdoors, clear'
 export default {
   nr: 137, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'I have said this -> oh no, he takes it literally -> he is right',
   hook: '', title: 'First time surfing.', caption: 'He did everything I said.', comment: 'The vanilla was very good. (Dale)', tags: ['#surfing', '#surflesson', '#learntosurf'], tag: '',
   shots: [
     S({ pre: .30, post: 1.75, init: change, tick: tA, lines: [say('Z', 'First time surfing. I rented a wetsuit.', 'proud, sincere, tells a friend good news, never joking, clear', { speed: 1, feel: .5 })] }),
     S({ min: 2.90, init: zipSet, tick: tB }),
-    S({ pre: .85, post: .50, init: critic, tick: tC, lines: [say('T', "That's a hole lot of wetsuit.", DD, { speed: 1, feel: .2 }), say('Z', 'Thank you.', 'warm, polite, takes it as a compliment, serious, clear', { speed: 1, feel: .35, beat: .40 }), say('T', "You'll grow into it.", DD, { speed: 1, feel: .2, beat: .75 })] }),
+    S({ pre: .85, post: .50, init: critic, tick: tC, lines: [say('T', "That's a hole lot of wetsuit.", DB, { speed: 1, feel: .3 }), say('Z', 'Thank you.', 'warm, polite, takes it as a compliment, serious, clear', { speed: 1, feel: .35, beat: .40 }), say('T', "You'll grow into it.", DB, { speed: 1, feel: .3, beat: .75 })] }),
     S({ pre: .30, post: .55, init: F0, tick: t0, lines: [say('T', 'Put the leash on your back foot.', T2, { speed: 1, feel: .5 })] }),
     S({ min: 1.10, init: FX, tick: t1 }),
     S({ pre: .55, post: .55, tick: t2, lines: [say('Z', "They're next to each other.", Z1, { speed: 1, feel: .35 })] }),
@@ -182,7 +182,7 @@ export default {
     S({ pre: .30, post: 1.05, tick: t4, lines: [say('Z', 'Yes. It hurt.', Z1, { speed: 1, feel: .35 }), say('T', 'The board, Dale.', DD, { speed: 1, feel: .2, beat: .60 })] }),
     S({ time: 'tag2', pre: .35, post: .60, init: inSea, tick: t5, lines: [say('T', 'Paddle! Paddle! Paddle!', SH, { speed: 1, feel: .85 }), say('Z', "I didn't bring one.", Z1, { speed: 1, feel: .35, beat: .42 })] }),
     S({ time: 'tag2', pre: .30, post: .30, init: slam, tick: t6, lines: [say('T', 'Stand up! Stand up!', SH, { speed: 1, feel: .85 })] }),
-    S({ time: 'tag2', pre: .60, post: .60, init: shin, tick: t7, lines: [say('Z', "I'm standing.", Z2, { speed: 1, feel: .35 }), say('T', 'Textbook.', DD, { speed: 1, feel: .2, beat: .55 })] }),
+    S({ time: 'tag2', pre: .60, post: .60, init: shin, tick: t7, lines: [say('Z', "I'm standing.", Z2, { speed: 1, feel: .35 }), say('T', 'Textbook.', DB, { speed: 1, feel: .3, beat: .55 })] }),
     S({ time: 'tag2', pre: .80, post: 1.10, init: shin, tick: t8, lines: [say('T', 'Just look where you want to go.', 'exhausted, flat, almost gives up, clear', { speed: 1, feel: .5 })] }),
     S({ over: none, time: 'land1', min: 1.70, init: w => coast(w), tick: t9 }),
     S({ over: none, time: 'tag2', min: 2.37, init: ocean, tick: t10 }),

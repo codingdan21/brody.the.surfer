@@ -40,10 +40,10 @@ def rip(at, vol, pan=0.):
 surf(0, 3, .015); A0 = L[0][0]
 for z in range(9):   # he wiggles into it
     a = .10 + z * np.pi / 8.6
-    if a < A0["end"] - .45: rubber(S[0] + a, .17, 210 + 40 * (z % 2), 330 + 60 * (z % 3), .020, .15 * (-1) ** z); cloth(S[0] + a + .04, .035, .1, .16)
+    if a < A0["end"] - .45: rubber(S[0] + a, .17, 210 + 40 * (z % 2), 330 + 60 * (z % 3), .034, .15 * (-1) ** z); cloth(S[0] + a + .04, .035, .1, .16)
 D0 = S[0] + A0["end"] + .22; cloth(D0, .10, 0, .20); thud(D0 + .19, .46); cloth(D0 + .20, .12, 0, .26); slap(D0 + .20, .10)
-teeth(S[1] + .20, .26, 60, 90, .10); teeth(S[1] + .62, .26, 70, 110, .12); rubber(S[1] + 1.0, RIP - 1.02, 190, 520, .055); teeth(S[1] + 1.02, RIP - 1.06, 26, 60, .13)
-rip(S[1] + RIP, .42, -.1); slap(S[1] + RIP, .16); cloth(S[1] + RIP + .34, .05, -.4)
+teeth(S[1] + .20, .26, 60, 90, .22); teeth(S[1] + .62, .26, 70, 110, .26); rubber(S[1] + 1.0, RIP - 1.02, 190, 520, .075); teeth(S[1] + 1.02, RIP - 1.06, 26, 60, .26)
+rip(S[1] + RIP, .95, -.1); slap(S[1] + RIP, .26); cloth(S[1] + RIP + .34, .05, -.4)
 dp = S[2] + L[2][2]["start"] + .10; cloth(dp, .03, .2, .2); cloth(dp + .66, .10, .1, .16); thud(dp + .66, .14, .1)
 S0, L0 = S, L; S, L = S[3:], L[3:]   # from here on shot 0 is the first sentence of the lesson
 surf(0, 1, .013); surf(1, 5, .020); surf(5, 6, .016); surf(7, 9, .018); surf(9, 10, .010); surf(12, 14, .013); surf(14, 15, .012)

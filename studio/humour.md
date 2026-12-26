@@ -4,6 +4,14 @@ Daniel, 20:38: "I feel like you didn't really do good research of a unique humou
 
 **In one sentence: surfing, treated as seriously as a building site.** A normal situation, one person who is completely wrong and completely content, and somebody who answers him as if this were an ordinary working day. Nobody in the film knows that it is funny.
 
+## Brody is the critic (Daniel, 26 Dec, 22:48: "Brody more dead dry satire")
+1. **He reviews what he sees, he does not react to it.** Like a man who fills in a form: "Textbook." "You'll grow into it." "The board, Dale."
+2. **Two to five words.** If he needs a second sentence, the first one was wrong.
+3. **The praise is the insult.** He says the friendly sentence, the picture says the opposite, and nobody points it out. The other one says "Thank you." and means it.
+4. **No face, no gesture, no raised voice.** Half-closed eyes, one slow look down and up, then the sentence, then he stays. No facepalm, no sigh, no eye roll: that would explain the joke.
+5. Voice order for him: 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', feel .2.
+6. A pun only when it is also the plain truth about the picture ("That's a hole lot of wetsuit.") and only one per film.
+
 ## The stranger test (before anything is written)
 Somebody who has never seen us watches this film first. 100 % of the viewers of our best film were not followers.
 1. Does the first sentence or the first picture say who is who and what the problem is?
