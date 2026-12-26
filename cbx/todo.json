@@ -46,5 +46,85 @@
   "speed": 0.93,
   "feel": 0.5,
   "act": "proud, sincere, stresses the word whole, never joking, clear"
+ },
+ {
+  "key": "415cc92be21492be",
+  "who": "T",
+  "text": "That's a hole lot of wetsuit.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "e5bce5592dec5bea",
+  "who": "T",
+  "text": "That's a hole lot of wetsuit.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "9ec188b3605f4567",
+  "who": "Z",
+  "text": "Thank you.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, polite, takes it as a compliment, serious, clear"
+ },
+ {
+  "key": "306a28cd68d87528",
+  "who": "Z",
+  "text": "Thank you.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "proud, sincere, quiet, clear"
+ },
+ {
+  "key": "728fea19114a9517",
+  "who": "T",
+  "text": "You'll grow into it.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "05b4239a435ab759",
+  "who": "T",
+  "text": "You'll grow into it.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "6991833323f0e3bf",
+  "who": "T",
+  "text": "The board, Dale.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "da3e5d73cf66a277",
+  "who": "T",
+  "text": "The board, Dale.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "2c7fe8758b64f6d3",
+  "who": "T",
+  "text": "Textbook.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "b02fb33ef16deb15",
+  "who": "T",
+  "text": "Textbook.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
  }
 ]
