@@ -204,7 +204,7 @@ def tiktok_day(done, today, dry):
     best = pool[0] if pool else None
     if want:  # a day Daniel decided himself (config.json, tiktok.plan)
         best = next((d for d in done if d["name"] == want), None) or {"name": want, "date": today.date().isoformat(), "request_id": None, "platforms": [], "cta": posts().get(want, {}).get("cta", "none")}
-    h, m = map(int, (CFG["calendar"].get(today.strftime("%a"), ["", "20:00"])[1] if same and day not in tk.get("plan", {}) else tk.get("time", "19:00")).split(":"))
+    h, m = map(int, (clock("instagram", today) if same and day not in tk.get("plan", {}) else tk.get("time", "19:00")).split(":"))
     when = max(today.replace(hour=h, minute=m, second=0, microsecond=0), today + dt.timedelta(minutes=15))
     print(f"TikTok {when:%d.%m. %H:%M}: {best['name']} ({tiktok_views(best['name'])[0]} Instagram views)")
     if dry:
@@ -238,6 +238,11 @@ def day_of(d, p):
             return m["at"][:10] if str(m.get("at", ""))[:2] == "20" else d["date"]
 
 
+def clock(p, today):
+    """Posting time of one platform on one day: config.json, times = {"instagram": {"2026-12-26": "23:00"}}, otherwise the calendar."""
+    return CFG.get("times", {}).get(p, {}).get(today.date().isoformat()) or CFG["calendar"].get(today.strftime("%a"), ["", "20:00"])[1]
+
+
 def plan_day(done, today, dry):
     """Daniel, 25 Dec 2026: Instagram and YouTube reward different films, so each has its own order: config.json, plan = {"instagram": {"2026-12-25": "film"}, "youtube": {...}}.
     One film per platform and day, never the same film twice on a platform."""
@@ -253,11 +258,10 @@ def plan_day(done, today, dry):
         elif not (ROOT / "fertig" / f"{n}.json").exists() or blocked(n) or n in CFG.get("parked", []):
             print(f"{p} {today:%d.%m.}: {n} is not ready, nothing posted.")
         else:
-            jobs.setdefault(n, []).append(p)
-    h, m = map(int, CFG["calendar"].get(today.strftime("%a"), ["", "20:00"])[1].split(":"))
-    when = today.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(hours=h, minutes=m); late = when < now + dt.timedelta(minutes=10)
+            jobs.setdefault((n, clock(p, today)), []).append(p)
     user, have = (None, None) if dry or not jobs else find_profile()
-    for n, ps in jobs.items():
+    for (n, at), ps in jobs.items():
+        h, m = map(int, at.split(":")); when = today.replace(hour=0, minute=0, second=0, microsecond=0) + dt.timedelta(hours=h, minutes=m); late = when < now + dt.timedelta(minutes=10)
         ep = json.loads((ROOT / "fertig" / f"{n}.json").read_text("utf-8")); ps = [p for p in ps if have is None or p in have]
         for file, group in (videos(ep, ps) if ps else {}).items():
             print(f"{'+'.join(group)}: {n} [{seconds(file)} s]:", "now" if late else f"{when:%a %d.%m.%Y %H:%M}")
