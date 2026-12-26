@@ -1,70 +1,104 @@
 [
  {
-  "who": "T",
-  "text": "Surfing in my dreams.",
+  "who": "G",
+  "text": "Best day of my life.",
   "own_voice": true,
   "before": [
    1.0,
-   "Surfing in my dreams.",
-   144,
-   2.37
+   "Best day of my life.",
+   97,
+   1.73
   ],
   "after": [
    1.0,
-   "Surfing in my dreams",
-   135,
-   2.34
-  ]
- },
- {
-  "who": "T",
-  "text": "Surfing in my dreams.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Surfing in my dreams.",
-   162,
+   "Best day of my life",
+   88,
    1.63
-  ],
-  "after": [
-   1.0,
-   "surfing in my dreams.",
-   124,
-   1.66
   ]
  },
  {
-  "who": "T",
-  "text": "Surfing in real life.",
+  "who": "G",
+  "text": "Best day of my life.",
   "own_voice": true,
   "before": [
    1.0,
-   "Surfing in real life.",
-   137,
-   1.38
+   "Best day of my life.",
+   89,
+   2.3
   ],
   "after": [
    1.0,
-   "Surfing in Real Life",
-   107,
-   1.34
+   "best day of my life.",
+   82,
+   1.98
   ]
  },
  {
-  "who": "T",
-  "text": "Surfing in real life.",
+  "who": "G",
+  "text": "I'd want to know.",
   "own_voice": true,
   "before": [
    1.0,
-   "Surfing in real life.",
-   187,
-   1.44
+   "I'd want to know.",
+   116,
+   1.18
   ],
   "after": [
    1.0,
-   "Surfing in real life",
-   135,
-   1.22
+   "I'd want to know.",
+   89,
+   1.18
+  ]
+ },
+ {
+  "who": "G",
+  "text": "I'd want to know.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'd want to know.",
+   88,
+   1.09
+  ],
+  "after": [
+   1.0,
+   "I'd want to know.",
+   77,
+   1.15
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Don't tell him.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Don't tell him.",
+   111,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "Don't tell him.",
+   96,
+   1.02
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Don't tell him.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Don't tell him.",
+   78,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "Don't tell him.",
+   83,
+   1.06
   ]
  }
 ]
