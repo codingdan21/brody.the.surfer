@@ -1,70 +1,444 @@
 [
  {
   "who": "T",
-  "text": "Is that our van?",
+  "text": "Leash on your back foot.",
+  "own_voice": true,
+  "before": [
+   0.947,
+   "Least on your back foot.",
+   166,
+   1.09
+  ],
+  "after": [
+   0.947,
+   "Least on your back foot.",
+   168,
+   1.09
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Leash on your back foot.",
   "own_voice": true,
   "before": [
    1.0,
-   "Is that our van?",
-   110,
-   0.99
+   "Leash on your back foot.",
+   130,
+   1.47
   ],
   "after": [
    1.0,
-   "Is that our van?",
+   "Leash on your back foot.",
    116,
+   1.5
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "They're next to each other.",
+  "own_voice": true,
+  "before": [
+   0.958,
+   "They're next to each other.",
+   214,
+   1.22
+  ],
+  "after": [
+   0.962,
+   "They're next to each other.",
+   213,
+   1.18
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "They're next to each other.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "They're next to each other.",
+   101,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "They're next to each other.",
+   127,
    1.02
   ]
  },
  {
   "who": "T",
-  "text": "Is that our van?",
+  "text": "Did you wax?",
   "own_voice": true,
   "before": [
    1.0,
-   "Is that our van?",
-   111,
-   1.18
+   "Did you wax?",
+   169,
+   0.64
   ],
   "after": [
    1.0,
-   "Is that our van?",
-   118,
-   1.18
+   "Did you wax?",
+   156,
+   0.64
   ]
  },
  {
-  "who": "G",
-  "text": "It's fine.",
+  "who": "T",
+  "text": "Did you wax?",
   "own_voice": true,
   "before": [
-   1.0,
-   "It's fine.",
-   98,
-   0.86
-  ],
-  "after": [
-   1.0,
-   "It's fine.",
-   91,
-   0.86
-  ]
- },
- {
-  "who": "G",
-  "text": "It's fine.",
-  "own_voice": true,
-  "before": [
-   0.972,
-   "It's fine.",
-   68,
-   0.7
-  ],
-  "after": [
-   1.0,
-   "It's fine.",
-   77,
+   0.943,
+   "Did you wax?",
+   90,
    0.8
+  ],
+  "after": [
+   1.0,
+   "Did you wax?",
+   98,
+   0.83
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Yes. It hurt.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Yes, it hurt.",
+   114,
+   1.57
+  ],
+  "after": [
+   0.5,
+   "Yes, it hurt.",
+   440,
+   1.54
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Yes. It hurt.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Yes, it hurt.",
+   110,
+   1.31
+  ],
+  "after": [
+   1.0,
+   "Yes, it hurt.",
+   154,
+   1.34
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Paddle! Paddle! Paddle!",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Paddle, paddle, paddle.",
+   182,
+   1.12
+  ],
+  "after": [
+   1.0,
+   "Paddle, paddle, paddle.",
+   141,
+   1.09
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Paddle! Paddle! Paddle!",
+  "own_voice": true,
+  "before": [
+   0.709,
+   "Paddle! Paddle! Paddle!",
+   297,
+   2.14
+  ],
+  "after": [
+   1.0,
+   "Paddle, paddle, paddle!",
+   197,
+   2.11
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I didn't bring one.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I didn't bring one.",
+   122,
+   0.96
+  ],
+  "after": [
+   1.0,
+   "I didn't bring one.",
+   180,
+   0.93
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I didn't bring one.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I didn't bring one.",
+   92,
+   1.44
+  ],
+  "after": [
+   1.0,
+   "I didn't bring one.",
+   111,
+   1.41
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Stand up! Stand up!",
+  "own_voice": true,
+  "before": [
+   0.688,
+   "Just stand up, stand up!",
+   262,
+   1.25
+  ],
+  "after": [
+   0.875,
+   "Just stand up, stand up.",
+   179,
+   1.25
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Stand up! Stand up!",
+  "own_voice": true,
+  "before": [
+   0.675,
+   "Stand up! Stand up!",
+   308,
+   1.92
+  ],
+  "after": [
+   0.739,
+   "Stand up. Stand up!",
+   287,
+   1.92
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I'm standing.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'm standing.",
+   119,
+   1.41
+  ],
+  "after": [
+   1.0,
+   "I'm standing.",
+   126,
+   1.34
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I'm standing.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'm standing.",
+   91,
+   0.8
+  ],
+  "after": [
+   1.0,
+   "I'm standing.",
+   117,
+   0.83
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Just look where you want to go.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Just look where you want to go.",
+   102,
+   1.25
+  ],
+  "after": [
+   1.0,
+   "Just look where you want to go.",
+   107,
+   1.25
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Just look where you want to go.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Just look where you want to go.",
+   154,
+   1.82
+  ],
+  "after": [
+   0.894,
+   "Just look where you wanna go.",
+   129,
+   1.82
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "One vanilla, please.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "One vanilla, please.",
+   160,
+   1.31
+  ],
+  "after": [
+   1.0,
+   "One vanilla, please.",
+   148,
+   1.31
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "One vanilla, please.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "One vanilla please.",
+   98,
+   1.09
+  ],
+  "after": [
+   1.0,
+   "One vanilla, please.",
+   194,
+   1.09
+  ]
+ },
+ {
+  "who": "T",
+  "text": "How did you do that?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "How did you do that?",
+   197,
+   1.47
+  ],
+  "after": [
+   1.0,
+   "How did you do that?",
+   143,
+   1.41
+  ]
+ },
+ {
+  "who": "T",
+  "text": "How did you do that?",
+  "own_voice": true,
+  "before": [
+   0.944,
+   "How did you do that?",
+   219,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "How did you do that?",
+   197,
+   1.15
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I looked where I wanted to go.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I looked where I wanted to go.",
+   165,
+   1.47
+  ],
+  "after": [
+   0.92,
+   "I have looked where I wanted to go.",
+   158,
+   1.44
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I looked where I wanted to go.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I looked where I wanted to go.",
+   117,
+   1.47
+  ],
+  "after": [
+   1.0,
+   "I looked where I wanted to go.",
+   140,
+   1.47
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Make it two.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Make it two.",
+   182,
+   0.77
+  ],
+  "after": [
+   1.0,
+   "Make it two.",
+   196,
+   0.7
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Make it two.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Make it two.",
+   96,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "Make it two.",
+   107,
+   0.93
   ]
  }
 ]
