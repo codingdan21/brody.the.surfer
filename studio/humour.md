@@ -75,6 +75,12 @@ Dale sits down next to Brody. "Is this seat taken?" -> from above: an endless em
 Last scene, Daniel's idea (22:05): from above, Brody paddles away and all of them follow like ducklings. "Stop following me." "That's following." "That's also following." "Still following!" It never ends, and the film starts again with Brody alone and happy: a loop with a reason.
 What we learned: the end has to give its reason in the film itself (why do they come?), and the last line is strongest when it is the first line, said by the wrong man.
 
+### Checklist for every new script (Daniel, 26 Dec, 09:35, about the empty beach: "hilarious, relatable and has fun plots and jokes and different camera angles")
+1. Relatable: a surfer says "that is my Saturday" after the first sentence.
+2. Plot: something changes at least every eight seconds, and each step follows from the one before.
+3. Jokes: every shot has its own, in the words or in the picture. The last line is an earlier line in the wrong mouth.
+4. Camera: at least four different views (close, wide, from the front, from above), and each view shows something the last one could not. No two shots after each other from the same place, unless that is the joke.
+
 ### Next: "We're going in in ten minutes." (surf check in the car park; pitched to Daniel 26 Dec, 09:40; about 40 s)
 Why: every surfer has stood in a car park for an hour looking at good waves and waiting for better ones. The viewer sees the perfect wave behind them, they do not. Sister of the empty beach: there "Two people. Must be a good spot.", here "Nobody out. Must be a reason."
 1. Morning. Brody and Gary lean on the van, coffee, backs to the sea... no: they look at it, we see it behind them. A perfect empty wave. / Dale with a board: Morning. Are you going in? / Brody: In ten minutes. It's getting better.
@@ -84,6 +90,7 @@ Why: every surfer has stood in a car park for an hour looking at good waves and 
 5. They talk about the wind. Behind them, small: Dale, upright like a man waiting for a bus, in one perfect wave after the other. They see nothing. (the one big picture of the film)
 6. Sunset. Brody zips up his suit: Okay. Now. / They turn round. The sea is a lake. One duck.
 7. Dale comes back: It was okay. / Brody, long look at the lake: ...Tomorrow. / Gary: Early. / Brody: We'll have a look first. / Morning again, same place, same coffee: loop.
+Camera: 1 from the sea side (both faces, van), 2 over their shoulders (the wave), 3 close on the windscreen, 4 wide from the side, 5 long lens, the two big in front and Dale small behind, 6 from high above: a car park full of people with coffee, an empty sea, 7 like 1.
 Call to action: "Send this to the one who is still checking the waves." Cover: both with coffee, a perfect wave behind them, "We're going in in ten minutes".
 
 ### 1. "He rented a surfboard for one hour." (first to film: half a board on the counter explains itself)
