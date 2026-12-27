@@ -1094,5 +1094,197 @@
   "speed": 1.0,
   "feel": 0.35,
   "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "d8ecc8c93cfd8055",
+  "who": "H",
+  "text": "I also surf.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "679223b80ebbe459",
+  "who": "H",
+  "text": "I also surf.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "9c018904b93a0953",
+  "who": "H",
+  "text": "On holiday.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "b615e57014e4dc86",
+  "who": "H",
+  "text": "On holiday.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "f4587356931cc892",
+  "who": "H",
+  "text": "Once.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "596d593cbe3708d6",
+  "who": "H",
+  "text": "Once.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "6ce34fd9e5367e4d",
+  "who": "H",
+  "text": "Blue.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "0ae568986046df3c",
+  "who": "H",
+  "text": "Blue.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "e9fdf8289705a38e",
+  "who": "H",
+  "text": "Medium.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "152f817689ae0444",
+  "who": "H",
+  "text": "Medium.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "07b52486da0fc665",
+  "who": "H",
+  "text": "Warm.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "c68013e6b0d5db80",
+  "who": "H",
+  "text": "Warm.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "737ebc50f245905d",
+  "who": "H",
+  "text": "How did you know?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "curious, friendly, very interested, natural, clear"
+ },
+ {
+  "key": "8e8d6fdba978bd60",
+  "who": "H",
+  "text": "I'm a dentist.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "ea89081904c9fb61",
+  "who": "H",
+  "text": "I'm a dentist.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "curious, friendly, very interested, natural, clear"
+ },
+ {
+  "key": "56d3383d00227a1a",
+  "who": "H",
+  "text": "That's my house.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "d24b1dac0119b94c",
+  "who": "H",
+  "text": "That's my house.",
+  "speed": 0.95,
+  "feel": 0.6,
+  "act": "very proud, happy, loud, full of himself, natural, clear"
+ },
+ {
+  "key": "2a754e47a556d98e",
+  "who": "H",
+  "text": "Where?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "curious, friendly, very interested, natural, clear"
+ },
+ {
+  "key": "0570062b2663096b",
+  "who": "H",
+  "text": "How often?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "curious, friendly, very interested, natural, clear"
+ },
+ {
+  "key": "1065717255549cb6",
+  "who": "H",
+  "text": "Which tooth?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "curious, friendly, very interested, natural, clear"
+ },
+ {
+  "key": "293238e023b39a38",
+  "who": "H",
+  "text": "Which tooth?",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "e0f81e5599d33847",
+  "who": "H",
+  "text": "Come in.",
+  "speed": 0.95,
+  "feel": 0.5,
+  "act": "friendly, casual, proud, completely confident, natural, clear"
+ },
+ {
+  "key": "e556704bb8907bda",
+  "who": "T",
+  "text": "Regular or goofy?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "d526e98d77da03c7",
+  "who": "T",
+  "text": "Regular or goofy?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, short question, like a police interview, quiet, clear"
  }
 ]
