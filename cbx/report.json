@@ -1,376 +1,291 @@
 [
  {
-  "who": "O",
-  "text": "What is it?",
+  "who": "T",
+  "text": "Parking. Two euros an hour.",
   "own_voice": true,
   "before": [
    1.0,
-   "What is it?",
-   182,
-   0.74
+   "Parking 2 euros an hour",
+   123,
+   2.3
   ],
   "after": [
    1.0,
-   "What is it?",
-   145,
-   0.77
+   "Parking 2 euros an hour",
+   119,
+   2.27
   ]
  },
  {
   "who": "T",
-  "text": "Golf.",
+  "text": "Parking. Two euros an hour.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Parking, two euros an hour.",
+   132,
+   2.43
+  ],
+  "after": [
+   1.0,
+   "Parking 2 euros an hour",
+   192,
+   2.4
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I'll have a quick look.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'll have a quick look.",
+   139,
+   1.18
+  ],
+  "after": [
+   1.0,
+   "I'll have a quick look.",
+   178,
+   1.15
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "I'll have a quick look.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "I'll have a quick look.",
+   140,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "I'll have a quick look.",
+   170,
+   0.93
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Toilets. Closed.",
   "own_voice": false,
   "before": [
    1.0,
-   "Golf",
-   136,
-   0.74
+   "Toilets closed.",
+   111,
+   1.95
   ],
   "after": [
-   0.5,
-   "Golf",
-   0,
-   0.67
+   0.6,
+   "Toilets closed.",
+   453,
+   1.95
   ]
  },
  {
   "who": "T",
-  "text": "Golf.",
-  "own_voice": true,
+  "text": "Toilets. Closed.",
+  "own_voice": false,
   "before": [
-   0.6,
-   "Golf",
-   66,
-   0.48
+   1.0,
+   "Toilets closed.",
+   151,
+   1.82
   ],
   "after": [
    0.5,
-   "Golf",
+   "Toilets closed.",
+   401,
+   1.79
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Seagulls. Rude.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Seagulls Rude.",
+   122,
+   1.44
+  ],
+  "after": [
+   1.0,
+   "Seagulls Rude.",
+   116,
+   1.34
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Seagulls. Rude.",
+  "own_voice": true,
+  "before": [
+   0.979,
+   "Seagulls, rude.",
+   93,
+   2.11
+  ],
+  "after": [
+   1.0,
+   "Seagulls. Rude.",
+   114,
+   2.11
+  ]
+ },
+ {
+  "who": "G",
+  "text": "And the wave?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "and the wave.",
+   80,
+   1.22
+  ],
+  "after": [
+   1.0,
+   "...and the wave.",
+   88,
+   1.22
+  ]
+ },
+ {
+  "who": "T",
+  "text": "It's blocking the view.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It's blocking the view.",
+   126,
+   1.63
+  ],
+  "after": [
+   0.923,
+   "Heh, it's blocking the view.",
+   118,
+   1.6
+  ]
+ },
+ {
+  "who": "T",
+  "text": "It's blocking the view.",
+  "own_voice": true,
+  "before": [
+   0.971,
+   "is blocking the view.",
+   127,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "It's blocking the view.",
+   125,
+   1.12
+  ]
+ },
+ {
+  "who": "T",
+  "text": "And it's raining.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "And it's raining.",
+   128,
+   1.18
+  ],
+  "after": [
+   1.0,
+   "and it's raining.",
+   119,
+   1.02
+  ]
+ },
+ {
+  "who": "T",
+  "text": "And it's raining.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "And it's raining.",
+   129,
+   0.77
+  ],
+  "after": [
+   1.0,
+   "And it's raining.",
+   111,
+   0.8
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Three.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "3",
+   145,
+   0.38
+  ],
+  "after": [
+   0.5,
+   "3",
+   0,
+   0.45
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Three.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "3",
+   104,
+   0.45
+  ],
+  "after": [
+   0.5,
+   "3",
    0,
    0.42
   ]
  },
  {
-  "who": "O",
-  "text": "It's two metres long.",
-  "own_voice": true,
-  "before": [
-   0.938,
-   "It's two meters long.",
-   147,
-   1.34
-  ],
-  "after": [
-   0.938,
-   "It's two meters long.",
-   139,
-   1.34
-  ]
- },
- {
-  "who": "T",
-  "text": "Long game.",
+  "who": "Z",
+  "text": "It was a bit high.",
   "own_voice": true,
   "before": [
    1.0,
-   "Long game!",
-   151,
-   0.93
-  ],
-  "after": [
-   1.0,
-   "Long game.",
-   144,
-   0.86
-  ]
- },
- {
-  "who": "T",
-  "text": "Long game.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Long game.",
-   112,
-   0.8
-  ],
-  "after": [
-   1.0,
-   "Long Game",
-   111,
-   0.77
-  ]
- },
- {
-  "who": "O",
-  "text": "What's your handicap?",
-  "own_voice": true,
-  "before": [
-   0.995,
-   "What's your handicap?",
-   129,
+   "It was a bit high.",
+   128,
    1.22
   ],
   "after": [
    1.0,
-   "What's your handicap?",
-   139,
+   "It was a bit high.",
+   137,
    1.18
   ]
  },
  {
-  "who": "T",
-  "text": "Paddling.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Paddling",
-   99,
-   0.77
-  ],
-  "after": [
-   0.125,
-   "Tattling",
-   0,
-   0.74
-  ]
- },
- {
-  "who": "T",
-  "text": "Paddling.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Paddling",
-   132,
-   0.77
-  ],
-  "after": [
-   1.0,
-   "Paddling",
-   148,
-   0.67
-  ]
- },
- {
-  "who": "O",
-  "text": "One hundred and fifty dollars.",
-  "own_voice": true,
-  "before": [
-   0.0,
-   "$150.",
-   172,
-   2.4
-  ],
-  "after": [
-   1.0,
-   "One hundred and fifty dollars.",
-   149,
-   2.43
-  ]
- },
- {
-  "who": "O",
-  "text": "Next.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Next.",
-   186,
-   0.45
-  ],
-  "after": [
-   1.0,
-   "Next.",
-   143,
-   0.48
-  ]
- },
- {
   "who": "Z",
-  "text": "Golf.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Golf.",
-   113,
-   0.58
-  ],
-  "after": [
-   0.5,
-   "Golf.",
-   0,
-   0.38
-  ]
- },
- {
-  "who": "Z",
-  "text": "Golf.",
-  "own_voice": true,
-  "before": [
-   0.75,
-   "Gulf.",
-   166,
-   0.54
-  ],
-  "after": [
-   0.75,
-   "Gulf.",
-   187,
-   0.32
-  ]
- },
- {
-  "who": "O",
-  "text": "Have a nice flight.",
+  "text": "It was a bit high.",
   "own_voice": true,
   "before": [
    1.0,
-   "Have a nice flight.",
-   174,
-   0.86
-  ],
-  "after": [
-   1.0,
-   "Have a nice flight.",
-   156,
-   0.86
-  ]
- },
- {
-  "who": "T",
-  "text": "It says fragile.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It says fragile.",
-   107,
-   1.54
-  ],
-  "after": [
-   1.0,
-   "It says fragile.",
-   99,
-   1.41
-  ]
- },
- {
-  "who": "T",
-  "text": "It says fragile.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "It says fragile.",
-   107,
-   0.96
-  ],
-  "after": [
-   0.5,
-   "It says fragile.",
-   0,
-   0.9
-  ]
- },
- {
-  "who": "G",
-  "text": "He's reading it now.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "He's reading it now.",
-   120,
-   2.27
-  ],
-  "after": [
-   0.897,
-   "is reading it now.",
-   104,
-   2.21
-  ]
- },
- {
-  "who": "T",
-  "text": "Six.",
-  "own_voice": false,
-  "before": [
-   0.5,
-   "SIX.",
-   0,
-   0.58
-  ],
-  "after": [
-   -0.5,
-   "6.",
-   0,
-   0.58
-  ]
- },
- {
-  "who": "T",
-  "text": "Six.",
-  "own_voice": false,
-  "before": [
-   0.5,
-   "Six.",
-   0,
-   0.72
-  ],
-  "after": [
-   -0.5,
-   "6",
-   0,
-   0.7
-  ]
- },
- {
-  "who": "I",
-  "text": "That's two bags.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That's two bags.",
-   93,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "That's two bags.",
+   "It was a bit high.",
    122,
-   1.28
-  ]
- },
- {
-  "who": "I",
-  "text": "That's two bags.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That's two bags.",
-   149,
-   1.12
+   2.14
   ],
   "after": [
    1.0,
-   "That's two bags.",
-   164,
-   1.15
-  ]
- },
- {
-  "who": "I",
-  "text": "Three hundred.",
-  "own_voice": true,
-  "before": [
-   0.0,
-   "300.",
-   115,
-   0.9
-  ],
-  "after": [
-   0.0,
-   "300",
-   131,
-   0.86
+   "It was a bit high.",
+   137,
+   2.14
   ]
  }
 ]
