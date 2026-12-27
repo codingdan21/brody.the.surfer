@@ -10,6 +10,7 @@ Daniel, 20:38: "I feel like you didn't really do good research of a unique humou
 3. **The praise is the insult.** He says the friendly sentence, the picture says the opposite, and nobody points it out. The other one says "Thank you." and means it.
 4. **No face, no gesture, no raised voice.** Half-closed eyes, one slow look down and up, then the sentence, then he stays. No facepalm, no sigh, no eye roll: that would explain the joke.
 5. Voice order for him: 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', feel .2.
+7. **His reason must be one that everybody understands at once** (Daniel, 27 Dec, about the judge film: "Why do they always reduce when he smiled or enjoyed it ... the jokes meh"). No private rule that the viewer has to work out: "Three. You're supposed to stand." and not "Three. He's enjoying it."
 6. A pun only when it is also the plain truth about the picture ("That's a hole lot of wetsuit.") and only one per film.
 
 ## The stranger test (before anything is written)
