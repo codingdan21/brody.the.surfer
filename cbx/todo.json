@@ -518,5 +518,341 @@
   "speed": 1.0,
   "feel": 0.2,
   "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "4f39980b901ae2fc",
+  "who": "Z",
+  "text": "I also surf.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, completely serious, clear"
+ },
+ {
+  "key": "33b916ec7805422f",
+  "who": "Z",
+  "text": "I also surf.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "3e905d967a37659e",
+  "who": "T",
+  "text": "Where?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "0b6c08c7d21f8f57",
+  "who": "T",
+  "text": "Where?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "46e4f73c6837045f",
+  "who": "Z",
+  "text": "On holiday.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "f680b8e6c7be1c6b",
+  "who": "T",
+  "text": "How often?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "1fa210c785519675",
+  "who": "T",
+  "text": "How often?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "52ff8087a82aa7e1",
+  "who": "Z",
+  "text": "Once.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, completely serious, clear"
+ },
+ {
+  "key": "3874cc867e3ed281",
+  "who": "Z",
+  "text": "Once.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "c52909de690960ba",
+  "who": "T",
+  "text": "What board is it?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "dc705d1d20ec6212",
+  "who": "T",
+  "text": "What board is it?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "61deee369794d543",
+  "who": "Z",
+  "text": "Blue.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, completely serious, clear"
+ },
+ {
+  "key": "9eba3e9f9caf341d",
+  "who": "Z",
+  "text": "Blue.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "b5170a25a99302dd",
+  "who": "T",
+  "text": "How big was the wave?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "a6a0d68daa62eaa6",
+  "who": "Z",
+  "text": "Warm.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "8bd604982d6d151d",
+  "who": "Z",
+  "text": "Warm.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "e7d161b12e0464e2",
+  "who": "G",
+  "text": "That was a bathtub.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "97ca8bbf0f2f2806",
+  "who": "Z",
+  "text": "How did you know?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "9093e7f214cecba4",
+  "who": "T",
+  "text": "And what do you do when you don't surf?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "14a2fc553674c371",
+  "who": "T",
+  "text": "And what do you do when you don't surf?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "8fda67d4839bbc29",
+  "who": "Z",
+  "text": "I'm a dentist.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "012a2afc0cc6e523",
+  "who": "Z",
+  "text": "That's my house.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "7acecc9f123e2a1c",
+  "who": "Z",
+  "text": "That's my house.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "cf41405c3692b77d",
+  "who": "G",
+  "text": "You live in a van.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "4507b8bbe6741879",
+  "who": "T",
+  "text": "It's a nice van.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "8b98b3af7eb86de9",
+  "who": "T",
+  "text": "It's a nice van.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "a1453dad8cd23bd3",
+  "who": "T",
+  "text": "I also dentist.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "very casual, trying to sound normal, quiet, clear"
+ },
+ {
+  "key": "78d6ab73071dc3f7",
+  "who": "T",
+  "text": "I also dentist.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "75511b9271fd55c5",
+  "who": "Z",
+  "text": "Where?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "d09300aec317fab1",
+  "who": "Z",
+  "text": "Where?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "cbbb087644ba682f",
+  "who": "T",
+  "text": "On holiday.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "57a79221cf7b95d7",
+  "who": "T",
+  "text": "On holiday.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "7a4590c90a293cee",
+  "who": "Z",
+  "text": "How often?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "4353683fd346ed26",
+  "who": "T",
+  "text": "Once.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "9726eb79853880c9",
+  "who": "T",
+  "text": "Once.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "094e439420a434d2",
+  "who": "Z",
+  "text": "Which tooth?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "c1e0d3083fd494d2",
+  "who": "T",
+  "text": "White.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "343b65eddf34ed15",
+  "who": "T",
+  "text": "White.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "6d94cf91b00764bd",
+  "who": "Z",
+  "text": "Come in.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "a232ed7511829fc2",
+  "who": "G",
+  "text": "How big is it?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "26c03225d9287bb9",
+  "who": "T",
+  "text": "Warm.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "0c344779ef15419a",
+  "who": "T",
+  "text": "Warm.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
  }
 ]
