@@ -130,6 +130,11 @@
  "frequency_note": "19 Dec 2026 research: no platform penalises posting often (Instagram: more posts = more reach; YouTube: no daily cap, risk is only 'repetitive/template' content). API limit 50 posts/24 h. So: one original film every day on Instagram + YouTube, never two within 12 h, never the same film twice on one platform. Raise to 2 a day on YouTube only if the stock stays above 3 weeks.",
  "next_note": "21 Dec: Daniel approved the new memes. Order: How it felt, Teahupo'o, How it felt: Gary, ONE wave, Sesh, Wave pool, Surf camp, then the rest.",
  "parked": [
+  "m-friend-sleeps",
+  "the-edit",
+  "m-ironing-board",
+  "shark-vlog",
+  "m-i-also-surf",
   "m-airport",
   "m-nazare",
   "m-first-time",
@@ -198,12 +203,9 @@
    "2026-12-31": "m-judge",
    "2027-01-01": "m-six-apps",
    "2027-01-02": "m-airport",
-   "2027-01-03": "m-ironing-board",
+   "2027-01-03": "m-i-also-surf",
    "2027-01-04": "m-friend-confident",
-   "2027-01-05": "m-i-also-surf",
-   "2027-01-06": "the-edit",
-   "2027-01-07": "shark-vlog",
-   "2027-01-08": "m-friend-sleeps"
+   "2027-01-05": "shark-vlog"
   },
   "youtube": {
    "2026-12-25": "m-parents",
@@ -213,13 +215,13 @@
    "2026-12-29": "m-ten-minutes",
    "2026-12-30": "shark-vlog",
    "2026-12-31": "m-i-also-surf",
-   "2027-01-01": "m-ironing-board",
-   "2027-01-02": "the-edit",
+   "2027-01-01": "m-six-apps",
+   "2027-01-02": "m-judge",
    "2027-01-03": "m-spots-short",
    "2027-01-04": "m-gary-edit",
-   "2027-01-05": "m-friend-sleeps",
-   "2027-01-06": "m-friend-confident",
-   "2027-01-07": "m-only-for-kids"
+   "2027-01-05": "m-friend-confident",
+   "2027-01-06": "m-only-for-kids",
+   "2027-01-07": "m-airport"
   }
  },
  "times": {
@@ -233,7 +235,8 @@
   }
  },
  "on_hold": {
-  "m-nazare": "FINISHED, 83 s, fertig/m-nazare.mp4. Daniel, 27 Dec, 17:58: \"Nazare for now on hold. Don't forget we have it!\" Bring it up again in the weekly rounds (first Monday 4 Jan), or when big waves are in the news at Nazaré. Not posted without his yes."
+  "m-nazare": "FINISHED, 83 s, fertig/m-nazare.mp4. Daniel, 27 Dec, 17:58: \"Nazare for now on hold. Don't forget we have it!\" Bring it up again in the weekly rounds (first Monday 4 Jan), or when big waves are in the news at Nazaré. Not posted without his yes.",
+  "m-friend-sleeps": "Out (Daniel, 27 Dec, 22:05: \"nothing to do with stereotype surfing..\"). Not posted anywhere."
  },
  "not_on": {
   "m-parents": [
