@@ -134,3 +134,4 @@
 - 27 Dec, 13:37: **"The clip about surf spots: Brody should visit only one spot per video"** -> series: one real spot per film, one score at the end. First: Nazaré.
 - 27 Dec, 14:11: **"Dale doesn't have to wear the same outfit all the time. This was just for one time the outfit. He should be the kook anyway"** -> a new kook outfit in every film (web/duo.js kook(look)); only the green cap and the happy face stay. The blue face and the torn wetsuit belong to "First time surfing" alone.
 - 27 Dec, 16:32: **"Nazare video can be longer please."** -> about 45 s: stairs, "It's quite calm.", "Hello!" / "Seagulls.", the fish.
+- 27 Dec, 16:39: **"Forecast video is great"** -> approved, 1 Jan 20:00 on Instagram and TikTok.

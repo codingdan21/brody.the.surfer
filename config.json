@@ -133,7 +133,6 @@
   "m-airport",
   "m-nazare",
   "m-judge",
-  "m-six-apps",
   "m-first-time",
   "m-work",
   "just-lie-down",
@@ -192,20 +191,21 @@
  "plan_note": "25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube.",
  "plan": {
   "instagram": {
-   "2026-12-25": "m-gary-edit",
-   "2026-12-26": "m-ten-minutes",
-   "2026-12-27": "m-in-my-dreams",
-   "2026-12-28": "m-only-for-kids",
-   "2026-12-29": "m-first-time",
-   "2026-12-30": "m-school-day",
-   "2026-12-31": "m-friend-sleeps",
-   "2027-01-01": "m-parents",
-   "2027-01-02": "m-ironing-board",
-   "2027-01-03": "m-friend-confident",
-   "2027-01-04": "m-i-also-surf",
-   "2027-01-05": "the-edit",
-   "2027-01-06": "shark-vlog"
-  },
+      "2026-12-25": "m-gary-edit",
+      "2026-12-26": "m-ten-minutes",
+      "2026-12-27": "m-in-my-dreams",
+      "2026-12-28": "m-only-for-kids",
+      "2026-12-29": "m-first-time",
+      "2026-12-30": "m-school-day",
+      "2026-12-31": "m-friend-sleeps",
+      "2027-01-01": "m-six-apps",
+      "2027-01-02": "m-parents",
+      "2027-01-03": "m-ironing-board",
+      "2027-01-04": "m-friend-confident",
+      "2027-01-05": "m-i-also-surf",
+      "2027-01-06": "the-edit",
+      "2027-01-07": "shark-vlog"
+    },
   "youtube": {
    "2026-12-25": "m-parents",
    "2026-12-26": "m-empty-beach",
@@ -228,7 +228,7 @@
    "2026-12-26": "23:00",
    "2026-12-27": "23:00",
    "2026-12-28": "20:00",
-   "2026-12-29": "23:00"
+   "2026-12-29": "23:00", "2027-01-01": "20:00"
   }
  }
 }
