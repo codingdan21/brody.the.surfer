@@ -32,22 +32,45 @@ def hallnoise(k0, k1, vol):   # many people far away, and the air conditioning
     n = int((S[k1] - S[k0]) * sr); t = np.arange(n) / sr; put(S[k0], nrm(bp(nz(n), 220, 1400)) * (.7 + .3 * np.sin(2 * np.pi * .4 * t) * np.sin(2 * np.pi * .13 * t + 1)) * edge(n, .02), vol); put(S[k0], nrm(lp(nz(n), 160)) * edge(n, .02), vol * .8)
 def gong(at, vol):
     for f, a in ((784., 0.), (659.3, .28), (523.3, .56)): n = int(1.1 * sr); t = np.arange(n) / sr; put(at + a, (np.sin(2 * np.pi * f * t) + .25 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 4.2) * np.minimum(1, t / .004), vol, .2)
-hallnoise(0, 5, .008); gong(S[0] + .02, .035)
-tick(S[2] + L[2][2]["end"] + .42, .02, 900.)
-s3 = S[3] + L[3][0]["end"] + .12; thud(s3, .55, .2, 150.); slap(s3, .20, .2)
-n = int(.55 * sr); t = np.linspace(0, 1, n); put(S[3] + L[3][1]["start"] + .05, one(bp(nz(n), 300, 1800)) * np.sin(np.pi * t), .035, -.4)   # the bag slides away
-for z in range(4): step(S[4] + .02 + z * .16, .09, -.4 + .1 * z); tick(S[4] + .08 + z * .16, .030, 3100., -.4)   # his clubs
-# the gate: behind the glass; the throw
-b = L[5][1]; T0 = b["end"] + .48; T1 = T0 + .34
-n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], nrm(bp(nz(n), 260, 900) + .25 * np.sin(2 * np.pi * 410 * t)) * edge(n, .03), .012)
-cloth(S[5] + T0 - .15, .05, 0, .3); n = int(.6 * sr); t = np.linspace(0, 1, n); put(S[5] + T0 + .10, one(bp(nz(n), 400, 2600)) * np.sin(np.pi * t) ** 1.3, .16)
-c = S[5] + T1 + 1.22; thud(c, .60, .3, 110.); slap(c, .30, .3); step(c + .16, .18, .3, .6); step(c + .30, .10, .4, .8)
-n = int(.22 * sr); t = np.arange(n) / sr; put(c + .02, one(bp(nz(n), 900, 6000)) * np.exp(-t * 22), .22, .3)
-# the belt
-n = int((S[8] - S[6]) * sr); t = np.arange(n) / sr; put(S[6], (.6 * nrm(bp(nz(n), 90, 420)) + .15 * np.sin(2 * np.pi * 98 * t)) * edge(n, .02), .014)
-for z in range(int((S[8] - S[6]) / .44)): step(S[6] + .1 + z * .44, .022, .3 * (-1) ** z, .5)
-hallnoise(6, 8, .006); tick(S[7] + L[7][0]["end"] + .30, .03, 2200., .4)
-for z in range(5): n = int(.05 * sr); put(S[7] + L[7][0]["end"] + .22 + z * .10, one(bp(nz(n), 2200, 8000)) * np.sin(np.linspace(0, np.pi, n)), .028, .4)   # he writes it down
+def whoosh(at, d, vol, pan=0., lo=300, hi=3200): n = int(d * sr); t = np.linspace(0, 1, n); put(at, one(bp(nz(n), lo, hi)) * np.sin(np.pi * t) ** 1.6, vol, pan)
+def mumble(at, src, vol):   # the loudspeaker: nobody has ever understood it
+    y = librosa.load(str(ROOT / f"cbx/{src}.wav"), sr=sr)[0][::-1]; y = one(bp(y, 500, 2300, 3)); d = int(.11 * sr); y = np.pad(y, (0, 3 * d)); z = y.copy()
+    for k in (1, 2, 3): z[k * d:] += .5 ** k * y[:-k * d]
+    put(at, z, vol, .3)
+def paper(at, vol, pan=0.): cloth(at, vol, pan, .13); slap(at + .10, vol * 1.6, pan)
+def wheels(at, d, vol, p0=-.6, p1=.6):   # somebody rolls a suitcase past
+    n = int(d * sr); t = np.linspace(0, 1, n); y = one(bp(nz(n), 180, 1500)) * (.6 + .4 * np.sign(np.sin(2 * np.pi * 11 * d * t))) * np.sin(np.pi * t) ** 1.2; i = int(at * sr); m = min(n, N - i); q = p0 + (p1 - p0) * t; x[0, i:i + m] += (y * vol * np.minimum(1, 1 - q))[:m]; x[1, i:i + m] += (y * vol * np.minimum(1, 1 + q))[:m]
+MUM = make.cbx_key(ep["shots"][1]["lines"][2])
+# --- 0 the sign: gong, zoom, zoom, paper
+hallnoise(0, 4, .013); gong(S[0] + .02, .040); a, b, c = L[0]; whoosh(S[0] + a["start"] - .22, .30, .11); whoosh(S[0] + b["start"] - .22, .28, .11, 0, 500, 4200)
+SL = S[0] + c["start"] - .34; cloth(SL - .30, .05, -.1, .25); slap(SL, .34, -.2); thud(SL, .16, -.2, 160.); wheels(S[0] + b["end"] + .1, 2.2, .020)
+# --- 1 the counter: her computer, under every question
+for q in (0, 2, 4, 6):
+    e = L[1][q]["end"]
+    for z in range(3): tick(S[1] + e + .06 + z * .085 + .02 * rng.random(), .022, 1500. + 500 * rng.random(), .35)
+wheels(S[1] + 1.2, 2.6, .014, .7, -.7); mumble(S[1] + L[1][5]["end"] - .9, MUM, .010)
+# --- 2 the stamp
+ST = S[2] + L[2][1]["end"] + .06; thud(ST + .10, .62, .2, 150.); slap(ST + .10, .26, .2); tick(S[2] + L[2][0]["end"] + .42, .02, 900.); whoosh(S[2] + L[2][2]["start"] + .05, .5, .040, -.4, 300, 1800)
+for z in range(4): tick(S[2] + L[2][0]["end"] + .55 + z * .09, .024, 1500. + 300 * (z % 2), .35)
+# --- 3 Dale and his clubs
+for z in range(4): step(S[3] + .02 + z * .16, .09, -.4 + .1 * z); tick(S[3] + .08 + z * .16, .030, 3100., -.4)
+gong(S[3] + L[3][1]["end"] + .02, .022)
+for z in range(3): tick(S[3] + L[3][2]["start"] - .22 + z * .075, .020, 1600., .35)
+# --- 4 the gate: behind the glass; the throw
+b, c = L[4][1], L[4][2]; T0 = b["end"] + .40; T1 = T0 + .34
+n = int((S[5] - S[4]) * sr); t = np.arange(n) / sr; put(S[4], nrm(bp(nz(n), 260, 900) + .25 * np.sin(2 * np.pi * 410 * t)) * edge(n, .03), .016); hallnoise(4, 5, .008)
+cloth(S[4] + T0 - .15, .05, 0, .3); whoosh(S[4] + T0 + .10, .6, .16, .1, 400, 2600)
+q = S[4] + T1 + 1.05; thud(q, .60, .3, 110.); slap(q, .30, .3); step(q + .16, .18, .3, .6); step(q + .30, .10, .4, .8); n = int(.22 * sr); t = np.arange(n) / sr; put(q + .02, one(bp(nz(n), 900, 6000)) * np.exp(-t * 22), .22, .3)
+# --- 5 the plane: engines, a ding, the belt
+n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], (nrm(bp(nz(n), 60, 420)) + .32 * nrm(bp(nz(n), 420, 2600)) + .25 * np.sin(2 * np.pi * 118 * t)) * edge(n, .02), .030)
+n = int(1.0 * sr); t = np.arange(n) / sr; put(S[5] + .16, (np.sin(2 * np.pi * 988 * t) + .3 * np.sin(2 * np.pi * 1976 * t)) * np.exp(-t * 4.5) * np.minimum(1, t / .004), .045, -.2)
+q = S[5] + L[5][1]["end"]; tick(q + .55, .05, 1200., .3); cloth(q + .35, .025, .3, .3)
+# --- 6, 7 the belt
+n = int((S[7] - S[6]) * sr); t = np.arange(n) / sr; put(S[6], (.6 * nrm(bp(nz(n), 90, 420)) + .15 * np.sin(2 * np.pi * 98 * t)) * edge(n, .02), .020)
+for z in range(int((S[7] - S[6]) / .44)): step(S[6] + .1 + z * .44, .030, .3 * (-1) ** z, .5)
+hallnoise(6, 8, .011); wheels(S[6] + 2.0, 2.4, .014); thud(S[7] + .0, .16, 0, 70.)   # the belt stops
+for z in range(5): n = int(.05 * sr); put(S[7] + L[7][0]["end"] + .18 + z * .09, one(bp(nz(n), 2200, 8000)) * np.sin(np.linspace(0, np.pi, n)), .032, .4)   # he writes it down
+tick(S[7] + L[7][1]["end"] + .30, .05, 2200., .4)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))

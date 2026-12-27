@@ -27,12 +27,12 @@ def slap(at, vol, pan=.05): n = int(.12 * sr); t = np.arange(n) / sr; put(at, on
 def thud(at, vol, pan=0., f0=88.): n = int(.34 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * (f0 * t - 70 * t * t)) * np.exp(-t * 13) + .30 * one(bp(nz(n), 120, 900)) * np.exp(-t * 30), vol, pan)
 def grit(at, d, vol, pan=0.): n = int(d * sr); t = np.linspace(0, 1, n); put(at, one(bp(nz(n), 1500, 7000)) * (1 - t) ** 1.6 * np.minimum(1, t / .03), vol, pan)
 def paper(at, vol, pan=.2): cloth(at, vol, pan, .13); slap(at + .10, vol * 1.1, pan)
-FALL, FLY1, TRIP, LAND = 1.22, 1.78, .92, 1.26
+FALL, FLY1, TOE = 1.22, 1.78, 6 * .3483
 # the waves are close, the beach is far from them
 for k in (0, 2): n = int((S[k + 1] - S[k]) * sr); put(S[k], nrm(bp(nz(n), 90, 1100) + .5 * bp(nz(n), 1100, 6500)) * edge(n, .012), .085)
 splash(S[0] + FALL + .30, .85, .1, .75, 180, 5200); splash(S[0] + FALL + .42, .35, -.3, .5)
-surf(1, 2, .019); surf(3, 6, .019); surf(6, 7, .026); surf(7, 11, .015)
-a, b, c = L[1]; paper(S[1] + a["start"] - .36, .10); paper(S[1] + c["start"] - .46, .11); slap(S[1] + c["start"] - .14, .10, .2)
+surf(1, 2, .019); surf(3, 6, .019); surf(6, 7, .026); surf(7, 8, .015); surf(8, 10, .030); surf(10, 11, .017)
+a, b, c = L[1]; paper(S[1] + a["start"] - .36, .10); cloth(S[1] + c["start"] - .30, .02, .1, .2)
 paper(S[3] + L[3][1]["start"] - .34, .10)
 # Dale flies past: the canvas flaps, from the left to the right; then the sand
 n = int((FLY1 - .05) * sr); t = np.linspace(0, 1, n); fl = one(bp(nz(n), 180, 2400)) * (.45 + .55 * np.abs(np.sin(2 * np.pi * 9.5 * t * (FLY1 - .05)))) * np.sin(np.pi * np.clip(t * .96 + .02, 0, 1)) ** .8
@@ -40,16 +40,21 @@ i = int((S[4] + .03) * sr); x[0, i:i + n] += fl * .15 * (1 - t); x[1, i:i + n] +
 thud(S[4] + FLY1, .62, .3); grit(S[4] + FLY1 + .02, .55, .16, .35); cloth(S[4] + FLY1 + 1.45, .06, .5, .4); paper(S[4] + L[4][1]["start"] - .34, .10)
 for z in range(3): cloth(S[4] + L[4][2]["start"] + .05 + .19 * z, .016, .5, .10)
 grit(S[5] + .10, .30, .05); d5 = L[5][3]; cloth(S[5] + d5["start"] - .05, .06, .1, .2); slap(S[5] + d5["start"] + .16, .10, .0)
-# la playa: the riser under the end of "Hold these.", the drop on the cut, dead at the leash
-DROP = 14.775; RISE = min(.80, S[6] - (S[5] + d5["end"]) + .12); m0, m1 = S[6] - RISE, S[7] + TRIP
+# la playa: the riser under the end of "Hold these.", the drop on the cut, through noon, afternoon and evening, dead at the toe
+DROP = 14.775; RISE = min(.80, S[6] - (S[5] + d5["end"]) + .12); m0, m1 = S[6] - RISE, S[9] + TOE
 song = librosa.load(str(ROOT / "sounds/songs/laplaya.mp3"), sr=sr, mono=False, offset=DROP - RISE, duration=float(m1 - m0))[0]; m = song.shape[1]; e = np.ones(m); r = int(RISE * sr); e[:r] = np.linspace(.15, .9, r); e[-90:] = np.linspace(1, 0, 90)
-duck = np.ones(m); vo = np.abs(v[int(m0 * sr):int(m0 * sr) + m]); vo = np.pad(vo, (0, m - len(vo))); k = int(.12 * sr); lv = np.convolve(vo, np.ones(k) / k, "same"); duck = 1 - .52 * np.clip(lv / .03, 0, 1)
+vo = np.abs(v[int(m0 * sr):int(m0 * sr) + m]); vo = np.pad(vo, (0, m - len(vo))); k = int(.12 * sr); lv = np.convolve(vo, np.ones(k) / k, "same"); duck = 1 - .52 * np.clip(lv / .03, 0, 1)
 i = int(m0 * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * (e * duck)[:m] * .40
-for z in range(6): step(S[7] + .02 + z * .152, .06, 0, .7)
-n = int(.10 * sr); t = np.arange(n) / sr; put(S[7] + TRIP - .015, np.sin(2 * np.pi * (520 * t - 1500 * t * t)) * np.exp(-t * 42), .20, -.1)   # the leash is tight
-thud(S[7] + LAND, .80, 0, 96.); grit(S[7] + LAND + .02, .62, .24); thud(S[7] + TRIP + .52, .30, -.35, 150.); grit(S[7] + TRIP + .54, .3, .07, -.4)
-q = S[8] + L[8][0]["start"]; paper(q - .44, .10, .1); slap(q - .16, .12, .25)
-grit(S[9] + .12, .4, .05); g0 = S[10] + L[10][0]["end"] + .10; cloth(g0 + .10, .035, -.1, .4); cloth(g0 + .50, .07, .1, .16); slap(g0 + 1.05, .06, -.3)
+def crack(at, vol, pan=0.): n = int(.16 * sr); t = np.arange(n) / sr; put(at, sum(np.exp(-np.abs(t - q) * 900) * rng.normal(size=n) for q in (.02, .05, .07, .11)), vol, pan)   # his back
+BT = .3483
+for z in range(3): cloth(S[7] + (2 * z + .2) * BT, .035, .4 * (-1) ** z, .3)
+crack(S[7] + 7.2 * BT, .10); cloth(S[7] + 10 * BT, .05, 0, .35); crack(S[7] + 11.3 * BT, .16)
+for z in range(4): step(S[9] + .05 + z * .60, .05, -.3 + .15 * z, .8)
+splash(S[9] + TOE - .04, .16, .2, .20, 900, 5200)   # one toe. then only the sea
+splash(S[9] + TOE + .16, .05, .2, .16, 700, 3600)
+# back on the log
+a, b, c, d = L[10]; thud(S[10] + .42, .22, .3, 110.); cloth(S[10] + .36, .05, .3, .3); paper(S[10] + a["start"] - .40, .10, .1); slap(S[10] + a["start"] - .12, .12, .25)
+g0 = S[10] + d["end"] + .12; cloth(g0 + .10, .035, -.1, .4); cloth(g0 + .50, .07, .1, .16); slap(g0 + 1.05, .06, -.3)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
