@@ -142,3 +142,4 @@ Out: m-spots-cold (gull as salesman, crab), m-slang (shark, crab, invented words
 - **Questions and answers every 1.3 seconds, face to face,** every answer true ("Where are the clubs?" "It's one big club.").
 - **Give the thing a seat:** the surfboard sits at the window with belt, pillow and sleep mask. "He likes the window."
 - **What do you need there? Let the kook receive it piece by piece** (board with lead, vest, jet ski, breath): every piece one joke and one true fact.
+- **An ending may not bring a stranger.** The man with the bill at the belt came from nowhere ("so sudden. And out of nowhere"). The last joke uses people, places and lines the viewer already knows, turned round: the same counter ("It's one metre long." "Short game."), the same plane, now Dale asks and Brody answers. And one quiet picture at the very end (the back half falls asleep on his shoulder).

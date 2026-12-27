@@ -65,12 +65,25 @@ q = S[4] + T1 + 1.05; thud(q, .60, .3, 110.); slap(q, .30, .3); step(q + .16, .1
 n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], (nrm(bp(nz(n), 60, 420)) + .32 * nrm(bp(nz(n), 420, 2600)) + .25 * np.sin(2 * np.pi * 118 * t)) * edge(n, .02), .030)
 n = int(1.0 * sr); t = np.arange(n) / sr; put(S[5] + .16, (np.sin(2 * np.pi * 988 * t) + .3 * np.sin(2 * np.pi * 1976 * t)) * np.exp(-t * 4.5) * np.minimum(1, t / .004), .045, -.2)
 q = S[5] + L[5][1]["end"]; tick(q + .55, .05, 1200., .3); cloth(q + .35, .025, .3, .3)
-# --- 6, 7 the belt
+# --- 6 the belt
 n = int((S[7] - S[6]) * sr); t = np.arange(n) / sr; put(S[6], (.6 * nrm(bp(nz(n), 90, 420)) + .15 * np.sin(2 * np.pi * 98 * t)) * edge(n, .02), .020)
 for z in range(int((S[7] - S[6]) / .44)): step(S[6] + .1 + z * .44, .030, .3 * (-1) ** z, .5)
-hallnoise(6, 8, .011); wheels(S[6] + 2.0, 2.4, .014); thud(S[7] + .0, .16, 0, 70.)   # the belt stops
-for z in range(5): n = int(.05 * sr); put(S[7] + L[7][0]["end"] + .18 + z * .09, one(bp(nz(n), 2200, 8000)) * np.sin(np.linspace(0, np.pi, n)), .032, .4)   # he writes it down
-tick(S[7] + L[7][1]["end"] + .30, .05, 2200., .4)
+hallnoise(6, 7, .011); wheels(S[6] + 2.0, 2.4, .014)
+# --- 7 the way home: the same gong, the same computer
+hallnoise(7, 8, .013); gong(S[7] + .02, .040)
+for k in (0, 1): thud(S[7] + .10 + .16 * k, .20, -.5, 170.); paper(S[7] + .16 + .16 * k, .03, -.5)
+for q in (0, 2):
+    e = L[7][q]["end"]
+    for z in range(3): tick(S[7] + e + .06 + z * .085 + .02 * rng.random(), .022, 1500. + 500 * rng.random(), .35)
+for z in range(5): tick(S[7] + L[7][3]["end"] + .14 + z * .09, .024, 1500. + 300 * (z % 2), .35)
+q = S[7] + L[7][4]["end"]; wheels(q - 1.6, 2.4, .012, .7, -.7)
+# --- 8 the plane again. Two of them are asleep; one falls over
+n = int((S[9] - S[8]) * sr); t = np.arange(n) / sr; put(S[8], (nrm(bp(nz(n), 60, 420)) + .32 * nrm(bp(nz(n), 420, 2600)) + .25 * np.sin(2 * np.pi * 118 * t)) * edge(n, .02), .030)
+n = int(1.0 * sr); t = np.arange(n) / sr; put(S[8] + .10, (np.sin(2 * np.pi * 988 * t) + .3 * np.sin(2 * np.pi * 1976 * t)) * np.exp(-t * 4.5) * np.minimum(1, t / .004), .045, -.2)
+cloth(S[8] + .32, .035, -.2, .3); cloth(S[8] + L[8][1]["end"] + .34, .030, -.2, .35)
+F1 = S[8] + L[8][1]["end"] + 1.04
+n = int(.55 * sr); t = np.linspace(0, 1, n); put(F1 - .58, one(np.sin(2 * np.pi * np.cumsum(np.linspace(150, 95, n)) / sr) * (np.sin(2 * np.pi * 31 * np.arange(n) / sr) > .2) + .4 * one(bp(nz(n), 200, 900))) * np.sin(np.pi * t), .030, -.4)   # the belt creaks
+thud(F1, .30, -.25, 140.); slap(F1, .16, -.2); cloth(F1 + .02, .06, -.2, .18); thud(F1 + .28, .07, -.25, 160.)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
