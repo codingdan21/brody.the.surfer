@@ -37,7 +37,7 @@ def rings(at, d, vol):
     for z in range(9): tick(at + d * (z + .5) / 9, vol * .5, 3300 + 160 * (z % 4), .3)
 inside(0, 1, .007); inside(1, 2, .007); inside(2, 3, .020); inside(3, 4, .020); inside(6, 7, .020); inside(7, 8, .014)
 a, b = L[1]; D = a["end"] - a["start"]
-for q in [a["start"] + D * z for z in (.02, .36, .57, .82)] + [b["start"] + .10]: tick(S[1] + q + .03, .14, 1500.); thud(S[1] + q + .03, .05, 0, 170.)
+for q in [a["start"] + D * z for z in (.02, .31, .57, .87)] + [b["start"] + .10]: tick(S[1] + q + .03, .14, 1500.); thud(S[1] + q + .03, .05, 0, 170.)
 rings(S[2] + .20, .44, .13); n = int(1.6 * sr); t = np.arange(n) / sr; put(S[2] + .35, nrm(bp(nz(n), 120, 2600)) * np.minimum(1, t / .3) * np.exp(-np.maximum(0, t - .5) * 2.4), .035)
 # the coast road
 DROP = 44.32; n = int((S[5] - S[4]) * sr); t = np.arange(n) / sr; song = librosa.load(str(ROOT / "sounds/songs/laplaya.mp3"), sr=sr, mono=False, offset=DROP, duration=n / sr)[0]; m = min(song.shape[1], n); e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[4] * sr); x[:, i:i + m] += song[:, :m] * e * .30

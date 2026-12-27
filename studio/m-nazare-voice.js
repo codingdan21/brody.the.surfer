@@ -1,0 +1,7 @@
+// only the voices for "Brody visits: Nazaré" (Daniel, 27 Dec, 13:35 + 13:37: "a film for specific surf spots", "Brody should visit only one spot per video"). He reviews everything except the wave
+const D1 = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', D2 = 'deadpan, bored, slow, monotone, like a tired critic, clear'
+const G1 = 'deadpan, bored, flat, quiet, dry, clear', Z1 = 'calm, polite, completely serious, friendly, natural, clear', Z2 = 'warm, polite, sincere, interested, natural, clear'
+const L = [['T', 'Parking. Two euros an hour.', D2, .3], ['T', 'Parking. Two euros an hour.', D1, .2], ['Z', "I'll have a quick look.", Z2, .4], ['Z', "I'll have a quick look.", Z1, .35], ['T', 'Toilets. Closed.', D2, .3], ['T', 'Toilets. Closed.', D1, .2], ['T', 'Seagulls. Rude.', D2, .3], ['T', 'Seagulls. Rude.', D1, .2],
+  ['G', 'And the wave?', G1, .25], ['T', "It's blocking the view.", D2, .3], ['T', "It's blocking the view.", D1, .2], ['T', "And it's raining.", D2, .3], ['T', "And it's raining.", D1, .2], ['T', 'Three.', D2, .3], ['T', 'Three.', D1, .2],
+  ['Z', 'It was a bit high.', Z1, .35], ['Z', 'It was a bit high.', Z2, .4], ['T', 'Two.', D1, .2]]
+export default { nr: 141, hook: '', title: 'voices', caption: '', comment: '', tags: [], shots: [{ music: null, set: 'none', time: 'dawn', cam: [[0, 1, 5], [0, 1, 0], 44], tick() {}, lines: L.map(([w, s, act, feel]) => [w, s, { act, speed: 1, feel }]) }] }
