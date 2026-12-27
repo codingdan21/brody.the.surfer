@@ -1,13 +1,1 @@
-{
- "name": "wave-pool",
- "nr": 17,
- "title": "Perfect Waves",
- "caption": "Would you like a bad one? That is the premium package.",
- "kind": "story",
- "comment": "Perfect wave pool or bad real waves? Choose one, forever.",
- "seconds": 63,
- "tags": [
-  "#wavepool",
-  "#surfpark"
- ]
-}
+{"name": "wave-pool", "nr": 17, "title": "Perfect Waves.", "caption": "Would you like a bad one? That is the premium package.", "kind": "meme", "comment": "Perfect pool or bad real waves? Choose one, forever.", "angle": "relatable", "hook": "", "tags": ["#surfing", "#wavepool", "#surfhumor"], "seconds": 55.0}
