@@ -253,6 +253,8 @@ def plan_day(done, today, dry):
         n = q.get(day)
         if not n:
             continue
+        if p in CFG.get("not_on", {}).get(n, []):   # Daniel, 27 Dec 2026: "Don't upload parents evening on Instagram"
+            print(f"{p} {today:%d.%m.}: {n} is not for {p}, nothing posted."); continue
         if route(p) != "upload-post":
             print(f"{p} {today:%d.%m.}: {n} goes out through {route(p)}, not from here.")
         elif any(d["name"] == n and day_of(d, p) for d in done) or any(day_of(d, p) == day for d in done):

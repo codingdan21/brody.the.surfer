@@ -159,7 +159,6 @@
   "hold": false,
   "ready": [
    "m-didnt-see-you",
-   "m-parents",
    "m-dear-santa",
    "m-tiny-ding",
    "m-tax",
@@ -198,7 +197,7 @@
    "2026-12-30": "m-school-day",
    "2026-12-31": "m-judge",
    "2027-01-01": "m-six-apps",
-   "2027-01-02": "m-parents",
+   "2027-01-02": "m-airport",
    "2027-01-03": "m-ironing-board",
    "2027-01-04": "m-friend-confident",
    "2027-01-05": "m-i-also-surf",
@@ -235,5 +234,11 @@
  },
  "on_hold": {
   "m-nazare": "FINISHED, 83 s, fertig/m-nazare.mp4. Daniel, 27 Dec, 17:58: \"Nazare for now on hold. Don't forget we have it!\" Bring it up again in the weekly rounds (first Monday 4 Jan), or when big waves are in the news at Nazaré. Not posted without his yes."
+ },
+ "not_on": {
+  "m-parents": [
+   "instagram",
+   "tiktok"
+  ]
  }
 }

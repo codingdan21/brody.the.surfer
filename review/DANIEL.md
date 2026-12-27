@@ -142,3 +142,4 @@
 - 27 Dec, 17:58: **"Judge is great."** -> approved, Thu 31 Dec 18:00 on Instagram and TikTok (m-friend-sleeps moves to 8 Jan).
 - 27 Dec, 17:58: **"Nazare for now on hold. Don't forget we have it!"** -> finished film, parked, noted in config.json `on_hold`. Bring it up again in the weekly rounds.
 - 27 Dec, 17:58: **"The airport ending is so sudden. And out of nowhere."** -> the man with the block came from nowhere and the film stopped on a bill. New ending with people we know: the way home, the same counter ("It's one metre long." "Short game."), then the plane again with the parts turned round.
+- 27 Dec, 21:34: **"Don't upload parents evening on Instagram."** -> taken out of the plan for Instagram and TikTok (config.json `not_on`); it is on YouTube since 25 Dec. He looks again at the ironing board, the two friend films and "I also surf".
