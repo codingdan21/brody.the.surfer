@@ -1,49 +1,97 @@
-import { props, T, mix, ease, clamp } from '../web/world.js'
-import { dude } from '../web/travel.js'
-// "I also surf." Brody interviews the kook and wins every round - until it turns out what the kook does for a living.
-// Callback ending: Brody gives the kook's own answers ("I also dentist." - "Where?" - "On holiday. Once.").
-const V = (x, y, z) => new T.Vector3(x, y, z)
-const P = { T: [-.85, 4.7, .35], G: [.05, 4.5, .1], H: [1.35, 4.3, -.45] }, HY = { T: 2.12, G: 1.92, H: 2.06 }
-const cu = (k, dx = .12, d = 2.4) => { const [x, z] = P[k]; return [[x + dx, HY[k] + .04, z + d], [x, HY[k] - .02, z], 30] }
-const M = (c, r = .6) => new T.MeshStandardMaterial({ color: c, roughness: r })
-const box = (w, h, d, m, x, y, z) => { const b = new T.Mesh(new T.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; return b }
-const headOf = f => f.head.getWorldPosition(V(0, 0, 0))
-const toCam = (f, k) => f.look(V(P[k][0] + .5, HY[k], P[k][1] + 3))
-const kook = w => { const f = w.actor(dude({ skin: '#f1c6a8', lid: '#dba98b', hair: '#5a3b22', suit: '#ff8a1f', name: 'H' }), 0, 0); const b = new T.Mesh(new T.SphereGeometry(.2, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), M('#5a3b22', .9)); b.scale.set(1.5, 1.05, 1.5); b.position.set(0, .1, -.02); b.rotation.z = .22; f.head.add(b); return f }
-const blue = w => { const g = new T.Group(); const b = props.shortboard(1.9, '#ffffff'); b.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); if (!o.material.map) o.material.color.multiply(new T.Color('#3d8bff')); else o.material.color.set('#4b96ff') } }); g.add(b); const t = props.card('SALE', '#c4281c'); t.scale.setScalar(.34); t.position.set(.16, .1, .12); g.add(t); return g }
-// the dentist's beach house: white, glass, a pool nobody uses
-const villa = () => { const g = new T.Group(), W = M('#f7f5ef', .7), G = new T.MeshStandardMaterial({ color: '#7fd0e6', roughness: .1, metalness: .3, emissive: '#1e5a6a', emissiveIntensity: .25 }), D = M('#a9743f', .7)
-  g.add(box(5.2, .3, 3.4, W, 0, .15, 0), box(4.6, 1.5, 2.6, G, 0, 1.05, -.2), box(5.2, .22, 3.4, W, 0, 1.9, 0), box(3.2, 1.4, 2.2, G, -.7, 2.7, -.3), box(3.8, .22, 2.9, W, -.7, 3.5, -.2), box(.22, 1.7, .22, W, 2.4, 1.05, 1.5), box(.22, 1.7, .22, W, -2.4, 1.05, 1.5), box(1.1, .06, 2.7, D, 1.9, 2.05, .2))
-  for (const x of [-1.6, -.7, .2]) g.add(box(.07, 1.4, .07, W, x, 2.7, .82)); for (const x of [-1.5, 0, 1.5]) g.add(box(.08, 1.5, .08, W, x, 1.05, 1.12))
-  g.add(box(2.6, .12, 1.3, W, -.4, .3, 2.4), box(2.3, .14, 1.0, M('#35c3e8', .15), -.4, .31, 2.4)); return g }
-const beach = (w, decor = true) => { w.swell = .05; if (decor) { w.put(props.umbrella('#ffd23c'), -2.6, 3.2); w.put(props.towel('#2bb3c0'), -2.3, 3.6, .3); w.put(props.signpost('LOCALS ONLY'), 3.3, 2.4, -.3) } w.stand(w.T, ...P.T).mood('dry'); w.stand(w.G, ...P.G).mood('dry'); w.h = kook(w); w.stand(w.h, ...P.H).mood('proud'); w.b = w.add(blue(w), P.H[0] + .55, .95, P.H[1] + .12); w.b.rotation.set(0, -.2, Math.PI + .1) }
-const holdB = w => { w.h.want.aL = [.35, .85, .3] }
-const L3 = ['H', 'On holiday. Once!', { act: 'extremely proud, bragging, as if it were a world title', speed: 1, feel: .8, loud: 1.2 }]
-const ask = (text, act, o = {}) => ({ music: 'none', time: 'tag', cam: cu('T'), pre: .15, post: .25, lines: [['T', text, { act, speed: .95, feel: .5, ...o }]], init: w => beach(w), tick: w => { holdB(w); w.T.mood('suspicious'); toCam(w.T, 'T') } })
-const says = (text, act, o = {}, x = {}) => ({ music: 'none', time: 'tag', cam: cu('H', -.15), pre: .2, post: .45, lines: [['H', text, { act, speed: 1, feel: .8, loud: 1.15, ...o }]], init: w => beach(w), tick: w => { holdB(w); w.h.mood('proud'); toCam(w.h, 'H') }, ...x })
-const gary = (text, act, o = {}, x = {}) => ({ music: 'none', time: 'tag', cam: cu('G'), pre: .3, post: .5, lines: [['G', text, { act, speed: .9, feel: .2, loud: .85, ...o }]], sfx: [{ n: 'rimshot', after: 0, at: .1, vol: .6 }], init: w => beach(w), tick: w => { holdB(w); toCam(w.G, 'G') }, ...x })
+import { props, T, TIMES, mix, ease, clamp } from '../web/world.js'
+import { foamie } from '../web/school.js'
+import { kevin } from '../web/travel.js'
+import { V, PI, sin, cos, ramp, lin, M, B, add, bx, bl, cy, rod, hs, mod, canvas, many, stage, pose, reach, mixA, sea, beach, beachTick } from '../web/friend.js'
+import { light, life, stands, walks, peel, kook, swing, newBoard, cam, title, hump, amp, mouth, stand, seat } from '../web/duo.js'
+// "I also surf", second version (Daniel, 27 Dec 2026, 21:42: "I also surf need better flow and what we improved with the other films").
+// Everybody knows him: "I also surf." Once. On holiday. The board is blue, the wave was warm. Then the question comes back: he is a dentist, that is his house. "I also dentist."
+// The second half asks the same questions in the same order, with the roles turned round, and ends in his hot tub: "How big is it?" "Warm."
+// Clues: a man in a bathrobe on the beach, slippers, a small tooth on the pocket. Views: wide, from the slippers up to the cap, faces back and forth, behind them towards the house, the van, the tub.
+Object.assign(TIMES, { as1: light(['#54addf', '#e6f3ea'], { sun: '#fff6e4', si: 2.4, hemi: 1.45, dir: [4, 11, 8] }), as2: light(['#5aaee0', '#dff0ee'], { sun: '#fffaf0', si: 2.5, hemi: 1.35, dir: [5, 11, 7] }), as3: light(['#6d63ad', '#ffb98c'], { sun: '#ffae7a', si: 2.1, hemi: 1.2, dir: [-6, 6, 8] }) })
+const cuts = (w, t, C) => { const c = C.filter(q => t >= q[0]).pop() || C[0]; cam(w, c[1], c[2], c[3], c[4]) }
+const say = (who, text, act, o) => [who, text, { act, ...o }]
+const DAY = { near: '#6fd0cc', far: '#2790a6', lite: '#e8faf6', haze: '#a9d6dc' }, WAVE = { deep: '#15707f', mid: '#2ba7a6', glow: '#c4f2dc', foam: '#ffffff', shade: '#b4dde4', flat0: '#3f9fae' }
+const dunes = (p, z) => { const G = ['#93b35e', '#aabc6c', '#7fa056']; for (let i = 0; i < 26; i++) { const q = add(p, new T.SphereGeometry(1, 20, 12), M(G[i % 3], .95), (i - 13) * 4.6 + 3 * hs(i), -.5, z - 5 * hs(i + 9)); q.scale.set(6 + 4 * hs(i + 3), 1.9 + 2.0 * hs(i + 5), 4); q.castShadow = false } for (let i = 0; i < 60; i++) { const q = add(p, new T.ConeGeometry(.05, .5 + .4 * hs(i), 5), M(['#a9b86a', '#8aa552'][i % 2], .9), (hs(i + 2) - .5) * 26, .16, z + 4.6 + 1.4 * hs(i + 7)); q.rotation.z = .5 * (hs(i + 1) - .5); q.castShadow = false } }
+
+// ---- people
+const DL = { n: 4, lid: .13, brow: [.02, .04] }, CRIT = { n: 1, lid: .50, brow: [-.012, -.006] }, GAR = { n: 2, lid: .46 }
+const HANG = [[.06, .13, .22, .05], [.06, .13, .22, .05]]
+const HOLD = f => reach(f, 'R', -.30, .22, .20, 1, [.6, .4, 1.1, .1])   // his hand on the board
+const X = { T: -.74, G: -.12, Z: .70 }
+const bdOn = (w, x, z, lean = .05) => { w.nb.position.set(x - .44, 1.09, z - .15); w.nb.rotation.set(-.04, .16, lean) }
+
+// ---- the beach with the sea behind them. A small, perfect wave, nobody on it
+const front = w => { const p = w.P = stage(w, 5); w.scene.fog = null; w.bc = beach(w, p, { shore: -5.4, ...DAY }); w.wv = peel(p, { H: 2.0, L: 3.1, W: 30, z0: -30, y0: .02, ...WAVE }); w.d = kook('robe'); p.add(w.d.root); w.temp.push(w.d.root); w.nb = newBoard('#2f8fe0'); p.add(w.nb) }
+const back = (w, t) => { beachTick(w.bc, t); w.wv.set(t, -9 + 2.4 * (t % 9)) }
+const V1 = t => [[-.02, 1.46, 6.7 - .05 * t], 900, 34, [-.03, 1.22, 0]]
+const FT = t => [[-.42, 1.50, 3.50 - .05 * (t % 3)], 1090, 34, [X.T + .02, 1.42, 0]], FZ = t => [[.40, 1.46, 3.75 - .05 * (t % 3)], 1130, 34, [X.Z - .06, 1.40, 0]], F2 = t => [[-.18, 1.46, 4.3 - .05 * (t % 3)], 965, 34, [-.38, 1.32, 0]]
+const brody = (w, t, i, o) => stands(w.T, t, { ...CRIT, x: X.T, z: .02, yaw: .32, say: [i, 'T'], rest: HANG, talk: HANG, sway: .4, beat: .3, ...o })
+const gary = (w, t, i, o) => stands(w.G, t, { ...GAR, x: X.G, z: -.04, yaw: .16, say: [i, 'G'], sway: .4, beat: .3, ...o })
+const dale = (w, t, i, o) => { const R = HOLD(w.d); stands(w.d, t, { ...DL, x: X.Z, z: .04, yaw: -.22, say: [i, 'Z'], rest: [HANG[0], R], talk: [HANG[0], R], sway: .4, beat: .4, ...o }); swing(w.d, t); bdOn(w, X.Z, .04) }
+
+// ================= 0: "I also surf." They look at him, from the slippers up
+const t0 = (w, t, i) => { const [a, b] = i.L; back(w, t); const IN = 1.05, s = 1.62 * (1 - (1 - Math.min(t / IN, 1)) ** 1.6), k = 1 - ramp(t, IN - .25, IN), x = X.Z + 1.62 - s, up = a.end + .02, u = ease(clamp((t - up) / .90)), look = b.start - .16
+  cuts(w, t, [[-9, ...V1(t)], [up, [.42, mix(.42, 1.50, u), 2.95], mix(960, 1130, u), 36, [X.Z - .16, mix(.22, 1.46, u), .05]], [look, ...FT(t)]])
+  const R = HOLD(w.d); if (k > .02) walks(w.d, t, { ...DL, x, z: .04, yaw: mix(-PI / 2 + .3, -.22, 1 - k), s, stride: .62, amt: k, aR: R, K: [[-9, 0]] }); else stands(w.d, t, { ...DL, x, z: .04, yaw: -.22, say: [i, 'Z'], K: [[-9, -.45, .0]], rest: [HANG[0], R], talk: [HANG[0], R], sway: .4, beat: .4 }); swing(w.d, t); bdOn(w, x, .04, .05 + .03 * sin(t * 9) * k)
+  brody(w, t, i, { K: [[-9, .05, .02], [.70, .62, .0], [a.end + .15, .60, .50], [b.start - .35, .60, .06]] }); gary(w, t, i, { K: [[-9, -.10, .02], [.85, .62, -.05], [a.end + .25, .60, .42], [b.start - .10, .62, -.05]] }) }
+
+// ================= 1: the questions. Every answer is true
+const t1 = (w, t, i) => { const [a, b, c, d, e, f, g, h, j] = i.L, P = .12; back(w, t + 4); const n = d.end + .10
+  cuts(w, t, [[-9, ...FZ(t)], [b.start - P, ...FT(t)], [c.start - P, ...FZ(t)], [d.start - .22, ...FT(t)], [n, [.36, 1.40, 4.3 - .05 * (t % 3)], 1010, 34, [X.Z - .22, 1.30, 0]], [f.start - .20, ...FT(t)], [g.start - P, ...FZ(t)], [h.start - .16, ...F2(t)], [j.start - .18, ...FZ(t)]])
+  brody(w, t, i, { K: [[-9, .60, .02], [a.end + .1, .62, .04], [c.end + .1, .30, .02], [d.start - .1, .62, .10], [e.start, .58, .06], [f.start - .3, .62, .0], [g.end + .05, .50, .02], [h.start + .1, .28, .04], [h.end, .62, .0]] })
+  gary(w, t, i, { K: [[-9, .62, -.05], [b.end, .55, -.02], [d.end, .60, .10], [g.end, .60, -.04], [h.start - .08, -.40, -.06], [h.end + .15, .55, -.02]] })
+  dale(w, t, i, { K: [[-9, -.45, .0], [n + .04, -.72, -.12], [n + .42, -.66, .34], [e.start - .10, -.42, .0], [f.end, -.42, -.06], [g.start - .1, -.30, -.10], [g.end + .1, -.45, .0], [h.end + .05, -.20, .02], [j.start, -.28, .0]] }) }
+
+// ================= 2: "And what do you do when you don't surf?"
+const t2 = (w, t, i) => { const [a, b, c] = i.L; back(w, t + 8); cuts(w, t, [[-9, ...F2(t)], [b.start - .16, ...FZ(t)], [b.end + .10, ...F2(t)], [c.start - .22, [.20, 1.44, 4.6 - .05 * t], 1010, 34, [X.Z - .20, 1.32, 0]], [c.end + .06, ...F2(t)]])
+  brody(w, t, i, { K: [[-9, -.02, .02], [a.start + .10, .62, .0], [b.end - .05, .60, .02], [b.end + .35, .30, .02], [c.start, .62, .0], [c.end + .12, -.34, -.10]], brow: [-.012 + .03 * ramp(t, c.end + .35, c.end + .55), -.006], lid: mix(.50, .16, ramp(t, c.end + .40, c.end + .58)) }); gary(w, t, i, { K: [[-9, .58, -.04], [b.end + .3, .60, .02], [c.end + .20, -.18, -.10]] })
+  const pt = ramp(t, c.start - .30, c.start + .05), PT = reach(w.d, 'L', .30, .30, .60, 1, [1.2, .2, .4, .2]), R = HOLD(w.d); dale(w, t, i, { K: [[-9, -.45, .0], [b.start - .1, -.40, .02], [c.start - .25, .10, -.06], [c.end + .3, -.30, .0]], rest: [mixA(HANG[0], PT, pt), R], talk: [mixA(HANG[0], PT, pt), R] }) }
+
+// ================= 3: his house. And next to it a van
+const palm = (p, x, z, h, a) => { const g = new T.Group(); p.add(g); g.position.set(x, 0, z); for (let i = 0; i < 9; i++) { const q = cy(g, .13 - .006 * i, .15 - .006 * i, h / 9 * 1.06, i % 2 ? '#b58a5c' : '#a57b4f', a * (i / 9) ** 2, h / 9 * (i + .5), 0, 10); q.rotation.z = -a * .16 * i / 9 } for (let i = 0; i < 9; i++) { const l = add(g, new T.SphereGeometry(1, 12, 8), M(i % 2 ? '#3f9a56' : '#57b163', .8), a + .85 * cos(i / 9 * PI * 2), h - .10, .85 * sin(i / 9 * PI * 2)); l.scale.set(1.05, .07, .24); l.rotation.set(0, -i / 9 * PI * 2, -.42) } return g }
+const toothy = p => { const g = new T.Group(), W = M('#ffffff', .25); p.add(g); bl(g, .62, W, 0, 1.15, 0, 1.1, .95, .8); for (const s of [-1, 1]) { bl(g, .34, W, s * .32, 1.52, 0, 1.0, .8, 1.0); const r = add(g, new T.ConeGeometry(.26, .95, 24), W, s * .30, .48, 0); r.rotation.z = PI + s * .10 } cy(g, .62, .70, .20, '#dfe6ea', 0, .10, 0, 32); return g }
+const villa = p => { const g = new T.Group(); p.add(g); const W = '#ffffff', GL = B('#9fdcec'), G2 = B('#c9f0f5'), WD = '#c08a55'; const fl = (y, w, d, x = 0, z = 0) => { bx(g, w, .30, d, W, x, y, z); bx(g, w - .5, 2.15, d - 1.1, WD, x, y + 1.2, z - .5); const n = Math.round((w - .9) / 1.25); for (let i = 0; i < n; i++) { const q = bx(g, 1.10, 1.95, .06, i % 2 ? GL : G2, x + (i - (n - 1) / 2) * 1.22, y + 1.18, z + d / 2 - 1.02); q.castShadow = false } for (let i = 0; i <= 12; i++) bx(g, .03, .55, .03, '#dfe6ea', x + (i / 12 - .5) * (w - .15), y + .42, z + d / 2 - .06); bx(g, w - .1, .05, .06, '#dfe6ea', x, y + .70, z + d / 2 - .06) }
+  fl(.15, 7.4, 5.2); fl(2.75, 6.6, 4.6, .3); fl(5.35, 5.0, 4.0, -.4); bx(g, 5.6, .28, 4.4, W, -.4, 7.78, .1); bx(g, 4.2, .12, 1.7, W, 0, .10, 4.1); bx(g, 3.8, .04, 1.35, B('#35c6e0'), 0, .175, 4.1); for (let i = 0; i < 6; i++) { const b = foamie(2.15, '#2f8fe0'); g.add(b); b.position.set(-2.9 + i * .52, 1.45, 2.78); b.rotation.set(-.12, 0, 0) } const to = toothy(g); to.position.set(2.75, .02, 4.0); return g }
+const house = w => { const p = w.P = stage(w, 9); w.scene.fog = null; w.bc = beach(w, p, { shore: -90, ...DAY }); dunes(p, -26); const h = villa(p); h.position.set(.2, 0, -13.5); palm(p, -3.2, -10.4, 5.6, .9); palm(p, 3.7, -11.6, 6.6, -.8); w.d = kook('robe'); p.add(w.d.root); w.temp.push(w.d.root); w.nb = newBoard('#2f8fe0'); p.add(w.nb)
+  const v = w.van = props.van('#c98f4f', '#efe4cf', 0); p.add(v); v.position.set(-1.55, 0, -5.2); v.rotation.y = .42; v.scale.setScalar(.80); const rb = kevin(1); v.add(rb); rb.position.set(-.1, 2.02, .1); rb.rotation.set(PI / 2, 0, PI / 2 + .08); const ZS = .965, dx = .10; bx(v, .98, 1.22, .02, '#1a2126', dx, 1.02, ZS - .015).castShadow = false; bx(v, .90, .16, .03, '#e9e2d2', dx, .60, ZS).castShadow = false; bl(v, .14, '#ffffff', dx - .30, .74, ZS, 1.3, .7, .35); bx(v, .52, .10, .035, '#e0567a', dx + .16, .71, ZS + .004); const dg = w.door = new T.Group(); v.add(dg); dg.position.set(dx, .41, ZS + .02); bx(dg, .98, 1.22, .05, '#c98f4f', 0, .61, .01); bx(dg, .74, .42, .02, '#1d2a30', 0, .91, .045); bx(dg, .98, .055, .02, '#efe4cf', 0, .585, .045); bx(dg, .12, .035, .03, '#d9dfe2', .36, .36, .05) }
+const t3 = (w, t, i) => { const [a, b] = i.L; beachTick(w.bc, t); const s = [[.05, 1.50, 7.4 - .10 * t], 1220, 40, [.0, 1.3, 0]], BO = b.end + .22
+  cuts(w, t, [[-9, ...s], [a.start - .16, [-.10, 1.30, 4.6 - .08 * t], 1150, 38, [-1.42, .85, -5.2]]]); const cl = t >= a.start - .16;
+  stands(w.T, t, { ...CRIT, x: X.T, z: .0, yaw: PI - .05, K: [[-9, .0, -.12], [a.start + .15, -.60, .0]], rest: HANG, sway: .4 }); stands(w.G, t, { ...GAR, x: X.G - .02, z: .0, yaw: PI, say: [i, 'G'], K: [[-9, .0, -.12], [a.start - .30, .55, .05], [a.start + .05, .72, .02]], sway: .4, beat: .2 })
+  const PT = reach(w.d, 'R', -.30, .34, .60, 1, [1.2, .2, .4, .2]); stands(w.d, t, { ...DL, x: X.Z, z: .0, yaw: PI + .10, K: [[-9, .0, -.10]], rest: [HANG[0], mixA(PT, HANG[1], ramp(t, .7, 1.1))], sway: .4 }); swing(w.d, t); w.nb.position.set(X.Z + .46, 1.09, .05); w.nb.rotation.set(-.04, PI, -.05); w.T.root.visible = w.G.root.visible = w.d.root.visible = w.nb.visible = !cl
+  const k2 = clamp((t - BO) / .46), bo = t > BO + .46 ? .16 * Math.abs(sin((t - BO - .46) * 10)) * Math.exp(-(t - BO - .46) * 6) : 0; w.door.rotation.x = (PI / 2 - .0) * k2 * k2 - bo + (t > b.start ? .02 * sin(t * 40) * hump(t, b.end - .1, BO, .05) : 0); w.door.position.y = mix(.41, .05, k2 ** 3); w.van.rotation.z = -.020 * hump(t, BO, BO + .5, .1) }
+
+// ================= 4: the same questions, turned round
+const t4 = (w, t, i) => { const [a, b, c, d, e, f, g, h] = i.L, P = .12; back(w, t + 3); cuts(w, t, [[-9, ...F2(t)], [a.start - .45, ...FT(t)], [b.start - P, ...FZ(t)], [c.start - P, ...FT(t)], [d.start - P, ...FZ(t)], [e.start - P, ...FT(t)], [f.start - .18, ...FZ(t)], [g.start - .55, ...FT(t)], [h.start - .20, ...V1(t)]])
+  brody(w, t, i, { K: [[-9, -.34, -.10], [a.start - .30, .60, .02], [a.end + .1, .58, .0], [b.end - .05, .25, -.12], [c.start - .1, .58, .02], [d.end, .55, .04], [f.end + .05, .10, -.20], [f.end + .55, .62, .34], [g.start - .12, .60, .0], [h.end, .62, .02]], lid: mix(.16, .50, ramp(t, a.start - .40, a.start - .1)) })
+  gary(w, t, i, { K: [[-9, -.18, -.10], [a.start + .1, -.62, -.04], [a.end + .3, -.55, .0], [b.end, .55, .0], [c.end, -.55, .0], [f.end, -.60, -.02], [g.end + .05, .0, .05], [h.end + .05, .50, .0]] })
+  dale(w, t, i, { K: [[-9, -.40, .0], [a.end + .05, -.42, -.12], [b.end, -.45, .04], [d.start - .1, -.42, -.08], [e.end + .05, -.42, .10], [f.start - .1, -.45, -.06], [g.end + .08, -.42, .16], [g.end + .42, -.42, -.04], [h.start - .08, -.50, .0]], lid: mix(.13, .02, hump(t, a.end + .05, b.end + .2, .15)) }) }
+
+// ================= 5: his hot tub. "How big is it?" "Warm."
+const TUB = .78, tub = w => { const p = w.P = stage(w, 4); w.scene.fog = null; w.se = sea(p, { z0: -7, near: '#7f7fb6', far: '#5a5f9e', lite: '#ffd9b8', haze: '#ffb98c', d0: 14, d1: 330, rip: .75 }); w.wv = peel(p, { H: 2.3, L: 3.4, W: 26, z0: -26, y0: .02, deep: '#4b4f8e', mid: '#7a78b8', glow: '#ffd3b4', foam: '#fff2e6', shade: '#c9b6d4', flat0: '#6a6aa6' }); w.su = add(p, new T.CircleGeometry(4.6, 48), B('#fff0c8'), 7.5, 7.6, -110); w.su.castShadow = false
+  const dk = bx(p, 16, .20, 8.4, '#c99a68', 0, -.10, -1.4); for (let i = -20; i < 21; i++) bx(p, .012, .004, 8.4, '#9c7448', i * .40, .003, -1.4).castShadow = false; for (let i = -9; i < 10; i++) bx(p, .05, .85, .05, '#ffffff', i * .8, .42, -5.4); bx(p, 16, .06, .08, '#ffffff', 0, .87, -5.4)
+  const n = 34; for (let i = 0; i < n; i++) { const a = i / n * PI * 2, q = bx(p, .235, TUB + .06, .06, i % 2 ? '#a8713f' : '#b87e49', 1.24 * sin(a), (TUB + .06) / 2, 1.24 * cos(a)); q.rotation.y = a } for (const y of [.20, .62]) { const r = add(p, new T.TorusGeometry(1.275, .018, 8, 70), '#3b4046', 0, y, 0); r.rotation.x = PI / 2 } const rim = add(p, new T.TorusGeometry(1.24, .062, 12, 70), M('#d9a870', .7), 0, TUB + .07, 0); rim.rotation.x = PI / 2; rim.scale.z = .7
+  w.wt = add(p, new T.CylinderGeometry(1.20, 1.20, .02, 60), M('#7fe0ea', .25, { emissive: '#4fc4d6', emissiveIntensity: .45 }), 0, TUB - .06, 0); w.bu = many(p, 260, M('#ffffff', .35, { emissive: '#ffffff', emissiveIntensity: .30 }), 10); w.sm = Array.from({ length: 9 }, (_, i) => { const q = add(p, new T.SphereGeometry(.30, 18, 14), B('#ffffff', { transparent: true, opacity: .07, depthWrite: false }), 0, 0, 0); q.castShadow = false; return q })
+  w.d = kook('robe'); p.add(w.d.root); w.temp.push(w.d.root); w.nb = newBoard('#2f8fe0'); p.add(w.nb); w.nb.position.set(1.36, 1.07, -1.05); w.nb.rotation.set(-.08, -.12, -.06); w.dk = new T.Group(); p.add(w.dk); const Y = M('#ffd21f', .35); bl(w.dk, .085, Y, 0, .035, 0, 1.0, .75, 1.3); bl(w.dk, .055, Y, 0, .120, .065); const be = add(w.dk, new T.ConeGeometry(.020, .05, 10), '#ff7a1a', 0, .115, .130); be.rotation.x = PI / 2; for (const s of [-1, 1]) bl(w.dk, .009, '#12161b', s * .026, .138, .110) }
+const soak = (f, t, { x, z, yaw = 0, y = .27, ...o }) => { const q = life(t, { shift: 0, ...o }); pose(f, { ...q, x, y: y + .012 * sin(q.u * 1.5 + x * 3), z, yaw, sink: seat(f), lL: [1.40, .12, 1.4], lR: [1.40, .12, 1.4], t: [-.10 + q.t[0], q.t[1], q.t[2] * .8] }); mouth(f, o.say ? amp(o.say[0], o.say[1], t) : 0) }
+const t5 = (w, t, i) => { const [a, b] = i.L; w.se.set?.(t); w.wv.set(t, -13 + 2.2 * t); cuts(w, t, [[-9, [.0, 1.56, 6.5 - .12 * t], 880, 34, [.0, 1.10, 0]], [b.start - .30, [-.02, 1.42, 3.35 - .04 * t], 930, 34, [.0, 1.22, -.42]], [b.end + .55, [.0, 1.56, 6.0], 880, 34, [.0, 1.10, 0]]])
+  const RL = [[.95, 1.25, .35, .1], [.95, 1.25, .35, .1]], LO = [[.30, .30, .9, .1], [.30, .30, .9, .1]]
+  soak(w.T, t, { ...CRIT, x: 0, z: -.52, yaw: 0, say: [i, 'T'], rest: RL, talk: RL, K: [[-9, .0, -.06], [a.end + .2, -.10, .02], [b.start - .1, .0, .0], [b.end + .7, .0, -.10]], blinks: [b.end + .35], beat: .1 }); soak(w.G, t, { ...GAR, x: -.68, z: -.10, yaw: .62, y: .33, say: [i, 'G'], rest: LO, talk: LO, K: [[-9, -.35, .0], [a.start - .35, .12, .0], [a.end + .3, .02, .0], [b.end + .4, -.40, -.02]], beat: .2 }); soak(w.d, t, { ...DL, x: .68, z: -.10, yaw: -.62, y: .30, rest: LO, K: [[-9, .10, .0], [a.start + .2, -.20, .0], [b.end + .15, -.08, .0]] }); swing(w.d, t)
+  w.bu.put(q => { const s = mod(hs(q) + t * (.5 + .7 * hs(q + 3)), 1), a = hs(q + 7) * PI * 2, r = 1.12 * Math.sqrt(hs(q + 11)); return [r * sin(a), TUB - .05 + .030 * sin(s * PI), r * cos(a), (.014 + .034 * hs(q + 5)) * sin(s * PI)] }); w.sm.forEach((q, k) => { const s = mod(k / 9 + t * .13, 1); q.position.set(1.0 * sin(k * 2.4) + .15 * sin(t + k), TUB + .1 + 1.5 * s, .7 * cos(k * 2.4) + .2); q.scale.setScalar(.6 + 1.2 * s); q.material.opacity = .10 * sin(s * PI) }); w.dk.position.set(.10 + .30 * sin(t * .35), TUB - .035 + .010 * sin(t * 3), .62 + .08 * cos(t * .5)); w.dk.rotation.set(.04 * sin(t * 2.6), .5 + .3 * t, .05 * sin(t * 2.1)) }
+
+const head = title([['He says'], ['he also surfs']], 292, 118), head2 = title([['He says'], ['he also dentists']], 292, 112)
+const S = o => ({ music: null, set: 'none', time: 'as1', sea: 0, freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], push: 0, punch: 0, pre: 0, post: 0, subY: 1590, over: head, init: front, ...o })
+const D1 = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', D2 = 'deadpan, bored, slow, monotone, like a tired critic, clear', DQ = 'dry, short question, like a police interview, quiet, clear', AL = 'very casual, trying to sound normal, quiet, clear'
+const G1 = 'deadpan, bored, flat, quiet, dry, clear', Z1 = 'calm, polite, completely serious, friendly, natural, clear', Z2 = 'warm, polite, sincere, interested, natural, clear', ZP = 'proud, friendly, completely serious, clear'
+const c1 = beat => ({ speed: 1, feel: .3, beat }), g1 = beat => ({ speed: 1, feel: .25, beat }), z1 = beat => ({ speed: 1, feel: .35, beat }), z2 = beat => ({ speed: 1, feel: .4, beat })
 export default {
-  nr: 106, angle: 'relatable', feel: 'smug superiority, round by round -> the villa -> silence -> humiliation -> he copies the kook word for word',
-  hook: 'He says he also surfs.', tags: ['#surfer', '#kook', '#surfhumor'], title: 'I also surf', caption: "“What board is it?” “Blue.” 🟦 Everybody knows this guy.", comment: 'What was YOUR first board? Blue counts 👇',
+  nr: 106, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'I know this guy -> blue! -> oh, his house -> now Brody is this guy -> warm',
+  hook: '', title: 'I also surf.', caption: '“What board is it?” “Blue.” Everybody knows this guy.', comment: 'What was your first board? Blue counts. (Dale)', tags: ['#surfer', '#kook', '#surfhumor'], tag: '',
   shots: [
-    { meme: 'He says he also surfs.', music: 'none', time: 'tag', cam: [[.3, 2.0, 12.6], [.3, 1.62, 4.5], 38], pre: .15, post: .3, lines: [['H', 'I also surf!', { act: 'loud, proud, bursting into the conversation', speed: 1.05, feel: .9, loud: 1.25 }]], sfx: [{ n: 'whoosh', at: 0, vol: .6 }],
-      init: w => { beach(w) }, tick: (w, t) => { holdB(w); w.h.want.aR = [.5, 2.3, .3]; w.T.look(t > .5 ? headOf(w.h) : V(-3, 1.9, 6)); w.G.look(t > .7 ? headOf(w.h) : V(-3, 1.9, 6)) } },
-    ask('Where?', 'suspicious, short, like a police interview'),
-    { ...says('On holiday. Once!', ''), lines: [L3] },
-    gary('He holds that board like a stolen fridge.', 'dry sports commentator, bored', {}, { cam: [[.85, 1.85, 10.6], [.85, 1.5, 4.4], 34], tick: (w, t) => { w.b.position.set(P.H[0] + .12, 1.0 + Math.sin(t * 9) * .02, P.H[1] + .5); w.b.rotation.set(0, .05, Math.PI + .12 + Math.sin(t * 7) * .04); w.stand(w.h, P.H[0], P.H[1], -.1).walk(1.2); w.h.want.aL = [1.35, .45, .5]; w.h.want.aR = [1.35, .45, .5]; w.G.look(headOf(w.h)); w.h.mood('proud').look(V(.6, 2, 9)) } }),
-    ask('What board is it?', 'testing him, slowly, like a trick question'),
-    says('Blue.', 'completely confident, delighted that he knows the answer', { loud: 1.05 }, { sfx: [{ n: 'vineboom', after: 0, at: 0, vol: .8 }] }),
-    ask('And how big was the wave?', 'losing patience, sarcastic', { feel: .6 }),
-    says('Warm.', 'dreamy, happy memory', { loud: .95, feel: .6 }),
-    gary('That was a bathtub.', 'bone dry, final verdict'),
-    { ...ask('So what do you do when you do NOT surf?', 'mocking, smug, sure he is about to win', { say: 'So what do you do when you do not surf?', feel: .7 }), tick: w => { holdB(w); w.T.mood('proud'); toCam(w.T, 'T') } },
-    says("I'm a dentist.", 'friendly, casual, modest', { loud: 1, feel: .4, say: 'I am a dentist.' }),
-    { music: 'none', time: 'tag', cam: [[.35, 2.3, 14.6], [.3, 2.2, 3], 40], pre: 1.0, post: 1.1, lines: [['H', "That's my beach house.", { act: 'friendly, casual, pointing it out like nothing special', say: "That's my beach house.", speed: .98, feel: .4 }]], sfx: [{ n: 'zoom', at: 0, vol: .5 }, { n: 'kaching', after: 0, at: .05, vol: .9 }],
-      init: w => { beach(w, false); w.v = w.add(villa(), .3, .05, .2); w.v.rotation.y = .2; w.v.scale.setScalar(1.22) }, tick: (w, t) => { holdB(w); w.h.want.aR = [.3, 1.5, .1]; w.h.look(V(-2, 2.4, .5)); const k = t > .5; w.T.look(k ? V(-2, 2.6, .3) : headOf(w.h)).mood(k ? 'shock' : 'dry'); w.G.look(k ? V(-2, 2.4, .3) : headOf(w.h)).mood(k ? 'shock' : 'dry') } },
-    { music: 'none', time: 'tag', cam: cu('T'), push: .2, pre: 1.5, post: 0, min: 1.6, lines: [], sfx: [{ n: 'crickets', at: 0, vol: .9 }], init: w => beach(w), tick: w => { w.T.mood('shock'); toCam(w.T, 'T') } },
-    gary('Brody lives in a van.', 'flat, factual, betraying his friend without mercy', {}, { sfx: [{ n: 'trombone', after: 0, at: .05, vol: .6 }] }),
-    { ...ask('...I also dentist.', 'small, desperate, trying to sound casual', { say: 'I also dentist.', feel: .5, loud: .8 }), pre: .8, tick: w => { holdB(w); w.T.mood('worried'); toCam(w.T, 'T') } },
-    says('Where?', 'suspicious, short, like a police interview', { loud: .95, feel: .4 }, { post: .15, tick: w => { holdB(w); w.h.mood('suspicious'); toCam(w.h, 'H') } }),
-    { ...ask('On holiday. Once.', 'tiny, ashamed, looking away', { feel: .3, loud: .75 }), pre: .7, post: 1.2, sfx: [{ n: 'vineboom', after: 0, at: .1, vol: .9 }], tick: (w, t, s) => { holdB(w); w.T.mood('tired'); w.T.look(V(t > s.L[0].end + .2 ? P.T[0] + .3 : -3, 1.9, 8)) } },
+    S({ pre: 1.15, post: .30, tick: t0, lines: [say('Z', 'I also surf.', ZP, z2(0)), say('T', 'Where?', DQ, c1(1.45))] }),
+    S({ pre: .16, post: .55, tick: t1, lines: [say('Z', 'On holiday.', Z2, z2(0)), say('T', 'How often?', D2, c1(.28)), say('Z', 'Once.', ZP, z2(.26)), say('T', 'What board is it?', DQ, c1(.50)), say('Z', 'Blue.', ZP, z2(1.00)), say('T', 'How big was the wave?', D2, c1(.55)), say('Z', 'Warm.', Z2, z2(.40)), say('G', 'That was a bathtub.', G1, g1(.60)), say('Z', 'How did you know?', Z2, z2(.50))] }),
+    S({ pre: .35, post: .95, tick: t2, lines: [say('T', "And what do you do when you don't surf?", D2, c1(0)), say('Z', "I'm a dentist.", Z1, z1(.35)), say('Z', "That's my house.", Z1, z1(1.00))] }),
+    S({ time: 'as2', pre: 1.908, post: 1.05, init: house, tick: t3, lines: [say('G', 'You live in a van.', G1, g1(0)), say('T', "It's a nice van.", D2, c1(.45))] }),
+    S({ over: head2, pre: .95, post: .70, tick: t4, lines: [say('T', 'I also dentist.', AL, z1(0)), say('Z', 'Where?', Z2, z2(.40)), say('T', 'On holiday.', D2, c1(.28)), say('Z', 'How often?', Z2, z2(.26)), say('T', 'Once.', D2, c1(.28)), say('Z', 'Which tooth?', Z2, z2(.35)), say('T', 'White.', D2, c1(1.10)), say('Z', 'Come in.', Z2, z2(.75))] }),
+    S({ over: head2, time: 'as3', pre: 1.50, post: 1.90, init: tub, tick: t5, lines: [say('G', 'How big is it?', G1, g1(0)), say('T', 'Warm.', D1, { speed: 1, feel: .2, beat: .95 })] }),
   ],
 }
