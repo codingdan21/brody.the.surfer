@@ -1,11 +1,11 @@
-"""python postnow.py FILM : a film that waits for tonight goes out right now, on Instagram and TikTok (always the same film).
+"""python postnow.py FILM [instagram,tiktok] : a film that waits for tonight goes out right now, on Instagram and TikTok (always the same film).
 For each platform: is it online already? Then nothing. Does it wait? Then the waiting post is cancelled first, and only if that worked the film is sent without a date. Never twice."""
 import datetime as dt, json, sys
 from zoneinfo import ZoneInfo
 import requests
 from post import API, CFG, DONE, KEY, ROOT, build, find_profile, posts, route, seconds, send, status, videos
 
-name = sys.argv[1]; done = json.loads(DONE.read_text("utf-8")); now = dt.datetime.now(ZoneInfo(CFG["timezone"]))
+name = sys.argv[1]; only = [x for x in (sys.argv[2] if len(sys.argv) > 2 else "").split(",") if x] or ["instagram", "tiktok"]; done = json.loads(DONE.read_text("utf-8")); now = dt.datetime.now(ZoneInfo(CFG["timezone"]))
 ep = json.loads((ROOT / "fertig" / f"{name}.json").read_text("utf-8"))
 e = next((d for d in reversed(done) if d["name"] == name), None)
 if e is None:
@@ -24,12 +24,15 @@ def cancel(rid):
 
 
 user, have = find_profile(); sent = []
-for p in ("instagram", "tiktok"):
+for p in only:
     if p not in have or route(p) != "upload-post":
         print(f"{p}: not connected here, nothing sent."); continue
     waits = [m for m in e.get("reposts", []) if p in m["platforms"]] if p == "instagram" else [{"request_id": e["tiktok_request"]}] if e.get("tiktok_request") else []
-    if p in e.get("platforms", []) and p not in e.get("removed", []):
+    main = p in e.get("platforms", []) and p not in e.get("removed", [])
+    if main and not (e["platforms"] == [p] and cancel(e["request_id"])):   # handed over for tonight (27 Dec 2026): cancel that one first; online or shared with another platform: hands off
         print(f"{p}: is there already, nothing sent."); continue
+    if main:
+        e["cancelled"] = [*e.get("cancelled", []), e["request_id"]]
     if not all(cancel(m["request_id"]) for m in waits):
         print(f"{p}: online already or not cancelled, nothing sent."); continue
     if p == "instagram":
@@ -41,7 +44,9 @@ for p in ("instagram", "tiktok"):
     if not r.ok:
         continue
     rid = r.json().get("request_id"); sent.append(rid)
-    if p == "instagram":
+    if main:
+        e["request_id"] = rid
+    elif p == "instagram":
         e.setdefault("reposts", []).append({"request_id": rid, "platforms": [p], "at": now.strftime("%Y-%m-%dT%H:%M")}); e["removed"] = [q for q in e.get("removed", []) if q != p]; e.setdefault("seconds_by", {})[p] = seconds(file) or ep.get("seconds")
     else:
         e["tiktok"], e["tiktok_request"] = now.date().isoformat(), rid
