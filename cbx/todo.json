@@ -854,5 +854,245 @@
   "speed": 1.0,
   "feel": 0.2,
   "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "baadfef44e663de9",
+  "who": "S",
+  "text": "Good morning, friends. Shark here.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "e1c364aa5880491e",
+  "who": "S",
+  "text": "Good morning, friends. Shark here.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "b7163c76eec72327",
+  "who": "S",
+  "text": "Today is a good day to make new friends.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "73aab2f82761f607",
+  "who": "Y",
+  "text": "Shark.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "flat, matter of fact, quiet, clear"
+ },
+ {
+  "key": "4c01604bb3652265",
+  "who": "P",
+  "text": "Shark.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "flat, matter of fact, quiet, clear"
+ },
+ {
+  "key": "217cf0bc502cf2cb",
+  "who": "S",
+  "text": "They are shy.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "gentle, a little hurt, very understanding, quiet, clear"
+ },
+ {
+  "key": "68bc567b6139a258",
+  "who": "S",
+  "text": "They are shy.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "a356cb3c105f4e2f",
+  "who": "Z",
+  "text": "Nice costume.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "f2cfb2c3abcd38d7",
+  "who": "Z",
+  "text": "Nice costume.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "b4911cd6097a5b08",
+  "who": "S",
+  "text": "Thank you. I was born in it.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "f28466b3d07cd58e",
+  "who": "S",
+  "text": "Thank you. I was born in it.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "1caab192269eb258",
+  "who": "Z",
+  "text": "Mine is from the internet.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "1d1ae97dba016796",
+  "who": "Z",
+  "text": "Mine is from the internet.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "302d69db832cbc7a",
+  "who": "S",
+  "text": "It's lovely.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "d2a0403967d1d24e",
+  "who": "G",
+  "text": "That's a real shark.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "395701b7801bfc7b",
+  "who": "Z",
+  "text": "How real?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "d5aff1e0f96b46e6",
+  "who": "Z",
+  "text": "How real?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "2b31d206af456c3f",
+  "who": "S",
+  "text": "Quite real.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "6bca9767bc368b80",
+  "who": "Z",
+  "text": "I have a thing.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "141f09609d9883a7",
+  "who": "Z",
+  "text": "I have a thing.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "32913c05674ea895",
+  "who": "S",
+  "text": "He has a thing.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "gentle, a little hurt, very understanding, quiet, clear"
+ },
+ {
+  "key": "091dcdb481827a07",
+  "who": "S",
+  "text": "He has a thing.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "acf7186ee31e21fc",
+  "who": "S",
+  "text": "You are not afraid?",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
+ },
+ {
+  "key": "4834e245e710395c",
+  "who": "G",
+  "text": "I surf with Brody.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "54a1ea4ed413c0ab",
+  "who": "S",
+  "text": "So, are we friends?",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "gentle, a little hurt, very understanding, quiet, clear"
+ },
+ {
+  "key": "1fbad64714a0c79a",
+  "who": "G",
+  "text": "Don't make it weird.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "c962fe84a3f9bfb0",
+  "who": "S",
+  "text": "Best day ever.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "d0daee93b87718e6",
+  "who": "S",
+  "text": "Tomorrow, the swimming pool.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "d1eb2a6ef0c6945d",
+  "who": "JO",
+  "text": "Shower first, dear.",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "db94e4c5ab2818b8",
+  "who": "S",
+  "text": "Of course.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
  }
 ]
