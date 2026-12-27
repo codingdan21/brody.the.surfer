@@ -1,274 +1,461 @@
 [
  {
-  "who": "Z",
-  "text": "First time surfing. I rented a wetsuit.",
+  "who": "T",
+  "text": "Two point five.",
   "own_voice": true,
   "before": [
-   1.0,
-   "First time surfing, I rented a wetsuit.",
-   133,
-   2.43
+   0.4,
+   "2.5",
+   121,
+   1.25
   ],
   "after": [
-   1.0,
-   "First time surfing. I rented a wetsuit.",
-   176,
-   2.46
+   0.4,
+   "2.5",
+   122,
+   1.22
   ]
  },
  {
-  "who": "Z",
-  "text": "First time surfing. I rented a wetsuit.",
+  "who": "T",
+  "text": "Two point five.",
+  "own_voice": true,
+  "before": [
+   0.4,
+   "2.5",
+   163,
+   0.77
+  ],
+  "after": [
+   0.4,
+   "2.5",
+   160,
+   0.8
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He smiled.",
   "own_voice": true,
   "before": [
    1.0,
-   "First time surfing, I rented a wetsuit.",
-   130,
+   "He smiled.",
+   81,
+   1.09
+  ],
+  "after": [
+   1.0,
+   "He smiled.",
+   78,
+   1.06
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Two.",
+  "own_voice": false,
+  "before": [
+   0.976,
+   "2",
+   93,
+   0.45
+  ],
+  "after": [
+   0.5,
+   "2",
+   0,
+   0.45
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Two.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "2",
+   128,
+   0.48
+  ],
+  "after": [
+   1.0,
+   "2",
+   143,
+   0.48
+  ]
+ },
+ {
+  "who": "G",
+  "text": "That's a headstand.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That's a headstand.",
+   117,
    2.02
   ],
   "after": [
    1.0,
-   "First time surfing, I rented a wetsuit.",
-   151,
-   1.95
-  ]
- },
- {
-  "who": "T",
-  "text": "It's too big. And it's full of holes.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's too big, and it's full of holes.",
-   111,
-   4.0
-  ],
-  "after": [
-   1.0,
-   "It's too big, and it's full of holes.",
-   127,
-   4.0
-  ]
- },
- {
-  "who": "T",
-  "text": "It's too big. And it's full of holes.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's too big, and it's full of holes.",
-   164,
-   3.01
-  ],
-  "after": [
-   1.0,
-   "It's too big, and it's full of holes.",
-   166,
-   3.04
-  ]
- },
- {
-  "who": "Z",
-  "text": "Yes. I rented the whole thing.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Yes. I rented the whole thing.",
-   101,
-   2.56
-  ],
-  "after": [
-   1.0,
-   "Yes. I rented the whole thing.",
-   132,
-   2.5
-  ]
- },
- {
-  "who": "Z",
-  "text": "Yes. I rented the whole thing.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Yes, I rented the whole thing.",
-   96,
-   1.7
-  ],
-  "after": [
-   1.0,
-   "Yes, I rented the whole thing.",
-   120,
+   "That's a headstand.",
+   93,
    1.7
   ]
  },
  {
   "who": "T",
-  "text": "That's a hole lot of wetsuit.",
+  "text": "Three. He's enjoying it.",
   "own_voice": true,
   "before": [
-   0.936,
-   "Ah, that's a whole lot of wetsuit.",
-   97,
-   2.53
+   1.0,
+   "3.  He's enjoying it.",
+   133,
+   1.79
   ],
   "after": [
-   0.936,
-   "Ah, that's a whole lot of wetsuit.",
-   124,
-   2.46
+   1.0,
+   "Three. He's enjoying it.",
+   130,
+   1.82
   ]
  },
  {
   "who": "T",
-  "text": "That's a hole lot of wetsuit.",
-  "own_voice": true,
-  "before": [
-   0.978,
-   "That's a whole lot of wetsuit.",
-   103,
-   1.44
-  ],
-  "after": [
-   0.889,
-   "That's a whole lotta wetsuit.",
-   109,
-   1.5
-  ]
- },
- {
-  "who": "Z",
-  "text": "Thank you.",
+  "text": "Three. He's enjoying it.",
   "own_voice": true,
   "before": [
    1.0,
-   "Thank you.",
-   151,
-   0.64
-  ],
-  "after": [
-   1.0,
-   "Thank you.",
-   197,
-   0.61
-  ]
- },
- {
-  "who": "Z",
-  "text": "Thank you.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Thank you.",
-   112,
-   0.61
-  ],
-  "after": [
-   1.0,
-   "Thank you.",
-   148,
-   0.54
-  ]
- },
- {
-  "who": "T",
-  "text": "You'll grow into it.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You'll grow into it.",
-   127,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "You'll grow into it.",
-   116,
-   1.15
-  ]
- },
- {
-  "who": "T",
-  "text": "You'll grow into it.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "You'll grow into it.",
-   102,
-   1.63
-  ],
-  "after": [
-   1.0,
-   "You'll grow into it.",
-   125,
+   "3. He's enjoying it.",
+   114,
    1.6
+  ],
+  "after": [
+   1.0,
+   "3.  He's enjoying it",
+   118,
+   1.63
   ]
  },
  {
   "who": "T",
-  "text": "The board, Dale.",
+  "text": "Nice air.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nice air.",
+   112,
+   0.74
+  ],
+  "after": [
+   1.0,
+   "Nice air.",
+   119,
+   0.7
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Nice air.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Nice air.",
+   144,
+   0.77
+  ],
+  "after": [
+   1.0,
+   "Nice air.",
+   115,
+   0.83
+  ]
+ },
+ {
+  "who": "T",
+  "text": "One.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "One.",
+   105,
+   0.74
+  ],
+  "after": [
+   1.0,
+   "One.",
+   114,
+   0.61
+  ]
+ },
+ {
+  "who": "T",
+  "text": "One.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "1.",
+   112,
+   0.42
+  ],
+  "after": [
+   1.0,
+   "1",
+   111,
+   0.42
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Do you surf too?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Do you surf too?",
+   162,
+   1.02
+  ],
+  "after": [
+   1.0,
+   "Do you surf too?",
+   146,
+   1.02
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Do you surf too?",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Do you surf too?",
+   150,
+   1.02
+  ],
+  "after": [
+   1.0,
+   "Do you surf too?",
+   149,
+   0.99
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Not today.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Not today.",
+   134,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "Not today.",
+   131,
+   1.06
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Not today.",
   "own_voice": false,
   "before": [
    1.0,
-   "The board, Dale.",
-   126,
-   0.83
+   "Not today.",
+   121,
+   0.93
   ],
   "after": [
-   0.87,
-   "The Boredale",
-   117,
-   0.83
+   0.5,
+   "Not today.",
+   0,
+   0.9
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Not since June.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Not since June.",
+   99,
+   1.06
+  ],
+  "after": [
+   1.0,
+   "Not since June.",
+   89,
+   1.06
   ]
  },
  {
   "who": "T",
-  "text": "The board, Dale.",
+  "text": "Hold these.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Hold these.",
+   98,
+   0.93
+  ],
+  "after": [
+   0.824,
+   "Hold this.",
+   112,
+   0.93
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Hold these.",
   "own_voice": true,
   "before": [
    1.0,
-   "The board, Dale.",
-   96,
-   1.15
+   "Hold these.",
+   123,
+   1.06
   ],
   "after": [
    1.0,
-   "The board, Dale.",
-   104,
+   "Hold these.",
+   132,
    1.09
   ]
  },
  {
-  "who": "T",
-  "text": "Textbook.",
-  "own_voice": false,
+  "who": "Z",
+  "text": "There's no ten in here.",
+  "own_voice": true,
   "before": [
    1.0,
-   "Textbook.",
-   115,
+   "There's no 10 in here.",
+   132,
+   1.79
+  ],
+  "after": [
+   1.0,
+   "There's no 10 in here.",
+   157,
+   1.79
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "There's no ten in here.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "There's no ten in here.",
+   110,
+   1.34
+  ],
+  "after": [
+   1.0,
+   "There's no 10 in here.",
+   139,
+   1.31
+  ]
+ },
+ {
+  "who": "T",
+  "text": "You'll need one.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You'll need one.",
+   97,
+   0.74
+  ],
+  "after": [
+   1.0,
+   "You'll need one.",
+   127,
+   0.7
+  ]
+ },
+ {
+  "who": "T",
+  "text": "You'll need one.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "You'll need one.",
+   137,
+   0.8
+  ],
+  "after": [
+   1.0,
+   "You'll need one.",
+   119,
+   0.83
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Ten.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "10.",
+   190,
+   0.38
+  ],
+  "after": [
+   1.0,
+   "10.",
+   102,
+   0.42
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Ten.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "10.",
+   104,
+   0.45
+  ],
+  "after": [
+   1.0,
+   "10.",
+   142,
+   0.48
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Thank you.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Thank you.",
+   102,
    0.61
   ],
   "after": [
-   0.5,
-   "Textbook",
-   0,
+   1.0,
+   "Thank you.",
+   122,
    0.61
   ]
  },
  {
   "who": "T",
-  "text": "Textbook.",
-  "own_voice": false,
+  "text": "Thank you.",
+  "own_voice": true,
   "before": [
    1.0,
-   "Textbook.",
-   121,
-   0.9
+   "Thank you.",
+   132,
+   2.21
   ],
   "after": [
-   0.5,
-   "Textbook",
-   0,
-   0.93
+   1.0,
+   "Thank you.",
+   124,
+   2.24
   ]
  }
 ]
