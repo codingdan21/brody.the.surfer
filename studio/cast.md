@@ -18,6 +18,9 @@ Daniel, 26 Dec 2026, 11:05: "Build in similar vibes characters like borat, chick
 - **Walt**: background gag in any film where the two explain why it can't be surfed today. The viewer sees him first and writes it in the comments. Later one film of his own.
 - **Jo**: ends discussions.
 
+## Dale wears something else in every film (Daniel, 27 Dec, 14:11: "Dale doesn't have to wear the same outfit all the time. This was just for one time the outfit. He should be the kook anyway")
+Only the green cap and the happy face stay. Every outfit is what somebody buys who has never been to the sea. In the code: `kook(look)` in web/duo.js. Used: 'hawaii' (Everyone's a judge), 'pyjama' with a life jacket (six apps), 'golf' (airport), 'flamingo' (Nazaré). The blue face and the torn wetsuit below belong to "First time surfing" alone.
+
 ## How Dale looks (Daniel, 26 Dec, 16:26, 16:35, 16:39: "Love the dale look, perfect!!!")
 A wetsuit two sizes too big and on backwards: the zip and its long yellow cord hang in front, sleeves and legs crumpled, holes with skin in them, a wax strip still stuck in the hole on his chest. Blue sunscreen on his FACE only, rubbed on by hand: finger streaks, uneven edges, bare skin round the eyes, on the ears, chin and neck, his right hand still blue. Green cap, yellow soft board with the price tag ($99). In the code: `dale()`, `swing()` (the cord), `newBoard()` in web/duo.js. Do not change it.
 
