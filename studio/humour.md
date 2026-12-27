@@ -133,3 +133,12 @@ Surf truth: everybody lies about the cold and about the time, and everybody runs
 
 ## The queue after the stranger test
 Out: m-spots-cold (gull as salesman, crab), m-slang (shark, crab, invented words). Stay: m-spots-short, m-friend-sleeps, m-friend-confident, m-ironing-board, m-i-also-surf, m-only-for-kids, the-edit, m-in-my-dreams. Shark vlog stays, its first line explains it. Weak spots we accept because he approved them: m-school-day (many people, tuna), m-parents (a board at school). Never the tax film again with the gull as accountant.
+
+## 27 Dec, evening: what his notes on three films taught (Nazaré, judge, airport)
+- **A private rule is not a joke.** "He smiled, minus half a point" needed an explanation. Now every score has a reason a stranger gets in one second ("One. Bad landing.").
+- **Falling over is cheap. Not doing it is Brody.** He stretches from noon to sunset, one toe, "Cold.", sits down again. The one who judges never goes in.
+- **Say the line again when it has turned round.** "That's a headstand." about the old man, later about Brody himself.
+- **Show the fact before the trick.** First the price sign, large ("Surfboard 150. Golf bag free."), then the paper with GOLF.
+- **Questions and answers every 1.3 seconds, face to face,** every answer true ("Where are the clubs?" "It's one big club.").
+- **Give the thing a seat:** the surfboard sits at the window with belt, pillow and sleep mask. "He likes the window."
+- **What do you need there? Let the kook receive it piece by piece** (board with lead, vest, jet ski, breath): every piece one joke and one true fact.
