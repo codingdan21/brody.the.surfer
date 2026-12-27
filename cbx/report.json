@@ -1,478 +1,376 @@
 [
  {
-  "who": "Z",
-  "text": "What does the forecast say?",
+  "who": "O",
+  "text": "What is it?",
   "own_voice": true,
   "before": [
    1.0,
-   "What does the forecast say?",
-   118,
-   1.6
-  ],
-  "after": [
-   1.0,
-   "What does the forecast say?",
-   141,
-   1.6
-  ]
- },
- {
-  "who": "Z",
-  "text": "What does the forecast say?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "What does the forecast say?",
-   159,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "What does the forecast say?",
-   161,
-   1.25
-  ]
- },
- {
-  "who": "T",
-  "text": "Which one?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Which one?",
-   146,
-   0.7
-  ],
-  "after": [
-   1.0,
-   "Which one?",
-   132,
-   0.77
-  ]
- },
- {
-  "who": "T",
-  "text": "Which one?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Which one?",
-   110,
+   "What is it?",
+   182,
    0.74
   ],
   "after": [
    1.0,
-   "Which one?",
-   122,
+   "What is it?",
+   145,
    0.77
   ]
  },
  {
   "who": "T",
-  "text": "Six feet. Flat. Two feet. Rain.",
-  "own_voice": true,
-  "before": [
-   0.927,
-   "6 feet, flat, 2 feet, rain.",
-   123,
-   4.13
-  ],
-  "after": [
-   1.0,
-   "Six feet, flat, two feet, rain.",
-   117,
-   4.13
-  ]
- },
- {
-  "who": "T",
-  "text": "Six feet. Flat. Two feet. Rain.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Six feet, flat, two feet, rain.",
-   127,
-   2.98
-  ],
-  "after": [
-   0.927,
-   "6 feet, flat, 2 feet, rain.",
-   137,
-   3.01
-  ]
- },
- {
-  "who": "T",
-  "text": "This one says Tuesday.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "This one says Tuesday.",
-   170,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "This one says Tuesday.",
-   125,
-   1.28
-  ]
- },
- {
-  "who": "T",
-  "text": "This one says Tuesday.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "This one says Tuesday.",
-   177,
-   1.25
-  ],
-  "after": [
-   1.0,
-   "This one says Tuesday.",
-   133,
-   1.28
-  ]
- },
- {
-  "who": "Z",
-  "text": "Mine says waves.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine says waves.",
-   119,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "Mine says waves.",
-   143,
-   1.38
-  ]
- },
- {
-  "who": "Z",
-  "text": "Mine says waves.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine says waves.",
-   119,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "Mine says waves",
-   141,
-   1.22
-  ]
- },
- {
-  "who": "T",
-  "text": "That's a window.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That's a window.",
-   148,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "That's a window.",
-   140,
-   1.41
-  ]
- },
- {
-  "who": "T",
-  "text": "That's a window.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "That's a window.",
-   111,
-   1.02
-  ],
-  "after": [
-   1.0,
-   "That's a window.",
-   120,
-   1.02
-  ]
- },
- {
-  "who": "Z",
-  "text": "It's live.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's live.",
-   137,
-   0.72
-  ],
-  "after": [
-   1.0,
-   "It's live.",
-   140,
-   0.67
-  ]
- },
- {
-  "who": "Z",
-  "text": "It's live.",
+  "text": "Golf.",
   "own_voice": false,
   "before": [
    1.0,
-   "It's live.",
-   135,
-   0.67
-  ],
-  "after": [
-   0.857,
-   "It's life.",
-   145,
-   0.58
-  ]
- },
- {
-  "who": "T",
-  "text": "Four stars. Two hours north.",
-  "own_voice": true,
-  "before": [
-   0.979,
-   "Four stars, two hours north.",
-   93,
-   3.2
-  ],
-  "after": [
-   1.0,
-   "Four stars, two hours north.",
-   135,
-   3.17
-  ]
- },
- {
-  "who": "T",
-  "text": "Four stars. Two hours north.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Four stars, two hours north.",
-   141,
-   2.14
-  ],
-  "after": [
-   1.0,
-   "Four stars. Two hours north.",
-   134,
-   2.11
-  ]
- },
- {
-  "who": "Z",
-  "text": "Mine only has one star.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine only has one star.",
-   108,
-   1.28
-  ],
-  "after": [
-   1.0,
-   "Mine only has one star.",
-   112,
-   1.28
-  ]
- },
- {
-  "who": "Z",
-  "text": "Mine only has one star.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine only has one star.",
-   132,
-   1.73
-  ],
-  "after": [
-   1.0,
-   "Mine only has one star.",
-   147,
-   1.73
-  ]
- },
- {
-  "who": "T",
-  "text": "That's the sun.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "That's the sun.",
+   "Golf",
    136,
    0.74
   ],
   "after": [
-   0.854,
-   "That's the sun.",
-   83,
+   0.5,
+   "Golf",
+   0,
+   0.67
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Golf.",
+  "own_voice": true,
+  "before": [
+   0.6,
+   "Golf",
+   66,
+   0.48
+  ],
+  "after": [
+   0.5,
+   "Golf",
+   0,
+   0.42
+  ]
+ },
+ {
+  "who": "O",
+  "text": "It's two metres long.",
+  "own_voice": true,
+  "before": [
+   0.938,
+   "It's two meters long.",
+   147,
+   1.34
+  ],
+  "after": [
+   0.938,
+   "It's two meters long.",
+   139,
+   1.34
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Long game.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Long game!",
+   151,
+   0.93
+  ],
+  "after": [
+   1.0,
+   "Long game.",
+   144,
+   0.86
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Long game.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Long game.",
+   112,
+   0.8
+  ],
+  "after": [
+   1.0,
+   "Long Game",
+   111,
+   0.77
+  ]
+ },
+ {
+  "who": "O",
+  "text": "What's your handicap?",
+  "own_voice": true,
+  "before": [
+   0.995,
+   "What's your handicap?",
+   129,
+   1.22
+  ],
+  "after": [
+   1.0,
+   "What's your handicap?",
+   139,
+   1.18
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Paddling.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Paddling",
+   99,
+   0.77
+  ],
+  "after": [
+   0.125,
+   "Tattling",
+   0,
    0.74
   ]
  },
  {
   "who": "T",
-  "text": "That's the sun.",
+  "text": "Paddling.",
   "own_voice": true,
   "before": [
    1.0,
-   "That's the sun.",
-   96,
-   0.9
-  ],
-  "after": [
-   0.937,
-   "That's the sun.",
-   89,
-   0.96
-  ]
- },
- {
-  "who": "G",
-  "text": "Four stars.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Four Stars",
-   87,
-   1.41
-  ],
-  "after": [
-   1.0,
-   "Four Stars",
-   89,
-   1.38
-  ]
- },
- {
-  "who": "T",
-  "text": "It's still loading.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's still loading.",
-   103,
-   1.09
-  ],
-  "after": [
-   1.0,
-   "It's still loading.",
-   138,
-   1.06
-  ]
- },
- {
-  "who": "T",
-  "text": "It's still loading.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's still loading.",
-   153,
-   1.41
-  ],
-  "after": [
-   1.0,
-   "It's still loading.",
-   131,
-   1.38
-  ]
- },
- {
-  "who": "Z",
-  "text": "Mine hasn't changed.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine hasn't changed.",
-   169,
-   1.38
-  ],
-  "after": [
-   1.0,
-   "Mine hasn't changed.",
-   183,
-   1.41
-  ]
- },
- {
-  "who": "Z",
-  "text": "Mine hasn't changed.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine hasn't changed.",
-   178,
-   1.02
-  ],
-  "after": [
-   1.0,
-   "Mine hasn't changed.",
-   192,
-   1.02
-  ]
- },
- {
-  "who": "G",
-  "text": "Mine says waves now.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Mine says waves now.",
-   74,
-   1.73
-  ],
-  "after": [
-   1.0,
-   "Mine says waves now.",
-   81,
-   1.76
-  ]
- },
- {
-  "who": "T",
-  "text": "Finally.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "Finally.",
-   98,
+   "Paddling",
+   132,
    0.77
   ],
   "after": [
    1.0,
-   "Finally.",
+   "Paddling",
+   148,
+   0.67
+  ]
+ },
+ {
+  "who": "O",
+  "text": "One hundred and fifty dollars.",
+  "own_voice": true,
+  "before": [
+   0.0,
+   "$150.",
+   172,
+   2.4
+  ],
+  "after": [
+   1.0,
+   "One hundred and fifty dollars.",
+   149,
+   2.43
+  ]
+ },
+ {
+  "who": "O",
+  "text": "Next.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Next.",
+   186,
+   0.45
+  ],
+  "after": [
+   1.0,
+   "Next.",
+   143,
+   0.48
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Golf.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Golf.",
+   113,
+   0.58
+  ],
+  "after": [
+   0.5,
+   "Golf.",
+   0,
+   0.38
+  ]
+ },
+ {
+  "who": "Z",
+  "text": "Golf.",
+  "own_voice": true,
+  "before": [
+   0.75,
+   "Gulf.",
+   166,
+   0.54
+  ],
+  "after": [
+   0.75,
+   "Gulf.",
+   187,
+   0.32
+  ]
+ },
+ {
+  "who": "O",
+  "text": "Have a nice flight.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Have a nice flight.",
+   174,
+   0.86
+  ],
+  "after": [
+   1.0,
+   "Have a nice flight.",
+   156,
+   0.86
+  ]
+ },
+ {
+  "who": "T",
+  "text": "It says fragile.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "It says fragile.",
+   107,
+   1.54
+  ],
+  "after": [
+   1.0,
+   "It says fragile.",
+   99,
+   1.41
+  ]
+ },
+ {
+  "who": "T",
+  "text": "It says fragile.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "It says fragile.",
+   107,
+   0.96
+  ],
+  "after": [
+   0.5,
+   "It says fragile.",
+   0,
+   0.9
+  ]
+ },
+ {
+  "who": "G",
+  "text": "He's reading it now.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "He's reading it now.",
+   120,
+   2.27
+  ],
+  "after": [
+   0.897,
+   "is reading it now.",
    104,
+   2.21
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Six.",
+  "own_voice": false,
+  "before": [
+   0.5,
+   "SIX.",
+   0,
+   0.58
+  ],
+  "after": [
+   -0.5,
+   "6.",
+   0,
    0.58
   ]
  },
  {
   "who": "T",
-  "text": "Finally.",
+  "text": "Six.",
+  "own_voice": false,
+  "before": [
+   0.5,
+   "Six.",
+   0,
+   0.72
+  ],
+  "after": [
+   -0.5,
+   "6",
+   0,
+   0.7
+  ]
+ },
+ {
+  "who": "I",
+  "text": "That's two bags.",
   "own_voice": true,
   "before": [
    1.0,
-   "finally",
-   120,
-   0.58
+   "That's two bags.",
+   93,
+   1.25
   ],
   "after": [
    1.0,
-   "Finally.",
-   130,
-   0.51
+   "That's two bags.",
+   122,
+   1.28
+  ]
+ },
+ {
+  "who": "I",
+  "text": "That's two bags.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "That's two bags.",
+   149,
+   1.12
+  ],
+  "after": [
+   1.0,
+   "That's two bags.",
+   164,
+   1.15
+  ]
+ },
+ {
+  "who": "I",
+  "text": "Three hundred.",
+  "own_voice": true,
+  "before": [
+   0.0,
+   "300.",
+   115,
+   0.9
+  ],
+  "after": [
+   0.0,
+   "300",
+   131,
+   0.86
   ]
  }
 ]
