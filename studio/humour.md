@@ -144,3 +144,12 @@ Out: m-spots-cold (gull as salesman, crab), m-slang (shark, crab, invented words
 - **What do you need there? Let the kook receive it piece by piece** (board with lead, vest, jet ski, breath): every piece one joke and one true fact.
 - **An ending may not bring a stranger.** The man with the bill at the belt came from nowhere ("so sudden. And out of nowhere"). The last joke uses people, places and lines the viewer already knows, turned round: the same counter ("It's one metre long." "Short game."), the same plane, now Dale asks and Brody answers. And one quiet picture at the very end (the back half falls asleep on his shoulder).
 - **Take the board away: does the joke still work? Then it is not ours** (27 Dec, "nothing to do with stereotype surfing"). Every film starts from something surfers do, say or pretend.
+
+## Films like "Two miles of empty beach" and "Let's give it ten minutes" (his wish, 27 Dec, 22:10)
+Why these two worked: a habit every surfer has and never admits, one sentence everybody has said, then the habit goes on much too long while the face stays the same. Shared about twice as often per viewer as the films before.
+Next in this line, best first:
+1. **Nobody goes in.** Ten surfers stand in the car park with crossed arms. "Looks bad." "Very bad." One of them goes in. Everybody runs.
+2. **"I'm just going to have a look."** He takes the board, the suit, the wax and a sandwich. Just to look. He comes home in the dark.
+3. **"You should have been here yesterday."** Said to him every day, by everybody. So he comes yesterday.
+4. **"I never do that."** Two men in wetsuits in cold water. One gets a very calm face. It steams.
+5. **"One last wave."** You cannot go home on a bad one. So you wait for a good one. In the end you come in on your belly.

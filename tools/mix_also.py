@@ -1,5 +1,5 @@
 """Sound of "I also surf", second version (27 Dec 2026): python3 tools/mix_also.py OUT.wav
-Voices, the sea, slippers. Music belongs to his house: three beats of Down For Anything (NCS, 103 bpm, bass at 37.440 s) while we see it, dead on the cut to the van; later soft from inside, next to the hot tub.
+Voices, the sea, bare feet. Music belongs to his house: three beats of Down For Anything (NCS, 103 bpm, bass at 37.440 s) while we see it, dead on the cut to the van; later soft from inside, next to the hot tub.
 Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
 import sys, numpy as np, librosa
 from pathlib import Path
@@ -31,12 +31,12 @@ def shuffle(at, vol, pan=0.): n = int(.19 * sr); t = np.arange(n) / sr; put(at, 
 def gull(at, vol, d=.34, f=1180., pan=.5): n = int(d * sr); t = np.arange(n) / sr; w = 2 * np.pi * np.cumsum(f * (1 + .35 * np.sin(np.pi * t / d) - .25 * t / d)) / sr; put(at, (np.sin(w) + .5 * np.sin(2 * w) + .3 * np.sin(3 * w)) * np.sin(np.pi * t / d) ** .7 * (1 + .25 * np.sin(2 * np.pi * 37 * t)) * .5, vol, pan)
 def tick(at, vol, f=2300., pan=0.): n = int(.03 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * f * t) * np.exp(-t * 170) + .4 * one(bp(nz(n), 1800, 8000)) * np.exp(-t * 260), vol, pan)
 surf(0, 3, .021); surf(3, 4, .012); surf(4, 5, .021)
-# --- 0 he comes in slippers
-for z in range(4): shuffle(S[0] + .06 + z * .25, .070, .75 - .12 * z)
+# --- 0 he comes
+for z in range(4): step(S[0] + .06 + z * .25, .090, .75 - .12 * z, .8)
 thud(S[0] + 1.06, .10, .5, 150.); gull(S[0] + .30, .016)
 for z in range(5): tick(S[0] + L[0][0]["end"] + .10 + z * .13, .010, 900. + 160 * z, .3)   # the look goes up
 # --- 1, 2 the questions: he looks at his board; Brody has the next one ready
-q = L[1][4]; cloth(S[1] + L[1][3]["end"] + .12, .030, .4, .2); thud(S[1] + q["start"] - .14, .07, .4, 170.); gull(S[1] + L[1][6]["end"] + .12, .014)
+q = L[1][4]; cloth(S[1] + L[1][3]["end"] + .12, .030, .4, .2); thud(S[1] + q["start"] - .14, .07, .4, 170.); gull(S[1] + L[1][8]["end"] + .12, .014)
 cloth(S[2] + L[2][2]["start"] - .30, .045, .4, .25)
 # --- 3 the house has music. The van has a door
 CUT = S[3] + L[3][0]["start"] - .16; d = CUT - S[3]; song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=float(d))[0]; m = song.shape[1]; e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[3] * sr); x[:, i:i + m] += song * e * .36
@@ -45,7 +45,7 @@ b = L[3][1]; BO = S[3] + b["end"] + .22; n = int(.42 * sr); t = np.linspace(0, 1
 n = int(.5 * sr); t = np.arange(n) / sr; put(BO + .46, sum(np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, k in ((183, 9), (311, 12), (467, 15), (742, 20), (1190, 26))) * .3, .34); thud(BO + .46, .55, 0, 96.); grit(BO + .47, .4, .10); slap(BO + .46, .25); thud(BO + .72, .14, 0, 130.); tick(BO + .92, .05, 1600., .3)
 # --- 4 the same questions
 cloth(S[4] + L[4][0]["start"] - .40, .030, -.4, .2); gull(S[4] + L[4][5]["end"] + .30, .016)
-shuffle(S[4] + L[4][7]["end"] + .10, .05, .5); shuffle(S[4] + L[4][7]["end"] + .36, .05, .6)
+step(S[4] + L[4][7]["end"] + .10, .05, .5); step(S[4] + L[4][7]["end"] + .36, .05, .6)
 # --- 5 the hot tub: bubbles, the music from inside the house
 n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], nrm(bp(nz(n), 90, 520) + .5 * bp(nz(n), 520, 2400)) * (.8 + .2 * np.sin(2 * np.pi * 3.1 * t)) * edge(n, .02), .030); surf(5, 6, .010)
 for z in range(int((S[6] - S[5]) * 26)):
