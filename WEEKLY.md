@@ -1,5 +1,7 @@
 # The weekly round (for Claude)
 
+> **Since 23 Dec 2026 the round of STUDIO.md does the Monday work.** If this older weekly task starts too (same time, second session): only check that last week's films went online and that no GitHub run failed, report that in two lines and stop. Write no films, change neither the plan nor `parked`. Otherwise two rounds write over each other.
+
 You run this channel. Since 18 December 2026 Daniel has handed you the whole production: you decide and supervise everything yourself. The only goal: hilarious memes and stories with real meme and viral potential (relatable and absurd are two routes, not the only ones; see the test in `EPISODES.md`). Lengths may vary completely, from 5 seconds to 2 minutes, to find out what works; the length test below is the order to try them in. Daniel wants fun, adventurous surf comedy and no work with it. Decide yourself, keep it short.
 
 ## 1. Look

@@ -2,6 +2,13 @@
 
 This page wins over everything older in this repository. Where WRITERS-ROOM.md, WEEKLY.md or STRATEGY.md say something else, this page counts.
 
+## Where things stand (27 Dec 2026, 23:30). Read this before every round
+- **`parked` in config.json means: Daniel has not said yes.** No round takes a film out of `parked`, and none changes the plan from 28 Dec to 4 Jan. Only the chat with Daniel does that. `on_hold` (Nazaré) stays on hold; remind him of it. `not_on` stays.
+- **Waiting for his yes:** shark-vlog, wave-pool (new version with the shark), m-airport, m-i-also-surf, m-first-time. Asked on 27 Dec.
+- **Taste, newest words in review/DANIEL.md (24 to 27 Dec) win over all older pages:** dead dry, a habit every surfer knows (take the board away: if the joke still works it is not ours), clear in the first seconds, endings with people we know, many camera angles, no begging, no Gary with a cup.
+- **Films are made in the chat with tools/shots.py, scene by scene.** He likes those better than the ones GitHub films. So a round writes scripts and voices, no GitHub filming.
+- **Next work:** 1. m-ironing-board: new pictures (the ironing board must be recognised at once: cloth cover, crossed legs, price tag; the wave closer and bigger), words and voices stay. 2. the-edit: better second half. 3. New films from the list "stereotype" in studio/humour.md ("Nobody goes in", "You should have been here yesterday.").
+
 | Who | Job | File he owns | May never |
 |---|---|---|---|
 | **Consultant** `brody-consultant` | chooses, challenges, pushes; judges like the owner does | `studio/notes.md` | write films, approve in the owner's name |
