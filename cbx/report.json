@@ -1,291 +1,240 @@
 [
  {
   "who": "T",
-  "text": "Parking. Two euros an hour.",
+  "text": "Stairs. Too many.",
   "own_voice": true,
   "before": [
    1.0,
-   "Parking 2 euros an hour",
-   123,
-   2.3
-  ],
-  "after": [
-   1.0,
-   "Parking 2 euros an hour",
-   119,
+   "Stairs. Too many.",
+   103,
    2.27
+  ],
+  "after": [
+   1.0,
+   "Stairs. Too many.",
+   127,
+   2.18
   ]
  },
  {
   "who": "T",
-  "text": "Parking. Two euros an hour.",
+  "text": "Stairs. Too many.",
   "own_voice": true,
   "before": [
-   1.0,
-   "Parking, two euros an hour.",
-   132,
-   2.43
+   0.937,
+   "Stairs. Too many.",
+   89,
+   1.66
   ],
   "after": [
    1.0,
-   "Parking 2 euros an hour",
-   192,
-   2.4
+   "Stairs, too many.",
+   100,
+   1.63
   ]
  },
  {
   "who": "Z",
-  "text": "I'll have a quick look.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I'll have a quick look.",
-   139,
-   1.18
-  ],
-  "after": [
-   1.0,
-   "I'll have a quick look.",
-   178,
-   1.15
-  ]
- },
- {
-  "who": "Z",
-  "text": "I'll have a quick look.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "I'll have a quick look.",
-   140,
-   0.93
-  ],
-  "after": [
-   1.0,
-   "I'll have a quick look.",
-   170,
-   0.93
-  ]
- },
- {
-  "who": "T",
-  "text": "Toilets. Closed.",
+  "text": "It's quite calm.",
   "own_voice": false,
   "before": [
    1.0,
-   "Toilets closed.",
-   111,
-   1.95
-  ],
-  "after": [
-   0.6,
-   "Toilets closed.",
-   453,
-   1.95
-  ]
- },
- {
-  "who": "T",
-  "text": "Toilets. Closed.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "Toilets closed.",
-   151,
-   1.82
+   "It's quite calm.",
+   123,
+   0.93
   ],
   "after": [
    0.5,
-   "Toilets closed.",
-   401,
-   1.79
+   "It's quite calm.",
+   0,
+   0.93
   ]
  },
  {
-  "who": "T",
-  "text": "Seagulls. Rude.",
+  "who": "Z",
+  "text": "It's quite calm.",
   "own_voice": true,
   "before": [
    1.0,
-   "Seagulls Rude.",
-   122,
-   1.44
-  ],
-  "after": [
-   1.0,
-   "Seagulls Rude.",
-   116,
-   1.34
-  ]
- },
- {
-  "who": "T",
-  "text": "Seagulls. Rude.",
-  "own_voice": true,
-  "before": [
-   0.979,
-   "Seagulls, rude.",
-   93,
-   2.11
-  ],
-  "after": [
-   1.0,
-   "Seagulls. Rude.",
-   114,
-   2.11
-  ]
- },
- {
-  "who": "G",
-  "text": "And the wave?",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "and the wave.",
-   80,
-   1.22
-  ],
-  "after": [
-   1.0,
-   "...and the wave.",
-   88,
-   1.22
-  ]
- },
- {
-  "who": "T",
-  "text": "It's blocking the view.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "It's blocking the view.",
+   "It's quite calm.",
    126,
-   1.63
+   1.25
   ],
   "after": [
-   0.923,
-   "Heh, it's blocking the view.",
-   118,
-   1.6
+   1.0,
+   "It's quite calm.",
+   140,
+   1.22
   ]
  },
  {
-  "who": "T",
-  "text": "It's blocking the view.",
+  "who": "Z",
+  "text": "Hello!",
   "own_voice": true,
   "before": [
-   0.971,
-   "is blocking the view.",
-   127,
-   1.15
+   0.824,
+   "Hello.",
+   259,
+   0.51
   ],
   "after": [
-   1.0,
-   "It's blocking the view.",
-   125,
-   1.12
+   0.991,
+   "Hello.",
+   203,
+   0.48
   ]
  },
  {
-  "who": "T",
-  "text": "And it's raining.",
-  "own_voice": true,
-  "before": [
-   1.0,
-   "And it's raining.",
-   128,
-   1.18
-  ],
-  "after": [
-   1.0,
-   "and it's raining.",
-   119,
-   1.02
-  ]
- },
- {
-  "who": "T",
-  "text": "And it's raining.",
+  "who": "Z",
+  "text": "Hello!",
   "own_voice": true,
   "before": [
    1.0,
-   "And it's raining.",
-   129,
-   0.77
-  ],
-  "after": [
-   1.0,
-   "And it's raining.",
-   111,
-   0.8
-  ]
- },
- {
-  "who": "T",
-  "text": "Three.",
-  "own_voice": false,
-  "before": [
-   1.0,
-   "3",
-   145,
+   "Hello.",
+   186,
    0.38
   ],
   "after": [
-   0.5,
-   "3",
-   0,
-   0.45
-  ]
- },
- {
-  "who": "T",
-  "text": "Three.",
-  "own_voice": false,
-  "before": [
    1.0,
-   "3",
-   104,
-   0.45
-  ],
-  "after": [
-   0.5,
-   "3",
-   0,
+   "Hello.",
+   167,
    0.42
   ]
  },
  {
-  "who": "Z",
-  "text": "It was a bit high.",
+  "who": "G",
+  "text": "Did you hear something?",
   "own_voice": true,
   "before": [
    1.0,
-   "It was a bit high.",
-   128,
-   1.22
+   "Did you hear something?",
+   91,
+   1.47
   ],
   "after": [
    1.0,
-   "It was a bit high.",
-   137,
-   1.18
+   "Did you hear something?",
+   88,
+   1.44
   ]
  },
  {
-  "who": "Z",
-  "text": "It was a bit high.",
+  "who": "T",
+  "text": "Seagulls.",
   "own_voice": true,
   "before": [
    1.0,
-   "It was a bit high.",
-   122,
-   2.14
+   "Seagulls.",
+   162,
+   0.86
   ],
   "after": [
    1.0,
-   "It was a bit high.",
-   137,
-   2.14
+   "Seagulls",
+   128,
+   0.83
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Seagulls.",
+  "own_voice": false,
+  "before": [
+   1.0,
+   "Seagulls",
+   107,
+   0.83
+  ],
+  "after": [
+   0.6,
+   "Seagulls.",
+   60,
+   0.83
+  ]
+ },
+ {
+  "who": "G",
+  "text": "Fish.",
+  "own_voice": true,
+  "before": [
+   0.5,
+   "fish.",
+   0,
+   0.7
+  ],
+  "after": [
+   0.5,
+   "Fish.",
+   0,
+   0.67
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Fresh.",
+  "own_voice": true,
+  "before": [
+   1.0,
+   "Fresh.",
+   154,
+   1.15
+  ],
+  "after": [
+   1.0,
+   "Fresh.",
+   121,
+   0.9
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Fresh.",
+  "own_voice": true,
+  "before": [
+   0.5,
+   "Fresh.",
+   0,
+   0.61
+  ],
+  "after": [
+   0.5,
+   "Fresh.",
+   0,
+   0.58
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Four.",
+  "own_voice": true,
+  "before": [
+   0.5,
+   "FOUR",
+   0,
+   0.83
+  ],
+  "after": [
+   0.5,
+   "Four.",
+   0,
+   0.67
+  ]
+ },
+ {
+  "who": "T",
+  "text": "Four.",
+  "own_voice": false,
+  "before": [
+   0.5,
+   "Four.",
+   0,
+   0.38
+  ],
+  "after": [
+   -0.5,
+   "4",
+   0,
+   0.42
   ]
  }
 ]
