@@ -13,6 +13,7 @@ jobs:
     strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3] } }   # four machines share the list (27 Dec: 56 lines in one go took too long)
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # the newest list: lines of a run that has just finished are not made twice (27 Dec: 24 lines were lost that way)
       - name: My quarter of the lines
         id: mine
         run: |
@@ -45,4 +46,4 @@ jobs:
           git config user.name "brody studio"; git config user.email "studio@users.noreply.github.com"
           git checkout -q cbx/todo.json; git checkout -q cbx/report.json 2>/dev/null || true   # the list belongs to everybody; a finished line is one whose file exists
           git add cbx/*.wav; git add cbx/ref 2>/dev/null || true; git commit -q -m "Voices: new takes (part ${{ matrix.part }})" || exit 0
-          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 9 + 3)); done; exit 1
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q -X ours && git push -q && exit 0; sleep $((RANDOM % 9 + 3)); done; exit 1
