@@ -43,7 +43,7 @@ grit(S[5] + .10, .30, .05); d5 = L[5][3]; cloth(S[5] + d5["start"] - .05, .06, .
 # la playa: the riser under the end of "Hold these.", the drop on the cut, through noon, afternoon and evening, dead at the toe
 DROP = 14.775; RISE = min(.80, S[6] - (S[5] + d5["end"]) + .12); m0, m1 = S[6] - RISE, S[9] + TOE
 song = librosa.load(str(ROOT / "sounds/songs/laplaya.mp3"), sr=sr, mono=False, offset=DROP - RISE, duration=float(m1 - m0))[0]; m = song.shape[1]; e = np.ones(m); r = int(RISE * sr); e[:r] = np.linspace(.15, .9, r); e[-90:] = np.linspace(1, 0, 90)
-vo = np.abs(v[int(m0 * sr):int(m0 * sr) + m]); vo = np.pad(vo, (0, m - len(vo))); k = int(.12 * sr); lv = np.convolve(vo, np.ones(k) / k, "same"); duck = 1 - .52 * np.clip(lv / .03, 0, 1)
+vo = np.abs(v[int(m0 * sr):int(m0 * sr) + m]); vo = np.pad(vo, (0, m - len(vo))); k = int(.12 * sr); lv = np.convolve(vo, np.ones(k) / k, "same"); duck = 1 - .70 * np.clip(lv / .022, 0, 1)
 i = int(m0 * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * (e * duck)[:m] * .40
 def crack(at, vol, pan=0.): n = int(.16 * sr); t = np.arange(n) / sr; put(at, sum(np.exp(-np.abs(t - q) * 900) * rng.normal(size=n) for q in (.02, .05, .07, .11)), vol, pan)   # his back
 BT = .3483
