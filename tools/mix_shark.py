@@ -36,7 +36,7 @@ def lap(k0, k1, vol):   # small water round his belly
 def bell(at, vol):   # one more friend
     for q, f in enumerate((1318.5, 1760.)): n = int(1.1 * sr); t = np.arange(n) / sr; put(at + .10 * q, (np.sin(2 * np.pi * f * t) + .35 * np.sin(2 * np.pi * 2.01 * f * t) * np.exp(-t * 6)) * np.exp(-t * 4.2) * np.minimum(1, t / .003), vol, -.1 + .2 * q)
 def whoosh(at, d, vol, p0=-.6, p1=.6, lo=260, hi=2600): n = int(d * sr); t = np.linspace(0, 1, n); y = one(bp(nz(n), lo, hi)) * np.sin(np.pi * t) ** 1.5; q = p0 + (p1 - p0) * t; i = int(at * sr); m = min(n, N - i); x[0, i:i + m] += (y * vol * np.minimum(1, 1 - q))[:m]; x[1, i:i + m] += (y * vol * np.minimum(1, 1 + q))[:m]
-surf(0, 7, .012); lap(0, 8, .013); surf(7, 8, .010)
+surf(0, 7, .012); lap(0, len(plan), .013); surf(7, 8, .010)
 # --- 0 he waves
 for z in range(5): splash(S[0] + .30 + z * .39, .030, .5, .16, 700, 3600)
 tick(S[0] + .06, .05, 1900., .2); gull(S[0] + L[0][0]["end"] + .10, .014)
@@ -63,14 +63,6 @@ u = S[6] + L[6][1]["end"] + .55; bell(u, .055); cloth(u + .25, .045, -.1, .4); s
 # --- 7 night
 tick(S[7] + .04, .05, 1900., .2)
 for z in range(9): n = int(.5 * sr); t = np.arange(n) / sr; put(S[7] + .1 + z * .42, np.sin(2 * np.pi * 4100 * t) * (np.sin(2 * np.pi * 23 * t) > .2) * np.sin(np.pi * t / .5) ** 2, .0035, .6)
-# --- 8 the pool: a big room with an echo; quick wet feet
-n = int((S[9] - S[8]) * sr); t = np.arange(n) / sr; put(S[8], nrm(bp(nz(n), 140, 900) + .3 * bp(nz(n), 900, 3000)) * edge(n, .015), .012); lap(8, 9, .012)
-for z in range(26): step(S[8] + .03 + z * .085, .075 * max(.0, 1 - z / 34), -.6 + .045 * z, 1.5); splash(S[8] + .05 + z * .085, .02 * max(.0, 1 - z / 34), -.6 + .045 * z, .08, 1200, 5200)
-for q in L[8]:
-    i0, i1 = int((S[8] + q["start"]) * sr), int((S[8] + q["end"]) * sr); y = lp(v[i0:i1], 2600)
-    for k, g in ((.075, .20), (.16, .13), (.29, .08), (.46, .045)): put(S[8] + q["start"] + k, y, g, .5 * (-1) ** int(k * 100))
-n = int(.5 * sr); t = np.arange(n) / sr; put(S[8] + .42, (np.sign(np.sin(2 * np.pi * 2900 * t)) * .5 + np.sin(2 * np.pi * 2960 * t)) * (.6 + .4 * np.sin(2 * np.pi * 34 * t)) * np.sin(np.pi * t / .5) ** .3, .022, -.5)   # a whistle, far away: no running
-bell(S[8] + L[8][1]["end"] + .30, .055)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))

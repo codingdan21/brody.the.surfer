@@ -97,7 +97,8 @@ export default {
     S({ pre: 2.45, post: .55, tick: t4, lines: [say('S', 'He has a thing.', S2, q4(0))] }),
     S({ pre: .60, post: 1.80, init: grySet, tick: t5, lines: [say('S', 'You are not afraid?', S3, q3(0)), say('G', 'I surf with Brody.', G1, q2(.55))] }),
     S({ time: 'sv2', over: head(1, 0, 1), pre: .90, post: 2.60, init: eveSet, tick: (w, t, i) => { w.__up = UP(i); t6(w, t, i) }, lines: [say('S', 'So, are we friends?', S2, q4(0)), say('G', "Don't make it weird.", G1, q2(1.10))] }),
-    S({ time: 'sv3', over: head(1, 1), pre: .35, post: .55, init: nightSet, tick: t7, lines: [say('S', 'Best day ever.', S1, q4(0)), say('S', 'Tomorrow, the swimming pool.', S1, q4(.45))] }),
-    S({ time: 'sv4', over: head(2, 1, 1), pre: 1.45, post: 1.75, init: poolSet, tick: (w, t, i) => { w.__up = UP8(i); t8(w, t, i) }, lines: [say('JO', 'Shower first, dear.', J, { speed: 1, feel: .45, beat: 0 }), say('S', 'Of course.', S3, q3(.45))] }),
+    S({ time: 'sv3', over: head(1, 1), pre: .35, post: 1.25, init: nightSet, tick: t7, lines: [say('S', 'Best day ever.', S1, q4(0)), say('S', 'Tomorrow, the swimming pool.', S1, q4(.45))] }),
+    // day 2 (the swimming pool, Jo: "Shower first, dear.") is cut: Daniel, 27 Dec, 22:53: "The video can end with, tomorrow the swimming pool." The scene t8 stays in the code for later
+    // S({ time: 'sv4', over: head(2, 1, 1), pre: 1.45, post: 1.75, init: poolSet, tick: (w, t, i) => { w.__up = UP8(i); t8(w, t, i) }, lines: [say('JO', 'Shower first, dear.', J, { speed: 1, feel: .45, beat: 0 }), say('S', 'Of course.', S3, q3(.45))] }),
   ],
 }

@@ -149,3 +149,4 @@
 - 27 Dec, 22:06: **"Shouting and insulting is okay, with he shaped his own board."** -> words and voices of that film stay as they are, only the pictures may get better.
 - 27 Dec, 22:07: **"Can you upload now?"** -> "Surfing in my dreams" on Instagram at 22:08 instead of 23:00.
 - 27 Dec, 22:10: **"Two miles of beach worked well and 10 more minutes because it's super stereotype and relatable. Use similar things and build them in or so."** -> the measure for every idea: a habit every surfer has and never admits (the only two people on an empty beach end up on the same peak; ten more minutes that last all day). First the habit, then the exaggeration.
+- 27 Dec, 22:53: **"The video can end with, tomorrow the swimming pool. What happened with the surf pool video? We could upload that next and also build in the shark somehow."** -> Shark Vlog ends there; "Perfect Waves" (17 Dec, never posted) filmed new with the shark, one day after the Shark Vlog.

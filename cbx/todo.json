@@ -1286,5 +1286,261 @@
   "speed": 1.0,
   "feel": 0.3,
   "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "26e9491976839155",
+  "who": "T",
+  "text": "Perfect.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "quietly impressed, dry, satisfied, clear"
+ },
+ {
+  "key": "8c2952cfa4c3c759",
+  "who": "T",
+  "text": "Perfect.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "a7d9780c5fcf39bb",
+  "who": "T",
+  "text": "Perfect.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "3b0a6429a6af81d0",
+  "who": "T",
+  "text": "Perfect.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "half asleep, very bored, mumbling, quiet"
+ },
+ {
+  "key": "a6595a181c36f113",
+  "who": "G",
+  "text": "Morning.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "86e77bb2a433f78f",
+  "who": "T",
+  "text": "Morning.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "d4380a8b09adc789",
+  "who": "G",
+  "text": "What's wrong?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "508e6f6bd72b4a2b",
+  "who": "T",
+  "text": "I haven't complained for three hours.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "acf829b36c54b79c",
+  "who": "T",
+  "text": "I haven't complained for three hours.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "176dbf6ae0f75111",
+  "who": "G",
+  "text": "Do you have a fever?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "3cb907a2a44c5470",
+  "who": "T",
+  "text": "Could you make a bad one?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "7cbeea7d0bb5b9f7",
+  "who": "T",
+  "text": "Could you make a bad one?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "da7b3a6580fe7a46",
+  "who": "JO",
+  "text": "How bad, dear?",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "20d88af6fd9cbff5",
+  "who": "T",
+  "text": "Cold. Too small. With wind.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "fb95928df07499e6",
+  "who": "JO",
+  "text": "Would you like somebody in your way?",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "a34ab1a3772b5188",
+  "who": "T",
+  "text": "Yes, please.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "349485c999fc8020",
+  "who": "T",
+  "text": "Yes, please.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "secretly very happy, dry, quiet, clear"
+ },
+ {
+  "key": "6f43f1df322b918a",
+  "who": "JO",
+  "text": "And a shark?",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "aa9873329b4fb761",
+  "who": "T",
+  "text": "A real one?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "f07d7164b7238de7",
+  "who": "JO",
+  "text": "He started today.",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "a505d3f09a772082",
+  "who": "JO",
+  "text": "That's the premium package.",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "8c434bccb359dbad",
+  "who": "Z",
+  "text": "Is this the queue?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "7aba398657ab3f3f",
+  "who": "Z",
+  "text": "Are you going?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "66689c502fc252a8",
+  "who": "S",
+  "text": "Good morning. Shark here.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "6ec8c0aff317ae85",
+  "who": "T",
+  "text": "This is terrible.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "secretly very happy, dry, quiet, clear"
+ },
+ {
+  "key": "0ae7a3c005c74269",
+  "who": "T",
+  "text": "This is terrible.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "a93f0beffca8ba90",
+  "who": "JO",
+  "text": "Would you like your money back?",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "warm, brisk, cheerful, completely matter of fact, clear"
+ },
+ {
+  "key": "d0ae2f88cb72c4ae",
+  "who": "T",
+  "text": "It was horrible.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "f9b52d0a5973443e",
+  "who": "T",
+  "text": "Ten out of ten.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "96d7e5909bd7b2d7",
+  "who": "T",
+  "text": "Ten out of ten.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "secretly very happy, dry, quiet, clear"
+ },
+ {
+  "key": "b9e80ab0643cc537",
+  "who": "S",
+  "text": "He said ten.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "380237eff1d7c955",
+  "who": "S",
+  "text": "He said ten.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "gentle, polite, modest, slightly apologetic, quiet, clear"
  }
-] 
+]
