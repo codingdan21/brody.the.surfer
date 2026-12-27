@@ -255,7 +255,20 @@
   "platforms": [],
   "cta": "send",
   "tiktok": "2026-12-27",
-  "tiktok_vidiq": "7de2431f-d63f-4c48-bd07-4dfe92621294"
+  "tiktok_vidiq": "7de2431f-d63f-4c48-bd07-4dfe92621294",
+  "reposts": [
+   {
+    "request_id": "9c053a8f74dc480081fd501f5a47751b",
+    "platforms": [
+     "youtube"
+    ],
+    "at": "2026-12-27T17:00"
+   }
+  ],
+  "removed": [],
+  "seconds_by": {
+   "youtube": 77
+  }
  },
  {
   "name": "m-empty-beach",
@@ -307,6 +320,19 @@
   "removed": [],
   "seconds_by": {
    "instagram": 54.3
+  }
+ },
+ {
+  "name": "m-in-my-dreams",
+  "date": "2026-12-27",
+  "request_id": "852c1da604894090a64b3d1d2c12105d",
+  "platforms": [
+   "instagram"
+  ],
+  "seconds": 48.7,
+  "cta": "send",
+  "seconds_by": {
+   "instagram": 48.7
   }
  }
 ]
