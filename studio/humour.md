@@ -32,6 +32,10 @@ About two minutes, a new joke every five to six seconds. The mechanics:
 8. Nobody laughs, nobody explains, nobody shouts.
 A second German channel with the same trick (a craftsman in old video-game look, made by one plumber with an AI helper) has 115,000 Instagram followers; people write that they know exactly this man.
 
+**His biggest film (409,000 views, read on 27 Dec):** the customer has rented a digger himself, to save money, and it is far too small. (a) The object is wrong in the first ten seconds. (b) The boss reviews it, nobody argues with him. (c) The solution makes it worse, three times in a row with the same mistake: the digger is stuck, the car that pulls it is stuck, the next one comes with an even smaller car. (d) The ritual comes four times, each time with a new reason. (e) The big one does it in four hours, and the customer wants money back.
+
+**Proposal for Brody (27 Dec, Daniel asked "How can we make Brody more funny like bau Ronny? Or borat", waits for his yes):** Brody = the tired expert who gives everything points like a contest judge ("Two point five."), Dale = the sincere one who is thankful for it. Never both in one person: two dry men have nothing to bounce off. Brody's only blind spot is himself.
+
 ## What we take from Borat (the attitude, never the insults or a nationality)
 - Total sincerity. He is never ironic and never notices.
 - He is polite, grateful and proud of exactly the wrong thing.
