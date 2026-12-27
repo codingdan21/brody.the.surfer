@@ -35,7 +35,7 @@ const FR = [.10, 1.62, 7.3], t0 = (w, t, i) => { const [a, b] = i.L; water(w, t,
   under(w, 1) }
 const under = (w, k = 1) => { const f = w.d, q = f.root.rotation.y, c = V(k * .52 * cos(q), .92, -k * .52 * sin(q)); w.nb.position.set(f.root.position.x + c.x, f.root.position.y + c.y, f.root.position.z + c.z); w.nb.quaternion.setFromEuler(new T.Euler(0, q, 0)).multiply(new T.Quaternion().setFromEuler(new T.Euler(PI / 2 - .10, 0, 0))).multiply(new T.Quaternion().setFromEuler(new T.Euler(0, PI / 2, 0))) }
 // ================= 1: closer. The toilets, and a gull with an opinion
-const t1 = (w, t, i) => { const [a, b] = i.L; water(w, t + 5, -30, 2.2, mix(.66, .82, clamp(t / 5))); cam(w, [.35, 1.66, 5.7 - .04 * t], 1040, 34, [.0, 1.36, 0]); const L0 = a.end + .12, L1 = L0 + .38, f = w.T
+const t1 = (w, t, i) => { const [a, b] = i.L; water(w, t + 5, -30, 2.2, mix(.66, .82, clamp(t / 5))); cam(w, [.35, 1.66, 6.3 - .04 * t], 1165, 34, [.02, 1.36, 0]); const L0 = a.end + .12, L1 = L0 + .38, f = w.T
   brody(w, t, i, { K: [[-9, .02, .36], [a.start - .2, -.30, .0], [a.end + .02, .02, .36], [L1 + .05, .02, .05], [b.end + .05, .02, .36]], lid: mix(.5, .62, ramp(t, L1, L1 + .2)), over: l => ({ h: [l.h[0] + .10 * hump(t, L1 - .02, L1 + .12, .08), l.h[1], l.h[2]] }) }, hump(t, a.end, L0, .15) + hump(t, b.end, 99, .15)); gary(w, t, i, { x: .46, K: [[-9, -.20, .0], [L0, .1, -.35], [L1 + .1, -.55, -.16], [b.end + .15, -.05, .0]] })
   const top = f.head.localToWorld(V(0, .43, -.05)), k = ramp(t, L0 - .25, L1); w.gu.visible = t > L0 - .30; w.gu.position.set(mix(top.x + 1.9, top.x, k), mix(top.y + 1.2, top.y, k), mix(-.3, top.z, k)); w.gu.scale.setScalar(.92); w.gu.rotation.y = mix(-1.2, .25, k); w.gu.wings.forEach((q, n) => { q.rotation.z = (n ? 1 : -1) * (1.2 + .8 * sin(t * 26)) * (1 - ramp(t, L1, L1 + .25)) }); const pk = Math.max(0, sin((t - L1) * 13)) * hump(t, L1 + .30, L1 + .85, .1); w.gu.nod = 1.1 * pk; w.gu.talk(hump(t, b.end + .10, b.end + .55, .08)) }
 // ================= 2: "And the wave?" They turn round
@@ -48,7 +48,7 @@ const t3 = (w, t) => { const u = t + 6; w.se.material.uniforms.t.value = t; w.wv
 const RAIN = .35, t4 = (w, t, i) => { const [a, b] = i.L; w.ft.visible = false; water(w, t + 16, -14, 5.0, 1.0); cam(w, [.02, 1.62, 5.5 - .04 * t], 885, 34, [.0, 1.28, 0]); const wet = ramp(t, RAIN, RAIN + .5)
   brody(w, t, i, { x: -.38, K: [[-9, .04, .36], [RAIN + .30, .10, -.38], [a.start - .10, .05, .0], [a.end + .1, .04, .36], [b.start - .15, .06, .0], [b.end + .15, .04, .36]], lid: mix(.5, .60, wet) }, hump(t, a.end + .1, b.start - .2, .15)); gary(w, t, i, { x: .44, K: [[-9, -.05, .02], [RAIN + .25, .0, -.30], [a.start, -.45, .0], [b.end, .0, .02]] })
   // the wall of spray that comes over the edge
-  w.dr.put(n => { const T0 = RAIN + 1.7 * hs(n) - .15, s = (t - T0) / .55; if (s < 0 || s > 1) return; const x = (hs(n + 1) - .5) * 4.4, z = -1.6 + 3.4 * hs(n + 2), y = 3.6 - 3.7 * s * (.6 + .4 * s); return [x - .3 * s, Math.max(.02, y), z + .5 * s, .008 + .012 * hs(n + 3), .05 + .07 * hs(n + 4)] })
+  w.dr.put(n => { const T0 = RAIN + 1.9 * hs(n) ** 1.6 - .15, s = (t - T0) / .55; if (s < 0 || s > 1) return; const x = (hs(n + 1) - .5) * 4.4, z = -1.6 + 3.4 * hs(n + 2), y = 3.6 - 3.7 * s * (.6 + .4 * s); return [x - .3 * s, Math.max(.02, y), z + .5 * s, .010 + .014 * hs(n + 3), .07 + .10 * hs(n + 4)] })
   const q = w.wv.at(9, .52); w.d.root.visible = w.nb.visible = q.x < 22; pose(w.d, { nat: 0, x: q.x, y: 0, z: q.z, yaw: PI / 2 - .55, lL: [.24, .24, .46], lR: [-.10, .24, .40], aL: [2.4 + .3 * sin(t * 12), .45, .2, 0], aR: [.3, .95, .3, 0], h: [0, -.6, 0], lid: .1 }); stand(w.d, q.y + .14); w.nb.position.set(q.x, q.y + .08, q.z); w.nb.rotation.set(-PI / 2 + .16, PI / 2 + PI, 0, 'YXZ') }
 // ================= 5: "It was a bit high."
 const t5 = (w, t, i) => { const [a, b] = i.L; water(w, t + 5, -34, 1.5, .55); cam(w, [.12, 1.62, 6.7 - .04 * t], 885, 34, [.10, 1.26, 0]); const s = .95 * Math.min(t, .95), k = 1 - ramp(t, .70, .98), x = 1.72 - s, f = w.d; f.root.visible = true; w.nb.visible = false
@@ -66,7 +66,7 @@ export default {
   hook: '', title: 'Brody visits: Nazaré.', caption: 'The car park could be better.', comment: 'I would go again. (Dale)', tags: ['#nazare', '#bigwave', '#surfing'], tag: '',
   shots: [
     S({ pre: .35, post: .95, tick: t0, lines: [say('T', 'Parking. Two euros an hour.', D2, { speed: 1, feel: .3 }), say('Z', "I'll have a quick look.", Z2, { speed: 1, feel: .4, beat: .30 })] }),
-    S({ pre: .30, post: .70, tick: t1, lines: [say('T', 'Toilets. Closed.', D2, { speed: 1, feel: .3 }), say('T', 'Seagulls. Rude.', D2, { speed: 1, feel: .3, beat: 1.15 })] }),
+    S({ pre: .30, post: .70, tick: t1, lines: [say('T', 'Toilets. Closed.', D2, { speed: 1, feel: .3 }), say('T', 'Seagulls. Rude.', D1, { speed: 1, feel: .2, beat: 1.15 })] }),
     S({ pre: .30, post: .75, tick: t2, lines: [say('G', 'And the wave?', G1, { speed: 1, feel: .25 }), say('T', "It's blocking the view.", D2, { speed: 1, feel: .3, beat: 1.55 })] }),
     S({ min: 2.10, tick: t3 }),
     S({ pre: 1.30, post: .55, tick: t4, lines: [say('T', "And it's raining.", D2, { speed: 1, feel: .3 }), say('T', 'Three.', D2, { speed: 1, feel: .3, beat: .80 })] }),
