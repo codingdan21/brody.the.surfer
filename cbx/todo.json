@@ -446,5 +446,77 @@
   "speed": 1.0,
   "feel": 0.25,
   "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "44c8966d1166f963",
+  "who": "O",
+  "text": "It's one metre long.",
+  "speed": 0.92,
+  "feel": 0.35,
+  "act": "dry, precise, tired, polite, has said this a thousand times, clear"
+ },
+ {
+  "key": "4b62baf23b30ad39",
+  "who": "T",
+  "text": "Short game.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "1465a51c95120564",
+  "who": "T",
+  "text": "Short game.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "58269ca45a631c1d",
+  "who": "T",
+  "text": "Two golf bags.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "45bc6b705ae65e46",
+  "who": "T",
+  "text": "Two golf bags.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "a6e5ec3144287e73",
+  "who": "Z",
+  "text": "Is that your board?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "73acc7e1ab9f3c26",
+  "who": "Z",
+  "text": "Is that your board?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "fafbbce540ec1326",
+  "who": "T",
+  "text": "The front likes the window.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "358470384e4db094",
+  "who": "T",
+  "text": "The front likes the window.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
  }
 ]

@@ -1,0 +1,5 @@
+// more talk for "Flying with a surfboard" (Daniel, 27 Dec, 16:44: "might need more shots and talking in between. Sometimes there is random silence")
+const D1 = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', D2 = 'deadpan, bored, slow, monotone, like a tired critic, clear'
+const G1 = 'deadpan, bored, flat, quiet, dry, clear', Z1 = 'calm, polite, completely serious, friendly, natural, clear', Z2 = 'warm, polite, sincere, interested, natural, clear', O1 = 'dry, precise, tired, polite, has said this a thousand times, clear'
+const L = [['O', "It's one metre long.", O1, .35], ['T', 'Short game.', D2, .3], ['T', 'Short game.', D1, .2], ['T', 'Two golf bags.', D2, .3], ['T', 'Two golf bags.', D1, .2], ['Z', 'Is that your board?', Z2, .4], ['Z', 'Is that your board?', Z1, .35], ['T', 'The front likes the window.', D2, .3], ['T', 'The front likes the window.', D1, .2]]
+export default { nr: 140, hook: '', title: 'voices', caption: '', comment: '', tags: [], shots: [{ music: null, set: 'none', time: 'dawn', cam: [[0, 1, 5], [0, 1, 0], 44], tick() {}, lines: L.map(([w, s, act, feel]) => [w, s, { act, speed: 1, feel }]) }] }
