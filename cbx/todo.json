@@ -1,1 +1,138 @@
-[]
+[
+ {
+  "key": "1955895b99a24eae",
+  "who": "T",
+  "text": "Parking. Two euros an hour.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "a855d4f6969aa11a",
+  "who": "T",
+  "text": "Parking. Two euros an hour.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "97d6e4bde5f18107",
+  "who": "Z",
+  "text": "I'll have a quick look.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ },
+ {
+  "key": "7efbd86113f16531",
+  "who": "Z",
+  "text": "I'll have a quick look.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "9aa5061fb9507188",
+  "who": "T",
+  "text": "Toilets. Closed.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "926013e7151a2db6",
+  "who": "T",
+  "text": "Toilets. Closed.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "c3153f987a0722c2",
+  "who": "T",
+  "text": "Seagulls. Rude.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "c535c0d4d6f29831",
+  "who": "T",
+  "text": "Seagulls. Rude.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "547a20faac6563e6",
+  "who": "G",
+  "text": "And the wave?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "054c5aeacd2e3bcb",
+  "who": "T",
+  "text": "It's blocking the view.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "8ad49a5e8484d4f6",
+  "who": "T",
+  "text": "It's blocking the view.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "309e586e0529174a",
+  "who": "T",
+  "text": "And it's raining.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "894edea858f9cc19",
+  "who": "T",
+  "text": "And it's raining.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "5300f0cf16e454db",
+  "who": "T",
+  "text": "Three.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "fbec9a416b2f4b37",
+  "who": "T",
+  "text": "Three.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "bb5afca01ddac016",
+  "who": "Z",
+  "text": "It was a bit high.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, polite, completely serious, friendly, natural, clear"
+ },
+ {
+  "key": "92111efa1005cea3",
+  "who": "Z",
+  "text": "It was a bit high.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, polite, sincere, interested, natural, clear"
+ }
+]
