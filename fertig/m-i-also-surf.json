@@ -1,16 +1,1 @@
-{
- "name": "m-i-also-surf",
- "nr": 106,
- "title": "I also surf",
- "caption": "“What board is it?” “Blue.” 🟦 Everybody knows this guy.",
- "kind": "story",
- "comment": "What was YOUR first board? Blue counts 👇",
- "angle": "relatable",
- "hook": "He says he also surfs.",
- "tags": [
-  "#surfer",
-  "#kook",
-  "#surfhumor"
- ],
- "seconds": 42
-}
+{"name": "m-i-also-surf", "nr": 106, "title": "I also surf.", "caption": "“What board is it?” “Blue.” Everybody knows this guy.", "kind": "meme", "comment": "What was your first board? Blue counts.", "angle": "relatable", "hook": "", "tags": ["#surfer", "#kook", "#surfhumor"], "seconds": 52.8}

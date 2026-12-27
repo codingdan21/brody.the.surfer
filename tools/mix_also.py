@@ -47,10 +47,10 @@ n = int(.5 * sr); t = np.arange(n) / sr; put(BO + .46, sum(np.sin(2 * np.pi * f 
 cloth(S[4] + L[4][0]["start"] - .40, .030, -.4, .2); gull(S[4] + L[4][5]["end"] + .30, .016)
 step(S[4] + L[4][7]["end"] + .10, .05, .5); step(S[4] + L[4][7]["end"] + .36, .05, .6)
 # --- 5 the hot tub: bubbles, the music from inside the house
-n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], nrm(bp(nz(n), 90, 520) + .5 * bp(nz(n), 520, 2400)) * (.8 + .2 * np.sin(2 * np.pi * 3.1 * t)) * edge(n, .02), .030); surf(5, 6, .010)
+n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], nrm(bp(nz(n), 90, 520) + .5 * bp(nz(n), 520, 2400)) * (.8 + .2 * np.sin(2 * np.pi * 3.1 * t)) * edge(n, .02), .022); surf(5, 6, .010)
 for z in range(int((S[6] - S[5]) * 26)):
     k = int(.05 * sr); u = np.arange(k) / sr; f0 = 420 + 900 * rng.random(); put(S[5] + z / 26 + .03 * rng.random(), np.sin(2 * np.pi * (f0 * u + 5200 * u * u)) * np.exp(-u * 75), .012 + .020 * rng.random(), rng.random() * 1.2 - .6)
-song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=n / sr)[0]; m = min(song.shape[1], n); y = np.stack([lp(song[k, :m], 700, 2) for k in (0, 1)]) * edge(m, .02); i = int(S[5] * sr); x[:, i:i + m] += y * .20
+song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=n / sr)[0]; m = min(song.shape[1], n); y = np.stack([lp(song[k, :m], 700, 2) for k in (0, 1)]) * edge(m, .02); i = int(S[5] * sr); vo = np.abs(v[i:i + m]); vo = np.pad(vo, (0, m - len(vo))); kk = int(.12 * sr); lv = np.convolve(vo, np.ones(kk) / kk, 'same'); x[:, i:i + m] += y * .19 * (1 - .75 * np.clip(lv / .02, 0, 1)); b5 = L[5][1]; q0, q1 = int((S[5] + b5['start']) * sr), int((S[5] + b5['end']) * sr); x[:, q0:q1] += v[q0:q1] * .35
 splash(S[5] + L[5][0]["end"] + .35, .05, 0, .3, 300, 2200)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
