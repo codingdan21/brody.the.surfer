@@ -59,7 +59,11 @@ g0 = S[7] + L[7][1]["end"] + .12
 for z in range(4): step(g0 + z * .20, .09, .2 + .15 * z)
 n = int((S[9] - S[8]) * sr); t = np.arange(n) / sr; put(S[8], nrm(bp(nz(n), 90, 900)) * edge(n), .018)
 for z in range(9): step(S[8] + .05 + z * .15, .035 * .93 ** z, -.5 + .1 * z, .5)
-CL = S[8] + L[8][0]["end"] + .30; rings(CL, .34, .20); thud(CL + .34, .10, .1, 120.)
+# 9 the beach at night: small water, crickets, nothing else. A star falls: you hardly hear it
+n = int((S[10] - S[9]) * sr); t = np.arange(n) / sr
+for c, pan in ((0, -.7), (1, .7)): put(S[9], (nrm(bp(nz(n), 120, 800)) + .4 * nrm(bp(nz(n), 800, 4200))) * (.55 + .45 * np.sin(2 * np.pi * .27 * t + c * .7)) ** 1.4 * edge(n, .03), .020, pan)
+put(S[9], np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 27 * t) > 0) * (np.sin(2 * np.pi * 1.9 * t) > .1) * edge(n, .05), .011, .4)
+K = S[9] + L[9][2]["end"] + .95; m = int(.55 * sr); t = np.linspace(0, 1, m); put(K, nrm(bp(nz(m), 3000, 9000)) * np.sin(np.pi * t) ** 2, .010, .3)
 n = int((S[9] - S[8] - .9) * sr); t = np.arange(n) / sr; put(S[8] + .9, np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 27 * t) > 0) * (np.sin(2 * np.pi * 1.9 * t) > .1) * np.minimum(1, t / .8), .012, .4)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
