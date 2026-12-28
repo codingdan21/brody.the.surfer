@@ -13,7 +13,8 @@ This page wins over everything older in this repository. Where WRITERS-ROOM.md, 
 - **No songs in films any more** (Daniel, 28 Dec, 12:22: "Please leave out the songs, they are annoying"). MUSIC-NCS.md is only history now.
 - **New standard since 28 Dec: studio/production.md** (cameraman in the water, soft background, one big moment in slow motion, wet people, near and far voices) and "Our own style" in studio/humour.md. First film made that way: m-first-wave.
 - **Made for Instagram since 28 Dec, 14:14** (studio/style-ronny.md, second half): something goes wrong that you see in the first 2 s, no title in the film, title and one quote on the cover (tools/cover.py -> studio/covers/NAME.jpg, post.py sends it to Instagram), caption = report + question. First film: m-longer, second version, 85 s, waits for his yes.
-- **Next work:** 1. m-ironing-board: new pictures (the ironing board must be recognised at once: cloth cover, crossed legs, price tag; the wave closer and bigger), words and voices stay. 2. the-edit: better second half. 3. New films from the list "stereotype" in studio/humour.md ("Nobody goes in", "You should have been here yesterday.").
+- **28 Dec, evening:** finished in the new look and approved or ordered by Daniel: m-first-wave (29 Dec), m-i-also-surf (30 Dec), m-six-apps (1 Jan), m-airport (2 Jan), m-ironing-board (3 Jan). m-judge (31 Dec) stays as it is.
+- **Next work:** 1. the-edit: better second half. 2. New films: something that happens to every surfer in the water (studio/humour.md, "stereotype").
 
 | Who | Job | File he owns | May never |
 |---|---|---|---|

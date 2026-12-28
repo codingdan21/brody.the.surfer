@@ -140,7 +140,6 @@
   "wave-pool",
   "m-friend-sleeps",
   "the-edit",
-  "m-ironing-board",
   "shark-vlog",
   "m-nazare",
   "m-first-time",
@@ -209,6 +208,7 @@
    "2026-12-31": "m-judge",
    "2027-01-01": "m-six-apps",
    "2027-01-02": "m-airport",
+   "2027-01-03": "m-ironing-board",
    "2027-01-05": "shark-vlog"
   },
   "youtube": {
@@ -222,9 +222,10 @@
    "2027-01-02": "m-judge",
    "2027-01-03": "m-spots-short",
    "2027-01-04": "m-i-also-surf",
-   "2027-01-05": "m-friend-confident",
+   "2027-01-05": "m-ironing-board",
    "2027-01-06": "m-only-for-kids",
-   "2027-01-07": "m-airport"
+   "2027-01-07": "m-airport",
+   "2027-01-08": "m-friend-confident"
   }
  },
  "times": {
@@ -235,7 +236,8 @@
    "2027-01-01": "20:00",
    "2026-12-31": "18:00",
    "2026-12-30": "20:00",
-   "2027-01-02": "20:00"
+   "2027-01-02": "20:00",
+   "2027-01-03": "20:00"
   }
  },
  "on_hold": {
