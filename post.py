@@ -84,6 +84,11 @@ def build(ep, user, platforms):
             ("categoryId", "23"), ("defaultLanguage", "en"), ("defaultAudioLanguage", "en"), ("async_upload", "true")]
     data += [("tags[]", t) for t in yt_tags(ep)] + [("platform[]", p) for p in platforms]
     data += [("first_comment", ep["comment"])] if ep.get("comment") else []
+    pic = f"studio/covers/{ep['name']}.jpg"   # our own cover with title and quote (tools/cover.py, 28 Dec 2026). TikTok keeps the moment from the film ("cover"): a picture of our own needs a permission there that we do not have
+    if (ROOT / pic).exists():
+        url = f"https://raw.githubusercontent.com/codingdan21/brody.the.surfer/main/{pic}"
+        data += [("cover_url", url)] if "instagram" in platforms else []
+        data += [("thumbnail_url", url)] if "youtube" in platforms and CFG.get("youtube_covers") else []   # only for a channel with a confirmed phone number, otherwise YouTube refuses: off until that is known
     own = posts().get(ep["name"], {})  # studio/posts.json: own texts per platform
     for p in ("instagram", "youtube", "tiktok"):
         o = own.get(p, {})

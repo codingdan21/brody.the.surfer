@@ -21,3 +21,9 @@ Order in `over`: soft, drops, line, glass, title.
 ## Finishing (after tools/shots.py --join)
 A little glow and colour, in RGB (format=gbrp), never in YUV: there it turns the whole film pink (28 Dec, seen on the stills before sending).
 `[0:v]format=gbrp,split[a][b];[b]scale=540:-1,curves=all='0/0 0.62/0 1/1',gblur=sigma=14,scale=1080:1920,format=gbrp[g];[a][g]blend=all_mode=screen:all_opacity=0.24,scale=out_color_matrix=bt601:out_range=tv,format=yuv420p,eq=contrast=1.03:saturation=1.05[v]`, then crf 20, then `-bsf:v h264_metadata=matrix_coefficients=5:video_full_range_flag=0`.
+
+## Since 28 Dec, 14:14: made for Instagram (details: studio/style-ronny.md, second half)
+- Second 0 to 2: something goes wrong that you SEE, at most two pictures, no word. Then the short friendly question.
+- No title in the film. Title (yellow, two rows) and one line from the film (white) on the cover: tools/cover.py -> studio/covers/NAME.jpg.
+- Subtitles at y 1400. Faces fill the picture (head about 40 % of the height), and in every scene one picture that is much closer or much wider.
+- Caption: a dry report with numbers, last line a question about the viewer's own friends.

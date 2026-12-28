@@ -51,23 +51,32 @@ def saw(at, vol, pan=0.): [(lambda n: put(at + z * .19, one(bp(nz(n), 600 if z %
 def hammer(at, vol, pan=0.): tick(at, vol, 1250., pan); thud(at, vol * .8, pan, 190.)
 def clack(at, vol, pan=0.): tick(at, vol, 760., pan); thud(at, vol * .7, pan, 150.)   # fibreglass on asphalt
 def bub(at, vol, f=360.): n = int(.11 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * (f * t + 2300 * t * t)) * np.sin(np.linspace(0, np.pi, n)) ** 1.2, vol, rng.random() - .5)
-for k in (0, 1, 2, 4, 6, 7): air(k)
-gull(S[0] + 1.75, .030, .32, 1040., .6); gull(S[2] + 9.6, .026, .30, 1100., -.6); gull(S[6] + 9.2, .026, .34, 990., .6)
-# 0 he turns the board: now you see it. The hand above the board
-L0 = L[0]; TURN = S[0] + L0[2]["end"] + .16; whoosh(TURN, .28, .10, -.2, .2, 300, 2600); clack(TURN + .27, .16, .15); cloth(S[0] + L0[7]["start"] + .15, .045, .2, .3)
-# 1, 2 the zinc
-L1, L2 = L[1], L[2]; zinc(S[1] + L1[1]["end"] + .34); zinc(S[1] + L1[11]["end"] + .28, .13); zinc(S[2] + L2[1]["end"] + .24, .13); cloth(S[2] + .10, .03)
-# 3, 5 the sea
-for k in (3, 5):
+def scrape(at, d, vol, p0=0., p1=0., step_=.115):   # a new board on asphalt. Every surfer looks round
+    n = int(d * sr); t = np.arange(n) / sr; g = nrm(bp(nz(n), 700, 2300) + .8 * bp(nz(n), 2300, 6500) + .5 * bp(nz(n), 240, 520)); r = .55 + .45 * np.abs(np.sin(2 * np.pi * 2.2 * t + .4)) ** .7; c = .75 + .25 * lp(rng.normal(size=n), 60) / .05; y = g * r * np.clip(c, .3, 1.5) * np.minimum(1, t / .02) * np.minimum(1, (d - t) / .05); q = p0 + (p1 - p0) * t / d
+    i = int(at * sr); m = min(n, N - i); x[0, i:i + m] += (y * vol * np.minimum(1, 1 - q))[:m]; x[1, i:i + m] += (y * vol * np.minimum(1, 1 + q))[:m]
+for k in (0, 1, 2, 3, 5, 7, 8): air(k)
+gull(S[1] + 1.55, .030, .32, 1040., .6); gull(S[3] + 9.6, .026, .30, 1100., -.6); gull(S[7] + 9.2, .026, .34, 990., .6)
+# 0 bare feet, and behind them the board. Close, then from farther away. Two tugs
+C0 = L[0][0]["start"]; scrape(S[0], .92, .085, .3, -.1); scrape(S[0] + .92, C0 - .22 - .92, .040, .25, .15); clack(S[0] + .30, .10, .2); clack(S[0] + C0 - .20, .07, .2)
+for z in range(5): step(S[0] + .16 + z * .35, .07 if z < 2 else .035, -.2, .7)
+scrape(S[0] + C0 + .12, .22, .030, .2, .1); scrape(S[0] + C0 + .56, .18, .030, .2, .1)
+for z in range(4): cloth(S[0] + C0 + .05 + z * .34, .030, -.3, .10)   # he pats his leg
+# 1 the plane goes on, he does not look. Then he holds the board up, the hand above the board
+L0 = L[1]; [cloth(S[1] + .10 + z * .39, .030, .1, .26) for z in range(4)]; clack(S[1] + L0[5]["start"] - .10, .14, .15); cloth(S[1] + L0[9]["start"] + .15, .045, .2, .3)
+# 2, 3 the zinc. Then he takes the board for a walk
+L1, L2 = L[2], L[3]; zinc(S[2] + L1[1]["end"] + .34); zinc(S[2] + L1[11]["end"] + .28, .13); zinc(S[3] + L2[1]["end"] + .24, .13); cloth(S[3] + .10, .03)
+GO = S[3] + L2[-1]["end"] + .10; clack(GO, .10); scrape(GO, S[4] - GO, .055, 0., 0.); [step(GO + .2 + z * .41, .035, 0, .7) for z in range(4)]
+# 4, 6 the sea
+for k in (4, 6):
     lap(k, k + 1, .030)
-splash(S[3] + .02, .20, 0, .4, 240, 4200)
-for z in range(15): bub(S[5] + .38 + z * .075, .055 * (1 - z / 22), 260 + 22 * z)
-# 6 water runs out of him. He wipes it off
-for z in range(8): n = int(.05 * sr); t = np.arange(n) / sr; f0 = 900 + 700 * rng.random(); put(S[6] + .05 + z * .16 + .06 * rng.random(), np.sin(2 * np.pi * (f0 * t + 6000 * t * t)) * np.exp(-t * 60), .040, rng.random() - .5)
-WI = S[6] + L[6][4]["start"] - 1.05
+splash(S[4] + .02, .20, 0, .4, 240, 4200)
+for z in range(15): bub(S[6] + .38 + z * .075, .055 * (1 - z / 22), 260 + 22 * z)
+# 7 water runs out of him. He wipes it off
+for z in range(8): n = int(.05 * sr); t = np.arange(n) / sr; f0 = 900 + 700 * rng.random(); put(S[7] + .05 + z * .16 + .06 * rng.random(), np.sin(2 * np.pi * (f0 * t + 6000 * t * t)) * np.exp(-t * 60), .040, rng.random() - .5)
+WI = S[7] + L[7][4]["start"] - 1.05
 for z in range(3): cloth(WI + .12 + z * .20, .13, -.2 + .2 * z, .19); shuffle(WI + .14 + z * .20, .04, 0)
-# 7 one hour of work in one second
-T7 = S[7]; saw(T7 + .02, .13, -.3); hammer(T7 + .56, .20, .2); hammer(T7 + .72, .22, .25); tape(T7 + .84, .34, .12, 0); clack(T7 + 1.22, .16)
+# 8 one hour of work in one second
+T7 = S[8]; saw(T7 + .02, .13, -.3); hammer(T7 + .56, .20, .2); hammer(T7 + .72, .22, .25); tape(T7 + .84, .34, .12, 0); clack(T7 + 1.22, .16)
 x[:, -120:] *= np.linspace(1, 0, 120)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))
