@@ -10,7 +10,7 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 200
-    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4, 5] } }   # four machines share the list (27 Dec: 56 lines in one go took too long)
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] } }   # four machines share the list (27 Dec: 56 lines in one go took too long)
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }   # the newest list: lines of a run that has just finished are not made twice (27 Dec: 24 lines were lost that way)
@@ -20,7 +20,7 @@ jobs:
           python3 - <<'E'
           import json, os
           from pathlib import Path
-          t = [x for x in json.loads(Path("cbx/now.json").read_text()) if not Path(f"cbx/{x['key']}.wav").exists()][${{ matrix.part }}::6]
+          t = [x for x in json.loads(Path("cbx/now.json").read_text()) if not Path(f"cbx/{x['key']}.wav").exists()][${{ matrix.part }}::10]
           Path("cbx/todo.json").write_text(json.dumps(t, indent=1)); print(len(t), "lines"); open(os.environ["GITHUB_OUTPUT"], "a").write(f"n={len(t)}\n")
           E
       - uses: actions/setup-python@v5

@@ -1,1 +1,922 @@
-[]
+[
+ {
+  "key": "d075ba3226be3b80",
+  "who": "G",
+  "text": "The customer brought his own board.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "24607cabbbdf07dc",
+  "who": "G",
+  "text": "The customer brought his own board.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "904f189337bdee12",
+  "who": "T",
+  "text": "Where?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "603af5397a1e019b",
+  "who": "T",
+  "text": "Where?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "77494bbc4f7cfa0d",
+  "who": "G",
+  "text": "Under his arm.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "59513b3f06be2c39",
+  "who": "G",
+  "text": "Under his arm.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "b537851e367b3d69",
+  "who": "T",
+  "text": "That's a bookmark.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "ca3155bfd6e2e57f",
+  "who": "T",
+  "text": "That's a bookmark.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "bf4b23d64a5f3ed7",
+  "who": "T",
+  "text": "That's a bookmark.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "10be3703a5806a9c",
+  "who": "Z",
+  "text": "Can you make it longer?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "aae890263efaf066",
+  "who": "Z",
+  "text": "Can you make it longer?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "3db72298f3abdc90",
+  "who": "Z",
+  "text": "Can you make it longer?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "b1a20dbb49a7a010",
+  "who": "T",
+  "text": "Longer.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "e7db5d05409227f6",
+  "who": "T",
+  "text": "Longer.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "5a33eff09fb504e3",
+  "who": "T",
+  "text": "Longer.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "8430c8253f6ebc50",
+  "who": "Z",
+  "text": "It's five foot six. I'm six foot two.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "72132e1cdd9c7a97",
+  "who": "Z",
+  "text": "It's five foot six. I'm six foot two.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "c08e5ce3921a6de4",
+  "who": "Z",
+  "text": "It's five foot six. I'm six foot two.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "bcd606e254c81255",
+  "who": "Z",
+  "text": "There's eight inches missing.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "fc6841694462ece2",
+  "who": "Z",
+  "text": "There's eight inches missing.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "0aa0dd8ede8f365e",
+  "who": "Z",
+  "text": "There's eight inches missing.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "6cd3c9317bb955b7",
+  "who": "G",
+  "text": "He did the math.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "ad9ace2846c140f5",
+  "who": "G",
+  "text": "He did the math.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "4aea484e5b1fa445",
+  "who": "T",
+  "text": "How many liters?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "0ca761047afd55b5",
+  "who": "T",
+  "text": "How many liters?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "ec819de306dd2092",
+  "who": "T",
+  "text": "How many liters?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "924a406bf8233e82",
+  "who": "Z",
+  "text": "It came empty.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "eaf54fdfd2691b74",
+  "who": "Z",
+  "text": "It came empty.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "bd6a4fe41b7543e7",
+  "who": "Z",
+  "text": "It came empty.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "9218aa13eb42c2ef",
+  "who": "T",
+  "text": "That's for the liters.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "b1b73bc63c0a2d82",
+  "who": "T",
+  "text": "That's for the liters.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "1762f8dbd7951732",
+  "who": "T",
+  "text": "That's for the liters.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "e151296e168291b3",
+  "who": "Z",
+  "text": "Is he all right?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "145b50e7da9b6aef",
+  "who": "Z",
+  "text": "Is he all right?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "3691cb28ad1bebfd",
+  "who": "Z",
+  "text": "Is he all right?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "f9d3e0a385454f80",
+  "who": "G",
+  "text": "Sensitive skin.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "01b446e4c49bfde5",
+  "who": "G",
+  "text": "Sensitive skin.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "7f2e43bcc192f9ee",
+  "who": "T",
+  "text": "What do you weigh?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "ff7bfc58f09ad470",
+  "who": "T",
+  "text": "What do you weigh?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "aff2dc66241c73b1",
+  "who": "T",
+  "text": "What do you weigh?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "15a028358c0201da",
+  "who": "Z",
+  "text": "Before or after breakfast?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "333951a23211daca",
+  "who": "Z",
+  "text": "Before or after breakfast?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "35115053ae452a75",
+  "who": "Z",
+  "text": "Before or after breakfast?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "db5c7f89965eff47",
+  "who": "T",
+  "text": "After.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "842d43e8e6c9fe72",
+  "who": "T",
+  "text": "After.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "55547d1eeb596aa9",
+  "who": "T",
+  "text": "After.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "e3cd5b1ed962ffa9",
+  "who": "Z",
+  "text": "Two twenty.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "0e0edf19454c5cff",
+  "who": "Z",
+  "text": "Two twenty.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "3446e859630f6777",
+  "who": "Z",
+  "text": "Two twenty.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "cad16ec3cb207e3a",
+  "who": "T",
+  "text": "It carries one thirty.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "9d1fba4d64cdf059",
+  "who": "T",
+  "text": "It carries one thirty.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "8d348caafb83dc16",
+  "who": "T",
+  "text": "It carries one thirty.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "7ed194d94898508b",
+  "who": "Z",
+  "text": "Then I'll skip breakfast.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "257e72d6159e1181",
+  "who": "Z",
+  "text": "Then I'll skip breakfast.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "f2c2bb2bd010b6cb",
+  "who": "Z",
+  "text": "Then I'll skip breakfast.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "1feb8bb2e442d01c",
+  "who": "G",
+  "text": "And a leg.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "4536709ccc294295",
+  "who": "G",
+  "text": "And a leg.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "bf48f89c620d835c",
+  "who": "T",
+  "text": "That's for the breakfast.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "baf1d1b901f38b74",
+  "who": "T",
+  "text": "That's for the breakfast.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "bdbaf37d4a64bed4",
+  "who": "T",
+  "text": "That's for the breakfast.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "3a0304a3c4ad0e5d",
+  "who": "T",
+  "text": "Where are the fins?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "e83d4b57d2ee736a",
+  "who": "T",
+  "text": "Where are the fins?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "e7e1c2cb88dacfa2",
+  "who": "T",
+  "text": "Where are the fins?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "11e1ed31a3112c10",
+  "who": "Z",
+  "text": "I took them off. They were sharp.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "af9bb2dd26317e97",
+  "who": "Z",
+  "text": "I took them off. They were sharp.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "0eabb3e13ce458be",
+  "who": "Z",
+  "text": "I took them off. They were sharp.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "59957a0f93bde9bd",
+  "who": "T",
+  "text": "That's for the fins.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "e3926ffc0a87925d",
+  "who": "T",
+  "text": "That's for the fins.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "5a915e69d30344a8",
+  "who": "T",
+  "text": "That's for the fins.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "257eeacc9c66a709",
+  "who": "T",
+  "text": "Can you surf?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "69923eff74717a08",
+  "who": "T",
+  "text": "Can you surf?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "ccd5626cae86fea3",
+  "who": "T",
+  "text": "Can you surf?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "1c1be7def5aa56f3",
+  "who": "Z",
+  "text": "I've watched two hundred videos.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "9501d14d19462699",
+  "who": "Z",
+  "text": "I've watched two hundred videos.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "72e5e2f7b8dbdee4",
+  "who": "Z",
+  "text": "I've watched two hundred videos.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "88889162f74044c9",
+  "who": "G",
+  "text": "I've watched the moon landing.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "8094a93272efcfba",
+  "who": "G",
+  "text": "I've watched the moon landing.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "437b83c177d3d3ae",
+  "who": "Z",
+  "text": "Then you know what I mean.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "6f94b6247c87ca78",
+  "who": "Z",
+  "text": "Then you know what I mean.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "db497c4b624ae262",
+  "who": "Z",
+  "text": "Then you know what I mean.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "b8f0029dd140f082",
+  "who": "T",
+  "text": "Show me.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "752eb8c8031d1193",
+  "who": "T",
+  "text": "Show me.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "0eb9b76cafd440b9",
+  "who": "T",
+  "text": "Show me.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "92ea2e3e01b429f9",
+  "who": "Z",
+  "text": "It works!",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "c8e7befb732c4fa2",
+  "who": "Z",
+  "text": "It works!",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "b0fe6f54c7912eda",
+  "who": "Z",
+  "text": "It works!",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "650c9f07553e976e",
+  "who": "G",
+  "text": "What does?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "6a9f4e21e133da07",
+  "who": "G",
+  "text": "What does?",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "02031d51b62ffae9",
+  "who": "T",
+  "text": "Like a fridge on a popsicle stick.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "e2ad3ff4754087d6",
+  "who": "T",
+  "text": "Like a fridge on a popsicle stick.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "8c087ac8a1217d04",
+  "who": "T",
+  "text": "Like a fridge on a popsicle stick.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "ecab15d5f1e148b4",
+  "who": "T",
+  "text": "Who sold you that?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, like a police interview, quiet, clear"
+ },
+ {
+  "key": "7b8c5ffe40f910ef",
+  "who": "T",
+  "text": "Who sold you that?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "f4028bbcb2a8f73e",
+  "who": "T",
+  "text": "Who sold you that?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "84cc18afe685a18c",
+  "who": "Z",
+  "text": "A nice man. Blond. Little bun.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "43afc17e3d6666b6",
+  "who": "Z",
+  "text": "A nice man. Blond. Little bun.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "894a1f78ff9646f0",
+  "who": "Z",
+  "text": "A nice man. Blond. Little bun.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "63fc7e4375749fd3",
+  "who": "Z",
+  "text": "White stuff on his nose.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "84d19e19d10b8577",
+  "who": "Z",
+  "text": "White stuff on his nose.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "47374598b8326d22",
+  "who": "Z",
+  "text": "White stuff on his nose.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "199934c578c5614f",
+  "who": "T",
+  "text": "It's a very good board.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "b4fe4297b481eb59",
+  "who": "T",
+  "text": "It's a very good board.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "e7ea2b5af542d277",
+  "who": "T",
+  "text": "It's a very good board.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "e4a3e801b9962ad2",
+  "who": "Z",
+  "text": "So can you make it longer?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "e0a035ee4c281a49",
+  "who": "Z",
+  "text": "So can you make it longer?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "27dfb10ec0f42253",
+  "who": "Z",
+  "text": "So can you make it longer?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "7ea77aaec390897b",
+  "who": "T",
+  "text": "Fifty an inch.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "f1f45b498e04e9b4",
+  "who": "T",
+  "text": "Fifty an inch.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
+ },
+ {
+  "key": "278dfe2efc997ead",
+  "who": "T",
+  "text": "Fifty an inch.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
+ },
+ {
+  "key": "ed7ff8602491935d",
+  "who": "Z",
+  "text": "That's fair.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "5980f7735bd467b1",
+  "who": "Z",
+  "text": "That's fair.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "64c32c1d4bb90450",
+  "who": "Z",
+  "text": "That's fair.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ },
+ {
+  "key": "a1a33b9ae83e87df",
+  "who": "Z",
+  "text": "Can you make it shorter?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+ },
+ {
+  "key": "e948015395adabf5",
+  "who": "Z",
+  "text": "Can you make it shorter?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+ },
+ {
+  "key": "383bc2c42ee1b50f",
+  "who": "Z",
+  "text": "Can you make it shorter?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "proud, friendly, sincere, natural, clear"
+ }
+]
