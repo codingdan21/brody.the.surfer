@@ -156,3 +156,4 @@
 - 28 Dec, 11:34: **"Only for kids can also go out this afternoon. Don't change it."** -> 17:00 today, Instagram and TikTok, film unchanged.
 - 28 Dec, 11:35: **"Nah do we have more situations that every surfer knows? Maybe that you try to catch the first wave of a set, miss it and then end up getting destroyed because you are right in the middle of where the waves break."** -> "Talking to a surfer / Hold on" is put aside, his idea is filmed: m-first-wave. For the search of ideas: something that HAPPENS to every surfer in the water (action and pain), not something two people talk about.
 - 28 Dec, 11:38: **"Nah don't upload thinks he nailed it. Upload only for kids."** -> m-friend-confident taken back and parked, m-only-for-kids at 14:00.
+- 28 Dec, 11:38: **"Actually maybe upload nothing but the video we are producing right now."** -> everything for today is taken back (Instagram, TikTok, YouTube), only m-first-wave goes out, after his yes.

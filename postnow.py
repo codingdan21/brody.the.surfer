@@ -31,7 +31,7 @@ user, have = find_profile(); sent = []
 for p in only:
     if p not in have or route(p) != "upload-post":
         print(f"{p}: not connected here, nothing sent."); continue
-    waits = [m for m in e.get("reposts", []) if p in m["platforms"]] if p == "instagram" else [{"request_id": e["tiktok_request"]}] if e.get("tiktok_request") else []
+    waits = [m for m in e.get("reposts", []) if p in m["platforms"]] if p in ("instagram", "youtube") else [{"request_id": e["tiktok_request"]}] if e.get("tiktok_request") else []
     main = p in e.get("platforms", []) and p not in e.get("removed", [])
     if main and not (e["platforms"] == [p] and cancel(e["request_id"])):   # handed over for tonight (27 Dec 2026): cancel that one first; online or shared with another platform: hands off
         print(f"{p}: is there already, nothing sent."); continue
@@ -39,7 +39,7 @@ for p in only:
         e["cancelled"] = [*e.get("cancelled", []), e["request_id"]]
     if not all(cancel(m["request_id"]) for m in waits):
         print(f"{p}: online already or not cancelled, nothing sent."); continue
-    if p == "instagram":
+    if p in ("instagram", "youtube"):
         e["reposts"] = [m for m in e.get("reposts", []) if m not in waits]
     elif waits:
         e["tiktok_cancelled"] = e.pop("tiktok_request"); e.pop("tiktok", None)
