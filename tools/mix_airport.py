@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT)); import make
 sr = 48000; out = sys.argv[1]; film = "m-airport"; rng = np.random.default_rng(47)
 with sync_playwright() as p: ep = make.browser(p).evaluate("n=>load(n)", film)
-plan, v0 = make.plan_audio(ep); F = np.cumsum([0] + [q["frames"] for q in plan]); S = F / 30; N = int(F[-1] * sr / 30); L = [q["lines"] for q in plan]
+plan, v0 = make.plan_audio(ep); F = np.cumsum([0] + [q["frames"] for q in plan]); S = F / 30; N = int(F[-1] * sr / 30); L = [q["lines"] for q in plan]; S_, S, L = S, S[1:], L[1:]   # shot 0 is the new opening (28 Dec, 18:23); all numbers below count from the old first shot
 v = librosa.resample(np.asarray(v0, float), orig_sr=make.SR, target_sr=sr)[:N]; x = np.zeros((2, N)); x[:, :len(v)] += v
 bp = lambda y, lo, hi, o=2: sosfilt(butter(o, [lo, hi], "bandpass", fs=sr, output="sos"), y); lp = lambda y, hi, o=2: sosfilt(butter(o, hi, "lowpass", fs=sr, output="sos"), y); nz = lambda n: rng.normal(size=int(n)); nrm = lambda y: y / np.sqrt((y ** 2).mean()); one = lambda y: y / (np.abs(y).max() + 1e-9)
 def put(t, y, vol=1., pan=0.):
@@ -40,7 +40,13 @@ def mumble(at, src, vol):   # the loudspeaker: nobody has ever understood it
 def paper(at, vol, pan=0.): cloth(at, vol, pan, .13); slap(at + .10, vol * 1.6, pan)
 def wheels(at, d, vol, p0=-.6, p1=.6):   # somebody rolls a suitcase past
     n = int(d * sr); t = np.linspace(0, 1, n); y = one(bp(nz(n), 180, 1500)) * (.6 + .4 * np.sign(np.sin(2 * np.pi * 11 * d * t))) * np.sin(np.pi * t) ** 1.2; i = int(at * sr); m = min(n, N - i); q = p0 + (p1 - p0) * t; x[0, i:i + m] += (y * vol * np.minimum(1, 1 - q))[:m]; x[1, i:i + m] += (y * vol * np.minimum(1, 1 + q))[:m]
-MUM = make.cbx_key(ep["shots"][1]["lines"][2])
+MUM = make.cbx_key(ep["shots"][2]["lines"][2])
+# --- 00 the revolving door: it hums, it stops. The golfer whistles past with his clubs
+JAM, C0 = .52, 1.05; n = int(S[0] * sr); t = np.arange(n) / sr; put(0., nrm(bp(nz(n), 220, 1400)) * edge(n, .02), .012); put(0., nrm(lp(nz(n), 160)) * edge(n, .02), .010)
+n = int(JAM * sr); t = np.arange(n) / sr; put(0., (.7 * nrm(bp(nz(n), 90, 480)) + .5 * np.sin(2 * np.pi * 74 * t)) * np.minimum(1, t / .02) * (1 - .3 * t / JAM), .10, -.2); whoosh(.05, .42, .09, -.3, 200, 1500)
+thud(JAM, .85, -.15, 104.); slap(JAM, .30, -.15); n = int(.55 * sr); t = np.arange(n) / sr; put(JAM + .005, sum(np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, k in ((236, 10), (412, 13), (655, 17), (1130, 24))) * .3, .42, -.1)   # board, glass, metal
+for z in range(6): tick(JAM + .05 + z * .045, .10 * .72 ** z, 2100. - 120 * z, -.1); thud(JAM + .06 + z * .09, .10 * .6 ** z, 0, 170.)
+for z in range(5): step(C0 + .10 + z * .30, .12 - .012 * z, .45, .8); [tick(C0 + .16 + z * .30 + y_ * .035, .055 - .012 * y_, 3000. + 350 * y_, .5) for y_ in range(3)]
 # --- 0 the sign: gong, zoom, zoom, paper
 hallnoise(0, 4, .013); gong(S[0] + .02, .040); a, b, c = L[0]; whoosh(S[0] + a["start"] - .22, .30, .11); whoosh(S[0] + b["start"] - .22, .28, .11, 0, 500, 4200)
 SL = S[0] + c["start"] - .34; cloth(SL - .30, .05, -.1, .25); slap(SL, .34, -.2); thud(SL, .16, -.2, 160.); wheels(S[0] + b["end"] + .1, 2.2, .020)
@@ -86,4 +92,5 @@ n = int(.55 * sr); t = np.linspace(0, 1, n); put(F1 - .58, one(np.sin(2 * np.pi 
 thud(F1, .30, -.25, 140.); slap(F1, .16, -.2); cloth(F1 + .02, .06, -.2, .18); thud(F1 + .28, .07, -.25, 160.)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
+S = S_
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
