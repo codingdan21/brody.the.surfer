@@ -531,5 +531,22 @@
    "text": "He took the first one. 🌊",
    "comment": "It was a good sandwich. (Gary)"
   }
+ },
+ "m-longer": {
+  "cta": "send",
+  "cover": 74.0,
+  "instagram": {
+   "text": "Send this to the friend who bought the pro board. 🏄",
+   "comment": "It came empty. (Dale)"
+  },
+  "tiktok": {
+   "text": "Send this to the friend who bought the pro board. 🏄",
+   "comment": "It came empty. (Dale)"
+  },
+  "youtube": {
+   "title": "“How many liters?” “It came empty.”",
+   "text": "He bought it online. Half price. 🏄",
+   "comment": "Sensitive skin. (Gary)"
+  }
  }
 }
