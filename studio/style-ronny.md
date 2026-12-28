@@ -21,3 +21,4 @@ Watched on Instagram itself: the first seconds and pieces of six reels (his thre
 6. Length 95 to 174 s, the longest ones do not do worse. The weakest reel (179,000) is the one that answers comments: people want the story, not the channel.
 7. The three best films are pinned at the top of the profile.
 **For us, from now on:** `studio/covers/NAME.jpg` for every film (tools/cover.py: film's title in yellow, one line from the film in white; post.py sends it to Instagram by itself), no title in the film, subtitles at y 1400, first picture = something goes wrong that you SEE (then the short friendly question), caption = report + question. First film like this: m-longer. Compare with m-first-wave (28 Dec, old packaging): share of people who skip, shares, profile visits.
+- **28 Dec, 20:28, checked on Instagram:** our own cover works (m-longer shows title and faces in the grid), the caption is complete, the AI label is on.
