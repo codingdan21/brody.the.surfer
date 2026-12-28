@@ -40,15 +40,13 @@ i = int((S[4] + .03) * sr); x[0, i:i + n] += fl * .15 * (1 - t); x[1, i:i + n] +
 thud(S[4] + FLY1, .62, .3); grit(S[4] + FLY1 + .02, .55, .16, .35); cloth(S[4] + FLY1 + 1.45, .06, .5, .4); paper(S[4] + L[4][1]["start"] - .34, .10)
 for z in range(3): cloth(S[4] + L[4][2]["start"] + .05 + .19 * z, .016, .5, .10)
 grit(S[5] + .10, .30, .05); d5 = L[5][3]; cloth(S[5] + d5["start"] - .05, .06, .1, .2); slap(S[5] + d5["start"] + .16, .10, .0)
-# la playa: the riser under the end of "Hold these.", the drop on the cut, through noon, afternoon and evening, dead at the toe
-DROP = 14.775; RISE = min(.80, S[6] - (S[5] + d5["end"]) + .12); m0, m1 = S[6] - RISE, S[9] + TOE
-song = librosa.load(str(ROOT / "sounds/songs/laplaya.mp3"), sr=sr, mono=False, offset=DROP - RISE, duration=float(m1 - m0))[0]; m = song.shape[1]; e = np.ones(m); r = int(RISE * sr); e[:r] = np.linspace(.15, .9, r); e[-90:] = np.linspace(1, 0, 90)
-vo = np.abs(v[int(m0 * sr):int(m0 * sr) + m]); vo = np.pad(vo, (0, m - len(vo))); k = int(.12 * sr); lv = np.convolve(vo, np.ones(k) / k, "same"); duck = 1 - .70 * np.clip(lv / .022, 0, 1)
-i = int(m0 * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * (e * duck)[:m] * .40
+# no song any more (Daniel, 28 Dec, 12:22: "Please leave out the songs, they are annoying"). He stretches, and you hear every bit of it: rubber, back, sand
+def creak(at, d, vol, f0=210., f1=330., pan=0.): n = int(d * sr); t = np.arange(n) / sr; f = np.linspace(f0, f1, n) * (1 + .05 * np.sin(2 * np.pi * 19 * t)); ph = np.cumsum(f) / sr; y = np.sign(np.sin(2 * np.pi * ph)) * (np.mod(ph, 1) < .22); put(at, one(bp(y + .25 * nz(n), 380, 2600)) * np.sin(np.linspace(0, np.pi, n)) ** 1.3, vol, pan)
+surf(6, 10, .034)
 def crack(at, vol, pan=0.): n = int(.16 * sr); t = np.arange(n) / sr; put(at, sum(np.exp(-np.abs(t - q) * 900) * rng.normal(size=n) for q in (.02, .05, .07, .11)), vol, pan)   # his back
 BT = .3483
 for z in range(3): cloth(S[7] + (2 * z + .2) * BT, .035, .4 * (-1) ** z, .3)
-crack(S[7] + 7.2 * BT, .10); cloth(S[7] + 10 * BT, .05, 0, .35); crack(S[7] + 11.3 * BT, .16)
+[creak(S[7] + (2 * z + .10) * BT, .42, .16, 190 + 20 * z, 300 + 30 * z, .4 * (-1) ** z) for z in range(3)]; creak(S[7] + 6.2 * BT, .60, .17, 150, 260); creak(S[7] + 9.7 * BT, .70, .19, 230, 120); crack(S[7] + 7.2 * BT, .16); cloth(S[7] + 10 * BT, .05, 0, .35); crack(S[7] + 11.3 * BT, .24)
 for z in range(4): step(S[9] + .05 + z * .60, .05, -.3 + .15 * z, .8)
 splash(S[9] + TOE - .04, .16, .2, .20, 900, 5200)   # one toe. then only the sea
 splash(S[9] + TOE + .16, .05, .2, .16, 700, 3600)

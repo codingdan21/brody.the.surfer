@@ -1,6 +1,7 @@
 """Sound of Perfect Waves, second version (27 Dec 2026): python3 tools/mix_pool.py OUT.wav
 A hall with an echo, one perfect wave that always sounds the same. The same bar of Glowing (Netrum & Halvorsen, NCS, 107 bpm) starts again on every wave and gets duller each time: that is how it feels to him. In the premium package there is only weather.
 Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
+# No songs any more (Daniel, 28 Dec 2026, 12:22: "Please leave out the songs, they are annoying"): the song line below is multiplied by 0
 import sys, numpy as np, librosa
 from pathlib import Path
 from scipy.io import wavfile
@@ -50,7 +51,7 @@ SONG = 47.670
 for k, (cut, vol) in enumerate(((16000, .40), (5200, .34), (1500, .32), (420, .34))):
     d = S[k + 1] - S[k]; n = int(d * sr); r = np.random.default_rng(5); w0 = r.normal(size=n); put(S[k], nrm(bp(w0, 80, 900) + .5 * bp(w0, 900, 6500)) * edge(n, .010), .060)
     for z in range(6): splash(S[k] + .1 + z * .55, .06, -.4, .3, 500, 5200)
-    song = librosa.load(str(ROOT / "sounds/songs/glowing.mp3"), sr=sr, mono=False, offset=SONG, duration=float(d))[0]; m = min(song.shape[1], n); y = np.stack([lp(song[c, :m], cut) if cut < 15000 else song[c, :m] for c in (0, 1)]); e = np.ones(m); e[-120:] = np.linspace(1, 0, 120); vo = np.abs(v[int(S[k] * sr):int(S[k] * sr) + m]); kk = int(.12 * sr); lv = np.convolve(vo, np.ones(kk) / kk, "same"); e = e * (1 - .55 * np.clip(lv / .03, 0, 1)); i = int(S[k] * sr); x[:, i:i + m] += y * e * vol
+    song = librosa.load(str(ROOT / "sounds/songs/glowing.mp3"), sr=sr, mono=False, offset=SONG, duration=float(d))[0] * 0; m = min(song.shape[1], n); y = np.stack([lp(song[c, :m], cut) if cut < 15000 else song[c, :m] for c in (0, 1)]); e = np.ones(m); e[-120:] = np.linspace(1, 0, 120); vo = np.abs(v[int(S[k] * sr):int(S[k] * sr) + m]); kk = int(.12 * sr); lv = np.convolve(vo, np.ones(kk) / kk, "same"); e = e * (1 - .55 * np.clip(lv / .03, 0, 1)); i = int(S[k] * sr); x[:, i:i + m] += y * e * vol
 # --- 4 at the edge: drops. A hand on a wet forehead
 for z in range(int((S[5] - S[4]) / .42)): n = int(.06 * sr); t = np.arange(n) / sr; f0 = 900 + 700 * rng.random(); put(S[4] + .1 + z * .42 + .2 * rng.random(), np.sin(2 * np.pi * (f0 * t + 6000 * t * t)) * np.exp(-t * 60), .030, rng.random() - .5)
 F0 = S[4] + L[4][2]["start"] - .10; slap(F0, .10, -.1); splash(F0, .05, -.1, .12, 700, 3600)

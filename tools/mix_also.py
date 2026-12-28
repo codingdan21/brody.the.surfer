@@ -1,6 +1,7 @@
 """Sound of "I also surf", second version (27 Dec 2026): python3 tools/mix_also.py OUT.wav
 Voices, the sea, bare feet. Music belongs to his house: three beats of Down For Anything (NCS, 103 bpm, bass at 37.440 s) while we see it, dead on the cut to the van; later soft from inside, next to the hot tub.
 Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
+# No songs any more (Daniel, 28 Dec 2026, 12:22: "Please leave out the songs, they are annoying"): the song line below is multiplied by 0
 import sys, numpy as np, librosa
 from pathlib import Path
 from scipy.io import wavfile
@@ -39,7 +40,7 @@ for z in range(5): tick(S[0] + L[0][0]["end"] + .10 + z * .13, .010, 900. + 160 
 q = L[1][4]; cloth(S[1] + L[1][3]["end"] + .12, .030, .4, .2); thud(S[1] + q["start"] - .14, .07, .4, 170.); gull(S[1] + L[1][8]["end"] + .12, .014)
 cloth(S[2] + L[2][2]["start"] - .30, .045, .4, .25)
 # --- 3 the house has music. The van has a door
-CUT = S[3] + L[3][0]["start"] - .16; d = CUT - S[3]; song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=float(d))[0]; m = song.shape[1]; e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[3] * sr); x[:, i:i + m] += song * e * .36
+CUT = S[3] + L[3][0]["start"] - .16; d = CUT - S[3]; song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=float(d))[0] * 0; m = song.shape[1]; e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[3] * sr); x[:, i:i + m] += song * e * .36
 n = int((S[4] - CUT) * sr); put(CUT, nrm(bp(nz(n), 240, 700)) * edge(n, .02), .008); gull(CUT + .12, .020, .42, 1050., -.6)
 b = L[3][1]; BO = S[3] + b["end"] + .22; n = int(.42 * sr); t = np.linspace(0, 1, n); put(BO - .06, one(np.sin(2 * np.pi * np.cumsum(np.linspace(520, 860, n)) / sr) * (np.sin(2 * np.pi * 41 * np.arange(n) / sr) > .1) + .3 * one(bp(nz(n), 900, 3500))) * np.sin(np.pi * t) ** .8, .050, 0)   # the hinge
 n = int(.5 * sr); t = np.arange(n) / sr; put(BO + .46, sum(np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, k in ((183, 9), (311, 12), (467, 15), (742, 20), (1190, 26))) * .3, .34); thud(BO + .46, .55, 0, 96.); grit(BO + .47, .4, .10); slap(BO + .46, .25); thud(BO + .72, .14, 0, 130.); tick(BO + .92, .05, 1600., .3)
@@ -50,7 +51,7 @@ step(S[4] + L[4][7]["end"] + .10, .05, .5); step(S[4] + L[4][7]["end"] + .36, .0
 n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], nrm(bp(nz(n), 90, 520) + .5 * bp(nz(n), 520, 2400)) * (.8 + .2 * np.sin(2 * np.pi * 3.1 * t)) * edge(n, .02), .022); surf(5, 6, .010)
 for z in range(int((S[6] - S[5]) * 26)):
     k = int(.05 * sr); u = np.arange(k) / sr; f0 = 420 + 900 * rng.random(); put(S[5] + z / 26 + .03 * rng.random(), np.sin(2 * np.pi * (f0 * u + 5200 * u * u)) * np.exp(-u * 75), .012 + .020 * rng.random(), rng.random() * 1.2 - .6)
-song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=n / sr)[0]; m = min(song.shape[1], n); y = np.stack([lp(song[k, :m], 700, 2) for k in (0, 1)]) * edge(m, .02); i = int(S[5] * sr); vo = np.abs(v[i:i + m]); vo = np.pad(vo, (0, m - len(vo))); kk = int(.12 * sr); lv = np.convolve(vo, np.ones(kk) / kk, 'same'); x[:, i:i + m] += y * .19 * (1 - .75 * np.clip(lv / .02, 0, 1)); b5 = L[5][1]; q0, q1 = int((S[5] + b5['start']) * sr), int((S[5] + b5['end']) * sr); x[:, q0:q1] += v[q0:q1] * .35
+song = librosa.load(str(ROOT / "sounds/songs/downforanything.mp3"), sr=sr, mono=False, offset=37.440, duration=n / sr)[0] * 0; m = min(song.shape[1], n); y = np.stack([lp(song[k, :m], 700, 2) for k in (0, 1)]) * edge(m, .02); i = int(S[5] * sr); vo = np.abs(v[i:i + m]); vo = np.pad(vo, (0, m - len(vo))); kk = int(.12 * sr); lv = np.convolve(vo, np.ones(kk) / kk, 'same'); x[:, i:i + m] += y * .19 * (1 - .75 * np.clip(lv / .02, 0, 1)); b5 = L[5][1]; q0, q1 = int((S[5] + b5['start']) * sr), int((S[5] + b5['end']) * sr); x[:, q0:q1] += v[q0:q1] * .35
 splash(S[5] + L[5][0]["end"] + .35, .05, 0, .3, 300, 2200)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))

@@ -40,8 +40,9 @@ a, b = L[1]; D = a["end"] - a["start"]
 for q in [a["start"] + D * z for z in (.02, .31, .57, .87)] + [b["start"] + .10]: tick(S[1] + q + .03, .14, 1500.); thud(S[1] + q + .03, .05, 0, 170.)
 rings(S[2] + .20, .44, .13); n = int(1.6 * sr); t = np.arange(n) / sr; put(S[2] + .35, nrm(bp(nz(n), 120, 2600)) * np.minimum(1, t / .3) * np.exp(-np.maximum(0, t - .5) * 2.4), .035)
 # the coast road
-DROP = 44.32; n = int((S[5] - S[4]) * sr); t = np.arange(n) / sr; song = librosa.load(str(ROOT / "sounds/songs/laplaya.mp3"), sr=sr, mono=False, offset=DROP, duration=n / sr)[0]; m = min(song.shape[1], n); e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[4] * sr); x[:, i:i + m] += song[:, :m] * e * .30
-put(S[4], (np.sin(2 * np.pi * 46 * t) + .6 * np.sin(2 * np.pi * 92 * t + .4) + .3 * bp(nz(n), 60, 260) / .1) * edge(n, .01), .035); put(S[4], nrm(bp(nz(n), 160, 3200)) * edge(n, .01), .030)
+n = int((S[5] - S[4]) * sr); t = np.arange(n) / sr   # no song any more (Daniel, 28 Dec): the old engine, and behind it the best waves of the year
+[put(S[4], (nrm(bp(nz(n), 60, 700)) + .5 * nrm(bp(nz(n), 700, 5200))) * (.75 + .25 * np.sin(2 * np.pi * .5 * t + c)) * edge(n, .01), .060, pan) for c, pan in ((0, -.6), (2, .6))]
+put(S[4], (np.sin(2 * np.pi * 46 * t) + .6 * np.sin(2 * np.pi * 92 * t + .4) + .3 * bp(nz(n), 60, 260) / .1) * edge(n, .01), .075); put(S[4], nrm(bp(nz(n), 160, 3200)) * edge(n, .01), .030)
 # the lake: nothing at all. And a duck
 n = int((S[6] - S[5]) * sr); t = np.arange(n) / sr; put(S[5], nrm(bp(nz(n), 300, 1200)) * (.4 + .35 * np.sin(2 * np.pi * .19 * t)) * edge(n), .006)
 def quack(at, vol, f0=300.):

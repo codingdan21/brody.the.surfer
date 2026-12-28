@@ -1,6 +1,7 @@
 """Sound of "Brody visits: Nazaré" (27 Dec 2026): python3 tools/mix_nazare.py OUT.wav
 Wind, a pencil, a gull, and a wave that gets louder while nobody talks about it. 13 scenes since the long version (27 Dec, 16:40: "more than a minute long"): 0 car park 1 toilets 2 stairs 3 the heavy board 4 the vest 5 the jet ski 6 the breath 7 out at sea 8 "And the wave?" 9 the ride 10 "Hello!" 11 rain and fish 12 the score. One burst of music, only next to Dale on the wave: Mortals Funk Remix (LXNGVX, Warriyo, NCS, 115 bpm), drop at 35.295 s; dead when we are back on the cliff.
 Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
+# No songs any more (Daniel, 28 Dec 2026, 12:22: "Please leave out the songs, they are annoying"): the song line below is multiplied by 0
 import sys, numpy as np, librosa
 from pathlib import Path
 from scipy.io import wavfile
@@ -76,7 +77,7 @@ for z in range(6): splash(S[7] + .2 + z * .62, .020, .2 * (-1) ** z, .22, 500, 2
 gull(S[7] + 1.35, .012, .4, 1150., .7)
 n = int(.30 * sr); t = np.arange(n) / sr; put(TUG - .02, np.sin(2 * np.pi * (150 * t + 260 * t * t)) * np.exp(-t * 11), .30, .3); slap(TUG, .26, .2); splash(TUG + .02, .20, .3, .40, 400, 5200); motor(TUG - .30, S[8] - TUG + .28, .030, 50., 95., .6)
 # --- 8 "And the wave?" is only talk. 9 next to Dale: the drop on the cut, and the whole wave (eight beats, the second angle comes on the fifth)
-n = int((S[10] - S[9]) * sr); song = librosa.load(str(ROOT / "sounds/songs/mortalsfunk.mp3"), sr=sr, mono=False, offset=35.285, duration=n / sr)[0]; m = min(song.shape[1], n); e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[9] * sr); x[:, i:i + m] += song[:, :m] * e * .34; put(S[9], (nrm(bp(nz(n), 60, 500)) + .5 * nrm(bp(nz(n), 500, 5200))) * edge(n, .006), .050)
+n = int((S[10] - S[9]) * sr); song = librosa.load(str(ROOT / "sounds/songs/mortalsfunk.mp3"), sr=sr, mono=False, offset=35.285, duration=n / sr)[0] * 0; m = min(song.shape[1], n); e = np.ones(m); e[-90:] = np.linspace(1, 0, 90); i = int(S[9] * sr); x[:, i:i + m] += song[:, :m] * e * .34; put(S[9], (nrm(bp(nz(n), 60, 500)) + .5 * nrm(bp(nz(n), 500, 5200))) * edge(n, .006), .050)
 # --- 10 he rides past; they hear something; the radio asks too
 for z in range(2): gull(S[10] + L[10][2]["end"] + .08 + z * .30, .018, .26, 1200., .7)
 pencil(S[10] + .1, .7, .028); q = L[10][3]; i0, i1 = int((S[10] + q["start"] - .02) * sr), int((S[10] + q["end"] + .06) * sr); y = one(bp(x[0, i0:i1] * 0 + v[i0:i1], 480, 2700, 3)); y = np.tanh(y * 2.4) * .8; keep = v[i0:i1]; x[:, i0:i1] += (y * np.abs(keep).max() * .62 - keep) * edge(i1 - i0, .012)

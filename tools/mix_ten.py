@@ -1,6 +1,7 @@
 """Sound of "Let's give it ten minutes" (26 Dec 2026): python3 tools/mix_ten.py OUT.wav
 Voices, the sea, small honest noises. One burst of music, only next to Jo on her wave: Glowing (Netrum & Halvorsen, NCS, 107), "Now look at you just killing it". It is cut off dead when we are back at the railing.
 Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
+# No songs any more (Daniel, 28 Dec 2026, 12:22: "Please leave out the songs, they are annoying"): the song line below is multiplied by 0
 import sys, numpy as np, librosa
 from pathlib import Path
 from scipy.io import wavfile
@@ -38,7 +39,7 @@ for z in range(int((S[9] - S[8]) / .45)): splash(S[8] + .08 + z * .449, .12, .35
 k = [L[8][0], L[8][1]]; i0, i1 = int((S[8] + k[0]["start"] - .05) * sr), int((S[8] + k[1]["end"] + .15) * sr); y = v[i0:i1]; x[:, i0:i1] += -y + .92 * (.72 * y + .28 * bp(y, 300, 3200))   # a little further away, still clear
 # Jo on her wave, and later old Walt on his longboard: for one bar each it is a surf film. The same bar both times, that is the joke
 def film_bar(k, frm):
-    song = librosa.load(str(ROOT / "sounds/songs/glowing.mp3"), sr=sr, mono=False, offset=frm, duration=float(S[k + 1] - S[k]))[0]; m = song.shape[1]; e = np.ones(m); e[:240] = np.linspace(0, 1, 240); e[-200:] = np.linspace(1, 0, 200); i = int(S[k] * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * e[:m] * .50
+    song = librosa.load(str(ROOT / "sounds/songs/glowing.mp3"), sr=sr, mono=False, offset=frm, duration=float(S[k + 1] - S[k]))[0] * 0; m = song.shape[1]; e = np.ones(m); e[:240] = np.linspace(0, 1, 240); e[-200:] = np.linspace(1, 0, 200); i = int(S[k] * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * e[:m] * .50
     n = int((S[k + 1] - S[k]) * sr); put(S[k], nrm(bp(nz(n), 160, 3000)) * edge(n, .004), .028)
 film_bar(10, 47.670); film_bar(12, 47.670)   # the same line for both: "Now look at you, just killing it"
 for a, d in ((S[9] + .1, 2.0), (S[11] + .55, 2.2)):                                   # far behind them a wave breaks, nobody hears it
@@ -55,6 +56,7 @@ snore(S[14] + .10, .07); snore(S[15] + .06, .36); snore(S[15] + 1.02, .13, False
 quack(S[14] + .62, .13); quack(S[15] + 1.22, .34); quack(S[15] + 1.44, .26, 285.)
 for z in range(3): step(S[16] + .02 + z * .20, .10, .5, .8)
 for z in range(6): splash(S[16] + .5 + .37 * z + .1 * rng.random(), .018, .5, .06, 1500, 6000)   # she drips
+for k in (5, 10, 12, 15, 18): surf(k, k + 1, .040)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
