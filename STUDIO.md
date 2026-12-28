@@ -12,6 +12,7 @@ This page wins over everything older in this repository. Where WRITERS-ROOM.md, 
 - **vidIQ credits:** 0 on 28 Dec after one paid search, then 20 free ones claimed. The monthly ones come back on 23 Jan. Agents ask the studio head before they spend any below 20.
 - **No songs in films any more** (Daniel, 28 Dec, 12:22: "Please leave out the songs, they are annoying"). MUSIC-NCS.md is only history now.
 - **New standard since 28 Dec: studio/production.md** (cameraman in the water, soft background, one big moment in slow motion, wet people, near and far voices) and "Our own style" in studio/humour.md. First film made that way: m-first-wave.
+- **Made for Instagram since 28 Dec, 14:14** (studio/style-ronny.md, second half): something goes wrong that you see in the first 2 s, no title in the film, title and one quote on the cover (tools/cover.py -> studio/covers/NAME.jpg, post.py sends it to Instagram), caption = report + question. First film: m-longer, second version, 85 s, waits for his yes.
 - **Next work:** 1. m-ironing-board: new pictures (the ironing board must be recognised at once: cloth cover, crossed legs, price tag; the wave closer and bigger), words and voices stay. 2. the-edit: better second half. 3. New films from the list "stereotype" in studio/humour.md ("Nobody goes in", "You should have been here yesterday.").
 
 | Who | Job | File he owns | May never |

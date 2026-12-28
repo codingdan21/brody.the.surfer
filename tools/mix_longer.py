@@ -57,7 +57,7 @@ def scrape(at, d, vol, p0=0., p1=0., step_=.115):   # a new board on asphalt. Ev
 for k in (0, 1, 2, 3, 5, 7, 8): air(k)
 gull(S[1] + 1.55, .030, .32, 1040., .6); gull(S[3] + 9.6, .026, .30, 1100., -.6); gull(S[7] + 9.2, .026, .34, 990., .6)
 # 0 bare feet, and behind them the board. Close, then from farther away. Two tugs
-C0 = L[0][0]["start"]; scrape(S[0], .92, .085, .3, -.1); scrape(S[0] + .92, C0 - .22 - .92, .040, .25, .15); clack(S[0] + .30, .10, .2); clack(S[0] + C0 - .20, .07, .2)
+C0 = L[0][0]["start"]; scrape(S[0], .92, .070, .3, -.1); scrape(S[0] + .92, C0 - .22 - .92, .040, .25, .15); clack(S[0] + .30, .10, .2); clack(S[0] + C0 - .20, .07, .2)
 for z in range(5): step(S[0] + .16 + z * .35, .07 if z < 2 else .035, -.2, .7)
 scrape(S[0] + C0 + .12, .22, .030, .2, .1); scrape(S[0] + C0 + .56, .18, .030, .2, .1)
 for z in range(4): cloth(S[0] + C0 + .05 + z * .34, .030, -.3, .10)   # he pats his leg
