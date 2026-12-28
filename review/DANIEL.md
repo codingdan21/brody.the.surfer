@@ -159,3 +159,5 @@
 - 28 Dec, 11:38: **"Actually maybe upload nothing but the video we are producing right now."** -> everything for today is taken back (Instagram, TikTok, YouTube), only m-first-wave goes out, after his yes.
 - 28 Dec, 11:40: **"Also make our humor and story telling style more unique."** -> studio/humour.md, "Our own style": the sea has manners; small talk in front, disaster behind; the end is the beginning with one thing changed.
 - 28 Dec, 11:49: **"With the wave having manners, idk. Think about how we can get our videos on the next level. Analyze our last, and come up with better production."** -> the waiting wave is out. Production plan: studio/production.md.
+- 28 Dec, 12:22: **"Please leave out the songs, they are annoying."** -> no songs in any new film. Sound = the place, the things, the voices. m-first-wave is without a song. This replaces everything older about NCS songs.
+- 28 Dec, 12:22: **"New look is great."** (m-first-wave: camera in the water, soft background, big moment in slow motion) -> standard for every film, studio/production.md.

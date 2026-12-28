@@ -14,7 +14,8 @@ More movement and more cuts do not hold people (three films, a hint, no proof). 
 3. **We cut away from the big moment.** One big moment per film, in slow motion, fully shown, about 2 seconds.
 4. **Nobody got wet.** `wetSkin()`, `rings()` on the water, wet hair (`mane` in m-first-wave), dripping.
 5. **All voices equally close.** `far()` in tools/mix_first.py = somebody calls from ten metres away. Two places = two sounds; under water nearly nothing.
-6. `glass()` = darker corners and light from one side, on every shot.
+6. **No songs** (Daniel, 28 Dec: "they are annoying"). You hear the place: far beach, small water under the boards, a gull, and then the wave.
+7. `glass()` = darker corners and light from one side, on every shot.
 Order in `over`: soft, drops, line, glass, title.
 
 ## Finishing (after tools/shots.py --join)
