@@ -1,58 +1,98 @@
 [
  {
-  "key": "7adbbd437a2b6129",
-  "who": "Z",
-  "text": "Sandwich?",
-  "speed": 0.93,
+  "key": "1696bdd1f9d13cc7",
+  "who": "T",
+  "text": "Made it.",
+  "speed": 1.0,
   "feel": 0.3,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+  "act": "out of breath, exhausted, dry, quiet, clear"
  },
  {
-  "key": "7e23c525debb747f",
+  "key": "3ab901b7751b1742",
+  "who": "T",
+  "text": "Made it.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "213c9f469190242e",
+  "who": "T",
+  "text": "Made it.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "exhausted, relieved, dry, quiet, clear"
+ },
+ {
+  "key": "b4739e82ed5a425a",
   "who": "Z",
-  "text": "Sandwich?",
+  "text": "He forgot his sandwich.",
   "speed": 0.93,
-  "feel": 0.35,
-  "act": "calm, kind, sincere, honestly interested, clear"
+  "feel": 0.45,
+  "act": "calm, kind, sincere, honestly a little worried about him, clear"
  },
  {
-  "key": "c85093ca18e4c795",
-  "who": "G",
-  "text": "Thank you.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "c0bbc6630552f1c7",
-  "who": "G",
-  "text": "Thank you.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "d03cc87110446ed1",
-  "who": "G",
-  "text": "What is it?",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "36019322650d5377",
+  "key": "c7244651847e1c9a",
   "who": "Z",
-  "text": "Cheese.",
+  "text": "He forgot his sandwich.",
   "speed": 0.93,
   "feel": 0.4,
   "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
  },
  {
-  "key": "6e162bcfbf411261",
+  "key": "30bf456af01b59f8",
+  "who": "T",
+  "text": "That was seven.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "out of breath, exhausted, dry, quiet, clear"
+ },
+ {
+  "key": "75e95106754535da",
+  "who": "T",
+  "text": "That was seven.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "550db99c60610426",
+  "who": "T",
+  "text": "That was seven.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "ab3958d25f88274a",
+  "who": "G",
+  "text": "Sometimes eight.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "262b25aa599a55d7",
+  "who": "G",
+  "text": "Sometimes eight.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "fb2d58c23ef57597",
   "who": "Z",
-  "text": "Cheese.",
+  "text": "Your sandwich!",
   "speed": 0.93,
   "feel": 0.35,
-  "act": "calm, kind, sincere, honestly interested, clear"
+  "act": "delighted, warm, friendly, calling to a neighbour, clear"
+ },
+ {
+  "key": "a8ae44cead43fe40",
+  "who": "Z",
+  "text": "Your sandwich!",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
  }
 ]
