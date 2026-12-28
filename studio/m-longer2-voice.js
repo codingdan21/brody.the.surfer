@@ -1,0 +1,8 @@
+// new opening for "Can you make it longer?" (28 Dec 2026, Daniel, 14:14: "Watch Instagram bau Ronny videos. Instagram is different to YouTube"): the disaster first, then the first word. He walks the board on the leash like a dog
+const D1 = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', D2 = 'deadpan, tired craftsman who has seen everything, slow, monotone, clear', DQ = 'dry, short question, like a police interview, quiet, clear', D3 = 'dry, tired, slightly annoyed, natural, talking to a customer, clear'
+const G1 = 'bone dry, flat, no emotion at all, matter of fact, clear', G2 = 'dry, calm, completely serious, like a man reading out a timetable, every word easy to understand'
+const S1 = 'warm, happy, very polite, sincere, talking to a craftsman, natural, clear', S2 = 'proud, friendly, sincere, natural, clear', S3 = 'calm, kind, matter of fact, sincere, explaining something simple, clear', S4 = 'friendly, warm, calling a small dog, natural, clear'
+const l = (v, s, act, feel) => [v, s, { act, speed: 1, feel }], T = s => [[D1, .2], [D2, .3], [D3, .3]].map(([x, f]) => l('T', s, x, f)), G = s => [[G1, .15], [G2, .15], [G1, .25]].map(([x, f]) => l('G', s, x, f)), Z = (s, a = [[S4, .4], [S1, .4], [S3, .35]]) => a.map(([x, f]) => l('Z', s, x, f))
+export default { nr: 149, hook: '', title: 'voices', caption: '', comment: '', tags: [], shots: [{ music: null, set: 'none', time: 'dawn', cam: [[0, 1, 5], [0, 1, 0], 44], tick() {}, lines: [
+  ...Z('Come on, boy.'), ...G('On the leash.'), ...Z('Stay.'), ...T("That's a chihuahua."), ...G('He wants a dachshund.'), ...G('He wants a wiener dog.'), ...T('He wants a wiener dog.'), ...Z("He's a good boy."),
+] }] }
