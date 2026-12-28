@@ -4,7 +4,7 @@ on:
     inputs:
       film: { description: "Name of the film. If it waits for tonight, the waiting posts are cancelled first (Instagram and TikTok)", type: string, required: true }
       platforms: { description: "Where: instagram, tiktok or both with a comma (empty = both)", type: string, default: "" }
-      at: { description: "Time today, HH:MM Berlin (empty = right now)", type: string, default: "" }
+      at: { description: "Time today, HH:MM Berlin (empty = right now, cancel = only take it back)", type: string, default: "" }
 permissions: { contents: write }
 concurrency: studio
 jobs:
