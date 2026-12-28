@@ -1,7 +1,7 @@
 # How the films are doing (28 Dec 2026)
 
-**instagram**: followers 6, views 49394.0, reach 33142.0, shares 52.0, saves 19.0  
-**youtube**: followers 13, reach 0, shares 0, saves 0, average_view_duration_seconds 11  
+**instagram**: followers 6, views 49564.0, reach 33255.0, shares 52.0, saves 19.0  
+**youtube**: followers 12, reach 0, shares 0, saves 0, average_view_duration_seconds 11  
 **tiktok**: followers 0, reach 635, shares 0  
 
 | Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched | Plays per person |
@@ -10,22 +10,22 @@
 | ransom | story | 59 s | 2026-12-16 | instagram | 2030 | 2027 | 38 | 0 | 0 | 2 | 0.0 | 26.3 | 26 s (44 %) | 1.37 |
 | shark | story | 49 s | 2026-12-17 | youtube | 1392 | 1391 | 9 | 1 | 0 |  | 0.0 |  | 21 s (43 %) |  |
 | shark | story | 49 s | 2026-12-17 | instagram | 1988 | 1980 | 41 | 1 | 2 | 0 | 1.0 | 23.6 | 23 s (48 %) | 1.41 |
-| m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3261 | 3222 | 38 | 1 | 2 | 0 | 0.6 | 26.8 | 11 s (92 %) | 1.76 |
+| m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3263 | 3222 | 38 | 1 | 2 | 0 | 0.6 | 26.8 | 11 s (92 %) | 1.75 |
 | m-other-beach | meme | 12 s | 2026-12-18 | youtube | 1920 | 1919 | 4 | 1 | 0 |  | 0.0 |  | 23 s (192 %) |  |
-| secret-spot | story | 44 s | 2026-12-18 | instagram | 1902 | 1895 | 30 | 1 | 0 | 0 | 0.0 | 25.8 | 20 s (45 %) | 1.38 |
+| secret-spot | story | 44 s | 2026-12-18 | instagram | 1903 | 1895 | 30 | 1 | 0 | 0 | 0.0 | 25.8 | 20 s (45 %) | 1.38 |
 | secret-spot | story | 44 s | 2026-12-18 | youtube | 1363 | 1363 | 5 | 1 | 0 |  | 0.0 |  | 24 s (55 %) |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | instagram |  |  |  |  |  |  |  |  |  |  |
-| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1282 | 1253 | 11 | 1 | 2 | 1 | 1.6 | 33.4 | 10 s (94 %) | 1.58 |
+| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1285 | 1253 | 11 | 1 | 2 | 1 | 1.6 | 33.4 | 10 s (94 %) | 1.57 |
 | m-what-surfers-think | meme | 11 s | 2026-12-19 | youtube | 1264 | 1256 | 6 | 1 | 0 |  | 0.0 |  | 12 s (109 %) |  |
 | the-influencer | story | 35 s | 2026-12-19 | instagram | 254 | 252 | 1 | 1 | 0 | 0 | 0.0 | 31.2 | 12 s (33 %) | 1.26 |
 | the-influencer | story | 35 s | 2026-12-19 | youtube | 1220 | 1220 | 2 | 1 | 0 |  | 0.0 |  | 15 s (43 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | youtube | 1318 | 1318 | 3 | 1 | 0 |  | 0.0 |  | 16 s (70 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3668 | 3662 | 42 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (68 %) | 1.67 |
-| m-spots | story | 19 s | 2026-12-20 | instagram | 9589 | 9559 | 200 | 4 | 9 | 7 | 0.9 | 19.8 | 16 s (86 %) | 1.62 |
+| m-spots | story | 19 s | 2026-12-20 | instagram | 9599 | 9559 | 200 | 4 | 9 | 7 | 0.9 | 19.8 | 16 s (86 %) | 1.62 |
 | m-spots | story | 19 s | 2026-12-20 | youtube | 1354 | 1354 | 8 | 1 | 0 |  | 0.0 |  | 13 s (68 %) |  |
 | m-spots | story | 19 s | 2026-12-20 | tiktok | 258 | 258 | 2 | 1 | 0 |  | 0.0 |  | 7 s (35 %) | 1.00 |
-| m-this-big | meme | 23 s | 2026-12-21 | instagram | 2025 | 2025 | 37 | 1 | 6 | 1 | 3.0 | 23.8 | 12 s (54 %) | 1.30 |
+| m-this-big | meme | 23 s | 2026-12-21 | instagram | 2026 | 2025 | 37 | 1 | 6 | 1 | 3.0 | 23.8 | 12 s (54 %) | 1.31 |
 | m-this-big | meme | 23 s | 2026-12-21 | youtube | 1235 | 1235 | 5 | 1 | 0 |  | 0.0 |  | 13 s (57 %) |  |
 | m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2707 | 2707 | 40 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
 | m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1300 | 1300 | 9 | 1 | 0 |  | 0.0 |  | 19 s (50 %) |  |
@@ -43,13 +43,13 @@
 | m-parents | story | 69 s | 2026-12-25 | youtube | 480 |  | 8 | 1 | 0 |  | 0.0 |  | 32 s (46 %) |  |
 | m-gary-edit | meme | 26 s | 2026-12-25 | instagram | 319 |  | 6 | 1 | 0 | 0 | 0.0 | 29.9 | 8 s (30 %) | 1.11 |
 | m-gary-edit | meme | 26 s | 2026-12-25 | tiktok | 73 |  | 6 | 1 | 0 |  | 0.0 |  | 4 s (17 %) | 1.01 |
-| m-school-day | meme | 77 s | 2026-12-27 | youtube | 300 |  | 3 | 1 | 0 |  | 0.0 |  |  |  |
-| m-empty-beach | meme | 56 s | 2026-12-25 | instagram | 5814 |  | 88 | 1 | 11 | 3 | 1.9 | 19.6 | 30 s (54 %) | 1.57 |
-| m-empty-beach | meme | 56 s | 2026-12-26 | youtube | 1125 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
+| m-school-day | meme | 77 s | 2026-12-27 | youtube | 404 |  | 3 | 1 | 0 |  | 0.0 |  |  |  |
+| m-empty-beach | meme | 56 s | 2026-12-25 | instagram | 5825 |  | 88 | 1 | 11 | 3 | 1.9 | 19.6 | 30 s (54 %) | 1.57 |
+| m-empty-beach | meme | 56 s | 2026-12-26 | youtube | 1219 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
 | m-empty-beach | meme | 56 s | 2026-12-25 | tiktok | 73 |  | 4 | 1 | 0 |  | 0.0 |  | 19 s (34 %) | 1.06 |
-| m-ten-minutes | meme | 54.3 s | 2026-12-26 | instagram | 4206 |  | 69 | 1 | 11 | 1 | 2.6 | 19.0 | 33 s (61 %) | 1.49 |
+| m-ten-minutes | meme | 54.3 s | 2026-12-26 | instagram | 4284 |  | 72 | 1 | 11 | 1 | 2.6 | 19.2 | 33 s (61 %) | 1.49 |
 | m-ten-minutes | meme | 54.3 s | 2026-12-26 | tiktok | 82 |  | 3 | 1 | 0 |  | 0.0 |  | 15 s (28 %) | 1.05 |
-| m-in-my-dreams | meme | 48.7 s | 2026-12-27 | instagram | 2147 |  | 46 | 1 | 5 | 1 | 2.3 | 34.5 | 20 s (41 %) | 1.29 |
+| m-in-my-dreams | meme | 48.7 s | 2026-12-27 | instagram | 2217 |  | 51 | 1 | 5 | 1 | 2.3 | 34.3 | 20 s (41 %) | 1.29 |
 
 Plays per person above 1 = people watch it again or let it loop.
 
