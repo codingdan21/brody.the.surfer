@@ -1,74 +1,98 @@
 [
  {
-  "key": "002fff232ba7cee8",
+  "key": "56e77b6f83234331",
+  "who": "G",
+  "text": "It's dark.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "deadpan, bored, flat, quiet, dry, clear"
+ },
+ {
+  "key": "c6d39a402355e8c9",
+  "who": "G",
+  "text": "It's dark.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "15819de363db0b34",
+  "who": "T",
+  "text": "Four stars.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "702001dc3af39e45",
+  "who": "T",
+  "text": "Four stars.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "26850082116c7dbe",
+  "who": "T",
+  "text": "Still four stars.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "8d635585eec0299b",
+  "who": "T",
+  "text": "Still four stars.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "48e4faeeb4de4ae5",
   "who": "Z",
-  "text": "Low battery.",
+  "text": "Mine has more.",
   "speed": 0.93,
   "feel": 0.35,
-  "act": "calm, kind, sincere, a little worried, matter of fact, clear"
+  "act": "calm, polite, completely serious, friendly, natural, clear"
  },
  {
-  "key": "dc229bf71c6adda5",
+  "key": "88088da73704aa77",
   "who": "Z",
-  "text": "Low battery.",
+  "text": "Mine has more.",
   "speed": 0.93,
   "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+  "act": "proud, sincere, friendly, clear"
  },
  {
-  "key": "083f71285941a12b",
+  "key": "13dcc3e0cbdcbfdb",
   "who": "Z",
-  "text": "Low battery.",
+  "text": "Mine has more.",
   "speed": 0.93,
-  "feel": 0.3,
-  "act": "calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear"
+  "feel": 0.4,
+  "act": "amazed, quiet, warm, sincere, looking up at the night sky, clear"
  },
  {
-  "key": "b47ec0dc4d6cda94",
+  "key": "106330fa76941abe",
   "who": "Z",
-  "text": "Mine's low on battery.",
+  "text": "Mine has more stars now.",
   "speed": 0.93,
   "feel": 0.35,
-  "act": "calm, kind, sincere, a little worried, matter of fact, clear"
+  "act": "calm, polite, completely serious, friendly, natural, clear"
  },
  {
-  "key": "5204258d7965d43f",
+  "key": "1997ca66c6e4facc",
   "who": "Z",
-  "text": "Mine's low on battery.",
+  "text": "Mine has more stars now.",
   "speed": 0.93,
   "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+  "act": "proud, sincere, friendly, clear"
  },
  {
-  "key": "bdad8247a08d98b7",
+  "key": "21e8e20fd5c17570",
   "who": "Z",
-  "text": "Mine's low on battery.",
-  "speed": 0.93,
-  "feel": 0.3,
-  "act": "calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear"
- },
- {
-  "key": "802818ca113877ad",
-  "who": "Z",
-  "text": "Mine needs charging.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "calm, kind, sincere, a little worried, matter of fact, clear"
- },
- {
-  "key": "5590fee61c0e0217",
-  "who": "Z",
-  "text": "Mine needs charging.",
+  "text": "Mine has more stars now.",
   "speed": 0.93,
   "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
- },
- {
-  "key": "f795fbbef4b8d5a0",
-  "who": "Z",
-  "text": "Mine needs charging.",
-  "speed": 0.93,
-  "feel": 0.3,
-  "act": "calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear"
+  "act": "amazed, quiet, warm, sincere, looking up at the night sky, clear"
  }
 ]
