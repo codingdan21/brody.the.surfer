@@ -200,6 +200,8 @@ def tiktok_day(done, today, dry):
         want = None
         if same:
             return print("TikTok: today's Instagram film is there already.")
+    if want and (blocked(want) or want in CFG.get("parked", []) or "tiktok" in CFG.get("not_on", {}).get(want, [])):   # 28 Dec 2026: the same gate as plan_day; before, a film without Daniel's yes would have gone to TikTok
+        return print(f"TikTok {today:%d.%m.}: {want} is not ready, nothing posted.")
     if not pool and not want:
         return print("TikTok: no proven film waiting.")
     pool.sort(key=lambda d: tiktok_views(d["name"]), reverse=True)
