@@ -1,0 +1,362 @@
+[
+ {
+  "key": "b9fe4e6cdfbd5417",
+  "who": "Z",
+  "text": "I'm getting married. Would you be my best man?",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "warm, sincere, a little solemn, natural, clear, no pause inside the sentence"
+ },
+ {
+  "key": "ba29aaaf3e2ff592",
+  "who": "Z",
+  "text": "I'm getting married. Would you be my best man?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "f4badd11aeac71b7",
+  "who": "T",
+  "text": "Hold on.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "34a7886d6bab3464",
+  "who": "T",
+  "text": "Hold on.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "content, dry, quiet, natural, talking to a friend, clear"
+ },
+ {
+  "key": "cda9b25894266623",
+  "who": "T",
+  "text": "Hold on.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "quick, distracted, dry, already leaving, clear"
+ },
+ {
+  "key": "5fd0ce278ebc32e9",
+  "who": "T",
+  "text": "Be your what?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "content, dry, quiet, natural, talking to a friend, clear"
+ },
+ {
+  "key": "a4050d8cd817e3c0",
+  "who": "T",
+  "text": "Be your what?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, honestly interested, quiet, clear"
+ },
+ {
+  "key": "db7404f16f368757",
+  "who": "Z",
+  "text": "It was a lovely wedding.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "8684bd63059f4c25",
+  "who": "Z",
+  "text": "It was a lovely wedding.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, clear"
+ },
+ {
+  "key": "1d9e396c06757919",
+  "who": "Z",
+  "text": "It was a lovely wedding.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, sincere, a little solemn, natural, clear, no pause inside the sentence"
+ },
+ {
+  "key": "4b3104f00d646862",
+  "who": "Z",
+  "text": "We're having a baby.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "3c4630a05f271978",
+  "who": "Z",
+  "text": "We're having a baby.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "warm, sincere, a little solemn, natural, clear, no pause inside the sentence"
+ },
+ {
+  "key": "842fe0f01c7c0271",
+  "who": "T",
+  "text": "Hold on.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "instantly, eyes somewhere else, flat, dry, clear"
+ },
+ {
+  "key": "c59dadd7b8c2af74",
+  "who": "T",
+  "text": "Hold on.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "848c9eb6769da9ea",
+  "who": "T",
+  "text": "Having a what?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "content, dry, quiet, natural, talking to a friend, clear"
+ },
+ {
+  "key": "60817797bfd4a8ca",
+  "who": "T",
+  "text": "Having a what?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, honestly interested, quiet, clear"
+ },
+ {
+  "key": "36d7db7c20f4c547",
+  "who": "Z",
+  "text": "This is Tom.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "a0ae51e30100950b",
+  "who": "Z",
+  "text": "This is Tom.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, clear"
+ },
+ {
+  "key": "72c474c1a70c838a",
+  "who": "TM",
+  "text": "Hold on.",
+  "speed": 1.05,
+  "feel": 0.45,
+  "act": "a small child, completely serious, short, clear"
+ },
+ {
+  "key": "e83ba32edb3d6756",
+  "who": "TM",
+  "text": "Hold on.",
+  "speed": 1.05,
+  "feel": 0.35,
+  "act": "a small child, quick, already leaving, clear"
+ },
+ {
+  "key": "50d4bc0828d3cc0b",
+  "who": "T",
+  "text": "Good kid.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "3c5589994a4b8f10",
+  "who": "T",
+  "text": "Good kid.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "content, dry, quiet, natural, talking to a friend, clear"
+ },
+ {
+  "key": "29ba555538c7b6b7",
+  "who": "T",
+  "text": "Dale. Did you pull the handbrake?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "1f630f1eb8ac4bdb",
+  "who": "T",
+  "text": "Dale. Did you pull the handbrake?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "calm, slow, trying not to worry anybody, dry, clear"
+ },
+ {
+  "key": "b1275c5b558aef41",
+  "who": "T",
+  "text": "Dale. Did you pull the handbrake?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "a99407ebd1603dc7",
+  "who": "Z",
+  "text": "Hold on!",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "6a70adc1f46b288e",
+  "who": "Z",
+  "text": "Hold on!",
+  "speed": 0.93,
+  "feel": 0.5,
+  "act": "excited, happy, proud, quick, clear"
+ },
+ {
+  "key": "0e887c5efcf66a71",
+  "who": "Z",
+  "text": "Did I pull what?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "a10fd6999e1958e1",
+  "who": "Z",
+  "text": "Did I pull what?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "happy, a little out of breath, friendly, clear"
+ },
+ {
+  "key": "b01a9b6ae8cc6a81",
+  "who": "T",
+  "text": "Doesn't matter.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "94b1ea4c4441a8b0",
+  "who": "T",
+  "text": "Doesn't matter.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ },
+ {
+  "key": "41ce4e899e8d3744",
+  "who": "T",
+  "text": "What did you want to ask me? Back then.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "cf5c72a916f08379",
+  "who": "T",
+  "text": "What did you want to ask me? Back then.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "older, slower, calm, dry, thoughtful, clear, a small pause between the sentences"
+ },
+ {
+  "key": "e44b01d3133b0fd5",
+  "who": "Z",
+  "text": "Would you be my best man?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "warm, sincere, a little solemn, natural, clear, no pause inside the sentence"
+ },
+ {
+  "key": "98428aa002d7d49f",
+  "who": "Z",
+  "text": "Would you be my best man?",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "older, slower, calm, warm, sincere, clear"
+ },
+ {
+  "key": "55d9b758a3e9d814",
+  "who": "Z",
+  "text": "Would you be my best man?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "calm, kind, matter of fact, sincere, clear"
+ },
+ {
+  "key": "6b9ceb2d83b81214",
+  "who": "T",
+  "text": "When?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "c88dc708f2b59172",
+  "who": "T",
+  "text": "When?",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dry, short question, honestly interested, quiet, clear"
+ },
+ {
+  "key": "c5bae070aa3319ef",
+  "who": "T",
+  "text": "When?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "calm, practical, dry, clear, one single word, a question"
+ },
+ {
+  "key": "8088a3efb2bf1965",
+  "who": "Z",
+  "text": "June.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, kind, matter of fact, sincere, clear"
+ },
+ {
+  "key": "06749e1342d09f8d",
+  "who": "Z",
+  "text": "June.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "e83fc327893572bd",
+  "who": "Z",
+  "text": "June.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "calm, warm, final, clear, one single word"
+ },
+ {
+  "key": "3a0dd120ff4a71be",
+  "who": "T",
+  "text": "I'd have to check the forecast.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
+ },
+ {
+  "key": "55d8742d4c6e94e2",
+  "who": "T",
+  "text": "I'd have to check the forecast.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "slow, honest, sorry, completely serious, dry, clear"
+ },
+ {
+  "key": "370e27d7bf0d6fcb",
+  "who": "T",
+  "text": "I'd have to check the forecast.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
+ }
+]

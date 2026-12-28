@@ -282,5 +282,13 @@
   ],
   "desc": "Female, 74 years old, warm bright English grandmother from Cornwall, clear and brisk, polite, cheerful and completely matter of fact, a woman who swims in the sea every morning, never ironic. Natural, realistic human voice, close studio microphone, no music, no background noise.",
   "text": "Good morning, dear. I come down here every day, summer and winter. It does wonders for my knees. Now, would you hold my handbag for a moment?"
+ },
+ "TM": {
+  "f0": [
+   200,
+   460
+  ],
+  "desc": "Small boy, 6 years old, bright clear high child's voice, American, polite, completely serious, matter of fact like a little adult. Natural, realistic human voice, close studio microphone, no music, no background noise.",
+  "text": "Hello. My name is Tom. I am six years old. I can swim, and I have my own board. It is green, and it is very fast."
  }
 }

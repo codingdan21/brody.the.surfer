@@ -1,0 +1,49 @@
+name: Voices now
+on:
+  workflow_dispatch:
+  push:
+    paths: [cbx/now.json]
+permissions:
+  contents: write
+concurrency: { group: voices-now, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4, 5] } }   # four machines share the list (27 Dec: 56 lines in one go took too long)
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }   # the newest list: lines of a run that has just finished are not made twice (27 Dec: 24 lines were lost that way)
+      - name: My quarter of the lines
+        id: mine
+        run: |
+          python3 - <<'E'
+          import json, os
+          from pathlib import Path
+          t = [x for x in json.loads(Path("cbx/now.json").read_text()) if not Path(f"cbx/{x['key']}.wav").exists()][${{ matrix.part }}::6]
+          Path("cbx/todo.json").write_text(json.dumps(t, indent=1)); print(len(t), "lines"); open(os.environ["GITHUB_OUTPUT"], "a").write(f"n={len(t)}\n")
+          E
+      - uses: actions/setup-python@v5
+        if: steps.mine.outputs.n != '0'
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        if: steps.mine.outputs.n != '0'
+        with: { path: ~/.cache/huggingface, key: voices-v3 }
+      - name: Design the voices and act the lines (Qwen3-TTS)
+        if: steps.mine.outputs.n != '0'
+        run: |
+          sudo apt-get install -y -q sox libsox-fmt-all > /dev/null
+          python -m venv /tmp/qwen && /tmp/qwen/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && /tmp/qwen/bin/pip install -q qwen-tts faster-whisper
+          /tmp/qwen/bin/python tools/cbx_design.py 110
+      - name: Give every line its character's voice (Chatterbox VC)
+        if: steps.mine.outputs.n != '0'
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts faster-whisper
+          python tools/cbx_render.py
+      - name: Bring the takes home
+        if: steps.mine.outputs.n != '0'
+        run: |
+          git config user.name "brody studio"; git config user.email "studio@users.noreply.github.com"
+          git checkout -q cbx/todo.json; git checkout -q cbx/report.json 2>/dev/null || true   # the list belongs to everybody; a finished line is one whose file exists
+          git add cbx/*.wav; git add cbx/ref 2>/dev/null || true; git commit -q -m "Voices: new takes (part ${{ matrix.part }})" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q -X ours && git push -q && exit 0; sleep $((RANDOM % 9 + 3)); done; exit 1
