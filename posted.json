@@ -340,27 +340,5 @@
   ],
   "reposts": [],
   "removed": []
- },
- {
-  "name": "m-friend-confident",
-  "date": "2026-12-28",
-  "request_id": null,
-  "platforms": [],
-  "cta": "question",
-  "tiktok": "2026-12-28",
-  "tiktok_request": "712226499cd541169f490437486f8abd",
-  "reposts": [
-   {
-    "request_id": "98231759ba474ab7942dd0f582719140",
-    "platforms": [
-     "instagram"
-    ],
-    "at": "2026-12-28T14:00"
-   }
-  ],
-  "removed": [],
-  "seconds_by": {
-   "instagram": 16
-  }
  }
 ]
