@@ -332,11 +332,43 @@
   "seconds": 48.7,
   "cta": "send",
   "seconds_by": {
-   "instagram": 48.7
+   "instagram": 48.7,
+   "youtube": 48.7
   },
   "cancelled": [
    "852c1da604894090a64b3d1d2c12105d"
   ],
-  "reposts": []
+  "reposts": [
+   {
+    "request_id": "1b41a6e859c04d9398aa7d5603f7e56a",
+    "platforms": [
+     "youtube"
+    ],
+    "at": "2026-12-28T20:00"
+   }
+  ],
+  "removed": []
+ },
+ {
+  "name": "m-friend-confident",
+  "date": "2026-12-28",
+  "request_id": null,
+  "platforms": [],
+  "cta": "question",
+  "tiktok": "2026-12-28",
+  "tiktok_request": "712226499cd541169f490437486f8abd",
+  "reposts": [
+   {
+    "request_id": "98231759ba474ab7942dd0f582719140",
+    "platforms": [
+     "instagram"
+    ],
+    "at": "2026-12-28T14:00"
+   }
+  ],
+  "removed": [],
+  "seconds_by": {
+   "instagram": 16
+  }
  }
 ]
