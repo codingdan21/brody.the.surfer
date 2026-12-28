@@ -1,346 +1,58 @@
 [
  {
-  "key": "6e71ce170c3d50b3",
-  "who": "G",
-  "text": "Here comes a set.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "28659623a1470d2b",
-  "who": "G",
-  "text": "Here comes a set.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "784f57d9541dff98",
-  "who": "T",
-  "text": "First one's mine.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "relaxed, very sure of himself, dry, natural, clear"
- },
- {
-  "key": "1dd4242d734a96e3",
-  "who": "T",
-  "text": "First one's mine.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "0e33c3e9a256b844",
-  "who": "T",
-  "text": "Didn't want it.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "926b1af483c7db27",
-  "who": "T",
-  "text": "Didn't want it.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
- },
- {
-  "key": "586d2e30eb6a319b",
-  "who": "T",
-  "text": "Didn't want it.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "relaxed, very sure of himself, dry, natural, clear"
- },
- {
-  "key": "b8f96ed6e663bfd2",
-  "who": "G",
-  "text": "There's a second one.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "f12db0804b1a3df4",
-  "who": "G",
-  "text": "There's a second one.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "302d02eef454c70e",
-  "who": "T",
-  "text": "Of course.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "ac452682f4b3beea",
-  "who": "T",
-  "text": "Of course.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
- },
- {
-  "key": "2a54b22cf56ba93b",
+  "key": "7adbbd437a2b6129",
   "who": "Z",
-  "text": "Where did he go?",
+  "text": "Sandwich?",
+  "speed": 0.93,
+  "feel": 0.3,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "7e23c525debb747f",
+  "who": "Z",
+  "text": "Sandwich?",
   "speed": 0.93,
   "feel": 0.35,
   "act": "calm, kind, sincere, honestly interested, clear"
  },
  {
-  "key": "9069fcfa57595fd0",
+  "key": "c85093ca18e4c795",
+  "who": "G",
+  "text": "Thank you.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "c0bbc6630552f1c7",
+  "who": "G",
+  "text": "Thank you.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+ },
+ {
+  "key": "d03cc87110446ed1",
+  "who": "G",
+  "text": "What is it?",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "36019322650d5377",
   "who": "Z",
-  "text": "Where did he go?",
+  "text": "Cheese.",
   "speed": 0.93,
   "feel": 0.4,
   "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
  },
  {
-  "key": "b2ed3eaeb027e94d",
-  "who": "G",
-  "text": "Down.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "6f32df16e145703f",
-  "who": "G",
-  "text": "Down.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "739eb400d91e509b",
-  "who": "T",
-  "text": "How many are there?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "out of breath, exhausted, dry, quiet, clear"
- },
- {
-  "key": "ad41be8486d4773e",
-  "who": "T",
-  "text": "How many are there?",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "6c92620469895c50",
-  "who": "G",
-  "text": "Seven.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "ea523fd255aeaa83",
-  "who": "G",
-  "text": "Seven.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "2d301b93847c8564",
-  "who": "T",
-  "text": "Which one was that?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "out of breath, exhausted, dry, quiet, clear"
- },
- {
-  "key": "f5dd540e766f4ee7",
-  "who": "T",
-  "text": "Which one was that?",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "1c6d46992251cc35",
-  "who": "G",
-  "text": "Two.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "3334c7ac9801750d",
-  "who": "G",
-  "text": "Two.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "99851da745971643",
+  "key": "6e162bcfbf411261",
   "who": "Z",
-  "text": "What's he doing now?",
+  "text": "Cheese.",
   "speed": 0.93,
   "feel": 0.35,
   "act": "calm, kind, sincere, honestly interested, clear"
- },
- {
-  "key": "d64cf5fe57a52f54",
-  "who": "Z",
-  "text": "What's he doing now?",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
- },
- {
-  "key": "d910c0859c9e8b41",
-  "who": "G",
-  "text": "Breathing.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "3f6d2a25b2118793",
-  "who": "G",
-  "text": "Breathing.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "f6de4f551a7d8853",
-  "who": "G",
-  "text": "Not any more.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "83ced4567c2ae78e",
-  "who": "G",
-  "text": "Not any more.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "7398c3fcebe8f88f",
-  "who": "T",
-  "text": "One second.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "out of breath, exhausted, dry, quiet, clear"
- },
- {
-  "key": "9ed78cbca88d61df",
-  "who": "T",
-  "text": "One second.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "polite, out of breath, asking somebody to wait a moment, dry, clear"
- },
- {
-  "key": "2c7e9c857165e6ba",
-  "who": "Z",
-  "text": "Good morning!",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "delighted, warm, friendly, calling to a neighbour, clear"
- },
- {
-  "key": "3ffcf53a8c759358",
-  "who": "Z",
-  "text": "Good morning!",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
- },
- {
-  "key": "8ad6031c9703dff3",
-  "who": "T",
-  "text": "Is it over?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "out of breath, exhausted, dry, quiet, clear"
- },
- {
-  "key": "4c30307111ab3de4",
-  "who": "T",
-  "text": "Is it over?",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "9f83c0518d71f340",
-  "who": "T",
-  "text": "Is it over?",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "quiet, careful, dry, clear, a short question"
- },
- {
-  "key": "31e2f7f073103b8b",
-  "who": "G",
-  "text": "For twenty minutes.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "250442c7b982004b",
-  "who": "G",
-  "text": "For twenty minutes.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "71fb2fe2a0f656f4",
-  "who": "Z",
-  "text": "After you.",
-  "speed": 0.93,
-  "feel": 0.3,
-  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
- },
- {
-  "key": "0185f495d2733a19",
-  "who": "Z",
-  "text": "After you.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "calm, kind, sincere, honestly interested, clear"
- },
- {
-  "key": "e2cbccdfd777639e",
-  "who": "T",
-  "text": "Thanks.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "cce2a3f70c6c6c2d",
-  "who": "T",
-  "text": "Thanks.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
- },
- {
-  "key": "55ee9a14662e8cb5",
-  "who": "T",
-  "text": "Thanks.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "out of breath, exhausted, dry, quiet, clear"
  }
 ]

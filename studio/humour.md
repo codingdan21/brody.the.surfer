@@ -4,6 +4,14 @@ Daniel, 20:38: "I feel like you didn't really do good research of a unique humou
 
 **In one sentence: surfing, treated as seriously as a building site.** A normal situation, one person who is completely wrong and completely content, and somebody who answers him as if this were an ordinary working day. Nobody in the film knows that it is funny.
 
+## Our own style (28 Dec 2026, Daniel, 11:40: "Also make our humor and story telling style more unique"). Counts for every new film
+What people liked best was "Is this seat taken?" on two miles of empty beach: good manners in the wrong place. That is ours.
+1. **The sea has manners.** People behave as on a train, in a waiting room, at a counter, and nobody finds it strange. Once per film, at about two thirds, the sea joins in and does exactly what it was politely asked to do (the wave waits: "One second." ... "Thanks." Boom). Once, never twice.
+2. **Small talk in front, disaster behind.** The camera stays with the calm ones. The catastrophe happens behind their backs, small, complete, and they do not turn round.
+3. **The end is the beginning with one thing changed.** Same place, same picture, same first line, but he looks as if he had lived through it. It runs into the start.
+4. **Something happens to him that has happened to every surfer** (Daniel, 28 Dec: the first wave of the set, missed, caught inside). Action in the water, not two men who talk about a flat sea. That is why "You should have been here yesterday" was boring.
+5. **Opening:** bright day, two or three people in the first picture, a normal sentence at once, the first joke after 2 to 3 seconds (skipped: 19 to 20 % with it, 35 % without).
+
 ## Brody is the critic (Daniel, 26 Dec, 22:48: "Brody more dead dry satire")
 1. **He reviews what he sees, he does not react to it.** Like a man who fills in a form: "Textbook." "You'll grow into it." "The board, Dale."
 2. **Two to five words.** If he needs a second sentence, the first one was wrong.
