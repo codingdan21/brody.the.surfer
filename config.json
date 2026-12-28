@@ -142,7 +142,6 @@
   "the-edit",
   "m-ironing-board",
   "shark-vlog",
-  "m-i-also-surf",
   "m-airport",
   "m-nazare",
   "m-first-time",
@@ -207,11 +206,10 @@
    "2026-12-26": "m-ten-minutes",
    "2026-12-27": "m-in-my-dreams",
    "2026-12-29": "m-first-wave",
-   "2026-12-30": "m-school-day",
+   "2026-12-30": "m-i-also-surf",
    "2026-12-31": "m-judge",
    "2027-01-01": "m-six-apps",
    "2027-01-02": "m-airport",
-   "2027-01-03": "m-i-also-surf",
    "2027-01-05": "shark-vlog"
   },
   "youtube": {
@@ -224,7 +222,7 @@
    "2027-01-01": "m-six-apps",
    "2027-01-02": "m-judge",
    "2027-01-03": "m-spots-short",
-   "2027-01-04": "m-gary-edit",
+   "2027-01-04": "m-i-also-surf",
    "2027-01-05": "m-friend-confident",
    "2027-01-06": "m-only-for-kids",
    "2027-01-07": "m-airport"
@@ -236,7 +234,8 @@
    "2026-12-27": "23:00",
    "2026-12-29": "20:00",
    "2027-01-01": "20:00",
-   "2026-12-31": "18:00"
+   "2026-12-31": "18:00",
+   "2026-12-30": "20:00"
   }
  },
  "on_hold": {
