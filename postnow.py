@@ -1,11 +1,15 @@
-"""python postnow.py FILM [instagram,tiktok] : a film that waits for tonight goes out right now, on Instagram and TikTok (always the same film).
+"""python postnow.py FILM [instagram,tiktok] [HH:MM] : (with a time: handed over for today at that time, Berlin)
+ a film that waits for tonight goes out right now, on Instagram and TikTok (always the same film).
 For each platform: is it online already? Then nothing. Does it wait? Then the waiting post is cancelled first, and only if that worked the film is sent without a date. Never twice."""
 import datetime as dt, json, sys
 from zoneinfo import ZoneInfo
 import requests
 from post import API, CFG, DONE, KEY, ROOT, build, find_profile, posts, route, seconds, send, status, videos
 
-name = sys.argv[1]; only = [x for x in (sys.argv[2] if len(sys.argv) > 2 else "").split(",") if x] or ["instagram", "tiktok"]; done = json.loads(DONE.read_text("utf-8")); now = dt.datetime.now(ZoneInfo(CFG["timezone"]))
+name = sys.argv[1]; only = [x for x in (sys.argv[2] if len(sys.argv) > 2 else "").split(",") if x] or ["instagram", "tiktok"]; at = sys.argv[3] if len(sys.argv) > 3 else ""; done = json.loads(DONE.read_text("utf-8")); now = dt.datetime.now(ZoneInfo(CFG["timezone"]))
+when = now.replace(hour=int(at[:2]), minute=int(at[3:5]), second=0, microsecond=0) if at else None
+if when and when <= now + dt.timedelta(minutes=5):
+    sys.exit(f"{at} is over or too close, nothing sent.")
 ep = json.loads((ROOT / "fertig" / f"{name}.json").read_text("utf-8"))
 e = next((d for d in reversed(done) if d["name"] == name), None)
 if e is None:
@@ -40,16 +44,16 @@ for p in only:
     elif waits:
         e["tiktok_cancelled"] = e.pop("tiktok_request"); e.pop("tiktok", None)
     save(); file = next(iter(videos(ep, [p])))
-    r = send(ep, build(ep, user, [p]), file)
+    r = send(ep, build(ep, user, [p]) + ([("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", CFG["timezone"])] if when else []), file)
     if not r.ok:
         continue
     rid = r.json().get("request_id"); sent.append(rid)
     if main:
         e["request_id"] = rid
     elif p == "instagram":
-        e.setdefault("reposts", []).append({"request_id": rid, "platforms": [p], "at": now.strftime("%Y-%m-%dT%H:%M")}); e["removed"] = [q for q in e.get("removed", []) if q != p]; e.setdefault("seconds_by", {})[p] = seconds(file) or ep.get("seconds")
+        e.setdefault("reposts", []).append({"request_id": rid, "platforms": [p], "at": (when or now).strftime("%Y-%m-%dT%H:%M")}); e["removed"] = [q for q in e.get("removed", []) if q != p]; e.setdefault("seconds_by", {})[p] = seconds(file) or ep.get("seconds")
     else:
         e["tiktok"], e["tiktok_request"] = now.date().isoformat(), rid
     save()
 for rid in sent:
-    status(rid, wait=240)
+    status(rid, wait=20 if when else 240)

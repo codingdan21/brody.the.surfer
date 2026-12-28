@@ -4,6 +4,7 @@ on:
     inputs:
       film: { description: "Name of the film. If it waits for tonight, the waiting posts are cancelled first (Instagram and TikTok)", type: string, required: true }
       platforms: { description: "Where: instagram, tiktok or both with a comma (empty = both)", type: string, default: "" }
+      at: { description: "Time today, HH:MM Berlin (empty = right now)", type: string, default: "" }
 permissions: { contents: write }
 concurrency: studio
 jobs:
@@ -14,8 +15,8 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q requests && python postnow.py "$FILM" "$WHERE"
-        env: { FILM: "${{ inputs.film }}", WHERE: "${{ inputs.platforms }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
+      - run: pip install -q requests && python postnow.py "$FILM" "$WHERE" "$AT"
+        env: { FILM: "${{ inputs.film }}", WHERE: "${{ inputs.platforms }}", AT: "${{ inputs.at }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
       - if: always()
         run: |
           git config user.name studio && git config user.email studio@users.noreply.github.com
