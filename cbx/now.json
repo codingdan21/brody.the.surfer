@@ -1,170 +1,74 @@
 [
  {
-  "key": "3f4ba259b505ca0c",
+  "key": "002fff232ba7cee8",
   "who": "Z",
-  "text": "Come on, boy.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, warm, calling a small dog, natural, clear"
- },
- {
-  "key": "e8010be0d4dad420",
-  "who": "Z",
-  "text": "Come on, boy.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
- },
- {
-  "key": "c6f017131ab8c73a",
-  "who": "Z",
-  "text": "Come on, boy.",
+  "text": "Low battery.",
   "speed": 0.93,
   "feel": 0.35,
-  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+  "act": "calm, kind, sincere, a little worried, matter of fact, clear"
  },
  {
-  "key": "42d9fd7cb2acce18",
-  "who": "G",
-  "text": "On the leash.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "69752d1830fc26b9",
-  "who": "G",
-  "text": "On the leash.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "c1c6ea78743796cd",
+  "key": "dc229bf71c6adda5",
   "who": "Z",
-  "text": "Stay.",
+  "text": "Low battery.",
   "speed": 0.93,
   "feel": 0.4,
-  "act": "friendly, warm, calling a small dog, natural, clear"
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
  },
  {
-  "key": "4f66d824f45d4146",
+  "key": "083f71285941a12b",
   "who": "Z",
-  "text": "Stay.",
+  "text": "Low battery.",
   "speed": 0.93,
-  "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+  "feel": 0.3,
+  "act": "calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear"
  },
  {
-  "key": "31d9b9a48139964b",
+  "key": "b47ec0dc4d6cda94",
   "who": "Z",
-  "text": "Stay.",
+  "text": "Mine's low on battery.",
   "speed": 0.93,
   "feel": 0.35,
-  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+  "act": "calm, kind, sincere, a little worried, matter of fact, clear"
  },
  {
-  "key": "d10283504c81df27",
-  "who": "T",
-  "text": "That's a chihuahua.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "1ba3dafae44dda4e",
-  "who": "T",
-  "text": "That's a chihuahua.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
- },
- {
-  "key": "9e561707f07ea21e",
-  "who": "T",
-  "text": "That's a chihuahua.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
- },
- {
-  "key": "908a5ffffa35ba4d",
-  "who": "G",
-  "text": "He wants a dachshund.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "fce9aab8574c1e17",
-  "who": "G",
-  "text": "He wants a dachshund.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "814a7a0449463c5c",
-  "who": "G",
-  "text": "He wants a wiener dog.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "d019eee907d66f0a",
-  "who": "G",
-  "text": "He wants a wiener dog.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
- },
- {
-  "key": "9e2de4d8cf0ddd29",
-  "who": "T",
-  "text": "He wants a wiener dog.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "b9a2b37376c3b834",
-  "who": "T",
-  "text": "He wants a wiener dog.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, tired craftsman who has seen everything, slow, monotone, clear"
- },
- {
-  "key": "15e7a90547ca973d",
-  "who": "T",
-  "text": "He wants a wiener dog.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, tired, slightly annoyed, natural, talking to a customer, clear"
- },
- {
-  "key": "b7285f1c599e11e5",
+  "key": "5204258d7965d43f",
   "who": "Z",
-  "text": "He's a good boy.",
+  "text": "Mine's low on battery.",
   "speed": 0.93,
   "feel": 0.4,
-  "act": "friendly, warm, calling a small dog, natural, clear"
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
  },
  {
-  "key": "5d9d966aab3e088e",
+  "key": "bdad8247a08d98b7",
   "who": "Z",
-  "text": "He's a good boy.",
+  "text": "Mine's low on battery.",
   "speed": 0.93,
-  "feel": 0.4,
-  "act": "warm, happy, very polite, sincere, talking to a craftsman, natural, clear"
+  "feel": 0.3,
+  "act": "calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear"
  },
  {
-  "key": "f056cb45a6e7b771",
+  "key": "802818ca113877ad",
   "who": "Z",
-  "text": "He's a good boy.",
+  "text": "Mine needs charging.",
   "speed": 0.93,
   "feel": 0.35,
-  "act": "calm, kind, matter of fact, sincere, explaining something simple, clear"
+  "act": "calm, kind, sincere, a little worried, matter of fact, clear"
+ },
+ {
+  "key": "5590fee61c0e0217",
+  "who": "Z",
+  "text": "Mine needs charging.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "warm, happy, very polite, sincere, talking to friends, natural, clear"
+ },
+ {
+  "key": "f795fbbef4b8d5a0",
+  "who": "Z",
+  "text": "Mine needs charging.",
+  "speed": 0.93,
+  "feel": 0.3,
+  "act": "calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear"
  }
 ]

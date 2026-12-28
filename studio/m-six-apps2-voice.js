@@ -1,0 +1,4 @@
+// new end for "What does the forecast say?" (28 Dec 2026, Daniel, 15:46: "The forecast video was also great. Go over it and see if it need improvements"): it gets dark outside, Dale looks at his window
+const S1 = 'warm, happy, very polite, sincere, talking to friends, natural, clear', S3 = 'calm, kind, sincere, a little worried, matter of fact, clear', S5 = 'calm, soft, sincere, like somebody who looks at his phone before he goes to bed, clear'
+const l = (s, act, feel) => ['Z', s, { act, speed: 1, feel }], Z = s => [[S3, .35], [S1, .4], [S5, .3]].map(([x, f]) => l(s, x, f))
+export default { nr: 139, hook: '', title: 'voices', caption: '', comment: '', tags: [], shots: [{ music: null, set: 'none', time: 'dawn', cam: [[0, 1, 5], [0, 1, 0], 44], tick() {}, lines: [...Z('Low battery.'), ...Z("Mine's low on battery."), ...Z('Mine needs charging.')] }] }
