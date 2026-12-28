@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT)); import make
 sr = 48000; out = sys.argv[1]; film = "m-first-wave"; rng = np.random.default_rng(28)
 with sync_playwright() as p: ep = make.browser(p).evaluate("n=>load(n)", film)
-plan, v0 = make.plan_audio(ep); F = np.cumsum([0] + [q["frames"] for q in plan]); S = F / 30; N = int(F[-1] * sr / 30); L = [q["lines"] for q in plan]
+plan, v0 = make.plan_audio(ep); F = np.cumsum([0] + [q["frames"] for q in plan]); S = F / 30; N = int(F[-1] * sr / 30); L = [q["lines"] for q in plan]; S_, S, L = S, S[1:], L[1:]   # shot 0 is the new opening (28 Dec, 15:07); all numbers below count from the old first shot
 v = librosa.resample(np.asarray(v0, float), orig_sr=make.SR, target_sr=sr)[:N]; x = np.zeros((2, N)); x[:, :len(v)] += v
 bp = lambda y, lo, hi, o=2: sosfilt(butter(o, [lo, hi], "bandpass", fs=sr, output="sos"), y); lp = lambda y, hi, o=2: sosfilt(butter(o, hi, "lowpass", fs=sr, output="sos"), y); nz = lambda n: rng.normal(size=int(n)); nrm = lambda y: y / np.sqrt((y ** 2).mean()); one = lambda y: y / (np.abs(y).max() + 1e-9)
 def put(t, y, vol=1., pan=0.):
@@ -71,6 +71,10 @@ def calm(k, vol=1., seed=1):
 for k in OUT: calm(k, .8 if k == 2 else 1., k + 1)
 gull(S[0] + .05, .028, .30, 1050., .6); gull(S[5] + 1.15, .030, .36, 980., -.6); gull(S[8] + 1.9, .026, .30, 1120., .7); gull(S[8] + 6.55, .024, .34, 1000., -.7); gull(S[12] + 2.75, .032, .38, 960., .6)
 # 0 three men, small water
+boom(0., .80)   # 00 the wave takes the man before him. His board breaks
+for z in range(2): tick(.05 + z * .09, .30, 900. - 200 * z); thud(.05 + z * .09, .34, .1, 170.)
+splash(.30, .30, .3, .5, 260, 5200); splash(.62, .22, -.3, .4, 300, 4600); [splash(S[0] + .02 + z * .16, .07 * (1 - z / 5), rng.random() - .5, .28, 500, 3600) for z in range(5)]
+hollow(S[0] + .55, .10, -.1, 170.); hollow(S[0] + .72, .06, -.2, 150.); splash(S[0] + 1.10, .035, .4, .25, 400, 2400); splash(S[0] + 1.75, .030, -.2, .25, 400, 2400)   # half a board knocks on Kevin, then the trunks
 lap(0, 1, .016); 
 a, b = L[0]; splash(S[0] + b["end"] + .10, .16, 0, .35, 240, 3200)
 # 1 he goes for it
@@ -110,4 +114,5 @@ for z in range(9): n = int(.06 * sr); t = np.arange(n) / sr; f0 = 900 + 800 * rn
 lap(12, 13, .016); b = L[12][1]; splash(S[12] + b["end"] + .85, .12, 0, .35, 240, 3200)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
+S = S_
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))
