@@ -1,3 +1,27 @@
+## 2026-12-28, MONDAY ROUND (numbers, ideas, four briefs, 14 bets)
+Briefs: studio/brief-2026-12-28.md. I saw stills, I did not listen. No verdict here is Daniel's yes.
+
+**My own mistake first.** Skipped: 23, 19, 21, 22 bet; 26.1, 32.6, 47.5, 29.9 came. Too good by 13 points on average. I bet what I wished for, not what such openings get. New rule: start from the middle of the same kind of opening (two people talking 23.8 %, 9 films; everything else 28.1 %, 10 films), move at most 3 points, never below 19 (our best ever is 19.0), and write the reason.
+
+**Numbers, where they are thin**
+- "Three times the shares" is right (27 of 52 shares on a quarter of the views), but the group was chosen after seeing it. It Was This Big, Didn't See You and Other Beach are habit films too: 3.0, 0 and 0.6. Three films in one holiday week. A strong hint, no law.
+- The one test compares two things at once. Among our films, two people talking at once ranges from 19 to 33 %, so it is no guarantee. Three of our four worst openings are not in blue daylight but at night, at dusk or in gold light (32.6, 34.5, 47.5 %). Judge is blue and somebody falls; Six Apps is indoors. If Judge does well, that does not say why. My bet: 25 against 26, so "not supported".
+- Profile visits are one of our two Instagram goals and there is no figure since 23 Dec. That belongs at the top, not in point 5.
+- The 5 vidIQ credits are no riddle: the ideas agent spent them on one search.
+
+**Ideas, where they are thin**
+- One paid search. Views only, no shares, no clip watched. Most of the written evidence comes from one magazine: good for "surfers do this", no proof that people send it.
+- "Somebody should leave" was checked against Two Miles only. The crowd in the water was in Dreams yesterday, and 400 people come over the dune in Secret Spot on Wednesday.
+- Our house ending, an earlier line in the wrong mouth, came in at least four of the eight again. Only one kept film may use it now.
+
+**Kept:** 1 Yesterday (story, send). 2 Hold on (story, none). 5 The mirror (clip, none). 7 Two foot (clip, send). All four have new endings.
+**Burned:** 3 Somebody should leave: after Two Miles, Dreams and Secret Spot the fourth crowd picture in two weeks. 4 Nobody goes in: Ten Minutes plus Two Miles again; it is on our own list, so bench until the end of January, not dead. 6 I'm just stretching: needs a rule explained at second 5. 8 Any good down there?: Other Beach on foot.
+
+**Finished films, seen as stills**
+- m-judge: "Ha. Then a lot of stretching." Stays: the ten made of a one and a zero. Weakest: about 33 to 45 s, two short lines in twelve seconds.
+- m-six-apps: "That's a window. Sent." Weakest: the first picture, brown room, Gary cut off at the left edge. The window is the joke and it is behind a curtain.
+**Bets:** in studio/bets.json, date 2026-12-28.
+
 ## Sat 26 Dec, 10:45
 - m-in-my-dreams, second version (46 s, 24 shots, new ending, new song, Gary without cup), sent to Daniel 10:45. Tonight 23:00 Instagram + TikTok if he does not object.
 - web/duo.js: life() = natural movement for everybody, peel() = a real peeling wave, jo() = the new character. Use them in every new film.

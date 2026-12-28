@@ -1,3 +1,66 @@
+# Numbers, Mon 28 Dec 2026 (GitHub data from 10:49 German time; vidIQ credits used by me: 0; balance 5 at the start, 0 at the end, renewal 23 Jan)
+
+**In one sentence:** The three newest habit films get about three times as many shares per view as the older films together, but the dreams film shows that a bad opening does not always mean few views, and no bet is due before 31 Dec.
+
+Age of the reading in brackets. "Middle" = middle value of the group. m-tax is still the vidIQ reading of 25 Dec (39.7 h).
+
+**1. Bets: interim, none is 7 days old.** `bets.json` stays unchanged. First results: Size S and shark scroll 31 Dec, Naughty List 31 Dec, Gary and Parents 1 Jan, School Day 3 Jan.
+
+| Film | Instagram skipped, bet / now | Shares per 1,000, bet / now | YouTube likes per 1,000, bet / now |
+|---|---|---|---|
+| m-wetsuit-s (4.0 d, both) | 23 / 26.1 | 1.6 / 0 | 6.0 / **7.9** (10 likes) |
+| m-shark-scroll (4.4 d; YouTube 4.1 d) | 19 / 32.6 | 2.4 / 1.1 (2 shares) | 5.5 / 4.0 (5) |
+| m-naughty-list (3.9 d, both) | 21 / 47.5 | 2.5 / 0 (280 views, too few) | 6.5 / 3.5 (4) |
+| m-gary-edit (2.8 d) | 22 / 29.9 | 2.6 / 0 (319 views, too few) | not posted |
+| m-parents (2.6 d) | not posted | not posted | 8.0 / **16.7** (8 likes, 480 views) |
+| m-school-day (17.8 h, too early) | not posted | not posted | 8.0 / 10.0 (3 likes) |
+
+Only the consultant bets, so I compare him with simply writing down our old middle film (24.9 % skipped, 0.6 shares, 4.9 likes). Skipped: too optimistic 4 of 4 times, the middle film was closer 4 of 4 times. YouTube likes: he is closer on 3 of 5, all from 3 to 10 likes, so no verdict. The posted Gary film has the opening described in the m-gary-cafe bet (23 %, 2.2): that misses too. m-tax and the three newest films have no bet in the file.
+
+**2. Clips (up to 23 s) against stories (from 35 s), films older than 24 h.** Middle values, ages 1.5 to 11.5 days. The three films of 24 to 31 s are left out.
+
+| | Films | Views | Shares per 1,000 | Likes per 1,000 | Skipped |
+|---|---|---|---|---|---|
+| Instagram clips | 6 | 2,643 | 1.0 | 15.0 | 25.3 % |
+| Instagram stories | 9 | 2,196 | 0.0 (all together 1.1) | 15.8 | 23.6 % |
+| Instagram stories without Empty Beach and Ten Minutes | 7 | 2,030 | 0.0 (all together 0.3) | 15.8 | 25.0 % |
+| YouTube clips | 6 | 1,291 | 0 | 4.0 | missing |
+| YouTube stories | 8 | 1,311 | 0 | 7.0 | missing |
+
+Too young: dreams (12.6 h), School Day on YouTube (17.8 h). At 7 days there are only 4 against 4: Instagram views 3,465 to 1,945, YouTube likes 3.5 to 5.1. **Hint:** stories get more YouTube likes. **On Instagram length explains little:** what changed is the kind of story.
+
+**3. Calls to action: cannot be answered.** On Instagram: "none" 1 film (Gary), "question" 1 (tax), "send" 6, not recorded 11 (and at least one of those said "Send this" too). Every film since 26 Dec is "send". Inside "send", the three older films have 0.5 shares per 1,000 all together (2 shares) and the three new ones 2.2 (27 shares). So the sentence "send this" is not what makes the difference. Every second film without one, as STUDIO.md asks, is not happening.
+
+**4. Does the Empty Beach recipe repeat? On shares yes, on the opening no.**
+
+| Instagram | Age | Views | Skipped | Seconds watched | Shares per 1,000 | Likes per 1,000 |
+|---|---|---|---|---|---|---|
+| m-empty-beach | 59.8 h | 5,814 | 19.6 % | 30 of 56 | 1.9 (11) | 15.1 |
+| m-ten-minutes | 35.8 h | 4,206 | 19.0 % | 33 of 54 | 2.6 (11) | 16.4 |
+| m-in-my-dreams | **12.6 h** | 2,147 | 34.5 % | 20 of 49 | 2.3 (5) | 21.4 |
+
+Together 2.2 shares per 1,000 (27 shares, 12,167 views); the other 16 films together 0.7 (25 shares, 38,114 views). Likes are normal. Dreams passes the line set on 26 Dec (2,000 after ten hours), but it was read at 12.6 h and posted at 22:11, not 23:00. Empty Beach had 3,596 after 10.5 h. **Strong hint on shares, 3 films.** Humour, cover and late hour came together, so we do not know which one did it.
+
+**First two seconds (tools/openings.py, 19 films):** correlation of skipped with views -0.73, without the best and worst film -0.60 (24 Dec: -0.81 and -0.60, 14 films). Without dreams -0.76. From the other 18 films a skip rate of 34.5 % would mean about 770 views; dreams already has 2.8 times that. So "decide the reach" is too strong. Better: all four films above 3,500 views had at most 22.5 % skipped, but a good opening is no guarantee (tax 19.1 %, 2,543; Tiny Ding 20.6 %, 2,196). Skipped and **shares** do not go together (-0.14). Skip rates of new films are in the table above. The link with views is a solid pattern in our films; that the opening causes it is not proven.
+
+**5. Followers:** Instagram **6** (3 on 24 Dec), YouTube 13, TikTok 0. Trial reels need 200: not in sight. **Profile visits per day: missing.** The 814 "profileViews" in audience.json are accounts engaged. Last real figure: 116 for 16 to 23 Dec.
+
+**6. 23:00 against other times: too early.** Two films with the new humour went out at 23:00, both strong. The Ransom also went out late (23:24) and has 2,030 views (11.5 d), exactly ordinary. No film with the new humour has gone out before 22:00, so hour and humour cannot be separated.
+
+**YouTube:** tax fell from 33 likes per 1,000 (2.3 h) to 20.7 (39.7 h): early like rates are too high, so do not cheer for School Day yet. Parents is above the forecast of 12, but on 8 likes and with only 480 views (2.6 d). Empty Beach 7.1 (39.8 h, 8 likes).
+
+**Missing:** tax after 25 Dec, Tiny Ding on YouTube, Bodyboarders Hear everywhere, Didn't See You and School Day (clip) on TikTok, all comment texts. I made no paid vidIQ call: only 5 credits were left, and the rule is never below 20 without asking Daniel. During my round the balance went from 5 to 0; I do not know why (another agent, or the bonus credits ran out). He can read tax for free in the apps on 30 Dec after 20:03, when it is exactly 7 days old.
+
+**7. The one test: two people talking in the first second, or a lone surfer on a wave?**
+- **Why:** Empty Beach and Ten Minutes open with people talking (19 to 20 % skipped), dreams with one surfer on a wave (34.5 %).
+- **Changes:** the opening. m-judge (31 Dec) opens with a lone surfer on a wave, first word after about 2.5 s; m-six-apps (1 Jan) with a conversation from about 0.5 s. Both are finished and planned, nothing has to be rebuilt.
+- **Stays the same:** Instagram, habit humour, "send", cover, title from the first frame. Better if both go out at the same hour (now 18:00 and 20:00).
+- **We measure:** skipped %, after at least 36 h. On the side: shares.
+- **Rule, fixed now:** judge at least 8 points worse = supported; less than 4 points apart, or six-apps worse = not supported; between = open.
+- **We know on Mon 4 Jan.** One film a side, so it stays a hint. Spoils it: New Year's Eve against New Year's Day, and six-apps plays indoors.
+
+---
+
 ## 26 Dec 2026, 09:34: "Two miles of empty beach" after ten and a half hours (owner: "landed like a hit. It's a great direction!")
 Instagram: **3,596 views, third of 17 films, all others had at least two days (second place: 3,655)**. 20.6 % swiped away (bet was below 25 %), 27.8 s watched on average, half of a 56 s film; only the tax film is watched longer (38.3 s, 74 s long). 48 likes (13 per 1,000, normal). **1 share, 1 save: that is weak**, and shares are our goal there. TikTok: 67 views, but 20 to 23 % stay to the end; the loss is in the first four seconds (41 % left) and TikTok hardly shows it to anybody.
 New in this film, all at once: the humour (naive newcomer, dead serious), a cover, first word at 0.6 s, 23:00 German time (17:00 New York). So we cannot say yet which one did it. **Test tonight:** same humour, same hour, another film (m-in-my-dreams, 23:00). About 2,000 or more after ten hours = the recipe repeats. Below 1,000 = it was this film.

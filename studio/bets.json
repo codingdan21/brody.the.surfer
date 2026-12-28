@@ -328,5 +328,159 @@
   "likes_per_1000": 5.5,
   "why": "Finished film. Best moment in the last second (empty cup, then the wave), real song. Only counts if this version goes out.",
   "result": null
+ },
+ {
+  "film": "m-yesterday",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "instagram",
+  "shares_per_1000": 2.2,
+  "skipped": 24,
+  "likes_per_1000": null,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Skipped is now bet from the group of openings, not from the wish: two people talking at once have 23.8 % in the middle (9 films, 19.0 to 33.4). Shares: the three newest habit films have 2.2 together, and the title is itself the message. Wrong if it looks like a repeat of m-ten-minutes.",
+  "result": null
+ },
+ {
+  "film": "m-yesterday",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.0,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Stories have 7.0 in the middle there (8 films), Empty Beach 7.1. The end closes the loop, but it is quiet, so no bonus.",
+  "result": null
+ },
+ {
+  "film": "m-hold-on",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "instagram",
+  "shares_per_1000": 2.0,
+  "skipped": 23,
+  "likes_per_1000": null,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Skipped is now bet from the group of openings, not from the wish: middle of talking openings 23.8 %, one point better because the first sentence is a half-finished proposal. Shares a little below 2.2: meant for one friend, but without any call to action. Wrong if the jump from the wave to 'It was in June.' is not understood.",
+  "result": null
+ },
+ {
+  "film": "m-hold-on",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.5,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Story middle 7.0. A little above it, because the open question is answered in the last seconds and the last line is the best one.",
+  "result": null
+ },
+ {
+  "film": "m-mirror",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "instagram",
+  "shares_per_1000": 1.6,
+  "skipped": 27,
+  "likes_per_1000": null,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Skipped is now bet from the group of openings, not from the wish: inside a van, faces from the side, a small flat sea: between the talking openings (23.8 %) and all the others (28.1 %). Shares below the habit stories, no call to action. On the side: more than 1.6 plays per person, otherwise the last picture did not work.",
+  "result": null
+ },
+ {
+  "film": "m-mirror",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 4.5,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Clips have 4.0 in the middle there (6 films). Half a point more for the last picture.",
+  "result": null
+ },
+ {
+  "film": "m-two-foot",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "instagram",
+  "shares_per_1000": 2.2,
+  "skipped": 23,
+  "likes_per_1000": null,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Skipped is now bet from the group of openings, not from the wish: two people talking, a huge wave in bright light behind them; middle 23.8 %. 'Two foot, you said.' can be sent as it is. Its opposite, It Was This Big, had 3.0 shares and 23.8 %. Wrong if the view from behind the wave needs a second look.",
+  "result": null
+ },
+ {
+  "film": "m-two-foot",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 5.0,
+  "why": "Brief stage (studio/brief-2026-12-28.md), the film does not exist yet. Clip middle 4.0, It Was This Big 4.0. One point more because the last picture turns the whole film round.",
+  "result": null
+ },
+ {
+  "film": "m-judge",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "instagram",
+  "shares_per_1000": 1.7,
+  "skipped": 25,
+  "likes_per_1000": null,
+  "why": "Finished film, seen as stills, sound not heard. Skipped is now bet from the group of openings, not from the wish: nearest relative is Didn't See You (bright, a rider falls, first word late): 22.5 %. The fall comes at about 1.2 s, but the first word only at 2.6 s, so 25. Not as bad as dreams (34.5 %, golden light, nothing happens). Shares below 2.2: the friend who rates everybody is known, but the last third is stretching without a line to send.",
+  "result": null
+ },
+ {
+  "film": "m-judge",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.0,
+  "why": "Finished film, seen as stills, sound not heard. Story middle 7.0. Clear score cards and a good last line ('He didn't surf.'), but from about 33 to 45 s there are only two short lines.",
+  "result": null
+ },
+ {
+  "film": "m-six-apps",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "instagram",
+  "shares_per_1000": 1.7,
+  "skipped": 26,
+  "likes_per_1000": null,
+  "why": "Finished film, seen as stills, sound not heard. Skipped is now bet from the group of openings, not from the wish: two people talking would be 23.8 %, but it is indoors, no sea in the first picture, a table full of small things and one head cut off at the edge: two points worse. 'That's a window.' can be sent, and every surfer has the apps.",
+  "result": null
+ },
+ {
+  "film": "m-six-apps",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.0,
+  "why": "Finished film, seen as stills, sound not heard. Story middle 7.0. A joke in every line and 'Finally.' at the end; no reason to go above the middle.",
+  "result": null
+ },
+ {
+  "film": "m-ten-minutes",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 7.5,
+  "why": "Finished film, seen as stills, sound not heard. Not on YouTube yet. Empty Beach, its sister, has 7.1 after 40 h, story middle 7.0. A little more because the dialogue is denser. The Instagram numbers are known, they say little about YouTube likes.",
+  "result": null
+ },
+ {
+  "film": "m-in-my-dreams",
+  "by": "brody-consultant",
+  "date": "2026-12-28",
+  "platform": "youtube",
+  "shares_per_1000": null,
+  "skipped": null,
+  "likes_per_1000": 6.5,
+  "why": "Finished film, seen as stills, sound not heard. Not on YouTube yet. Best like rate of the three new films on Instagram (21.4), but five small films in one and no single story, so just below the YouTube story middle of 7.0.",
+  "result": null
  }
 ]

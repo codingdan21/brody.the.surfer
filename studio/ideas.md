@@ -1,3 +1,155 @@
+# Round 28 Dec 2026 (vidIQ credits used 5 in one call, left 0 until 23 January)
+Balance before: 5, after: 0. That one search paid for all the numbers below. The week's breakout film could not be watched scene by scene (10 credits).
+
+**Read this first**
+- **No shares, likes or watch time anywhere.** vidIQ gives views and "x usual" (times the creator's median). Many views are not proof of sharing.
+- **I watched none of these clips.** I read vidIQ's descriptions.
+- **Reddit could not be opened** (blocked here, and the paid search was out of reach). There is no fresh r/surfing thread in this round. The surfers' words come from surf magazines, blogs and one comment section (Swellnet). Quotes are as the page reader returned them.
+- YouTube: I found no surf comedy with usable numbers.
+
+## What is moving right now
+**1. "You just missed it." PATTERN**
+- [Two surfers on a boat, one excited, one says it was better five minutes ago](https://www.instagram.com/reel/DgLx-5eyCgj): 26 Nov, 629.1K views, only 1.8x usual (2.6M followers, so the account carried much of it).
+- The sentence is in several texts from 2015 to 2023, see story 1. In 10 days: yes, it never ages.
+
+**2. The surfer who will not commit. PATTERN**
+- [Big forecast brand: "Why surfers are noncommittal"](https://www.instagram.com/reel/DgczYDJOgR1): 2 Dec, 200.6K, 1.6x usual (2.5M followers).
+- [Small wave, one line: "If only it was 4ft"](https://www.tiktok.com/@brodymulik/video/7723461424604777748): 26 Dec, **2.1M in about two days, 135.7x usual, 5 s**. One picture, one wish.
+- In 10 days: yes.
+
+**3. More people than waves. PATTERN**
+- [An endless line of people in wetsuits on the sand](https://www.instagram.com/reel/Dg98CHOi4Ok): 15 Dec, 435.7K, 209.2x usual, 5.2K followers.
+- [Sunset over a packed line-up, wave quality against number of surfers](https://www.instagram.com/reel/DgwPL2BvOWb): 11 Dec, 26.9K, 17.4x usual, 1.6K followers.
+- In 10 days: yes.
+
+**4. Talking in the line-up and missing the point. ONE EXAMPLE plus one article**
+- [Too busy chatting to see the set](https://www.tiktok.com/@oliviarjenkins/video/7707431402148613407): 12 Nov, 473.3K, 298x usual, 28 s.
+- In 10 days: yes.
+
+**5. The surfer against his own picture of himself. PATTERN**
+- [Begs to be filmed, then misses the wave](https://www.tiktok.com/@n_jkc/video/7695418135846882582): 11 Oct, 59.1K, 86.7x usual, 8 s.
+- [Buys the shorter board, catches nothing. "Every intermediate surfer has done this"](https://www.instagram.com/reel/Df702sVxuQj): 19 Nov, 277.6K, 65.3x usual, 3.8K followers.
+- Not used below: we already have "How I surf" and "Nobody saw it". The shorter board is a good spare.
+
+**What the strong small accounts have in common:** one line on the picture, one situation, often one shot. TikTok lengths of the best two: 5 and 28 s. Instagram lengths were not given.
+
+**Best single source:** ["15 Surfing Ironies"](https://www.theinertia.com/surf/15-surfing-ironies/), 20 April 2026. Three of our eight ideas (3, 5, 8) start from it.
+
+## The two from humour.md: does the research carry them?
+- **"You should have been here yesterday": yes, clearly.** Best proof of the round. But "so he comes yesterday" is time travel, and Daniel said no magic (25 Dec). My version stays possible: he really was there yesterday.
+- **"Nobody goes in": half.** The first half (empty means bad, full means good) is written down as a rule surfers live by. I found nobody describing the stampede after the first man. That half is our experience, not evidence. It also stands close to two films that are just out, see the risk.
+
+## Ideas, all eight ranked
+Order: 1 Yesterday (story), 2 Hold on (story), 3 Somebody should leave (clip), 4 Nobody goes in (story), 5 The mirror (clip), 6 I'm just stretching (story), 7 Two foot (clip), 8 Any good down there? (clip).
+
+### 1. YOU SHOULD HAVE BEEN HERE YESTERDAY (story, about 55 s)
+**Habit:** Whoever is already at the beach tells the one who arrives that he has just missed it.
+**Evidence:** Clip 1 above. ["ALWAYS better yesterday!"](https://www.wavescape.co.za/archive/hows-about-it) (2015). The men at the top of the stairs: ["looked way better yesterday"](https://www.theinertia.com/comedy/open-letter-dudes-always-sitting-at-the-top-of-the-stairs-at-the-local-wave/) (Dec 2023). A [mock study](https://www.theinertia.com/comedy/new-scientific-research-confirms-waves-were-in-fact-better-yesterday/) in which 87 % give this answer (2019, a joke, not data).
+**First picture:** Brody with his board at the railing, sea like a lake. Gary leans there as if he had grown there. Line on the picture: "Every surf spot has this guy."
+**First sentence:** Gary: "You should have been here yesterday."
+**The clip in it (12 s):** Gary: "You should have been here yesterday." / Brody: "I was." / Gary: "Morning or afternoon?" / Brody: "Both." / Gary: "In between."
+**Three steps:**
+1. Next day, 5 am, dark. Gary is already there. "You just missed it."
+2. Brody sleeps in the van at the railing. He opens the door, pillow crease on his face. Gary: "About four. Four fifteen." Brody: "I was awake." Gary: "Were you looking?"
+3. Three weeks. Washing line, chair, a beard. Brody has not left the railing once. The sea has not moved once.
+**End:** A new man arrives with his board. Gary is not there today. The man: "Any good?" Brody looks at the lake for a long time. Cut to yesterday: the same lake, the same chair. Back.
+**Last line:** Brody: "You should have been here yesterday."
+**Who sends it to whom:** to the friend who was there and always tells you afterwards. "This is literally you."
+**Cover:** Brody with beard and washing line at the railing, dead flat sea, title "You should have been here yesterday".
+**What is ours:** the traveller did everything right and becomes the liar himself. The boat clip has only the two reactions, the study only the statistic.
+**Could fail:** The cut to yesterday must be read in one second: same picture, small word "Yesterday". "Yesterday was better" is an old end line of ours in several films, this one replaces it. Railing and car park look like "Let's give it ten minutes": another beach, seen from the stairs.
+
+### 2. HOLD ON (story, about 55 s)
+**Habit:** In the water every conversation stops in the middle of a sentence when a wave comes, and nobody finds it rude.
+**Evidence:** [Stab, "Do You Talk In The Lineup?"](https://stabmag.com/news/do-you-talk-in-the-lineup) (July 2021): some say a quick "hold on", others just leave, going "Uh huh, yeah", and it is accepted in the water though it would be rude anywhere else. Clip 4 above: 473.3K.
+**First picture:** Brody and Gary sit side by side on calm bright water. Line on the picture: "Talking to a surfer."
+**First sentence:** Gary: "I'm getting married. I wanted to ask you if" / Brody: "Hold on." He is gone.
+**The clip in it (12 s):** He paddles back, wet and happy. Brody: "Ask me what?" / Gary: "It was in June."
+**Three steps:**
+1. Gary: "We're having a" / "Hold on." / Back. Brody: "Having a what?" Beside Gary sits a small child on a small board. Gary: "This is Tom."
+2. Now Brody has something to say, for once it matters. Brody: "Gary, I never told anybody this, but you're my" / Gary: "Hold on." Gone. Brody sits there with the sentence.
+3. Both grey, same place, same boards. Brody: "What did you want to ask me? Back then." Gary thinks. A long quiet moment, the only one in the film. Gary: "If you" ...
+**Last line:** Tom, grown up, sitting between them: "Hold on." All three paddle for the same wave.
+**Who sends it to whom:** to the surf buddy you have known for ten years and know nothing about. "We have never finished a conversation."
+**Cover:** Gary, serious, next to an empty board-sized gap on the water, "I'm getting married."
+**What is ours:** the years, the wedding, the child. The article describes only the habit.
+**Could fail:** It gets soft if anybody looks hurt. Gary is never sad, he only reports. Ageing needs two looks per person. Child in the water: small wave, vest, calm. We never see how a wave ends, only that he is gone.
+
+### 3. SOMEBODY SHOULD LEAVE (clip, about 14 s)
+**Habit:** Everybody in the line-up complains about the crowd and nobody counts himself.
+**Evidence:** Ironies no. 2: "You long for fewer people in the water...but you ARE the people." [Swellnet](https://swellnet.com/news/swellnet-dispatch/2023/05/02/everyone-everywhere-all-once) (May 2023): "none of us have ever rocked up to session and wished there were more people out." Two clips under 3 above.
+**First picture:** Brody and Gary close, on their boards, plain water. **First sentence:** Brody: "Too many people."
+**Three steps:** 1. Gary: "Far too many." 2. The camera pulls back. Forty people, all sitting, all looking out to sea. A woman: "Too many people." 3. Brody, a little louder: "Somebody should leave." Forty heads nod. Nobody moves. A perfect wave goes through the middle, everybody too polite or too close to take it.
+**Last line:** One more paddles up, sits down next to Brody: "Busy today."
+**Who sends it to whom:** into the surf group chat on Saturday. "Somebody should leave. Not me."
+**Cover:** the forty from above, "Too many people."
+**What is ours:** everybody agrees and that is the problem.
+**Could fail:** The pile of people looks like the end of "Two miles of empty beach". Start close, let the crowd be the surprise, no following. Say it all in one camera move.
+
+### 4. NOBODY GOES IN (story, about 50 s)
+**Habit:** We do not look at the waves, we look at whether somebody is out.
+**Evidence:** ["It can't be good, there's no one out"](https://realsurfers.net/2021/04/28/rule-of-the-parking-lot/) (April 2021), written there as a rule many surfers go by, with its twin: crowded must be good. [Stab](https://stabmag.com/?p=37735) (2017): "When you check the waves, all you're really doing is setting yourself up to not surf." For the stampede: nothing found.
+**First picture:** Ten surfers in a row at the railing, arms crossed, boards on the roofs. Nice little waves behind. **First sentence:** Brody: "Looks bad." Gary: "Very bad."
+**The clip in it (15 s):** "Looks bad." "Very bad." "Terrible." along the row. A man walks past with his board, into the water. Silence. Brody: "He knows something." Cut: ten empty places at the railing, one flip-flop.
+**Three steps:**
+1. Thirty people sit in the water. Nobody takes a wave, everybody watches the man.
+2. He sits still. They sit still. He moves two metres. They move two metres.
+3. More cars. "Look how many are out." They run too. The car park is empty, all the doors are open.
+**End:** Brody asks him: "What did you see?" The man: "Nothing. I'm washing the sand off my board." He goes back to the empty car park, dries it, turns round. Seventy people out.
+**Last line:** The man: "Must be good." He runs back in.
+**Who sends it to whom:** to the one who always asks "is anyone out?" before he gets out of the car. "He knows something."
+**Cover:** ten people with crossed arms, perfect little wave behind them, "Looks bad."
+**What is ours:** the man who set it off falls for it himself.
+**Could fail:** The nearest to what we already have. "Nobody out." "Must be a reason." is in "Let's give it ten minutes" (out 26 Dec), and the followers are in "Two miles" (25 Dec). Not before the end of January, or it looks like a repeat. Step 2 is the weakest third: cut it if it only shows following again. Many figures to build.
+
+### 5. THE MIRROR (clip, about 12 s, no words needed)
+**Habit:** You look at a bad sea all morning, and it starts the second you drive away.
+**Evidence:** Ironies no. 9: "You check the cams all morning... and it starts firing the second you leave", and no. 4: "Your best wave of the day is perpetually in the rearview." Clip "If only it was 4ft" (2.1M) lives on the same wish.
+**First picture:** Inside the van, both from the front, flat sea ahead of them. Line on the picture: "Every time you leave." **First sentence:** Brody: "Nothing. Let's go."
+**Three steps:** 1. They drive off. In the mirror, large: a perfect wave. Brakes. 2. Reverse, back at the railing: flat. They look. They drive off. In the mirror: two perfect waves. 3. Brody does not brake any more, he drives very slowly, his eyes on the mirror. Gary: "Don't look."
+**Last line:** Brody: "One last look." Reverse gear. Flat. Runs into its own beginning.
+**Who sends it to whom:** to whoever was driving. "Never leave first."
+**Cover:** the mirror, filling the picture, with the perfect wave in it, both faces tired beside it.
+**What is ours:** the sea is only good in the mirror. The article has the sentence, not the picture.
+**Could fail:** Twice is bad luck, three times looks like magic. Two reverses at most. The wave in the mirror must be readable on a phone.
+
+### 6. I'M JUST STRETCHING (story, about 50 s)
+**Habit:** You paddle one metre closer to the peak than the next man and act as if you were not paddling.
+**Evidence:** Back paddling is no. 10 of ["The 10 Dumbest Things Surfers Do"](https://www.theinertia.com/opinion/10-dumbest-things-surfers-do/) (Aug 2024). ["Surfers try to see without looking"](https://www.surfertoday.com/surfing/turn-taking-in-the-surfers-lineup-an-academic-analysis-by-kenneth-liberman/amp) (undated page about an academic study of turn-taking). No clip found, so no proof that it travels.
+**First picture:** Two men on their boards, one hand each under water, faces innocent. Line on the picture: "Nobody is paddling." **First sentence:** Gary: "Are you paddling?" Brody: "Stretching."
+**The clip in it (12 s):** Brody drifts one metre past Gary. Gary drifts one metre past Brody. "Nice morning." "Very." From above: two dead straight tracks.
+**Three steps:** 1. They pass the last surfer, the rocks, the next beach. "Current's strong today." "Very strong." The water is a mirror. 2. Behind them, small: Jo, 74, takes every wave at the place where they started. 3. Evening, the harbour wall. A ferry has to wait for them. Neither has looked at the other once.
+**Last line:** A fisherman on the wall: "Are you two lost?" Both, at the same time: "Stretching."
+**Who sends it to whom:** to the friend who always sits a little further in than you. "Stretching again?"
+**Cover:** the two from above far out by the harbour, tracks behind them, "I'm not paddling."
+**What is ours:** all of it except the habit.
+**Could fail:** Beginners do not know why one metre matters. One line has to say it at second 5: "Whoever sits further in gets the wave." If a test viewer does not get that, burn it.
+
+### 7. TWO FOOT (clip, about 14 s)
+**Habit:** The bigger it is, the smaller the number a surfer gives you.
+**Evidence:** [The Inertia](https://www.theinertia.com/surf/ever-heard-anyone-measure-a-wave-at-7-feet-a-look-at-the-mysterious-world-of-surf-height/) (June 2022): height "is generally underestimated, and intentionally so." [Another](https://www.theinertia.com/surf/wave-sizes-and-puffed-chests/) (2011): "Underestimate the size to sound cool." No current clip found.
+**First picture:** Gary on the beach, calm. Behind him a wave higher than the van. **First sentence:** Brody: "How big is it?" Gary: "Two foot."
+**Three steps:** 1. A man walks past with half a board. Gary: "Three on the sets." 2. Brody goes in. Only the sound, Gary does not turn round. 3. Brody lies on the roof of the van, leash round his neck, the board stands in the sand beside it.
+**Last line:** A new man: "How big is it?" Brody, flat, from the roof: "Two foot."
+**Who sends it to whom:** to the friend whose "two foot" nearly killed you. "Two foot, you said."
+**Cover:** Gary's bored face, the huge wave behind him, "Two foot."
+**What is ours:** the victim passes the lie on.
+**Could fail:** It is the opposite of "It was this big" (21 Dec), good as a pair, too close in the same week. The last line works like the one in story 1: never both in one week. Hurt must stay comic, he is only wet.
+
+### 8. ANY GOOD DOWN THERE? (clip, about 13 s)
+**Habit:** The waves are always better where you are not.
+**Evidence:** Ironies no. 10: "It's always, always, always, peeling perfectly down the beach." A [whole article](https://www.theinertia.com/features/waves-look-better-up-the-beach-illusion/) about it (Feb 2026) calls it "the surfer's equivalent of the grass is greener."
+**First picture:** Brody and Gary walk along the beach with their boards. Two others with boards come the other way. **First sentence:** Brody: "Any good down there?"
+**Three steps:** 1. "No. Up there?" "No." All four look past each other. 2. Everybody nods, everybody walks on, each to where the others come from. 3. From above: a perfect wave exactly in the middle, where they met, and two worn paths in the sand.
+**Last line:** They meet again. "Any good down there?" Loop.
+**Who sends it to whom:** to the friend who always wants to walk a bit further. "Any good down there?"
+**Cover:** the four from above, back to back, the perfect wave between them.
+**What is ours:** two pairs who believe the sea and not each other.
+**Could fail:** Neighbour of "Let's check the other beach" (18 Dec, "great, only the beginning was hard to follow"). That one is about driving and excuses, this one about crossing, but it is the first I would burn.
+
+## What I would do with them
+Films 1 and 3 first (story and clip, different places, different last lines). Then 2. Nobody goes in and Two foot from late January. All eight habits are ageless, so none is lost if a film takes ten days. No sound needed, all of them live from voices, water and silence; no sound was searched this week.
+
 # Round 23 Dec 2026 (vidIQ credits used 15 in three calls, left 95)
 Balance before: 115, after: 95. My three calls cost 5 each; the other 5 are not mine (the numbers agent worked at the same time, not checked).
 
