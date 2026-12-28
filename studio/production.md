@@ -1,0 +1,22 @@
+# Production, the next level (28 Dec 2026, Daniel, 11:49: "Think about how we can get our videos on the next level. Analyze our last, and come up with better production")
+
+## What the comparison said (Instagram, skipped in the first 3 seconds)
+| Film | Skipped | A cut every | Picture almost still | Movement in the first 3 s |
+|---|---|---|---|---|
+| Two miles of empty beach | 19.6 % | 3.3 s | 41 % | 3.5 |
+| Let's give it ten minutes | 19.0 % | 1.9 s | 8 % | 3.7 |
+| Surfing in my dreams | 34.5 % | 1.9 s | 12 % | 13.6 |
+More movement and more cuts do not hold people (three films, a hint, no proof). A situation that everybody understands at once does.
+
+## What looked cheap, and what we do now (web/lens.js, for every new film)
+1. **The camera stood in front like in a theatre.** Now there is a cameraman: `float()` = he drifts, gets a kick when something hits; `line()` = he sits half in the water; `drops()` = water on the glass after a hit.
+2. **Everything equally sharp.** `soft(g, w, near, far, px)` = the face sharp, the background soft. Costs about a quarter more filming time.
+3. **We cut away from the big moment.** One big moment per film, in slow motion, fully shown, about 2 seconds.
+4. **Nobody got wet.** `wetSkin()`, `rings()` on the water, wet hair (`mane` in m-first-wave), dripping.
+5. **All voices equally close.** `far()` in tools/mix_first.py = somebody calls from ten metres away. Two places = two sounds; under water nearly nothing.
+6. `glass()` = darker corners and light from one side, on every shot.
+Order in `over`: soft, drops, line, glass, title.
+
+## Finishing (after tools/shots.py --join)
+A little glow and colour, in RGB (format=gbrp), never in YUV: there it turns the whole film pink (28 Dec, seen on the stills before sending).
+`[0:v]format=gbrp,split[a][b];[b]scale=540:-1,curves=all='0/0 0.62/0 1/1',gblur=sigma=14,scale=1080:1920,format=gbrp[g];[a][g]blend=all_mode=screen:all_opacity=0.24,scale=out_color_matrix=bt601:out_range=tv,format=yuv420p,eq=contrast=1.03:saturation=1.05[v]`, then crf 20, then `-bsf:v h264_metadata=matrix_coefficients=5:video_full_range_flag=0`.

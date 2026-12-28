@@ -1,13 +1,14 @@
-"""Sound of "First time surfing" (26 Dec 2026): python3 tools/mix_first.py OUT.wav
-Voices, the sea, small honest noises. Music only while Dale looks where he wants to go: Paper Walls (NCS, 152). It sneaks in on the kiosk, the drop is the cut to the wave, and it stops dead when his board touches the counter: ding.
-Song file only in sounds/songs of the workspace, never in the public repository (MUSIC-NCS.md). Credit: @nocopyrightsounds #ncs."""
+"""Sound of Never take the first wave (28 Dec 2026): python3 tools/mix_first.py OUT.wav
+Two places, two worlds. OUT (the two with the sandwich): small water, holiday music from far away, the big ones only as a thud behind their backs. IN (Brody): loud, close, everything at once.
+Under water: nearly nothing, the music through a wall of water. Voices from ten metres away sound like ten metres away.
+Song: la playa (NCS), only in sounds/songs of the workspace, never in the public repository. Credit: @nocopyrightsounds #ncs."""
 import sys, numpy as np, librosa
 from pathlib import Path
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt
 from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT)); import make
-sr = 48000; out = sys.argv[1]; film = "m-first-time"; rng = np.random.default_rng(17)
+sr = 48000; out = sys.argv[1]; film = "m-first-wave"; rng = np.random.default_rng(28)
 with sync_playwright() as p: ep = make.browser(p).evaluate("n=>load(n)", film)
 plan, v0 = make.plan_audio(ep); F = np.cumsum([0] + [q["frames"] for q in plan]); S = F / 30; N = int(F[-1] * sr / 30); L = [q["lines"] for q in plan]
 v = librosa.resample(np.asarray(v0, float), orig_sr=make.SR, target_sr=sr)[:N]; x = np.zeros((2, N)); x[:, :len(v)] += v
@@ -23,68 +24,89 @@ def surf(k0, k1, vol, breath=1.):   # far surf: a long roar that swells with eve
 def step(at, vol, pan=0., f=1.): n = int(.13 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 220 * f, 1900 * f)) * np.minimum(1, t / .004) * np.exp(-t * 34), vol, pan)
 def splash(at, vol, pan=0., d=.22, lo=420, hi=3800): n = int(d * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), lo, hi)) * np.minimum(1, t / .008) * np.exp(-t * 16), vol, pan)
 def cloth(at, vol, pan=0., d=.22): n = int(d * sr); put(at, one(bp(nz(n), 700, 3000)) * np.sin(np.linspace(0, np.pi, n)) ** 2, vol, pan)
-STOP = 1.58
-def roar(at, d, vol, shape, lo=90, hi=2600, pan=0.): n = int(d * sr); q = np.arange(n) / n; put(at, nrm(bp(nz(n), lo, hi)) * shape(q), vol, pan)
-def thud(at, vol, pan=0.): n = int(.16 * sr); t = np.arange(n) / sr; put(at, .8 * np.sin(2 * np.pi * (95 * t - 160 * t * t)) * np.exp(-t * 26) + .5 * one(bp(nz(n), 250, 1700)) * np.exp(-t * 30), vol, pan)
-def slap(at, vol, pan=0.): n = int(.12 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 500, 5200)) * np.exp(-t * 60) + .6 * np.sin(2 * np.pi * (190 * t - 260 * t * t)) * np.exp(-t * 34), vol, pan)
-def ding(at, vol): n = int(1.5 * sr); t = np.arange(n) / sr; put(at, sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in ((2093, 1, 3.6), (4190, .5, 6), (5650, .35, 9), (8200, .2, 14))) * np.minimum(1, t / .001), vol, .15)
-def lick(at, vol, pan=0.): n = int(.20 * sr); t = np.arange(n) / sr; f = np.interp(t, [0, .2], [900, 2100]); put(at, (one(bp(nz(n), 700, 3600)) * .6 + .25 * np.sin(2 * np.pi * np.cumsum(f) / sr)) * np.sin(np.pi * t / .2) ** 2, vol, pan)
-# ---- the opening: the wetsuit (three shots before the lesson) ----
-RIP = 1.50
-def rubber(at, d, f0, f1, vol, pan=0.): n = int(d * sr); t = np.arange(n) / sr; f = np.linspace(f0, f1, n) * (1 + .06 * np.sin(2 * np.pi * 23 * t)); w = 2 * np.pi * np.cumsum(f) / sr; put(at, (np.sin(w) + .5 * np.sin(2 * w) + .25 * np.sin(3 * w) + .5 * one(bp(nz(n), 900, 3200))) * np.sin(np.linspace(0, np.pi, n)) ** 1.4, vol, pan)
-def teeth(at, d, r0, r1, vol, pan=0.):   # a zip: tooth after tooth
-    k = np.linspace(0, 1, 400); ph = np.cumsum(r0 + (r1 - r0) * k) * d / 400
-    for z in range(1, int(ph[-1]) + 1): u = float(np.interp(z, ph, k)) * d; n = int(.011 * sr); q = np.arange(n) / sr; put(at + u, one(bp(nz(n), 1800, 7500)) * np.exp(-q * 420), vol * (.7 + .3 * rng.random()), pan)
-def rip(at, vol, pan=0.):
-    n = int(.42 * sr); t = np.arange(n) / sr; g = np.repeat(rng.random(int(n / 260) + 1) ** 2.2, 260)[:n]; y = bp(nz(n), 700, 6500) * (.35 + 1.3 * g) + .5 * bp(nz(n), 160, 700); put(at, one(y) * np.minimum(1, t / .004) * np.exp(-np.maximum(0, t - .20) * 16), vol, pan)
-surf(0, 3, .015); A0 = L[0][0]
-for z in range(9):   # he wiggles into it
-    a = .10 + z * np.pi / 8.6
-    if a < A0["end"] - .45: rubber(S[0] + a, .17, 210 + 40 * (z % 2), 330 + 60 * (z % 3), .034, .15 * (-1) ** z); cloth(S[0] + a + .04, .035, .1, .16)
-D0 = S[0] + A0["end"] + .22; cloth(D0, .10, 0, .20); thud(D0 + .19, .46); cloth(D0 + .20, .12, 0, .26); slap(D0 + .20, .10)
-teeth(S[1] + .20, .26, 60, 90, .22); teeth(S[1] + .62, .26, 70, 110, .26); rubber(S[1] + 1.0, RIP - 1.02, 190, 520, .075); teeth(S[1] + 1.02, RIP - 1.06, 26, 60, .26)
-rip(S[1] + RIP, .95, -.1); slap(S[1] + RIP, .26); cloth(S[1] + RIP + .34, .05, -.4)
-dp = S[2] + L[2][2]["start"] + .10; cloth(dp, .03, .2, .2); cloth(dp + .66, .10, .1, .16); thud(dp + .66, .14, .1)
-S0, L0 = S, L; S, L = S[3:], L[3:]   # from here on shot 0 is the first sentence of the lesson
-surf(0, 1, .013); surf(1, 5, .020); surf(5, 6, .016); surf(7, 9, .018); surf(9, 10, .010); surf(12, 14, .013); surf(14, 15, .012)
-# 1: the leash in his hand, his toes
-cloth(S[1] + .10, .04, -.2); cloth(S[1] + .40, .05, .2); cloth(S[1] + .90, .04, 0)
-for a, f in ((.42, 520.), (.86, 610.)):   # one foot, the other foot
-    n = int(.09 * sr); t = np.arange(n) / sr; put(S[1] + a, np.sin(2 * np.pi * np.cumsum(f * (1 + 1.6 * t / .09)) / sr) * np.sin(np.pi * t / .09) ** 2, .035)
-# 3: he hops, both feet tied, the board on his head; Brody walks
-for z in range(8):
-    a = (z + .86) / 1.75
-    if a < S[4] - S[3]: thud(S[3] + a, .30, .15); cloth(S[3] + a + .02, .05, .15, .16); n = int(.10 * sr); t = np.arange(n) / sr; put(S[3] + a + .015, np.sin(2 * np.pi * 330 * t) * np.exp(-t * 55), .05, .15)
-for z in range(6):
-    a = .12 + z * 1.15 / 1.06 / 1.0 * .5
-    if a < S[4] - S[3]: step(S[3] + a, .06, -.35)
-# 5: water, and behind them the wave grows
-for z in range(6): splash(S[5] + .2 + z * .62 + .1 * rng.random(), .035, .5 * (-1) ** z, .24, 300, 2400)
-roar(S[5], S[6] - S[5], .034, lambda q: q ** 1.7, 70, 1500)
-splash(S[5] + L[5][0]["start"] + .1, .06, -.6); splash(S[5] + L[5][0]["start"] + .55, .05, -.6)
-# 6: white water
-roar(S[6], S[7] - S[6] + .12, .115, lambda q: np.minimum(1, q / .05) * (1 - .25 * q) * np.minimum(1, (1 - q) / .06), 90, 5200)
-# 7: it runs out, he stands there
-roar(S[7], 1.9, .060, lambda q: (1 - q) ** 2.2, 700, 9000);
-for z in range(9): splash(S[7] + .3 + .41 * z, .020, .3 * (-1) ** z, .07, 1500, 6000)
-# 8: hand on the shoulder, wet
-slap(S[8] + .22, .10, .1); cloth(S[8] + .24, .05, .1)
-# 9 to 12: he looks at it
-g0, g1 = S[9], S[12] + STOP; song = librosa.load(str(ROOT / "sounds/songs/paperwalls.mp3"), sr=sr, mono=False, offset=51.270 - float(S[10] - S[9]), duration=float(g1 - g0))[0]; m = song.shape[1]; e = np.ones(m) * .43; a = int((S[10] - S[9]) * sr); e[:a] = np.linspace(.0, 1, a) ** .5 * .38; e[-120:] *= np.linspace(1, 0, 120); i = int(g0 * sr); m = min(m, N - i); x[:, i:i + m] += song[:, :m] * e[:m]
-roar(S[10], S[11] - S[10], .030, lambda q: np.ones_like(q), 160, 3000)
-i1 = (24 - 17) / 13.8; roar(S[11] + i1, S[12] + STOP - S[11] - i1, .040, lambda q: np.minimum(1, q / .04), 1800, 9000)   # the board on the sand
-slap(S[12] + STOP - .01, .34); ding(S[12] + STOP, .15)
-# 13: the teacher runs up
-for z in range(4): step(S[13] + .03 + z * .17, .11, .7 - .15 * z)
-for z in range(4):   # out of breath
-    n = int(.24 * sr); q = np.arange(n) / n
-    a = S[13] + .60 + z * .36
-    if a + .24 < S[13] + L[13][0]["start"] - .02 or a > S[13] + L[13][0]["end"] + .05 and a + .24 < S[13] + L[13][1]["start"]: put(a, one(bp(nz(n), 500, 2600) if z % 2 else bp(nz(n), 900, 4200)) * np.sin(np.pi * q) ** 1.5, .060, .35)
-lick(S[13] + .20, .05, -.3); lick(S[13] + L[13][1]["end"] + .38, .07, -.3)
-# 14: far behind them somebody else looks where he wants to go
-lick(S[14] + .27, .06, .3); roar(S[14] + .10, 1.0, .020, lambda q: q ** 2, 80, 1100); roar(S[14] + .98, 1.7, .070, lambda q: (1 - q) ** 1.8 * np.minimum(1, q / .02), 70, 1800, -.3); thud(S[14] + 1.02, .20, -.4)
-for z in range(5): splash(S[14] + 1.25 + .16 * z, .030, -.4, .12, 700, 4000)
+def slap(at, vol, pan=.05): n = int(.12 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 500, 6000)) * np.exp(-t * 70) + .5 * np.sin(2 * np.pi * (190 * t - 250 * t * t)) * np.exp(-t * 40), vol, pan)
+def thud(at, vol, pan=0., f0=88.): n = int(.34 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * (f0 * t - 70 * t * t)) * np.exp(-t * 13) + .30 * one(bp(nz(n), 120, 900)) * np.exp(-t * 30), vol, pan)
+def grit(at, d, vol, pan=0.): n = int(d * sr); t = np.linspace(0, 1, n); put(at, one(bp(nz(n), 1500, 7000)) * (1 - t) ** 1.6 * np.minimum(1, t / .03), vol, pan)
+def paper(at, vol, pan=.2): cloth(at, vol, pan, .13); slap(at + .10, vol * 1.1, pan)
+def shuffle(at, vol, pan=0.): n = int(.19 * sr); t = np.arange(n) / sr; put(at, one(bp(nz(n), 260, 1500)) * np.sin(np.linspace(0, np.pi, n)) ** 1.5, vol, pan); step(at + .10, vol * .7, pan, .6)   # slippers on sand
+def gull(at, vol, d=.34, f=1180., pan=.5): n = int(d * sr); t = np.arange(n) / sr; w = 2 * np.pi * np.cumsum(f * (1 + .35 * np.sin(np.pi * t / d) - .25 * t / d)) / sr; put(at, (np.sin(w) + .5 * np.sin(2 * w) + .3 * np.sin(3 * w)) * np.sin(np.pi * t / d) ** .7 * (1 + .25 * np.sin(2 * np.pi * 37 * t)) * .5, vol, pan)
+def tick(at, vol, f=2300., pan=0.): n = int(.03 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * f * t) * np.exp(-t * 170) + .4 * one(bp(nz(n), 1800, 8000)) * np.exp(-t * 260), vol, pan)
+def lap(k0, k1, vol):   # small water round his belly
+    d = S[k1] - S[k0]; n = int(d * sr); t = np.arange(n) / sr
+    for c, pan in ((0, -.6), (1, .6)): put(S[k0], nrm(bp(nz(n), 160, 1100) + .4 * bp(nz(n), 1100, 4800)) * (.62 + .38 * np.sin(2 * np.pi * .31 * t + 2 * c)) * edge(n, .015), vol, pan)
+    for z in range(int(d / .9)): splash(S[k0] + .2 + z * .9 + .3 * rng.random(), .016 + .012 * rng.random(), rng.random() - .5, .26, 380, 2600)
+def bell(at, vol):   # one more friend
+    for q, f in enumerate((1318.5, 1760.)): n = int(1.1 * sr); t = np.arange(n) / sr; put(at + .10 * q, (np.sin(2 * np.pi * f * t) + .35 * np.sin(2 * np.pi * 2.01 * f * t) * np.exp(-t * 6)) * np.exp(-t * 4.2) * np.minimum(1, t / .003), vol, -.1 + .2 * q)
+def whoosh(at, d, vol, p0=-.6, p1=.6, lo=260, hi=2600): n = int(d * sr); t = np.linspace(0, 1, n); y = one(bp(nz(n), lo, hi)) * np.sin(np.pi * t) ** 1.5; q = p0 + (p1 - p0) * t; i = int(at * sr); m = min(n, N - i); x[0, i:i + m] += (y * vol * np.minimum(1, 1 - q))[:m]; x[1, i:i + m] += (y * vol * np.minimum(1, 1 + q))[:m]
+def hall(k0, k1, vol): n = int((S[k1] - S[k0]) * sr); [put(S[k0], nrm(bp(nz(n), 130, 820) + .28 * bp(nz(n), 820, 2600)) * edge(n, .02), vol, pan) for pan in (-.6, .6)]
+def echo(k, q, g=1.):   # every word comes back from the tiles
+    i0, i1 = int((S[k] + q["start"]) * sr), int((S[k] + q["end"]) * sr); y = lp(v[i0:i1], 2400)
+    for d, a in ((.07, .15), (.15, .10), (.27, .06), (.43, .035)): put(S[k] + q["start"] + d, y, a * g, .5 * (-1) ** int(d * 100))
+def ding(at, vol, f=2093.): n = int(1.2 * sr); t = np.arange(n) / sr; put(at, (np.sin(2 * np.pi * f * t) + .4 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t * 9)) * np.exp(-t * 4.5) * np.minimum(1, t / .002), vol, .3)
+
+IN, OUT = (1, 3, 4, 7, 9, 10, 11), (0, 2, 5, 8, 12)
+# ---- how far away is the voice? Gary calls from ten metres (shot 3, 11), in shot 7 we stand next to him
+def far(k, j, g=.62, hi=2600):
+    q = L[k][j]; i0, i1 = int((S[k] + q["start"] - .02) * sr), int((S[k] + q["end"] + .12) * sr); y = v[i0:i1].copy(); x[:, i0:i1] -= y; z = lp(y, hi) * g; put(S[k] + q["start"] - .02, z, 1., .25)
+    for d, a in ((.11, .16), (.23, .09), (.41, .05)): put(S[k] + q["start"] - .02 + d, lp(y, 1500), a, .4 * (-1) ** int(d * 10))
+far(3, 0); far(11, 1)
+if len(L[10]) > 0: q = L[10][0]; i0, i1 = int((S[10] + q["start"]) * sr), int((S[10] + q["end"]) * sr); y = v[i0:i1].copy(); x[:, i0:i1] -= y; pn = np.linspace(-.55, .45, len(y)); x[0, i0:i1] += y * np.minimum(1, 1 - pn); x[1, i0:i1] += y * np.minimum(1, 1 + pn)   # Dale rides past from left to right
+# ---- the song: always the same one, only the place changes
+song = librosa.load(str(ROOT / "sounds/songs/laplaya.mp3"), sr=sr, mono=False, offset=14.775, duration=float(S[-1]) + 2)[0]
+def music(t0, t1, vol, cut=0, fi=.02, fo=.02, off=0., duck=.6):
+    i, m = int(t0 * sr), int((t1 - t0) * sr); j = int((t0 + off) * sr) % max(1, song.shape[1] - m); y = song[:, j:j + m]; y = np.stack([lp(c, cut) for c in y]) if cut else y; m = min(y.shape[1], N - i); e = np.minimum(1, np.minimum(np.arange(m) / (fi * sr), (m - np.arange(m)) / (fo * sr))); kk = int(.12 * sr); lv = np.convolve(np.abs(v[i:i + m]), np.ones(kk) / kk, "same")[:m]; e[:len(lv)] *= 1 - duck * np.clip(lv / .03, 0, 1); x[:, i:i + m] += y[:, :m] * e * vol
+def stop(t0, d, vol):   # the record slows down and stands still
+    n = int(d * sr); u = np.linspace(0, 1, n); pos = np.cumsum((1 - u) ** 1.3); j = int(t0 * sr); idx = np.minimum(j + pos.astype(int), song.shape[1] - 1); i = int(t0 * sr); m = min(n, N - i); x[:, i:i + m] += (song[:, idx] * vol * (1 - u) ** .4)[:, :m]
+def roar(t0, t1, a, b, lo=60, hi=900, p=1.5):   # a wave that comes closer
+    n = int((t1 - t0) * sr); u = np.linspace(0, 1, n); r1 = nz(n)
+    for pan in (-.5, .5): put(t0, (nrm(bp(r1, lo, hi)) + .35 * nrm(bp(nz(n), hi, 5200)) * u) * (a + (b - a) * u ** p) * edge(n, .015), 1., pan)
+def boom(at, vol=1.):   # it lands on him and on the camera
+    n = int(1.5 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * (74 * t - 22 * t * t)) * np.exp(-t * 4.2), .62 * vol)
+    for pan in (-.6, .6): put(at, one(bp(nz(n), 90, 7000)) * np.minimum(1, t / .006) * (.75 * np.exp(-t * 3.4) + .45 * np.exp(-t * 14)), .78 * vol, pan)
+def boomfar(at, vol): n = int(1.6 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * (58 * t - 10 * t * t)) * np.exp(-t * 4.5) + .55 * one(lp(nz(n), 700)) * np.minimum(1, t / .03) * np.exp(-t * 3.0), vol); [splash(at + .35 + z * .12, vol * .12 * (1 - z / 9), rng.random() - .5, .3, 500, 3200) for z in range(8)]
+def up(at): splash(at, .62, 0, .5, 220, 6000); [splash(at + .06 + z * .07, .20 * (1 - z / 8), rng.random() * 1.4 - .7, .22, 600, 5200) for z in range(7)]
+def bub(at, vol, f=420.): n = int(.10 * sr); t = np.arange(n) / sr; put(at, np.sin(2 * np.pi * (f * t + 2600 * t * t)) * np.sin(np.linspace(0, np.pi, n)) ** 1.2, vol, rng.random() - .5)
+def inside(k, vol, t0=0., t1=None):
+    d = (t1 or S[k + 1] - S[k]) - t0; n = int(d * sr); t = np.arange(n) / sr
+    for c, pan in ((0, -.7), (1, .7)): put(S[k] + t0, (nrm(bp(nz(n), 110, 1100)) + .55 * nrm(bp(nz(n), 1100, 7000))) * (.8 + .2 * np.sin(2 * np.pi * .5 * t + 2 * c)) * edge(n, .012), vol, pan)
+# 0 three men, small water
+lap(0, 1, .016); music(S[0], S[1], .15, fi=.005)
+a, b = L[0]; splash(S[0] + b["end"] + .10, .16, 0, .35, 240, 3200)
+# 1 he goes for it
+music(S[1], S[2], .40); roar(S[1], S[2], .03, .20)
+for z in range(int((S[2] - S[1]) / .37)): splash(S[1] + .05 + z * .37, .16 + .02 * z, -.4 if z % 2 else .4, .26, 300, 4200)
+# 2 perfect. And then it has left
+T0 = S[2]; music(T0, T0 + .92, .42, fi=.005); stop(T0 + .92, .85, .42); n = int(1.6 * sr); u = np.linspace(0, 1, n); [put(T0, nrm(bp(nz(n), 200, 3000)) * (1 - u) ** 1.6 * edge(n, .01), .10, pan) for pan in (-.5, .5)]; lap(2, 3, .014)
+for z in range(9): bub(T0 + 1.45 + z * .17 + .05 * rng.random(), .035, 300 + 60 * z)
+# 3 the second one
+lap(3, 4, .022); a, b = L[3]; H = S[4]; roar(S[3] + a["end"], H, .015, .30, p=2.2)
+# 4 slow motion: low, long, heavy
+d = S[5] - S[4]; n = int(d * sr); t = np.arange(n) / sr; u = t / d
+for pan in (-.6, .6): put(S[4], nrm(lp(nz(n), 420)) * (.55 + .45 * np.sin(np.pi * u) ** 2) * edge(n, .01), .17, pan); put(S[4], nrm(bp(nz(n), 420, 3600)) * (.35 + .65 * u) * edge(n, .01), .050, pan)
+put(S[4], np.sin(2 * np.pi * np.cumsum(np.linspace(92, 31, n)) / sr) * np.minimum(1, t / .02) * (1 - .4 * u), .34); boom(S[4] + .0, .42); whoosh(S[4] + .55, 1.1, .20, -.7, .7, 120, 900)
+# 5 nothing has happened. Where did he go?
+boomfar(S[5] - .10, .30); lap(5, 6, .016); music(S[5], S[6], .14, fi=.15); splash(S[5] + .55, .10, 0, .3, 260, 1800)
+# 6 under water
+n = int((S[7] - S[6]) * sr); t = np.arange(n) / sr; [put(S[6], nrm(lp(nz(n), 170)) * (.8 + .2 * np.sin(2 * np.pi * .7 * t + c)) * edge(n, .012), .085, pan) for c, pan in ((0, -.6), (2, .6))]; music(S[6], S[7], .50, cut=230, duck=0); put(S[6], np.sin(2 * np.pi * 47 * t) * edge(n, .05), .05)
+for z in range(22): bub(S[6] + .1 + z * .098 + .06 * rng.random(), .030 + .03 * rng.random(), 240 + 420 * rng.random())
+# 7 up. How many are there?
+up(S[7] + .02); a, b, c, d = L[7]; P = .12; G1a, G1b, G2a, G2b = b["start"] - P, c["start"] - P, d["start"] - P, d["end"] + .22
+for t0, t1, vv in ((0, G1a, .055), (G1a, G1b, .014), (G1b, G2a, .055), (G2a, G2b, .020), (G2b, S[8] - S[7], .055)): inside(7, vv, t0, t1)
+HIT = S[7] + d["end"] + .98; roar(S[7] + G2a, HIT, .02, .30, p=2.0); boom(HIT, .95)
+# 8 the sandwich
+lap(8, 9, .016); a, b, c, d, e = L[8]; B1, B2 = S[8] + b["end"] + .30, S[8] + d["end"] + .78; music(S[8], S[9], .14, fi=.2); boomfar(B1, .42); boomfar(B2, .46); cloth(S[8] + .12, .05, -.4); cloth(S[8] + .55, .05, -.3); cloth(S[8] + b["start"] + .10, .05, .1); whoosh(B1 + .1, 1.1, .035, -.6, .6, 500, 2600)
+for z in range(3): grit(B1 + .95 + z * .24, .06, .06, .35)
+grit(S[8] + e["end"] + .42, .10, .09, .35); splash(S[8] + d["start"] - .42, .10, 0, .35, 300, 2200)
+# 9 one second
+up(S[9] + .02); a = L[9][0]; HIT = S[9] + a["end"] + .34; inside(9, .055, 0, a["end"] + .34); roar(S[9] + .1, HIT, .03, .30, p=1.8); boom(HIT, 1.0)
+# 10 the seventh is Dale's
+d = S[11] - S[10]; g0, g1 = L[10][0]["start"], L[10][1]["end"]; roar(S[10], S[10] + g0 + .15, .05, .13); roar(S[10] + g0 + .15, S[10] + g1, .075, .055); roar(S[10] + g1, S[11], .06, .03); inside(10, .016); music(S[10], S[11], .24, fi=.02, fo=.25, duck=.75); up(S[10] - .02)
+# 11 nothing. And then he stands up
+lap(11, 12, .010); b = L[11][1]; U = S[11] + b["end"] + .55
+for z in range(16): splash(U + .05 + z * .055, .13 * np.sin(np.pi * (z + .5) / 16), rng.random() - .5, .24, 300, 4600)
+for z in range(9): n = int(.06 * sr); t = np.arange(n) / sr; f0 = 900 + 800 * rng.random(); put(U + 1.0 + z * .15 + .06 * rng.random(), np.sin(2 * np.pi * (f0 * t + 6000 * t * t)) * np.exp(-t * 60), .035, rng.random() - .5)
+# 12 twenty minutes later
+lap(12, 13, .016); b = L[12][1]; music(S[12], S[13], .15, fi=.05, fo=.01); splash(S[12] + b["end"] + .85, .12, 0, .35, 240, 3200)
 x[:, -240:] *= np.linspace(1, 0, 240)
-S, L = S0, L0
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
-for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1))
+for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))

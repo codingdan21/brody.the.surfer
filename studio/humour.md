@@ -6,7 +6,7 @@ Daniel, 20:38: "I feel like you didn't really do good research of a unique humou
 
 ## Our own style (28 Dec 2026, Daniel, 11:40: "Also make our humor and story telling style more unique"). Counts for every new film
 What people liked best was "Is this seat taken?" on two miles of empty beach: good manners in the wrong place. That is ours.
-1. **The sea has manners.** People behave as on a train, in a waiting room, at a counter, and nobody finds it strange. Once per film, at about two thirds, the sea joins in and does exactly what it was politely asked to do (the wave waits: "One second." ... "Thanks." Boom). Once, never twice.
+1. **The people have manners, the sea has none.** People behave as on a train, in a waiting room, at a counter ("Is this seat taken?", "Sandwich?", "After you."), and nobody finds it strange. The sea does what it always does. (Daniel, 28 Dec, 11:49, about a wave that waits politely: "With the wave having manners, idk." So: no magic, no wave that behaves like a person.)
 2. **Small talk in front, disaster behind.** The camera stays with the calm ones. The catastrophe happens behind their backs, small, complete, and they do not turn round.
 3. **The end is the beginning with one thing changed.** Same place, same picture, same first line, but he looks as if he had lived through it. It runs into the start.
 4. **Something happens to him that has happened to every surfer** (Daniel, 28 Dec: the first wave of the set, missed, caught inside). Action in the water, not two men who talk about a flat sea. That is why "You should have been here yesterday" was boring.
