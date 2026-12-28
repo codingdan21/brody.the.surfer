@@ -1,3 +1,5 @@
+> **Not shown to Daniel yet. Do not build before his yes.**
+
 # ASK A SURFER HOW BIG IT IS (Two foot)
 `m-two-foot`, draft 2, 28 Dec 2026, producer. Clip, cta send. **16.4 s, 18 words, about 7 s of speech.**
 

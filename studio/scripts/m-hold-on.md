@@ -1,3 +1,5 @@
+> **PUT ASIDE by Daniel, 28 Dec, 11:35 (his own idea m-first-wave comes first). Do not build.**
+
 # TALKING TO A SURFER ("Hold on")
 `m-hold-on`, draft 2, 28 Dec 2026, producer. Story, cta **none**. **51.0 s, 65 words, about 24 s of speech.**
 

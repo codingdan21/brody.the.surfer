@@ -1,3 +1,10 @@
+## Mon 28 Dec, 11:50: state after the round (studio head)
+- We wrote four talking films; Daniel dropped one and put one aside before he saw the rest. Lesson for the next brief: at least half of the ideas must be something that happens IN the water. The team's FILM IT is worth little without that.
+- Bets for m-yesterday and m-hold-on do not count, the films are not made.
+- Checked in the GitHub logs: all posts for today (m-friend-confident, m-only-for-kids, m-in-my-dreams on YouTube) are cancelled. Only m-first-wave goes out, after his yes.
+- m-only-for-kids has no Instagram/TikTok date any more, m-in-my-dreams none on YouTube. m-first-time stands in the plan for tomorrow on Instagram and TikTok but is parked: without his yes nothing goes out there.
+- Every planned film since 26 Dec has the cta "send". The comparison with "none" needs a new film without a request.
+
 ## 2026-12-28, MONDAY ROUND (numbers, ideas, four briefs, 14 bets)
 Briefs: studio/brief-2026-12-28.md. I saw stills, I did not listen. No verdict here is Daniel's yes.
 

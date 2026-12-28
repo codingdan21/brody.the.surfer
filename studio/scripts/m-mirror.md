@@ -1,3 +1,5 @@
+> **Not shown to Daniel yet. Do not build before his yes.**
+
 # EVERY TIME YOU LEAVE (the mirror)
 `m-mirror`, draft 2, 28 Dec 2026, producer. Clip, cta **none**. **15.0 s, 12 words, about 4 s of speech. Works without sound.** Consultant: FILM IT with four changes; all four are in.
 

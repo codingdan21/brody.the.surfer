@@ -1,3 +1,5 @@
+> **DROPPED by Daniel, 28 Dec, 11:30: "Nah this yesterday thing is boring". Do not build.**
+
 # EVERY SURF SPOT HAS THIS GUY
 `m-yesterday`, draft 2, 28 Dec 2026, producer. Story, cta send. **51.3 s, 60 words, about 22 s of speech; the rest is looking at a lake.**
 
