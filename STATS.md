@@ -1,55 +1,57 @@
-# How the films are doing (28 Dec 2026)
+# How the films are doing (29 Dec 2026)
 
-**instagram**: followers 6, views 49564.0, reach 33255.0, shares 52.0, saves 19.0  
+**instagram**: followers 6, views 52317.0, reach 34959.0, shares 52.0, saves 21.0  
 **youtube**: followers 12, reach 0, shares 0, saves 0, average_view_duration_seconds 11  
-**tiktok**: followers 0, reach 635, shares 0  
+**tiktok**: followers 0, reach 712, shares 0  
 
 | Film | Kind | Length | Posted | Platform | Views | Views after 7 days | Likes | Comments | Shares | Saves | Shares per 1000 views | Skipped | Watched | Plays per person |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ransom | story | 59 s | 2026-12-16 | youtube | 1322 | 1319 | 10 | 0 | 0 |  | 0.0 |  | 32 s (54 %) |  |
 | ransom | story | 59 s | 2026-12-16 | instagram | 2030 | 2027 | 38 | 0 | 0 | 2 | 0.0 | 26.3 | 26 s (44 %) | 1.37 |
-| shark | story | 49 s | 2026-12-17 | youtube | 1392 | 1391 | 9 | 1 | 0 |  | 0.0 |  | 21 s (43 %) |  |
+| shark | story | 49 s | 2026-12-17 | youtube | 1393 | 1391 | 9 | 1 | 0 |  | 0.0 |  | 21 s (43 %) |  |
 | shark | story | 49 s | 2026-12-17 | instagram | 1988 | 1980 | 41 | 1 | 2 | 0 | 1.0 | 23.6 | 23 s (48 %) | 1.41 |
-| m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3263 | 3222 | 38 | 1 | 2 | 0 | 0.6 | 26.8 | 11 s (92 %) | 1.75 |
+| m-other-beach | meme | 12 s | 2026-12-18 | instagram | 3266 | 3222 | 38 | 1 | 2 | 0 | 0.6 | 26.9 | 11 s (91 %) | 1.75 |
 | m-other-beach | meme | 12 s | 2026-12-18 | youtube | 1920 | 1919 | 4 | 1 | 0 |  | 0.0 |  | 23 s (192 %) |  |
 | secret-spot | story | 44 s | 2026-12-18 | instagram | 1903 | 1895 | 30 | 1 | 0 | 0 | 0.0 | 25.8 | 20 s (45 %) | 1.38 |
 | secret-spot | story | 44 s | 2026-12-18 | youtube | 1363 | 1363 | 5 | 1 | 0 |  | 0.0 |  | 24 s (55 %) |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-bodyboarders-hear | meme | 11 s | 2026-12-19 | instagram |  |  |  |  |  |  |  |  |  |  |
-| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1285 | 1253 | 11 | 1 | 2 | 1 | 1.6 | 33.4 | 10 s (94 %) | 1.57 |
-| m-what-surfers-think | meme | 11 s | 2026-12-19 | youtube | 1264 | 1256 | 6 | 1 | 0 |  | 0.0 |  | 12 s (109 %) |  |
+| m-what-surfers-think | meme | 11 s | 2026-12-19 | instagram | 1299 | 1253 | 11 | 1 | 2 | 1 | 1.5 | 33.5 | 10 s (94 %) | 1.57 |
+| m-what-surfers-think | meme | 11 s | 2026-12-19 | youtube | 1266 | 1256 | 6 | 1 | 0 |  | 0.0 |  | 12 s (109 %) |  |
 | the-influencer | story | 35 s | 2026-12-19 | instagram | 254 | 252 | 1 | 1 | 0 | 0 | 0.0 | 31.2 | 12 s (33 %) | 1.26 |
 | the-influencer | story | 35 s | 2026-12-19 | youtube | 1220 | 1220 | 2 | 1 | 0 |  | 0.0 |  | 15 s (43 %) |  |
 | m-didnt-see-you | meme | 23 s | 2026-12-20 | youtube | 1318 | 1318 | 3 | 1 | 0 |  | 0.0 |  | 16 s (70 %) |  |
-| m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3668 | 3662 | 42 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (68 %) | 1.67 |
-| m-spots | story | 19 s | 2026-12-20 | instagram | 9599 | 9559 | 200 | 4 | 9 | 7 | 0.9 | 19.8 | 16 s (86 %) | 1.62 |
+| m-didnt-see-you | meme | 23 s | 2026-12-20 | instagram | 3670 | 3662 | 42 | 1 | 0 | 0 | 0.0 | 22.5 | 16 s (68 %) | 1.67 |
+| m-spots | story | 19 s | 2026-12-20 | instagram | 9610 | 9559 | 200 | 4 | 9 | 7 | 0.9 | 19.8 | 16 s (86 %) | 1.62 |
 | m-spots | story | 19 s | 2026-12-20 | youtube | 1354 | 1354 | 8 | 1 | 0 |  | 0.0 |  | 13 s (68 %) |  |
 | m-spots | story | 19 s | 2026-12-20 | tiktok | 258 | 258 | 2 | 1 | 0 |  | 0.0 |  | 7 s (35 %) | 1.00 |
-| m-this-big | meme | 23 s | 2026-12-21 | instagram | 2026 | 2025 | 37 | 1 | 6 | 1 | 3.0 | 23.8 | 12 s (54 %) | 1.31 |
+| m-this-big | meme | 23 s | 2026-12-21 | instagram | 2027 | 2025 | 37 | 1 | 6 | 1 | 3.0 | 23.8 | 12 s (54 %) | 1.31 |
 | m-this-big | meme | 23 s | 2026-12-21 | youtube | 1235 | 1235 | 5 | 1 | 0 |  | 0.0 |  | 13 s (57 %) |  |
 | m-dear-santa | meme | 38 s | 2026-12-21 | instagram | 2707 | 2707 | 40 | 1 | 2 | 1 | 0.7 | 25.0 | 18 s (47 %) | 1.36 |
 | m-dear-santa | meme | 38 s | 2026-12-21 | youtube | 1300 | 1300 | 9 | 1 | 0 |  | 0.0 |  | 19 s (50 %) |  |
-| m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2196 |  | 22 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (45 %) | 1.27 |
+| m-tiny-ding | story | 43 s | 2026-12-22 | instagram | 2196 | 2196 | 22 | 1 | 0 | 0 | 0.0 | 20.6 | 20 s (45 %) | 1.27 |
 | m-tiny-ding | story | 43 s | 2026-12-22 | youtube |  |  |  |  |  |  |  |  |  |  |
 | m-tax | story | 74 s | 2026-12-23 | instagram | 2543 |  | 51 | 0 | 0 | 0 | 0.0 | 19.1 | 38 s (52 %) | 1.39 |
 | m-tax | story | 74 s | 2026-12-23 | youtube | 1400 |  | 29 | 0 |  |  | 0.0 |  |  |  |
-| m-wetsuit-s | story | 31 s | 2026-12-24 | youtube | 1272 |  | 10 | 1 | 0 |  | 0.0 |  | 29 s (94 %) |  |
+| m-wetsuit-s | story | 31 s | 2026-12-24 | youtube | 1270 |  | 10 | 1 | 0 |  | 0.0 |  | 29 s (94 %) |  |
 | m-wetsuit-s | story | 31 s | 2026-12-24 | instagram | 2256 |  | 13 | 1 | 0 | 0 | 0.0 | 26.1 | 17 s (55 %) | 1.52 |
 | m-shark-scroll | meme | 18 s | 2026-12-24 | instagram | 1814 |  | 48 | 1 | 2 | 1 | 1.1 | 32.6 | 10 s (56 %) | 1.26 |
 | m-shark-scroll | meme | 18 s | 2026-12-24 | youtube | 1243 |  | 5 | 1 | 0 |  | 0.0 |  | 13 s (72 %) |  |
-| m-naughty-list | meme | 24 s | 2026-12-24 | youtube | 1153 |  | 4 | 1 | 0 |  | 0.0 |  | 13 s (54 %) |  |
-| m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 280 |  | 3 | 1 | 0 | 1 | 0.0 | 47.5 | 10 s (41 %) | 1.28 |
+| m-naughty-list | meme | 24 s | 2026-12-24 | youtube | 1156 |  | 4 | 1 | 0 |  | 0.0 |  | 13 s (54 %) |  |
+| m-naughty-list | meme | 24 s | 2026-12-24 | instagram | 281 |  | 3 | 1 | 0 | 1 | 0.0 | 47.7 | 10 s (40 %) | 1.28 |
 | m-naughty-list | meme | 24 s | 2026-12-24 | tiktok | 74 |  | 1 | 1 | 0 |  | 0.0 |  | 3 s (12 %) | 1.00 |
 | m-parents | story | 69 s | 2026-12-25 | youtube | 480 |  | 8 | 1 | 0 |  | 0.0 |  | 32 s (46 %) |  |
-| m-gary-edit | meme | 26 s | 2026-12-25 | instagram | 319 |  | 6 | 1 | 0 | 0 | 0.0 | 29.9 | 8 s (30 %) | 1.11 |
+| m-gary-edit | meme | 26 s | 2026-12-25 | instagram | 320 |  | 6 | 1 | 0 | 0 | 0.0 | 29.8 | 8 s (30 %) | 1.11 |
 | m-gary-edit | meme | 26 s | 2026-12-25 | tiktok | 73 |  | 6 | 1 | 0 |  | 0.0 |  | 4 s (17 %) | 1.01 |
-| m-school-day | meme | 77 s | 2026-12-27 | youtube | 404 |  | 3 | 1 | 0 |  | 0.0 |  |  |  |
-| m-empty-beach | meme | 56 s | 2026-12-25 | instagram | 5825 |  | 88 | 1 | 11 | 3 | 1.9 | 19.6 | 30 s (54 %) | 1.57 |
-| m-empty-beach | meme | 56 s | 2026-12-26 | youtube | 1219 |  | 8 | 1 | 0 |  | 0.0 |  |  |  |
-| m-empty-beach | meme | 56 s | 2026-12-25 | tiktok | 73 |  | 4 | 1 | 0 |  | 0.0 |  | 19 s (34 %) | 1.06 |
-| m-ten-minutes | meme | 54.3 s | 2026-12-26 | instagram | 4284 |  | 72 | 1 | 11 | 1 | 2.6 | 19.2 | 33 s (61 %) | 1.49 |
-| m-ten-minutes | meme | 54.3 s | 2026-12-26 | tiktok | 82 |  | 3 | 1 | 0 |  | 0.0 |  | 15 s (28 %) | 1.05 |
-| m-in-my-dreams | meme | 48.7 s | 2026-12-27 | instagram | 2217 |  | 51 | 1 | 5 | 1 | 2.3 | 34.3 | 20 s (41 %) | 1.29 |
+| m-school-day | meme | 77 s | 2026-12-27 | youtube | 550 |  | 4 | 2 |  |  | 0.0 |  |  |  |
+| m-empty-beach | meme | 56 s | 2026-12-25 | instagram | 5862 |  | 88 | 1 | 11 | 3 | 1.9 | 19.6 | 30 s (54 %) | 1.57 |
+| m-empty-beach | meme | 56 s | 2026-12-26 | youtube | 1224 |  | 8 | 1 |  |  | 0.0 |  |  |  |
+| m-empty-beach | meme | 56 s | 2026-12-25 | tiktok | 73 |  | 4 | 1 | 0 |  | 0.0 |  | 19 s (35 %) | 1.01 |
+| m-ten-minutes | meme | 54.3 s | 2026-12-26 | instagram | 4349 |  | 72 | 1 | 11 | 1 | 2.5 | 19.4 | 33 s (60 %) | 1.48 |
+| m-ten-minutes | meme | 54.3 s | 2026-12-26 | tiktok | 82 |  | 3 | 1 | 0 |  | 0.0 |  | 15 s (28 %) | 1.04 |
+| m-in-my-dreams | meme | 48.7 s | 2026-12-27 | instagram | 2259 |  | 52 | 1 | 5 | 1 | 2.2 | 34.0 | 20 s (41 %) | 1.29 |
+| m-longer | meme | 85.5 s | 2026-12-28 | instagram | 2599 |  | 43 | 1 | 0 | 2 | 0.0 | 18.2 | 43 s (51 %) | 1.62 |
+| m-longer | meme | 85.5 s | 2026-12-28 | tiktok | 74 |  | 2 | 1 | 0 |  | 0.0 |  | 10 s (11 %) |  |
 
 Plays per person above 1 = people watch it again or let it loop.
 
@@ -59,7 +61,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | Platform | Kind | Length | Films | Views (middle) | Shares per 1000 views (middle) | Seconds watched (middle) | Enough? |
 |---|---|---|---|---|---|---|---|
 | instagram | story | up to 32 s | 1 | 9559 | 0.9 | 16 | too early |
-| instagram | story | 33 to 54 s | 3 | 1895 | 0.0 | 20 | too early |
+| instagram | story | 33 to 54 s | 4 | 1937.5 | 0.0 | 20 | yes |
 | instagram | story | 55 to 78 s | 1 | 2027 | 0.0 | 26 | too early |
 | instagram | meme | 11 to 18 s | 2 | 2237.5 | 1.1 | 11 | too early |
 | instagram | meme | over 18 s | 3 | 2707 | 0.7 | 16 | too early |
@@ -77,7 +79,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | instagram | meme | short clip (up to 25 s) | 4 | 2623.5 | 1.1 | 11.6 | 1 | 25.2 | yes |
 | instagram | meme | story (over 25 s) | 1 | 2707 | 0.7 | 14.8 | 1 | 25.0 | too early |
 | instagram | story | short clip (up to 25 s) | 1 | 9559 | 0.9 | 20.8 | 4 | 19.8 | too early |
-| instagram | story | story (over 25 s) | 4 | 1937.5 | 0.0 | 17.3 | 1 | 26.1 | yes |
+| instagram | story | story (over 25 s) | 5 | 1980 | 0.0 | 15.8 | 1 | 25.9 | yes |
 | tiktok | story | short clip (up to 25 s) | 1 | 258 | 0.0 | 7.8 | 1 |  | too early |
 | youtube | meme | short clip (up to 25 s) | 4 | 1287 | 0.0 | 3.2 | 1 |  | yes |
 | youtube | meme | story (over 25 s) | 1 | 1300 | 0.0 | 6.9 | 1 |  | too early |
@@ -89,7 +91,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
 |---|---|---|---|---|---|---|---|---|---|
 | instagram | meme | not noted | 5 | 2707 | 0.7 | 11.8 | 1 | 25.0 | yes |
-| instagram | story | not noted | 5 | 1980 | 0.0 | 18.7 | 1 | 25.9 | yes |
+| instagram | story | not noted | 6 | 2003.5 | 0.0 | 17.3 | 1 | 24.8 | yes |
 | tiktok | story | not noted | 1 | 258 | 0.0 | 7.8 | 1 |  | too early |
 | youtube | meme | not noted | 5 | 1300 | 0.0 | 4.0 | 1 |  | yes |
 | youtube | story | not noted | 5 | 1354 | 0.0 | 5.9 | 1 |  | yes |
@@ -100,7 +102,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 |---|---|---|---|---|---|---|---|---|---|
 | instagram | meme | hook | 2 | 3184.5 | 0.4 | 13.1 | 1 | 23.8 | too early |
 | instagram | meme | title card | 3 | 2025 | 1.6 | 11.8 | 1 | 26.7 | too early |
-| instagram | story | hook | 2 | 4905.5 | 0.5 | 12.4 | 2.5 | 25.6 | too early |
+| instagram | story | hook | 3 | 2196 | 0.0 | 10.0 | 1 | 20.6 | too early |
 | instagram | story | title card | 3 | 1980 | 0.0 | 18.7 | 1 | 25.9 | too early |
 | tiktok | story | hook | 1 | 258 | 0.0 | 7.8 | 1 |  | too early |
 | youtube | meme | hook | 2 | 1309 | 0.0 | 4.6 | 1 |  | too early |
@@ -116,7 +118,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | instagram | meme | before angles | 1 | 3222 | 0.6 | 11.8 | 1 | 26.7 | too early |
 | instagram | meme | relatable | 3 | 2025 | 1.6 | 11.5 | 1 | 23.8 | too early |
 | instagram | story | before angles | 3 | 1980 | 0.0 | 18.7 | 1 | 25.9 | too early |
-| instagram | story | relatable | 1 | 9559 | 0.9 | 20.8 | 4 | 19.8 | too early |
+| instagram | story | relatable | 2 | 5877.5 | 0.5 | 15.4 | 2.5 | 20.2 | too early |
 | instagram | story | underdog | 1 | 252 | 0.0 | 4.0 | 1 | 31.3 | too early |
 | tiktok | story | relatable | 1 | 258 | 0.0 | 7.8 | 1 |  | too early |
 | youtube | meme | absurd | 1 | 1300 | 0.0 | 6.9 | 1 |  | too early |
@@ -131,7 +133,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
 |---|---|---|---|---|---|---|---|---|---|
 | instagram | meme | fixed time | 5 | 2707 | 0.7 | 11.8 | 1 | 25.0 | yes |
-| instagram | story | fixed time | 5 | 1980 | 0.0 | 18.7 | 1 | 25.9 | yes |
+| instagram | story | fixed time | 6 | 2003.5 | 0.0 | 17.3 | 1 | 24.8 | yes |
 | tiktok | story | fixed time | 1 | 258 | 0.0 | 7.8 | 1 |  | too early |
 | youtube | meme | fixed time | 5 | 1300 | 0.0 | 4.0 | 1 |  | yes |
 | youtube | story | fixed time | 5 | 1354 | 0.0 | 5.9 | 1 |  | yes |
@@ -141,7 +143,7 @@ Numbers after 7 days, always the middle film of the group (so one lucky hit does
 | Platform | Kind | Group | Films | Views (middle) | Shares per 1000 views (middle) | Likes per 1000 views (middle) | Comments (middle) | Skipped % (middle) | Enough? |
 |---|---|---|---|---|---|---|---|---|---|
 | instagram | meme | single film | 5 | 2707 | 0.7 | 11.8 | 1 | 25.0 | yes |
-| instagram | story | single film | 5 | 1980 | 0.0 | 18.7 | 1 | 25.9 | yes |
+| instagram | story | single film | 6 | 2003.5 | 0.0 | 17.3 | 1 | 24.8 | yes |
 | tiktok | story | single film | 1 | 258 | 0.0 | 7.8 | 1 |  | too early |
 | youtube | meme | single film | 5 | 1300 | 0.0 | 4.0 | 1 |  | yes |
 | youtube | story | single film | 5 | 1354 | 0.0 | 5.9 | 1 |  | yes |
