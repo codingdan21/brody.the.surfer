@@ -115,11 +115,11 @@ export default {
     S({ pre: 1.35, post: 1.45, tick: t2, lines: [['T', '...Are you?', { act: 'suspicious, quiet, dead serious, slow, freezing cold, clear', say: 'Are you?', speed: 1, feel: .3 }], ['Z', 'No.', { act: 'blissful, relaxed, friendly, warm, a little sleepy, clear', speed: 1, feel: .35, beat: .75 }]] }),
     S({ min: 2.75, tick: t3 }),
     S({ pre: 2.75, post: .55, tick: t4, lines: [['G', "It's warm here.", { act: 'deadpan, slowly surprised, dry, calm, clear', speed: 1, feel: .3 }]] }),
-    S({ pre: .22, post: .30, tick: t5, lines: [['T', "Gary. Don't.", { act: 'low, serious warning, dead dry, slow, clear', speed: 1, feel: .3 }]] }),
+    S({ pre: .22, post: .30, tick: t5, lines: [['T', "Gary. Don't.", { act: 'flat, tired, like a man who has seen this before, clear', speed: 1, feel: .25 }]] }),
     S({ pre: 2.35, post: .75, tick: t6, lines: [['Z', "You're welcome.", { act: 'blissful, relaxed, friendly, warm, a little sleepy, clear', speed: 1, feel: .35 }]] }),
     S({ min: 2.90, init: later, tick: t7, over: headL }),
     S({ min: 4.70, init: later, tick: t8 }),
-    S({ pre: .50, post: .75, init: later, tick: t9, lines: [['G', '...Are you?', { act: 'deadpan, bored, dry, quiet question, clear', say: 'Are you?', speed: 1, feel: .25 }], ['T', 'No.', { act: 'much too fast, flat, offended, clear', speed: 1, feel: .35, beat: .30 }]] }),
+    S({ pre: .50, post: .75, init: later, tick: t9, lines: [['G', '...Are you?', { act: 'deadpan, bored, dry, quiet question, clear', say: 'Are you?', speed: 1, feel: .25 }], ['T', 'No.', { act: 'dead dry, short, immediate, looking straight ahead, clear', speed: 1, feel: .2, beat: .30 }]] }),
     S({ min: 1.90, init: later, tick: t10 }),
   ],
 }
