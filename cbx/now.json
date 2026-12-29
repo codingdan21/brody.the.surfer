@@ -1,154 +1,162 @@
 [
  {
-  "key": "7c51985deb074bf9",
-  "who": "Z",
-  "text": "He's still in there.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "hushed, amazed, completely sincere, almost whispering, clear"
+  "key": "288f50b05deb98ca",
+  "who": "T",
+  "text": "One rule.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead serious, quiet, strict, dry, clear"
  },
  {
-  "key": "a5b919084ccd4ae7",
-  "who": "Z",
-  "text": "He's still in there.",
-  "speed": 0.93,
-  "feel": 0.55,
-  "act": "breathless, tense, quiet, clear"
+  "key": "ec2d7e696685e278",
+  "who": "T",
+  "text": "One rule.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "low, slow, like a general before the battle, clear"
  },
  {
-  "key": "0954910b3d3f4e80",
-  "who": "A",
-  "text": "Nobody comes out of there.",
-  "speed": 1.08,
-  "feel": 0.4,
-  "act": "low, dark, very serious, slow, clear"
+  "key": "b756dea28e172d7b",
+  "who": "T",
+  "text": "Nobody pees in the wetsuit.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead serious, strict, dry, every word clear"
  },
  {
-  "key": "356691ee4c8be891",
-  "who": "A",
-  "text": "Nobody comes out of there.",
-  "speed": 1.08,
-  "feel": 0.45,
-  "act": "quiet, scared, full of respect, clear"
- },
- {
-  "key": "6b898fc9386315ec",
-  "who": "K",
-  "text": "Nobody comes out of there.",
-  "speed": 1.05,
-  "feel": 0.35,
-  "act": "low, dark, very serious, slow, clear"
- },
- {
-  "key": "7d25992fbb2d3651",
-  "who": "K",
-  "text": "Nobody comes out of there.",
-  "speed": 1.05,
-  "feel": 0.4,
-  "act": "quiet, scared, full of respect, clear"
- },
- {
-  "key": "be8a377eb9ca88b2",
-  "who": "K",
-  "text": "I've been surfing here for twenty years.",
-  "speed": 1.05,
-  "feel": 0.35,
-  "act": "low, slow, territorial, unfriendly, completely serious, clear"
- },
- {
-  "key": "eb817c2949c72596",
-  "who": "K",
-  "text": "I've been surfing here for twenty years.",
-  "speed": 1.05,
+  "key": "4f50399e1dfa911d",
+  "who": "T",
+  "text": "Nobody pees in the wetsuit.",
+  "speed": 1.0,
   "feel": 0.25,
-  "act": "dry, quiet warning, very close, clear"
+  "act": "low, slow, warning, very dry, clear"
  },
  {
-  "key": "bc9083fe479b777e",
-  "who": "K",
-  "text": "I've been surfing here for twenty years.",
-  "speed": 1.05,
-  "feel": 0.4,
-  "act": "proud, raspy, offended by strangers, clear"
+  "key": "b09513fc1e30f64e",
+  "who": "T",
+  "text": "Nobody pees in the wetsuit.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "quick, flat, tired of saying it, clear"
  },
  {
-  "key": "fe54ddcdba25f341",
-  "who": "JO",
-  "text": "Come on, dear.",
-  "speed": 0.98,
-  "feel": 0.5,
-  "act": "tense whisper, praying, clear"
- },
- {
-  "key": "057461557411a6b2",
-  "who": "JO",
-  "text": "Come on, dear.",
-  "speed": 0.98,
-  "feel": 0.45,
-  "act": "quiet, brisk, worried, clear"
- },
- {
-  "key": "22de53d2400c8090",
+  "key": "5bb88027dbcde27d",
   "who": "Z",
-  "text": "I can see him!",
+  "text": "Never!",
   "speed": 0.93,
   "feel": 0.7,
-  "act": "bursting with excitement, loud, clear"
+  "act": "shocked, deeply offended, sincere, clear"
  },
  {
-  "key": "6337a85371cf3e51",
+  "key": "fcd2a61c37f15ea6",
   "who": "Z",
-  "text": "I can see him!",
+  "text": "Never!",
   "speed": 0.93,
-  "feel": 0.8,
-  "act": "shouting with joy, clear"
+  "feel": 0.55,
+  "act": "proud, solemn promise, loud, clear"
  },
  {
-  "key": "28652b3bb9942902",
+  "key": "b0ef91a4a90fa0ea",
   "who": "G",
-  "text": "Did you see my sock?",
+  "text": "Never.",
   "speed": 1.0,
   "feel": 0.25,
-  "act": "deadpan, bored, dry, not surprised at all, clear"
+  "act": "deadpan, dry, a little too slow, clear"
  },
  {
-  "key": "4671446b73c51445",
+  "key": "dc2ce7e7ec335e0b",
   "who": "G",
-  "text": "Did you see my sock?",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "flat, calm, everyday question, clear"
- },
- {
-  "key": "6ac58843856fbb22",
-  "who": "G",
-  "text": "Did you see my sock?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "slow, dry, mildly interested, clear"
- },
- {
-  "key": "f22e4fcfa8c42c8a",
-  "who": "G",
-  "text": "There were two.",
+  "text": "Never.",
   "speed": 1.0,
   "feel": 0.25,
-  "act": "deadpan, dry, patient, waiting, clear"
+  "act": "flat, bored, looking away, clear"
  },
  {
-  "key": "a206f38b321257e0",
-  "who": "G",
-  "text": "There were two.",
-  "speed": 1.0,
+  "key": "1ca514b1ec973838",
+  "who": "K",
+  "text": "World record is thirty seconds.",
+  "speed": 1.05,
+  "feel": 0.35,
+  "act": "low, dark, full of respect, clear"
+ },
+ {
+  "key": "60de08a4c3537564",
+  "who": "K",
+  "text": "World record is thirty seconds.",
+  "speed": 1.05,
   "feel": 0.3,
-  "act": "flat, slow, slightly disappointed, clear"
+  "act": "dry, quick, warning, clear"
  },
  {
-  "key": "ec0e7856d8840e43",
-  "who": "G",
-  "text": "There were two.",
+  "key": "85573efd4410963a",
+  "who": "K",
+  "text": "World record is thirty seconds.",
+  "speed": 1.05,
+  "feel": 0.4,
+  "act": "raspy, proud, challenging, clear"
+ },
+ {
+  "key": "f472c44ba516d8e1",
+  "who": "T",
+  "text": "Time me.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "dead dry, casual, very cool, clear"
+ },
+ {
+  "key": "94f43a8a5bb36448",
+  "who": "T",
+  "text": "Time me.",
   "speed": 1.0,
   "feel": 0.2,
-  "act": "bored, matter of fact, clear"
+  "act": "flat, short, bored, clear"
+ },
+ {
+  "key": "b3c4db541ffa7ade",
+  "who": "K",
+  "text": "Locals first!",
+  "speed": 1.05,
+  "feel": 0.7,
+  "act": "shouting over the water, angry, out of breath, clear"
+ },
+ {
+  "key": "b9d38b0d5e20f2bf",
+  "who": "K",
+  "text": "Locals first!",
+  "speed": 1.05,
+  "feel": 0.6,
+  "act": "barking, territorial, loud, clear"
+ },
+ {
+  "key": "a55409b682ca18a5",
+  "who": "K",
+  "text": "I've been surfing here for twenty years!",
+  "speed": 1.05,
+  "feel": 0.65,
+  "act": "shouting while he paddles, out of breath, proud, fast, clear"
+ },
+ {
+  "key": "86466cf44e326e20",
+  "who": "K",
+  "text": "I've been surfing here for twenty years!",
+  "speed": 1.05,
+  "feel": 0.7,
+  "act": "angry, fast, loud over the waves, clear"
+ },
+ {
+  "key": "b16be336c3e37120",
+  "who": "JO",
+  "text": "Sixty, dear.",
+  "speed": 0.98,
+  "feel": 0.45,
+  "act": "cheerful, brisk, not out of breath at all, clear"
+ },
+ {
+  "key": "f4573ad57de5bc54",
+  "who": "JO",
+  "text": "Sixty, dear.",
+  "speed": 0.98,
+  "feel": 0.4,
+  "act": "sweet, superior, quick, clear"
  }
 ]
