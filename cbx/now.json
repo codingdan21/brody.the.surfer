@@ -32,6 +32,46 @@
   "act": "quiet, scared, full of respect, clear"
  },
  {
+  "key": "6b898fc9386315ec",
+  "who": "K",
+  "text": "Nobody comes out of there.",
+  "speed": 1.05,
+  "feel": 0.35,
+  "act": "low, dark, very serious, slow, clear"
+ },
+ {
+  "key": "7d25992fbb2d3651",
+  "who": "K",
+  "text": "Nobody comes out of there.",
+  "speed": 1.05,
+  "feel": 0.4,
+  "act": "quiet, scared, full of respect, clear"
+ },
+ {
+  "key": "be8a377eb9ca88b2",
+  "who": "K",
+  "text": "I've been surfing here for twenty years.",
+  "speed": 1.05,
+  "feel": 0.35,
+  "act": "low, slow, territorial, unfriendly, completely serious, clear"
+ },
+ {
+  "key": "eb817c2949c72596",
+  "who": "K",
+  "text": "I've been surfing here for twenty years.",
+  "speed": 1.05,
+  "feel": 0.25,
+  "act": "dry, quiet warning, very close, clear"
+ },
+ {
+  "key": "bc9083fe479b777e",
+  "who": "K",
+  "text": "I've been surfing here for twenty years.",
+  "speed": 1.05,
+  "feel": 0.4,
+  "act": "proud, raspy, offended by strangers, clear"
+ },
+ {
   "key": "fe54ddcdba25f341",
   "who": "JO",
   "text": "Come on, dear.",
