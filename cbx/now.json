@@ -88,11 +88,27 @@
   "act": "slow, dry, mildly interested, clear"
  },
  {
-  "key": "49e475d687601cd6",
+  "key": "f22e4fcfa8c42c8a",
   "who": "G",
-  "text": "Finally.",
+  "text": "There were two.",
   "speed": 1.0,
   "feel": 0.25,
-  "act": "deadpan, dry, clear"
+  "act": "deadpan, dry, patient, waiting, clear"
+ },
+ {
+  "key": "a206f38b321257e0",
+  "who": "G",
+  "text": "There were two.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "flat, slow, slightly disappointed, clear"
+ },
+ {
+  "key": "ec0e7856d8840e43",
+  "who": "G",
+  "text": "There were two.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "bored, matter of fact, clear"
  }
 ]

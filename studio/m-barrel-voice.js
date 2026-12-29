@@ -7,4 +7,4 @@ export default { nr: 143, hook: '', title: 'voices', caption: '', comment: '', t
   ...L('JO', 'Come on, dear.', ['tense whisper, praying, clear', .5], ['quiet, brisk, worried, clear', .45]),
   ...L('Z', 'I can see him!', ['bursting with excitement, loud, clear', .7], ['shouting with joy, clear', .8]),
   ...L('G', 'Did you see my sock?', ['deadpan, bored, dry, not surprised at all, clear', .25], ['flat, calm, everyday question, clear', .2], ['slow, dry, mildly interested, clear', .3]),
-  ...L('G', 'Finally.', ['deadpan, dry, clear', .25])] }] }
+  ...L('G', 'There were two.', ['deadpan, dry, patient, waiting, clear', .25], ['flat, slow, slightly disappointed, clear', .3], ['bored, matter of fact, clear', .2])] }] }
