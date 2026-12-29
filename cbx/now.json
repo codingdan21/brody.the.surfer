@@ -1,98 +1,50 @@
 [
  {
-  "key": "56e77b6f83234331",
-  "who": "G",
-  "text": "It's dark.",
+  "key": "3d27f85e97855a30",
+  "who": "T",
+  "text": "How did you know?",
   "speed": 1.0,
   "feel": 0.35,
+  "act": "exhausted, out of breath, quiet, panting a little, completely serious, clear"
+ },
+ {
+  "key": "00b6bd4983def4dd",
+  "who": "T",
+  "text": "How did you know?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "out of breath, flat, amazed but too tired to show it, clear"
+ },
+ {
+  "key": "7ba448c3d9ee3571",
+  "who": "T",
+  "text": "How did you know?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "whispering, exhausted, deadly serious, clear"
+ },
+ {
+  "key": "152810a9ac509ddd",
+  "who": "G",
+  "text": "I was tired.",
+  "speed": 1.0,
+  "feel": 0.25,
   "act": "deadpan, bored, flat, quiet, dry, clear"
  },
  {
-  "key": "c6d39a402355e8c9",
+  "key": "3113c6aadfb27bf3",
   "who": "G",
-  "text": "It's dark.",
+  "text": "I was tired.",
   "speed": 1.0,
   "feel": 0.15,
-  "act": "dry, calm, completely serious, like a man reading out a timetable, every word easy to understand"
+  "act": "dry, calm, completely serious, tired, slow, every word easy to understand"
  },
  {
-  "key": "15819de363db0b34",
-  "who": "T",
-  "text": "Four stars.",
+  "key": "734c1c537baed9a8",
+  "who": "G",
+  "text": "I was tired.",
   "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "702001dc3af39e45",
-  "who": "T",
-  "text": "Four stars.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
- },
- {
-  "key": "26850082116c7dbe",
-  "who": "T",
-  "text": "Still four stars.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, completely flat, no emotion at all, quiet, matter of fact, clear"
- },
- {
-  "key": "8d635585eec0299b",
-  "who": "T",
-  "text": "Still four stars.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, bored, slow, monotone, like a tired critic, clear"
- },
- {
-  "key": "48e4faeeb4de4ae5",
-  "who": "Z",
-  "text": "Mine has more.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "calm, polite, completely serious, friendly, natural, clear"
- },
- {
-  "key": "88088da73704aa77",
-  "who": "Z",
-  "text": "Mine has more.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "proud, sincere, friendly, clear"
- },
- {
-  "key": "13dcc3e0cbdcbfdb",
-  "who": "Z",
-  "text": "Mine has more.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "amazed, quiet, warm, sincere, looking up at the night sky, clear"
- },
- {
-  "key": "106330fa76941abe",
-  "who": "Z",
-  "text": "Mine has more stars now.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "calm, polite, completely serious, friendly, natural, clear"
- },
- {
-  "key": "1997ca66c6e4facc",
-  "who": "Z",
-  "text": "Mine has more stars now.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "proud, sincere, friendly, clear"
- },
- {
-  "key": "21e8e20fd5c17570",
-  "who": "Z",
-  "text": "Mine has more stars now.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "amazed, quiet, warm, sincere, looking up at the night sky, clear"
+  "feel": 0.2,
+  "act": "monotone, sleepy, honest, matter of fact, clear"
  }
 ]
