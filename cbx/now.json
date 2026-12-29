@@ -1,50 +1,186 @@
 [
  {
-  "key": "3d27f85e97855a30",
+  "key": "834e01db048193e5",
   "who": "T",
-  "text": "How did you know?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "exhausted, out of breath, quiet, panting a little, completely serious, clear"
- },
- {
-  "key": "00b6bd4983def4dd",
-  "who": "T",
-  "text": "How did you know?",
+  "text": "Are you?",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "out of breath, flat, amazed but too tired to show it, clear"
+  "act": "suspicious, quiet, dead serious, slow, freezing cold, clear"
  },
  {
-  "key": "7ba448c3d9ee3571",
+  "key": "0fe41a74b1621842",
   "who": "T",
-  "text": "How did you know?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "whispering, exhausted, deadly serious, clear"
- },
- {
-  "key": "152810a9ac509ddd",
-  "who": "G",
-  "text": "I was tired.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "deadpan, bored, flat, quiet, dry, clear"
- },
- {
-  "key": "3113c6aadfb27bf3",
-  "who": "G",
-  "text": "I was tired.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, calm, completely serious, tired, slow, every word easy to understand"
- },
- {
-  "key": "734c1c537baed9a8",
-  "who": "G",
-  "text": "I was tired.",
+  "text": "Are you?",
   "speed": 1.0,
   "feel": 0.2,
-  "act": "monotone, sleepy, honest, matter of fact, clear"
+  "act": "deadpan, flat, quiet, a careful question he does not want an answer to, clear"
+ },
+ {
+  "key": "71a2206307305f0b",
+  "who": "T",
+  "text": "Are you?",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "low, slow, disgusted but polite, completely serious, clear"
+ },
+ {
+  "key": "9f664b0e84aa5384",
+  "who": "T",
+  "text": "Are you...?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "suspicious, quiet, dead serious, slow, freezing cold, clear"
+ },
+ {
+  "key": "e776f0b5d4c96d96",
+  "who": "T",
+  "text": "Are you...?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "low, slow, disgusted but polite, completely serious, clear"
+ },
+ {
+  "key": "60a804e34efdc270",
+  "who": "Z",
+  "text": "No.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "blissful, relaxed, friendly, warm, a little sleepy, clear"
+ },
+ {
+  "key": "ff2f4f159b7c4be1",
+  "who": "Z",
+  "text": "No.",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "happy, innocent, sincere, polite, clear"
+ },
+ {
+  "key": "fd8846b98fcb748c",
+  "who": "Z",
+  "text": "No.",
+  "speed": 0.93,
+  "feel": 0.3,
+  "act": "deeply relaxed, smiling, calm, clear"
+ },
+ {
+  "key": "52a62bd6b7eb0f23",
+  "who": "G",
+  "text": "It's warm here.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "deadpan, slowly surprised, dry, calm, clear"
+ },
+ {
+  "key": "c66ce7ec81ec8135",
+  "who": "G",
+  "text": "It's warm here.",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "dry, monotone, matter of fact, like reading a thermometer, clear"
+ },
+ {
+  "key": "3b5abfba0af86fee",
+  "who": "G",
+  "text": "It's warm here.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "quiet, amazed but too tired to show it, deadpan, clear"
+ },
+ {
+  "key": "ccc93597e4a6624f",
+  "who": "T",
+  "text": "Gary. Don't.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "low, serious warning, dead dry, slow, clear"
+ },
+ {
+  "key": "6f644b81cedd58ca",
+  "who": "T",
+  "text": "Gary. Don't.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "urgent whisper, completely serious, clear"
+ },
+ {
+  "key": "095eed506204f891",
+  "who": "T",
+  "text": "Gary. Don't.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "flat, tired, like a man who has seen this before, clear"
+ },
+ {
+  "key": "ee98e8b3b84d313e",
+  "who": "Z",
+  "text": "You're welcome.",
+  "speed": 0.93,
+  "feel": 0.35,
+  "act": "blissful, relaxed, friendly, warm, a little sleepy, clear"
+ },
+ {
+  "key": "d5144c7e0efc4639",
+  "who": "Z",
+  "text": "You're welcome.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "happy, innocent, sincere, polite, clear"
+ },
+ {
+  "key": "7a64c441f1e355c1",
+  "who": "Z",
+  "text": "You're welcome.",
+  "speed": 0.93,
+  "feel": 0.3,
+  "act": "deeply relaxed, smiling, calm, clear"
+ },
+ {
+  "key": "9611aecc05ca1ff8",
+  "who": "G",
+  "text": "Are you?",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, bored, dry, quiet question, clear"
+ },
+ {
+  "key": "8a6746c5e8b59982",
+  "who": "G",
+  "text": "Are you?",
+  "speed": 1.0,
+  "feel": 0.15,
+  "act": "flat, slow, completely serious question, clear"
+ },
+ {
+  "key": "88bce08b03ba5210",
+  "who": "G",
+  "text": "Are you?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, relaxed, sleepy question, clear"
+ },
+ {
+  "key": "620a0e0b48f1a4e3",
+  "who": "T",
+  "text": "No.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "much too fast, flat, offended, clear"
+ },
+ {
+  "key": "c7d4b514b6badceb",
+  "who": "T",
+  "text": "No.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "dead dry, short, immediate, looking straight ahead, clear"
+ },
+ {
+  "key": "39ec593f8fc84cbf",
+  "who": "T",
+  "text": "No.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "quiet, stiff, caught, pretending nothing is happening, clear"
  }
 ]
