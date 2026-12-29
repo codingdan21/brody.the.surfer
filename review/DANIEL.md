@@ -189,3 +189,5 @@
 - 29 Dec, 20:49: **"Barrel beginning more fun like the one make it longer where he pulls the board on the floor. Some hard to watch but hilarious beginning"** -> rule: the first 2 seconds hurt a little (something you would never do to a board or to yourself), done with a completely serious face. m-barrel: he trains in a real wooden barrel, down the stairs to the beach, the board on its leash behind him.
 
 - 29 Dec 21:15 (barrel, wooden cask down the stairs): "Wtf this beginning. Don't make that for the barrel"
+
+- 29 Dec 21:50: "Now produce one exactly like 2miles of empty beach. Use the same rule, standard, and setting and prompts as we did for that video and create a new one" -> m-line, "Please wait your turn" (Dale: "Is this the line?")
