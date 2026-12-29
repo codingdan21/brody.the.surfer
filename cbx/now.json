@@ -1,186 +1,186 @@
 [
  {
-  "key": "834e01db048193e5",
-  "who": "T",
-  "text": "Are you?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "suspicious, quiet, dead serious, slow, freezing cold, clear"
- },
- {
-  "key": "0fe41a74b1621842",
-  "who": "T",
-  "text": "Are you?",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "deadpan, flat, quiet, a careful question he does not want an answer to, clear"
- },
- {
-  "key": "71a2206307305f0b",
-  "who": "T",
-  "text": "Are you?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "low, slow, disgusted but polite, completely serious, clear"
- },
- {
-  "key": "9f664b0e84aa5384",
-  "who": "T",
-  "text": "Are you...?",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "suspicious, quiet, dead serious, slow, freezing cold, clear"
- },
- {
-  "key": "e776f0b5d4c96d96",
-  "who": "T",
-  "text": "Are you...?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "low, slow, disgusted but polite, completely serious, clear"
- },
- {
-  "key": "60a804e34efdc270",
-  "who": "Z",
-  "text": "No.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "blissful, relaxed, friendly, warm, a little sleepy, clear"
- },
- {
-  "key": "ff2f4f159b7c4be1",
-  "who": "Z",
-  "text": "No.",
-  "speed": 0.93,
+  "key": "4c127eb6797fa4d9",
+  "who": "A",
+  "text": "I've been surfing here for twenty years.",
+  "speed": 1.08,
   "feel": 0.4,
-  "act": "happy, innocent, sincere, polite, clear"
+  "act": "proud, slow, territorial, unfriendly, completely serious, clear"
  },
  {
-  "key": "fd8846b98fcb748c",
-  "who": "Z",
-  "text": "No.",
-  "speed": 0.93,
+  "key": "bbb9b95e4a5f0039",
+  "who": "A",
+  "text": "I've been surfing here for twenty years.",
+  "speed": 1.08,
   "feel": 0.3,
-  "act": "deeply relaxed, smiling, calm, clear"
+  "act": "dry, warning, self-important, leaning in, clear"
  },
  {
-  "key": "52a62bd6b7eb0f23",
-  "who": "G",
-  "text": "It's warm here.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "deadpan, slowly surprised, dry, calm, clear"
+  "key": "6987bec90e52060e",
+  "who": "A",
+  "text": "I've been surfing here for twenty years.",
+  "speed": 1.08,
+  "feel": 0.5,
+  "act": "loud, proud, offended by strangers, clear"
  },
  {
-  "key": "c66ce7ec81ec8135",
+  "key": "eeb53a8797fdc502",
   "who": "G",
-  "text": "It's warm here.",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "dry, monotone, matter of fact, like reading a thermometer, clear"
- },
- {
-  "key": "3b5abfba0af86fee",
-  "who": "G",
-  "text": "It's warm here.",
+  "text": "Thirty.",
   "speed": 1.0,
   "feel": 0.25,
-  "act": "quiet, amazed but too tired to show it, deadpan, clear"
+  "act": "deadpan, bored, dry, clear"
  },
  {
-  "key": "ccc93597e4a6624f",
-  "who": "T",
-  "text": "Gary. Don't.",
+  "key": "bab9839378982d75",
+  "who": "G",
+  "text": "Thirty.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "low, serious warning, dead dry, slow, clear"
+  "act": "flat, short, not even looking, clear"
  },
  {
-  "key": "6f644b81cedd58ca",
-  "who": "T",
-  "text": "Gary. Don't.",
-  "speed": 1.0,
+  "key": "13b3271e83b4e378",
+  "who": "JO",
+  "text": "Sixty.",
+  "speed": 0.98,
+  "feel": 0.4,
+  "act": "cheerful, brisk, completely matter of fact, clear"
+ },
+ {
+  "key": "6103a33098669e05",
+  "who": "JO",
+  "text": "Sixty.",
+  "speed": 0.98,
   "feel": 0.35,
-  "act": "urgent whisper, completely serious, clear"
+  "act": "dry, calm, sweet and superior, clear"
  },
  {
-  "key": "095eed506204f891",
-  "who": "T",
-  "text": "Gary. Don't.",
+  "key": "4928ffc0a6d6a29c",
+  "who": "S",
+  "text": "Sixty-six million.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, tired, polite, very slow, a very old man who has said this many times, clear"
+ },
+ {
+  "key": "873359de245814d0",
+  "who": "S",
+  "text": "Sixty-six million.",
   "speed": 1.0,
   "feel": 0.25,
-  "act": "flat, tired, like a man who has seen this before, clear"
+  "act": "flat, matter of fact, bored, deep, clear"
  },
  {
-  "key": "ee98e8b3b84d313e",
-  "who": "Z",
-  "text": "You're welcome.",
-  "speed": 0.93,
+  "key": "9d01534221c1b804",
+  "who": "S",
+  "text": "Sixty-six million.",
+  "speed": 1.0,
   "feel": 0.35,
-  "act": "blissful, relaxed, friendly, warm, a little sleepy, clear"
+  "act": "quiet, proud, serious, deep, slow, clear"
  },
  {
-  "key": "d5144c7e0efc4639",
-  "who": "Z",
-  "text": "You're welcome.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "happy, innocent, sincere, polite, clear"
- },
- {
-  "key": "7a64c441f1e355c1",
-  "who": "Z",
-  "text": "You're welcome.",
-  "speed": 0.93,
+  "key": "55f81afae3d9ac87",
+  "who": "V",
+  "text": "Sixty-six million.",
+  "speed": 0.85,
   "feel": 0.3,
-  "act": "deeply relaxed, smiling, calm, clear"
+  "act": "dead dry, tired, polite, very slow, a very old man who has said this many times, clear"
  },
  {
-  "key": "9611aecc05ca1ff8",
-  "who": "G",
-  "text": "Are you?",
+  "key": "3f495918d65615f9",
+  "who": "V",
+  "text": "Sixty-six million.",
+  "speed": 0.85,
+  "feel": 0.25,
+  "act": "flat, matter of fact, bored, deep, clear"
+ },
+ {
+  "key": "0970ca5076fa5c99",
+  "who": "V",
+  "text": "Sixty-six million.",
+  "speed": 0.85,
+  "feel": 0.35,
+  "act": "quiet, proud, serious, deep, slow, clear"
+ },
+ {
+  "key": "447f18baddf09581",
+  "who": "T",
+  "text": "Your wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "quiet, respectful, dead serious, dry, clear"
+ },
+ {
+  "key": "1ed82c8c5a427ce6",
+  "who": "T",
+  "text": "Your wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "low, flat, immediate, clear"
+ },
+ {
+  "key": "831077804417955c",
+  "who": "S",
+  "text": "Closeout.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, casual, hiding that he is embarrassed, clear"
+ },
+ {
+  "key": "762d6e0a9105ffa3",
+  "who": "S",
+  "text": "Closeout.",
   "speed": 1.0,
   "feel": 0.25,
-  "act": "deadpan, bored, dry, quiet question, clear"
+  "act": "flat, short, as if he never wanted it, clear"
  },
  {
-  "key": "8a6746c5e8b59982",
-  "who": "G",
-  "text": "Are you?",
-  "speed": 1.0,
-  "feel": 0.15,
-  "act": "flat, slow, completely serious question, clear"
- },
- {
-  "key": "88bce08b03ba5210",
-  "who": "G",
-  "text": "Are you?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, relaxed, sleepy question, clear"
- },
- {
-  "key": "620a0e0b48f1a4e3",
-  "who": "T",
-  "text": "No.",
+  "key": "b0b3e2277838cdd0",
+  "who": "S",
+  "text": "Closeout.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "much too fast, flat, offended, clear"
+  "act": "offended, dignified, quiet, clear"
  },
  {
-  "key": "c7d4b514b6badceb",
-  "who": "T",
-  "text": "No.",
+  "key": "534b32029afbc0e8",
+  "who": "V",
+  "text": "Closeout.",
+  "speed": 0.85,
+  "feel": 0.3,
+  "act": "dead dry, casual, hiding that he is embarrassed, clear"
+ },
+ {
+  "key": "075fa9c5a36b271c",
+  "who": "V",
+  "text": "Closeout.",
+  "speed": 0.85,
+  "feel": 0.25,
+  "act": "flat, short, as if he never wanted it, clear"
+ },
+ {
+  "key": "d469269bef887fea",
+  "who": "V",
+  "text": "Closeout.",
+  "speed": 0.85,
+  "feel": 0.35,
+  "act": "offended, dignified, quiet, clear"
+ },
+ {
+  "key": "5a5b46d7f3cd1c4a",
+  "who": "G",
+  "text": "Yeah. Closeout.",
   "speed": 1.0,
-  "feel": 0.2,
-  "act": "dead dry, short, immediate, looking straight ahead, clear"
+  "feel": 0.25,
+  "act": "deadpan, dry, loyal, clear"
  },
  {
-  "key": "39ec593f8fc84cbf",
-  "who": "T",
-  "text": "No.",
+  "key": "9f4a9bb1d04eb7d5",
+  "who": "G",
+  "text": "Yeah. Closeout.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "quiet, stiff, caught, pretending nothing is happening, clear"
+  "act": "flat, tired, clear"
  }
 ]
