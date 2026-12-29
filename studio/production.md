@@ -27,3 +27,12 @@ A little glow and colour, in RGB (format=gbrp), never in YUV: there it turns the
 - No title in the film. Title (yellow, two rows) and one line from the film (white) on the cover: tools/cover.py -> studio/covers/NAME.jpg.
 - Subtitles at y 1400. Faces fill the picture (head about 40 % of the height), and in every scene one picture that is much closer or much wider.
 - Caption: a dry report with numbers, last line a question about the viewer's own friends.
+
+## Since 29 Dec, 14:36: you see that it is surfing, and the camera moves around
+- **The first picture shows surfing** (Daniel: "Make it obvious that it's surfing. People won't get it."): a wave with somebody on it, or boards from above. Never only people sitting in water. Big words in the picture for the first 2 to 3 seconds that say what this is: "SURFING IN THE COLD / BE LIKE" (his wording, `words()`/`cold()` in m-warm, m-local, m-barrel). The film's title stays on the cover.
+- **"Use different camera angles more often"** (14:40): never two cuts in a row from the same side. In `cuts` an entry `[time, 'L', position, target, fov, [near, far, blur], roll]` puts the camera anywhere (the old form only looks straight ahead). What worked: nose of the board looking back (m-warm 0), drone (m-warm 1, 4, m-local 0), low at the water looking up (m-local 4), over the nose of the T-Rex down to four people (m-local 6), from behind towards the beach (m-local 8), straight into the face of the one who asks (m-warm 3). Faces stay under y 440 when words or a clock stand on top.
+- **Unexpected is funny** (14:06: "You think too much"): a normal surfing situation, one unexpected thing, done. The idea with the living surfboard was "weird, not funny": no dream logic.
+- Snow, drops and foam closer than 1.7 m to the camera become big white balls: leave them out (`flakes` in m-warm).
+
+## Real sounds (Daniel, 29 Dec: "Add the following: Openverse, earshot and real sfx")
+`bash tools/ears.sh` once per workspace. earshot is the first choice: `earshot make "a big splash" --sound splash/big -o sounds/ears/bigsplash.wav`; what we have lies in sounds/ears/ and every mix script plays it with `play(name, when, how loud, left/right, speed, from, to)` and `bed_()`. Openverse: `python3 tools/openverse.py "splash"` (only CC0 and public domain, sources in sounds/real/credits.json); on 29 Dec the network settings did not let it through yet. Real SFX: the rules for putting a recording on the exact frame.
