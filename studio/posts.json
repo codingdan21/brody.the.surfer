@@ -551,19 +551,53 @@
  },
  "m-warm": {
   "cta": "send",
-  "cover": 8.4,
+  "cover": 9.6,
   "instagram": {
    "text": "Send this to the one who says he never does it.\n\nFour degrees. Three men. Suddenly it's warm.",
    "comment": "It was just a warm current. (Dale)"
   },
   "youtube": {
    "title": "Nobody pees in his wetsuit.",
-   "text": "It was just a warm current. 🏄‍♂️",
+   "text": "Surfing in the cold be like. It was just a warm current. 🏄‍♂️",
    "comment": "It was just a warm current. (Dale)"
   },
   "tiktok": {
    "text": "Send this to the one who says he never does it.\n\nFour degrees. Three men. Suddenly it's warm.",
    "comment": "It was just a warm current. (Dale)"
+  }
+ },
+ "m-local": {
+  "cta": "send",
+  "cover": 2.2,
+  "instagram": {
+   "text": "Send this to your local.\n\nEvery surf spot has one. He was here first.",
+   "comment": "It really was a closeout. (Gary)"
+  },
+  "youtube": {
+   "title": "Every surf spot has this local.",
+   "text": "He was here first. 🏄‍♂️",
+   "comment": "It really was a closeout. (Gary)"
+  },
+  "tiktok": {
+   "text": "Send this to your local.\n\nEvery surf spot has one. He was here first.",
+   "comment": "It really was a closeout. (Gary)"
+  }
+ },
+ "m-barrel": {
+  "cta": "send",
+  "cover": 5.2,
+  "instagram": {
+   "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
+   "comment": "He is still looking for the second one. (Gary)"
+  },
+  "youtube": {
+   "title": "The longest barrel ever surfed.",
+   "text": "33 seconds. Wait for the end. 🏄‍♂️",
+   "comment": "He is still looking for the second one. (Gary)"
+  },
+  "tiktok": {
+   "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
+   "comment": "He is still looking for the second one. (Gary)"
   }
  }
 }
