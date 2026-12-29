@@ -633,5 +633,22 @@
       "text": "Send this to the one who takes every wave.\n\nWe drew it, so everybody understands.",
       "comment": "The duck is fine. (Brody)"
     }
+  },
+  "m-line": {
+    "cta": "send",
+    "cover": 35.4,
+    "instagram": {
+      "text": "Send this to the one who always says he was here first. 🏄‍♂️\n\nA line for the waves. 200 people, nobody complained.",
+      "comment": "I only wanted one. (Gary)"
+    },
+    "youtube": {
+      "title": "“Is this the line?”",
+      "text": "Brody said there is nobody here. So Dale is second. 🏄‍♂️",
+      "comment": "Who always says \"I was here first\"?"
+    },
+    "tiktok": {
+      "text": "Send this to the one who always says he was here first. 🏄‍♂️\n\nA line for the waves. 200 people, nobody complained.",
+      "comment": "I only wanted one. (Gary)"
+    }
   }
 }

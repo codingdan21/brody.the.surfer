@@ -191,3 +191,4 @@
 - 29 Dec 21:15 (barrel, wooden cask down the stairs): "Wtf this beginning. Don't make that for the barrel"
 
 - 29 Dec 21:50: "Now produce one exactly like 2miles of empty beach. Use the same rule, standard, and setting and prompts as we did for that video and create a new one" -> m-line, "Please wait your turn" (Dale: "Is this the line?")
+- 29 Dec 22:11: "Also it's time for a review of our channel please!" -> studio/numbers.md, top. 22:16: "Also give me a prompt for another video" -> "Got any wax?" (in the chat; he pastes it when he wants it)
