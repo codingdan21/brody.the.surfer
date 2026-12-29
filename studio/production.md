@@ -44,3 +44,4 @@ A little glow and colour, in RGB (format=gbrp), never in YUV: there it turns the
 - Nobody stands still while somebody talks ("Local is not dynamic enough. Too slow."): put the talk into a race, a ride, a walk. `tempo` in a line's options makes a take faster without changing the voice.
 - `tools/master.py FILM.mp4 SOUND.wav` is always the last step: -14.5 LUFS, true peak under -2 (the ffmpeg limiter let single knocks through).
 - Drawn films: web/doodle.js (marker drawings cut out and moved on a notebook page, 8 drawings a second), example episodes/m-foil-drawn.js. It takes the shots, voices and timing of the 3D film.
+- **Very short lines (one or two words) come out sung** ("A wave." went up to 177 Hz, Brody lies at 110 to 140; Daniel heard it at once, 29 Dec, 22:45). Order three takes, one of them a word longer ("Just a wave."), and compare the pitch before filming: it must fall from start to end, middle value near the voice's normal one.
