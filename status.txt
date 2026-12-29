@@ -1,18 +1,15 @@
-== TikTok: m-gary-edit 2026-12-25 (3bdb4c29)
-tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7723244727251881255
-== TikTok: m-empty-beach 2026-12-25 (e9b8490c)
-tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7723365880503094561
 == TikTok: m-ten-minutes 2026-12-26 (ac8547ba)
 tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7723736043056270631
 == TikTok: m-longer 2026-12-28 (57102c7b)
 tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7724431816697859361
-== m-empty-beach 2026-12-25 (8852fa4e)
-instagram: online https://www.instagram.com/reel/DhYzh8IMGRJ/
-== m-empty-beach 2026-12-25 (e810aae2)
-youtube: online https://www.youtube.com/watch?v=3ePsf8Bberw
+== TikTok: m-first-wave 2026-12-29 (a06d3253)
+tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7724802914308459809
 == m-ten-minutes 2026-12-26 (91eb0cfb)
 instagram: online https://www.instagram.com/reel/DhbYDTDKDHo/
 == m-in-my-dreams 2026-12-27 (1096c1c8)
 instagram: online https://www.instagram.com/reel/Dhd3Gl3u_Pk/
 == m-longer 2026-12-28 (b7117a5d)
 instagram: online https://www.instagram.com/reel/DhgNE_PR-OH/
+== m-first-wave 2026-12-29 (7fb8d39e)
+instagram: online https://www.instagram.com/reel/Dhix01fhYwW/
+youtube: waiting (retryable), YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-30 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guide
