@@ -362,5 +362,29 @@
   },
   "tiktok": "2026-12-28",
   "tiktok_request": "57102c7bd23540a28c7e652c1d0f61fa"
+ },
+ {
+  "name": "m-first-wave",
+  "date": "2026-12-29",
+  "request_id": null,
+  "platforms": [],
+  "cta": "question",
+  "tiktok": "2026-12-29",
+  "tiktok_request": "a06d3253e48e4e2897c842511048d342",
+  "reposts": [
+   {
+    "request_id": "7fb8d39e43bf40dc98fc083af3916689",
+    "platforms": [
+     "instagram",
+     "youtube"
+    ],
+    "at": "2026-12-29T20:00"
+   }
+  ],
+  "removed": [],
+  "seconds_by": {
+   "instagram": 58.3,
+   "youtube": 58.3
+  }
  }
 ]
