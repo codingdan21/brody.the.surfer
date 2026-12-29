@@ -158,5 +158,93 @@
   "speed": 0.98,
   "feel": 0.4,
   "act": "sweet, superior, quick, clear"
+ },
+ {
+  "key": "4c3b0e364876c820",
+  "who": "A",
+  "text": "Morning!",
+  "speed": 1.08,
+  "feel": 0.6,
+  "act": "unbearably cheerful, relaxed, passing by, clear"
+ },
+ {
+  "key": "ad595f2432eb3f9d",
+  "who": "A",
+  "text": "Morning!",
+  "speed": 1.08,
+  "feel": 0.45,
+  "act": "friendly, smug, very relaxed, clear"
+ },
+ {
+  "key": "26c93a4452ae3185",
+  "who": "A",
+  "text": "Morning!",
+  "speed": 1.08,
+  "feel": 0.6,
+  "act": "bright, singing it a little, clear"
+ },
+ {
+  "key": "6f54f34c43c2a69f",
+  "who": "T",
+  "text": "Finally.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, relieved, quiet, clear"
+ },
+ {
+  "key": "426307467d5670cf",
+  "who": "T",
+  "text": "Finally.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "tired, slow, hopeful, clear"
+ },
+ {
+  "key": "77345b0feef30e39",
+  "who": "Z",
+  "text": "Where did he take off?",
+  "speed": 0.93,
+  "feel": 0.5,
+  "act": "amazed, confused, completely sincere, clear"
+ },
+ {
+  "key": "b25cf0b280f122b4",
+  "who": "Z",
+  "text": "Where did he take off?",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "puzzled, looking at the horizon, clear"
+ },
+ {
+  "key": "1937d61af550f590",
+  "who": "G",
+  "text": "Canada.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "deadpan, dry, flat, clear"
+ },
+ {
+  "key": "41118b1139044833",
+  "who": "G",
+  "text": "Canada.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "bored, matter of fact, clear"
+ },
+ {
+  "key": "55931d048531b59c",
+  "who": "T",
+  "text": "Here. Nobody.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, satisfied, quiet, clear"
+ },
+ {
+  "key": "5db843a1b6b5c7d9",
+  "who": "T",
+  "text": "Here. Nobody.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "low, slow, sure that he has won, clear"
  }
 ]
