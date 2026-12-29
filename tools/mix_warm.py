@@ -48,9 +48,12 @@ def teeth(a, b, vol, pan=0., rate=1., off=0.):   # starts and stops hard: that i
     bed_("teeth", a, b, vol, pan, rate, off, .012)
 E = float(F[-1] / 30); I = lambda k, n=0: S[k] + L[k][n]["start"]; O = lambda k, n=0: S[k] + L[k][n]["end"]
 bed_("wind", 0, E, .055, -.2); bed_("lap", 0, E, .070, .15, 1., 3.)
+# the frame: one rule. Waves behind them, snow under the feet, teeth
+bed_("rocks", 0, S[2], .17, .1, .85, 1., .3); bed_("sand", 0, S[2], .05, -.2, .8, 3., .3); teeth(0, I(0, 0) - .05, .16, .4, 1.12, .3); teeth(0, I(0, 1) - .1, .12, .5, .82, 1.1); step(.02, .16, -.2, .8); step(.24, .12, .1, .7); play("gull", .10, .07, .6, .8, 0, .8, fo=.3); teeth(O(0, 1) + .02, S[1] + .05, .10, .5, .82, .4); teeth(O(1, 1) + .10, S[2], .18, .3, .82, 1.6)
+S_ALL, S, L = S, S[2:], L[2:]; Z0 = S[0]
 # 0 surfing in the cold: a real wave, and teeth
-G0, C1_, C2_ = .50, .88, 1.62; bed_("rocks", 0, S[1], .30, .1, 1., 2., .06); bed_("rocks", 0, S[1], .22, -.3, .72, 7., .06); teeth(0, S[1], .17, -.1, .92, .3)
-air(.0, G0, .14, .1, 500, 3600, .8); play("thump", G0, .44, .25, .8); play("ice", G0 + .01, .34, .25, 1.15); play("cubes", G0 + .05, .18, .25, 1.2, 0, .5); play("thump2", G0 + .20, .14, .25, 1.2)
+G0, C1_, C2_ = Z0 + .36, Z0 + .70, Z0 + 1.28; bed_("rocks", Z0, S[1], .32, .1, 1., 2., .06); bed_("rocks", Z0, S[1], .24, -.3, .72, 7., .06); teeth(Z0, S[1], .17, -.1, .92, .3)
+air(Z0, .36, .14, .1, 500, 3600, .8); play("thump", G0, .44, .25, .8); play("ice", G0 + .01, .34, .25, 1.15); play("cubes", G0 + .05, .18, .25, 1.2, 0, .5); play("thump2", G0 + .20, .14, .25, 1.2)
 play("bigsplash", C2_ - .02, .34, .35, 1.05, 0, 1.0, fo=.3); play("pant", C2_ + .22, .20, .3, .95, 0, .8, fo=.2); teeth(C2_ + .15, S[1], .20, .35, .82, 1.2); play("hand", C2_ + .62, .16, .1, .85); play("hand", C2_ + .98, .14, .2, .92)
 # 1 and then nothing. They wait
 teeth(S[1], S[2], .15, -.5, .92, .3); teeth(S[1], S[2], .12, .0, 1.12, 1.1); teeth(S[1], S[2], .13, .5, .82, 1.9); play("lap", S[1] + .2, .10, -.2, 1.1, 6, 7.2, fo=.4)
@@ -79,4 +82,5 @@ bed_("boil", S[10], S[11], .034, .1, .8, .5)
 U0, U1 = S[11] + .75, S[11] + 1.25; bed_("boil", S[11], E, .024, 0, .8); play("ice", S[11] + .30, .12, -.05, 1.5); play("ice", U0, .40, 0, 1.0); play("cubes", U0 + .05, .26, .1, 1.0, 0, .9); play("gull", U0 + .22, .30, 0, 1.12, 0, 1.0, fo=.2); play("wings", U1 - .16, .55, 0, 1.25, .25, 1.1); air(U1 + .05, .5, .10, 0, 300, 2400)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
+S = S_ALL
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))

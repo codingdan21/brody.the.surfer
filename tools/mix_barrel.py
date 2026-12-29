@@ -50,9 +50,26 @@ def tickw(a, b, v):
     t = a
     while t < b: play("watch", t, v, .1, 1., 0, .16, .002, .04); t += 1 / 1.6 / 2
 def rise(a, b, vol, lo=180, hi=2400): n = int((b - a) * sr); t = np.linspace(0, 1, n); put(a, one(bp(nz(n), lo, hi)) * t ** 2.2, vol)
+CK = S[4] + .40                                                     # the thumb on the watch
+# the frame: two men talk about the record. Behind them Dale brings the board down the stairs, on the leash. Every surfer knows that noise
+RT = 2.35; bed_("rocks", 0, S[4], .15, .1, .85, 1., .2); bed_("sand", 0, S[4], .05, -.2, .8, 3., .3)
+def bonk(at, v, f, pan=0.): n = int(.30 * sr); t = np.arange(n) / sr; put(at, (np.sin(2 * np.pi * f * t) + .55 * np.sin(2 * np.pi * f * 2.43 * t + .4) + .25 * np.sin(2 * np.pi * f * 4.1 * t)) * np.exp(-t * 17) * np.minimum(1, t / .002), v, pan)
+def step_down(a, k, g, pan, room):   # his two feet, then the board: scrape, BONK, crumbs
+    T = a + (k + .70) / RT; F_ = a + (k + .52) / RT; thud(F_, .22 * g, pan * .5, 96); step(F_, .16 * g, pan * .5)
+    grit(T - .26, .26, .20 * g, pan); bonk(T, .40 * g, 158 + 16 * (k % 3), pan); play("woodk", T, .60 * g, pan, .80 + .07 * (k % 3)); play("card", T + .015, .30 * g, pan, .75); play("ice", T + .02, .13 * g, pan, 1.3, 0, .35, fo=.15)
+for k in range(-1, 4):
+    if (k + .70) / RT < S[1] - .02 and (k + .70) > 0: step_down(0, k, 1.0, -.15, 0)
+for k in range(0, 6):
+    if S[1] + (k + .70) / RT < S[2] - .03: step_down(S[1], k, .46 + .05 * k, .05, 1)
+play("creak", .55, .12, .1); play("creak", S[1] + .9, .08, .1, 1.2)
+# the fin: ping, thunk in the sand, and it trembles
+air(S[2] - .02, .24, .20, -.3, 500, 4200, .8); thud(S[2] + .26, .42, .1, 104); grit(S[2] + .26, .22, .16, .1)
+n_ = int(.55 * sr); t_ = np.arange(n_) / sr; put(S[2] + .27, np.sin(2 * np.pi * 172 * t_ + 1.6 * np.sin(2 * np.pi * 7.3 * t_)) * np.exp(-t_ * 6.5) * np.minimum(1, t_ / .003), .30, .1)
+bed_("sand", S[3], S[5], .085, .1, .9, 1., .04); bed_("lap", S[3], S[5], .04, -.2, 1., 1., .04); play("gull", S[3] + .1, .07, .5, .9, 0, .8, fo=.3); play("push", CK - .02, .75, .05, 1.15); play("beep", CK + .02, .10, .05, 1.6)
+OLD, S, L, S0_ = S, S[5:], L[5:], S[5]
 Q = S[9]; D0 = Q + 1.35
 # outside: the wave
-bed_("rocks", 0, S[1], .34, .1, .9, 1., .05); bed_("rocks", .8, S[1], .30, -.3, .62, 6., .5); play("whdeep", 1.0, .40, 0, .8); play("bigsplash", 1.45, .60, -.1, .62, fo=.5); play("quake", 1.30, .34, 0, 1.0, fo=.6)
+bed_("rocks", S0_, S[1], .34, .1, .9, 1., .05); bed_("rocks", S0_ + .8, S[1], .30, -.3, .62, 6., .5); play("whdeep", S0_ + 1.0, .40, 0, .8); play("bigsplash", S0_ + 1.45, .60, -.1, .62, fo=.5); play("quake", S0_ + 1.30, .34, 0, 1.0, fo=.6)
 # the beach holds its breath
 for k in (1, 3, 5, 7): bed_("sand", S[k], S[k + 1], .085, .1, .9, k, .04); bed_("lap", S[k], S[k + 1], .04, -.2, 1., k, .04)
 play("breath", S[1] + .05, .22, -.3, 1., 0, .5, fo=.2); play("breath", S[5] + .02, .16, .3, 1.2, 0, .4, fo=.2); play("gull", S[3] + .1, .07, .6, .9, 0, .8, fo=.3)
@@ -60,16 +77,16 @@ play("breath", S[1] + .05, .22, -.3, 1., 0, .5, fo=.2); play("breath", S[5] + .0
 for n, k in enumerate((2, 4, 6, 8)):
     bed_("deep", S[k], S[k + 1], .34 + .05 * n, 0, .75 + .06 * n, 2. * n, .05); bed_("rocks", S[k], S[k + 1], .13 + .04 * n, .2, .55 + .05 * n, 3. * n, .05); play("heart", S[k] + .04, .60, 0, 1. + .10 * n, 0, S[k + 1] - S[k] - .06, fo=.08); play("whdeep", S[k] - .10, .22, 0, 1.1)
 rise(S[6] + .2, S[7], .20, 120, 1600); play("bigsplash", S[6] + .55, .40, 0, .6, 0, 1.1, fo=.4); rise(S[8], S[9], .34); play("whdeep", S[8] + .55, .45, 0, .65)
-tickw(1.45, D0 + .5, .20)
+tickw(CK + .1, D0 + .5, .20)
 play("thump2", I(7) + .12, .12, -.4, .9); play("thump2", I(7) + .60, .12, -.4, .9)
 # the laundromat
 for a, b, v in ((Q, E, .055),): bed_("room", a, b, v, 0, 1., 0, .02)
 bed_("drum", Q, D0 + .1, .20, -.2, 1., 1., .02); play("page", Q + .55, .16, .4) if (EAR / "page.wav").exists() else cloth(Q + .55, .06, .4, .18)
-play("dooropen", D0 - .06, .62, -.2, 1.1); play("bigsplash", D0 + .02, .78, -.2, 1.0, fo=.6); play("whsoft", D0 + .02, .40, -.1, .8); play("thump", D0 + .42, .52, -.1, .7); grit(D0 + .44, .34, .10, -.1); play("plunge", D0 + .30, .26, 0, 1.1, fo=.4); play("beep", D0 + .50, .30, .1, 1.); play("beep", D0 + .64, .26, .1, 1.26)
+play("dooropen", D0 - .06, .62, -.2, 1.1); play("bigsplash", D0 + .02, .78, -.2, 1.0, fo=.6); play("whsoft", D0 + .02, .40, -.1, .8); play("thump", D0 + .42, .52, -.1, .7); grit(D0 + .44, .34, .10, -.1); play("plunge", D0 + .30, .26, 0, 1.1, fo=.4); play("beep", D0 + .50, .30, .1, 1.); play("beep", D0 + .64, .28, .1, 1.26); play("beep", D0 + .78, .30, .1, 1.5)
 bed_("pouring", D0 + .3, S[10] + .4, .10, -.2, 1., .5, .5)
 def drops_(a, b, n, v): 
     for z in range(n): play("plop" if z % 2 else "plink", a + (b - a) * (z + rng.random() * .8) / n, v * (1 - .4 * z / n), rng.uniform(-.5, .3), rng.uniform(1., 1.6))
-drops_(D0 + 1.0, S[14], 26, .085); bed_("bubble", D0 + 1.0, S[11], .020, 0, 1.2, 0, .3)
+drops_(D0 + 1.0, E, 26, .085); bed_("bubble", D0 + 1.0, S[11], .020, 0, 1.2, 0, .3)
 cloth(S[10] + .28, .10, .3, .32); paper(S[10] + .55, .07, .3)
 # 11 the sock
 play("plop2", S[11] + .60, .34, -.3, 1.3); cloth(S[11] + 1.05, .07, 0, .25); cloth(S[11] + 1.48, .12, .3, .14)
@@ -79,4 +96,5 @@ play("plop", O(12) + .85, .22, -.1, .85)
 T = S[13]; play("doorshut", T + .16, .46, -.2, 1.15, 0, .9, fo=.3); play("push", T + .72, .60, 0, 1.); play("beep", T + .76, .26, 0, 1.); bed_("drum", T + .86, E, .42, -.1, .9, 4., .35); bed_("deep", T + 1.0, E, .26, 0, .8, 1., .7); rise(T + 1.2, E, .26, 160, 2600); play("bigsplash", T + 1.55, .26, 0, .8, 0, .7, .3, .2)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
+S = OLD
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))

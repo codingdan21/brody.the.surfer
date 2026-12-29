@@ -53,6 +53,8 @@ def speak(line):
         x = resample_poly(x, SR, sr)
         loud = np.flatnonzero(np.abs(x) > .012); x = x[max(0, loud[0] - 600):loud[-1] + 3000]
         x = sosfilt(butter(2, 85, "highpass", fs=SR, output="sos"), x); x = x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .19
+        if line.get("tempo", 1) != 1:  # the same take, said faster (1.2) or slower (.9), the voice keeps its height (29 Dec, Daniel: "Too slow")
+            import subprocess; x = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={line['tempo']}", "-f", "f32le", "-"], input=x.astype(np.float32).tobytes(), capture_output=True, check=True).stdout, dtype=np.float32).astype(np.float64)
         x = x * line.get("loud", 1)  # loudness per line: shout 1.3-1.5, mumble .6-.8
         over = np.abs(x) > .45; x[over] = np.sign(x[over]) * (.45 + np.tanh((np.abs(x[over]) - .45) * 1.5) * .25)
         return room(x, .35, .07 if line.get("far") is None else .22)

@@ -36,3 +36,11 @@ A little glow and colour, in RGB (format=gbrp), never in YUV: there it turns the
 
 ## Real sounds (Daniel, 29 Dec: "Add the following: Openverse, earshot and real sfx")
 `bash tools/ears.sh` once per workspace. earshot is the first choice: `earshot make "a big splash" --sound splash/big -o sounds/ears/bigsplash.wav`; what we have lies in sounds/ears/ and every mix script plays it with `play(name, when, how loud, left/right, speed, from, to)` and `bed_()`. Openverse: `python3 tools/openverse.py "splash"` (only CC0 and public domain, sources in sounds/real/credits.json); on 29 Dec the network settings did not let it through yet. Real SFX: the rules for putting a recording on the exact frame.
+
+## Since 29 Dec, 20:14: the frame of the story
+- **Why am I watching this?** (Daniel: "need a frame ... Otherwise the only hint is the caption") The first 3 to 5 seconds are a little scene that says what is at stake: a rule ("Nobody pees in the wetsuit."), a record ("World record is thirty seconds."), a wave that everybody wants. Only then the story.
+- **The big words**: black on a white bar, `python3 tools/words.py OUT.png ROW1 ROW2`, on the screen 4 to 5 seconds. Nobody's face behind them (y 214 to 500): paste the PNG over the stills before filming.
+- **Hard to watch, but hilarious** (20:49, about "Can you make it longer"): the best beginning is something every surfer's stomach feels: a board dragged over the floor on its leash, down the stairs, bonk, bonk, bonk, while two men in front of it talk dead seriously about something else. Real things, badly treated. Not: Brody inside a wooden barrel ("Wtf this beginning", 21:15). A strange object that nobody takes to the beach is not funny, it is only strange.
+- Nobody stands still while somebody talks ("Local is not dynamic enough. Too slow."): put the talk into a race, a ride, a walk. `tempo` in a line's options makes a take faster without changing the voice.
+- `tools/master.py FILM.mp4 SOUND.wav` is always the last step: -14.5 LUFS, true peak under -2 (the ffmpeg limiter let single knocks through).
+- Drawn films: web/doodle.js (marker drawings cut out and moved on a notebook page, 8 drawings a second), example episodes/m-foil-drawn.js. It takes the shots, voices and timing of the 3D film.

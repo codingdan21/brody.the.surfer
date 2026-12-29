@@ -66,7 +66,7 @@ const foamAt = (w, t, T0, x0, z0, K = 1) => w.fo.put(i => { const u = t - T0 - .
 const pour = (w, t, T0, K = 1) => w.dr.put(i => { const u = t - T0; if (u < 0) return 0; const s = mod(hs(i) + t * (1.3 + .6 * hs(i + 1)), 1), H = [3.0, 2.95, 1.75, 2.2][i % 4], sd = i % 2 ? 1 : -1, x = [.30 * sd * hs(i + 2), .38 * sd, .62 * sd, .45 * sd][i % 4], z = [1.05, .5, .55, .1][i % 4]; if (hs(i + 6) > K * Math.exp(-u * .75) * 1.1) return 0; const y = w.r1.position.y + H * RS - 4.4 * s * s; return y < 0 ? 0 : [RX + x * RS + .1 * hs(i + 9), y, RZ + z * RS + .15 * s, .016 + .024 * hs(i + 3)] })
 const t4 = (w, t) => { const u = t - R0, sh = u > 0 ? .05 * Math.exp(-u * 2.4) : 0, go = 1 - ramp(t, R0 + .05, R0 + .35), Z = 0, lift = .30 * hump(t, R0 - .10, R0 + .55, .35) + .08 * Math.exp(-Math.max(0, u - .9) * 1.6) * sin(Math.max(0, u - .9) * 6)
   const L = (x, z, K) => ({ x, z: z + .8 * Math.min(t, R0 + .2), K, y: lift, arms: go < .98 ? [mixA(crawl(t * 11)[0], [1.3, .30, .9, .2], 1 - go), mixA(crawl(t * 11)[1], [1.3, .30, .9, .2], 1 - go)] : null, lid: mix(.40, .04, 1 - go), brow: [.05 * (1 - go), .05 * (1 - go)], o: .28 * (1 - go) }), v0 = w.wv; race(w, 0, 6.6 + t, { T: L(-.90, -.25, [[-9, 0, .0]]), L: L(-.28, -.05, [[-9, 0, .0]]), J: L(.34, .30, [[-9, 0, .0]]), G: L(.95, .02, [[-9, 0, .0]]) }, null); w.wv.visible = t < R0 + .1; w.wv.position.z = -11.5 + 1.2 * t
-  cuts(w, t, [[-9, 'L', [.05 + sh * sin(t * 47), 1.05 + .5 * ramp(t, R0, R0 + .9) + sh * sin(t * 61), 6.3 + .7 * ramp(t, R0, R0 + .8)], [.05, mix(1.15, 2.15, ramp(t, R0 - .05, R0 + .75)), 0], 46, [9.5, 40, 5]], [R0 + 1.05, 'L', [1.35, .22, 1.9], [RX, 2.55, RZ + .6], 60, [7.5, 60, 4], -.05]])
+  cuts(w, t, [[-9, 'L', [.05 + sh * sin(t * 47), 1.05 + .5 * ramp(t, R0, R0 + .9) + sh * sin(t * 61), 6.3 + .7 * ramp(t, R0, R0 + .8)], [.05, mix(1.15, 2.15, ramp(t, R0 - .05, R0 + .75)), 0], 46, [9.5, 40, 5]], [R0 + 1.05, 'L', [2.45, .34, .75], [RX + .05, 2.45, RZ + .5], 62, [6.5, 60, 4], -.05]])
   const b = ramp(t, .10, R0 + .08), d = 1 - ramp(t, R0 + .12, R0 + .42); w.dm.visible = b * d > .01; w.dm.position.set(RX, -.5, RZ); w.dm.scale.set(2.9 * (.6 + .4 * b), .5 + 1.5 * b * d, 1.9 * (.6 + .4 * b)); w.r1.visible = t > R0 - .1; w.r1.set(t, { s: RS, x: RX, y: ry(t), z: RZ, lid: mix(1, .48, ramp(t, R0 + 1.10, R0 + 1.35)), look: [0, mix(-.25, .16, ramp(t, R0 + .6, R0 + 1.3))] }); if (t > R0 - .05) foamAt(w, t, R0 - .05, RX, RZ, 1.45); pour(w, t, R0 + .1) }
 
 // ================= 5: "Sixty-six million."
@@ -101,12 +101,12 @@ export default {
   nr: 142, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'too close -> who was here first -> a T-Rex -> he misses the wave -> closeout',
   hook: '', title: 'The local', caption: 'Send this to your local.', comment: 'He was here first.', tags: ['#localsonly', '#surfhumor', '#surfing'], tag: '',
   shots: [
-    S({ pre: .70, post: .10, tick: t0, lines: [['K', 'Locals first!', { act: 'shouting over the water, angry, out of breath, clear', speed: 1, feel: .7 }]] }),
-    S({ pre: .04, post: .22, tick: t1, lines: [['K', "I've been surfing here for twenty years!", { act: 'shouting while he paddles, out of breath, proud, fast, clear', speed: 1, feel: .65 }]] }),
+    S({ pre: .60, post: .04, tick: t0, lines: [['K', 'Locals first!', { act: 'shouting over the water, angry, out of breath, clear', speed: 1, feel: .7, tempo: 1.15 }]] }),
+    S({ pre: .04, post: .22, tick: t1, lines: [['K', "I've been surfing here for twenty years!", { act: 'shouting while he paddles, out of breath, proud, fast, clear', speed: 1, feel: .65, tempo: 1.28 }]] }),
     S({ pre: .34, post: .12, tick: t2, lines: [['G', 'Thirty.', { act: 'flat, short, not even looking, clear', speed: 1, feel: .3 }]] }),
     S({ pre: .30, post: .12, tick: t3, lines: [['JO', 'Sixty, dear.', { act: 'cheerful, brisk, not out of breath at all, clear', speed: 1, feel: .45 }]] }),
     S({ min: 2.15, tick: t4, over: wet(R0 + .20) }),
-    S({ pre: .30, post: .22, tick: t5, lines: [['S', 'Sixty-six million.', { act: 'flat, matter of fact, bored, deep, clear', speed: 1, feel: .25 }]] }),
+    S({ pre: .30, post: .22, tick: t5, lines: [['S', 'Sixty-six million.', { act: 'flat, matter of fact, bored, deep, clear', speed: 1, feel: .25, tempo: 1.12 }]] }),
     S({ pre: .50, post: .35, tick: t6, lines: [['T', 'Your wave.', { act: 'low, flat, immediate, clear', speed: 1, feel: .3 }]] }),
     S({ min: 3.45, tick: t7 }),
     S({ pre: .95, post: .28, tick: t8, lines: [['S', 'Closeout.', { act: 'dead dry, casual, hiding that he is embarrassed, clear', speed: 1, feel: .3 }]] }),

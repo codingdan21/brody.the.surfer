@@ -1,603 +1,637 @@
 {
- "_note": "Texts per platform, time and call to action (cta) for a film. Everything is optional; what is missing comes from fertig/NAME.json. cta: none, send, question, profile, character. post.py reads this when it hands a film over and writes cta into posted.json.",
- "m-tax": {
-  "cta": "question"
- },
- "m-wetsuit-s": {
-  "cta": "send",
-  "time": "12:00",
-  "instagram": {
-   "text": "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁",
-   "comment": "Same man who gave Brody's board a tiny ding on Tuesday. Same gull who sold the fin. It's all on our profile. 🎩"
+  "_note": "Texts per platform, time and call to action (cta) for a film. Everything is optional; what is missing comes from fertig/NAME.json. cta: none, send, question, profile, character. post.py reads this when it hands a film over and writes cta into posted.json.",
+  "m-tax": {
+    "cta": "question"
   },
-  "youtube": {
-   "title": "Man: L. Wetsuit: S.",
-   "text": "He looks like a sausage in cling film. 🌭 But it was on sale.",
-   "comment": "Likes are free. Refunds are twenty euros. (Steve) 🎩"
+  "m-wetsuit-s": {
+    "cta": "send",
+    "time": "12:00",
+    "instagram": {
+      "text": "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁",
+      "comment": "Same man who gave Brody's board a tiny ding on Tuesday. Same gull who sold the fin. It's all on our profile. 🎩"
+    },
+    "youtube": {
+      "title": "Man: L. Wetsuit: S.",
+      "text": "He looks like a sausage in cling film. 🌭 But it was on sale.",
+      "comment": "Likes are free. Refunds are twenty euros. (Steve) 🎩"
+    }
+  },
+  "m-ironing-board": {
+    "cta": "question",
+    "cover": 11.8,
+    "instagram": {
+      "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.\n\nWho do you know who does everything himself, to save money? 👇",
+      "comment": "My friend has decided on the blue one. (Brody)"
+    },
+    "youtube": {
+      "title": "He shaped his own board. To save money.",
+      "text": "Forty euros. The iron was included. 🏄‍♂️",
+      "comment": "My friend has decided on the blue one. (Brody)"
+    },
+    "tiktok": {
+      "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.\n\nWho do you know who does everything himself, to save money? 👇",
+      "comment": "My friend has decided on the blue one. (Brody)"
+    }
+  },
+  "m-spots-short": {
+    "cta": "profile",
+    "cover": 3.5,
+    "time": "12:00",
+    "instagram": {
+      "text": "“My coffee has bigger waves.” ☕ Nazaré, second attempt. The first one lasted seven words. It's on our profile.",
+      "comment": "I told him to bring a jacket. (Gary)"
+    },
+    "youtube": {
+      "title": "What it's like to surf... with coffee",
+      "text": "Nazaré, Cloud 9, Chicama, and the one you drive to every morning anyway. The first attempt at Nazaré lasted seven words. It's on this channel.",
+      "comment": "“Getting crowded.” Population of the cup: one."
+    }
+  },
+  "m-shark-scroll": {
+    "cta": "send",
+    "instagram": {
+      "text": "Four surfers, five boards. Send this to the one who's missing. 🦈",
+      "comment": "The board is free. The barnacles are staying. (Gary)"
+    },
+    "youtube": {
+      "title": "He only wanted to ask you something",
+      "text": "Four surfers, five boards, one very polite question. 🦈",
+      "comment": "He stops circling when you stop watching. It has been a long day for him."
+    }
+  },
+  "m-gary-edit": {
+    "cta": "none",
+    "cover": 1.1,
+    "instagram": {
+      "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)",
+      "video": "studio/clips/m-gary-final.mp4"
+    },
+    "youtube": {
+      "title": "Everything is fine. Gary has coffee.",
+      "text": "Nine disasters, one cup, not a drop spilled. ☕\n\nSong: waera - harinezumi [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/harinezumi",
+      "comment": "The ship is the 7:40. It's usually on time. (Gary)",
+      "video": "studio/clips/m-gary-final.mp4"
+    },
+    "tiktok": {
+      "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)",
+      "video": "studio/clips/m-gary-final.mp4"
+    }
+  },
+  "m-naughty-list": {
+    "cta": "send",
+    "instagram": {
+      "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
+      "comment": "One entry. I stand by it. (Gary)"
+    },
+    "youtube": {
+      "title": "Santa read the list. That was January.",
+      "text": "“Back in ten minutes.” She is still in the car. 🎅 Merry Christmas from the line-up.",
+      "comment": "The presents were on time. Look behind Gary. 🦈"
+    },
+    "tiktok": {
+      "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
+      "comment": "What is your one entry? Mine is Bodyboard. (Gary)"
+    }
+  },
+  "m-parents": {
+    "cta": "send",
+    "cover": 5.0,
+    "instagram": {
+      "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
+      "comment": "Third is a podium. (Brody)"
+    },
+    "youtube": {
+      "title": "“He doesn't talk.” “He listens.”",
+      "text": "Send this to the father of a surfboard. He will say his is gifted, too. (The teacher) 🎒",
+      "comment": "Third is a podium. (Brody)"
+    },
+    "tiktok": {
+      "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
+      "comment": "Third is a podium. (Brody)"
+    }
+  },
+  "shark-vlog": {
+    "cta": "send",
+    "cover": 13.6,
+    "instagram": {
+      "text": "Send this to the friend who asks about sharks every single time. 🦈",
+      "comment": "We say good morning. That's all it is. (Gary)"
+    },
+    "youtube": {
+      "title": "“Nice costume.” “Thank you. I was born in it.”",
+      "text": "A very polite shark looks for friends. 🦈",
+      "comment": "Would you be his friend? Be honest."
+    },
+    "tiktok": {
+      "text": "Send this to the friend who asks about sharks every single time. 🦈",
+      "comment": "We say good morning. That's all it is. (Gary)"
+    }
+  },
+  "m-spots-cold": {
+    "cta": "profile",
+    "instagram": {
+      "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on our profile. (Gary)",
+      "comment": "The board is fine. It has the heating on. (Brody)"
+    },
+    "youtube": {
+      "title": "What it's like to surf... the cold ones",
+      "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on this channel. (Gary)",
+      "comment": "The board is fine. It has the heating on. (Brody)"
+    },
+    "tiktok": {
+      "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on our profile. (Gary)",
+      "comment": "The board is fine. It has the heating on. (Brody)"
+    }
+  },
+  "m-only-for-kids": {
+    "cta": "send",
+    "cover": 3.3,
+    "instagram": {
+      "text": "It's true. The adults are too scared. 🟧 Send this to the surfer who keeps saying it.\n\n🎵 ANGELPLAYA - PSYCHOPATHIC [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "She starts kindergarten next year. I'm in her beginners' group. (Gary)"
+    },
+    "youtube": {
+      "title": "“Bodyboards are only for kids”",
+      "text": "Correct. 🟧\n\nSong: ANGELPLAYA - PSYCHOPATHIC [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/psychopathic",
+      "comment": "The armbands are a loan. (Gary)"
+    },
+    "tiktok": {
+      "text": "It's true. The adults are too scared. 🟧\n\n🎵 ANGELPLAYA - PSYCHOPATHIC [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "She starts kindergarten next year. I'm in her beginners' group. (Gary)"
+    }
+  },
+  "m-school-day": {
+    "cta": "send",
+    "cover": 38.0,
+    "instagram": {
+      "video": "fertig/m-secret-spot.mp4",
+      "text": "Send this to the friend who posted it. 📍",
+      "comment": "It has a car park now. (Gary)",
+      "cover": 8.0
+    },
+    "youtube": {
+      "title": "Surfing with Gary, day 1: nobody knows this place",
+      "text": "One secret spot, one surf school, 4,002 beginners. 🚌",
+      "comment": "Which one were you: the bus, the wave or the police? (Gary)"
+    },
+    "tiktok": {
+      "video": "fertig/m-secret-spot.mp4",
+      "text": "He only told his followers. All of them. 📍",
+      "comment": "It has a car park now. (Gary)",
+      "cover": 8.0
+    }
+  },
+  "m-friend-sleeps": {
+    "cta": "send",
+    "cover": 7.7,
+    "instagram": {
+      "text": "Send this to them. They'll see it when they wake up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "He woke up once. We had just found him a bed. (Gary)"
+    },
+    "youtube": {
+      "title": "That one friend who can sleep anywhere",
+      "text": "He isn't tired. He's just good at it. (Gary) 😴\n\nSong: waera - harinezumi [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/harinezumi",
+      "comment": "That was my peg. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to them. They'll see it when they wake up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "That was my peg. (Gary)"
+    }
+  },
+  "m-friend-confident": {
+    "cta": "question",
+    "cover": 4.4,
+    "instagram": {
+      "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Syn Cole, Nakama - Feel Good Funk [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "Which friend is missing? Three words. No names, he can read. (Gary)"
+    },
+    "youtube": {
+      "title": "That one friend who thinks he nailed it",
+      "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\nSong: Syn Cole, Nakama - Feel Good Funk [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/feelgoodfunk",
+      "comment": "The sun is fine. It got a plaster. (Brody)"
+    },
+    "tiktok": {
+      "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Syn Cole, Nakama - Feel Good Funk [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "Parking up there is two euros an hour. He thinks that's fair. (Gary)"
+    }
+  },
+  "m-gary-cafe": {
+    "cta": "none",
+    "instagram": {
+      "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 sakuracloud - miffy cafe [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
+    },
+    "youtube": {
+      "title": "Everything is fine. Gary has coffee.",
+      "text": "Nine disasters, one cup, not a drop spilled. ☕\n\nSong: sakuracloud - miffy cafe [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/miffycafe",
+      "comment": "The ship is the 7:40. It's usually on time. (Gary)"
+    },
+    "tiktok": {
+      "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 sakuracloud - miffy cafe [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
+    }
+  },
+  "m-secret-spot": {
+    "cta": "send",
+    "instagram": {
+      "text": "Send this to the friend who posted it. 📍",
+      "comment": "It has a car park now. (Gary)"
+    },
+    "tiktok": {
+      "text": "He only told his followers. All of them. 📍",
+      "comment": "It has a car park now. (Gary)"
+    }
+  },
+  "m-i-also-surf": {
+    "cta": "question",
+    "cover": 11.6,
+    "instagram": {
+      "text": "A man on the beach. New board, 99 dollars.\nHe also surfs. Once. On holiday.\nThe board is blue. The wave was warm.\n\nWho do you know who also surfs? 👇",
+      "comment": "It's more of a turquoise. (Gary)"
+    },
+    "youtube": {
+      "title": "“What board is it?” “Blue.”",
+      "text": "Everybody knows this guy. 🟦",
+      "comment": "What was your first board? Blue counts."
+    },
+    "tiktok": {
+      "text": "A man on the beach. New board, 99 dollars.\nHe also surfs. Once. On holiday.\nThe board is blue. The wave was warm.\n\nWho do you know who also surfs? 👇",
+      "comment": "It's more of a turquoise. (Gary)"
+    }
+  },
+  "the-edit": {
+    "cta": "none",
+    "cover": 26.9,
+    "instagram": {
+      "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
+      "comment": "The wardrobe would like to stay anonymous. (Gary)"
+    },
+    "youtube": {
+      "title": "How it felt. How it looked.",
+      "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
+      "comment": "The wardrobe would like to stay anonymous. (Gary)"
+    },
+    "tiktok": {
+      "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
+      "comment": "The wardrobe would like to stay anonymous. (Gary)"
+    }
+  },
+  "m-slang": {
+    "cta": "none",
+    "instagram": {
+      "text": "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.",
+      "comment": "I understood “noodles”. (Gary)"
+    },
+    "youtube": {
+      "title": "“He sounds like a blender full of flip-flops.”",
+      "text": "Surf slang, lesson one. Cowabunga, noodles. 🤙",
+      "comment": "I understood “noodles”. (Gary)"
+    },
+    "tiktok": {
+      "text": "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.",
+      "comment": "I understood “noodles”. (Gary)"
+    }
+  },
+  "m-in-my-dreams": {
+    "cta": "send",
+    "cover": 19.8,
+    "instagram": {
+      "text": "Send this to the friend who always goes home too early. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "He asked if he missed something. I said no. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the friend who always goes home too early. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "He asked if he missed something. I said no. (Gary)"
+    },
+    "youtube": {
+      "title": "“They said six foot.” “It's about six foot deep.”",
+      "text": "Surfing in my dreams. Surfing in real life. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/downforanything",
+      "comment": "Should he have told him the truth?"
+    }
+  },
+  "m-empty-beach": {
+    "cta": "send",
+    "cover": 45.9,
+    "instagram": {
+      "text": "Send this to the one who always sits down right next to you. 🏄‍♂️",
+      "comment": "I only came because there were two people. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the one who always sits down right next to you. 🏄‍♂️",
+      "comment": "I only came because there were two people. (Gary)"
+    },
+    "youtube": {
+      "title": "“Is this seat taken?”",
+      "text": "Two miles of empty beach. He looked at all of it. 🏄‍♂️",
+      "comment": "Who does this? And why is it always a new board?"
+    }
+  },
+  "m-ten-minutes": {
+    "cta": "send",
+    "cover": 28.25,
+    "instagram": {
+      "text": "Send this to the one who is still checking the waves. 🌊",
+      "comment": "We go in when it gets good. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the one who is still checking the waves. 🌊",
+      "comment": "We go in when it gets good. (Gary)"
+    },
+    "youtube": {
+      "title": "“Nobody out.” “Must be a reason.”",
+      "text": "Every surf check ever. Let's give it ten minutes. 🌊",
+      "comment": "How long do you check the waves before you go in? Be honest."
+    }
+  },
+  "m-first-time": {
+    "cta": "send",
+    "cover": 2.95,
+    "instagram": {
+      "text": "Send this to the friend you took surfing once. 🍦\n\n🎵 Elliot Kings, Riggs & Mykyl - Paper Walls [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "He did everything I said. That was the problem. (Brody)"
+    },
+    "tiktok": {
+      "text": "Send this to the friend you took surfing once. 🍦\n\n🎵 Elliot Kings, Riggs & Mykyl - Paper Walls [NCS Release] @nocopyrightsounds #ncs",
+      "comment": "He did everything I said. That was the problem. (Brody)"
+    },
+    "youtube": {
+      "title": "“Did you wax?” “Yes. It hurt.”",
+      "text": "First time surfing. He does exactly what you say. 🍦\n\n🎵 Elliot Kings, Riggs & Mykyl - Paper Walls [NCS Release] @nocopyrightsounds #ncs\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/paperwalls",
+      "comment": "What is the first thing you say to a beginner?"
+    }
+  },
+  "m-judge": {
+    "cta": "send",
+    "cover": 37.5,
+    "instagram": {
+      "text": "Send this to the friend who rates everybody from the sand. 🏖️",
+      "comment": "I kept the zero. (Dale)"
+    },
+    "tiktok": {
+      "text": "Send this to the friend who rates everybody from the sand. 🏖️",
+      "comment": "I kept the zero. (Dale)"
+    },
+    "youtube": {
+      "title": "“Do you surf too?” “Not today.”",
+      "text": "He gives everybody points. From the beach. 🏖️",
+      "comment": "What score do you give Brody?"
+    }
+  },
+  "m-six-apps": {
+    "cta": "question",
+    "cover": 12.4,
+    "instagram": {
+      "text": "Six apps.\nOne says six feet. One says flat. One says rain. One says Tuesday.\nDale only has the window. It says waves.\n\nHow many surf apps are on your phone? 👇",
+      "comment": "Mine never needs an update. (Dale)"
+    },
+    "tiktok": {
+      "text": "Six apps.\nOne says six feet. One says flat. One says rain. One says Tuesday.\nDale only has the window. It says waves.\n\nHow many surf apps are on your phone? 👇",
+      "comment": "Mine never needs an update. (Dale)"
+    },
+    "youtube": {
+      "title": "“Mine says waves.” “That's a window.”",
+      "text": "Six apps. One window. 🌊",
+      "comment": "How many surf apps do you have?"
+    }
+  },
+  "m-airport": {
+    "cta": "question",
+    "cover": 11.7,
+    "instagram": {
+      "text": "Golf bags fly for free. A surfboard costs 150 dollars.\nSo it's a golf bag. Two metres long. One big club.\nIt came back as two golf bags.\n\nWhat did your board cost you at the airport? 👇",
+      "comment": "Mine arrived in one piece. (Dale)"
+    },
+    "tiktok": {
+      "text": "Golf bags fly for free. A surfboard costs 150 dollars.\nSo it's a golf bag. Two metres long. One big club.\nIt came back as two golf bags.\n\nWhat did your board cost you at the airport? 👇",
+      "comment": "Mine arrived in one piece. (Dale)"
+    },
+    "youtube": {
+      "title": "“What's your handicap?” “Paddling.”",
+      "text": "Golf bags fly for free. Surfboards don't. ✈️",
+      "comment": "What did your board cost you at the airport?"
+    }
+  },
+  "m-nazare": {
+    "cta": "question",
+    "cover": 62.1,
+    "instagram": {
+      "text": "Which spot should Brody rate next? 🌊📋",
+      "comment": "I would go again. (Dale)"
+    },
+    "tiktok": {
+      "text": "Which spot should Brody rate next? 🌊📋",
+      "comment": "I would go again. (Dale)"
+    },
+    "youtube": {
+      "title": "“And the wave?” “It's blocking the view.”",
+      "text": "Brody visits the biggest waves in the world. He has notes about the car park. 🌊",
+      "comment": "Which spot should Brody rate next?"
+    }
+  },
+  "wave-pool": {
+    "cta": "send",
+    "cover": 41.2,
+    "instagram": {
+      "text": "Send this to the friend who complains about every wave. 🌊",
+      "comment": "I liked it. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the friend who complains about every wave. 🌊",
+      "comment": "I liked it. (Gary)"
+    },
+    "youtube": {
+      "title": "“Could you make a bad one?”",
+      "text": "Perfect waves, every eight seconds. He can't take it. 🌊",
+      "comment": "Perfect pool or bad real waves? Choose one, forever."
+    }
+  },
+  "m-yesterday": {
+    "cta": "send",
+    "cover": 43.7,
+    "instagram": {
+      "text": "Send this to the one who was here yesterday. 🌊",
+      "comment": "I wrote it down. Four fifteen. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the one who was here yesterday. 🌊",
+      "comment": "I wrote it down. Four fifteen. (Gary)"
+    },
+    "youtube": {
+      "title": "“You should have been here yesterday.” “I was.”",
+      "text": "He was there in the morning. He was there in the afternoon. 🌊",
+      "comment": "I wrote it down. Four fifteen. (Gary)"
+    }
+  },
+  "m-hold-on": {
+    "cta": "none",
+    "cover": 1.0,
+    "instagram": {
+      "text": "Forty years. Not one finished sentence. 🌊",
+      "comment": "It was a nice wedding. (Gary)"
+    },
+    "tiktok": {
+      "text": "Forty years. Not one finished sentence. 🌊",
+      "comment": "It was a nice wedding. (Gary)"
+    },
+    "youtube": {
+      "title": "“Would you be my” “Hold on.”",
+      "text": "Forty years. Not one finished sentence. 🌊",
+      "comment": "He did pull it a little. (Gary)"
+    }
+  },
+  "m-mirror": {
+    "cta": "none",
+    "cover": 12.8,
+    "instagram": {
+      "text": "Every time you leave. 🚐",
+      "comment": "It was there. (Brody)"
+    },
+    "tiktok": {
+      "text": "Every time you leave. 🚐",
+      "comment": "It was there. (Brody)"
+    },
+    "youtube": {
+      "title": "“It was there.” “In the mirror.”",
+      "text": "Every time you leave. 🚐",
+      "comment": "We are keeping the mirror. (Gary)"
+    }
+  },
+  "m-two-foot": {
+    "cta": "send",
+    "cover": 2.3,
+    "instagram": {
+      "text": "Send this to the one who said two foot. 🌊",
+      "comment": "Three on the sets. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the one who said two foot. 🌊",
+      "comment": "Three on the sets. (Gary)"
+    },
+    "youtube": {
+      "title": "“Two foot.” “That was twenty.”",
+      "text": "Ask a surfer how big it is. 🌊",
+      "comment": "He asked how big. I told him. (Gary)"
+    }
+  },
+  "m-first-wave": {
+    "cta": "question",
+    "cover": 42.9,
+    "instagram": {
+      "text": "Seven waves in the set. He took the first one. It left without him.\nNumber two did not.\nThree, four, five and six came to see if he was all right.\n\nWho do you know who always goes on the first one? 👇",
+      "comment": "Whose trunks are they? (Dale)"
+    },
+    "tiktok": {
+      "text": "Seven waves in the set. He took the first one. It left without him.\nNumber two did not.\nThree, four, five and six came to see if he was all right.\n\nWho do you know who always goes on the first one? 👇",
+      "comment": "Whose trunks are they? (Dale)"
+    },
+    "youtube": {
+      "title": "“How many are there?” “Seven.”",
+      "text": "He took the first one. 🌊",
+      "comment": "Whose trunks are they? (Dale)"
+    }
+  },
+  "m-longer": {
+    "cta": "question",
+    "cover": 81.4,
+    "instagram": {
+      "text": "The customer brought his own board. On a leash. 🐕\nFive foot six. He is six foot two. He weighs 220. It carries 130.\nHe wants it longer.\n\nWho surfs with a guy like this? 👇",
+      "comment": "It came empty. (Dale)"
+    },
+    "tiktok": {
+      "text": "The customer brought his own board. On a leash. 🐕\nFive foot six. He is six foot two. He weighs 220. It carries 130.\nHe wants it longer.\n\nWho surfs with a guy like this? 👇",
+      "comment": "It came empty. (Dale)"
+    },
+    "youtube": {
+      "title": "“How many liters?” “It came empty.”",
+      "text": "He bought it online. Half price. 🏄",
+      "comment": "Sensitive skin. (Gary)"
+    }
+  },
+  "m-warm": {
+    "cta": "send",
+    "cover": 9.6,
+    "instagram": {
+      "text": "Send this to the one who says he never does it.\n\nFour degrees. Three men. Suddenly it's warm.",
+      "comment": "It was just a warm current. (Dale)"
+    },
+    "youtube": {
+      "title": "Nobody pees in his wetsuit.",
+      "text": "Surfing in the cold be like. It was just a warm current. 🏄‍♂️",
+      "comment": "It was just a warm current. (Dale)"
+    },
+    "tiktok": {
+      "text": "Send this to the one who says he never does it.\n\nFour degrees. Three men. Suddenly it's warm.",
+      "comment": "It was just a warm current. (Dale)"
+    }
+  },
+  "m-local": {
+    "cta": "send",
+    "cover": 2.2,
+    "instagram": {
+      "text": "Send this to your local.\n\nEvery surf spot has one. He was here first.",
+      "comment": "It really was a closeout. (Gary)"
+    },
+    "youtube": {
+      "title": "Every surf spot has this local.",
+      "text": "He was here first. 🏄‍♂️",
+      "comment": "It really was a closeout. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to your local.\n\nEvery surf spot has one. He was here first.",
+      "comment": "It really was a closeout. (Gary)"
+    }
+  },
+  "m-barrel": {
+    "cta": "send",
+    "cover": 5.2,
+    "instagram": {
+      "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
+      "comment": "He is still looking for the second one. (Gary)"
+    },
+    "youtube": {
+      "title": "The longest barrel ever surfed.",
+      "text": "33 seconds. Wait for the end. 🏄‍♂️",
+      "comment": "He is still looking for the second one. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
+      "comment": "He is still looking for the second one. (Gary)"
+    }
+  },
+  "m-foil": {
+    "cta": "send",
+    "cover": 13.6,
+    "instagram": {
+      "text": "Send this to somebody who foils.\n\n40 minutes. No waves. And then: \"Morning!\"",
+      "comment": "He took off in Canada. (Gary)"
+    },
+    "youtube": {
+      "title": "Why everyone hates foilers.",
+      "text": "40 minutes, no waves. And then: \"Morning!\" 🏄‍♂️",
+      "comment": "He took off in Canada. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to somebody who foils.\n\n40 minutes. No waves. And then: \"Morning!\"",
+      "comment": "He took off in Canada. (Gary)"
+    }
+  },
+  "m-foil-drawn": {
+    "cta": "send",
+    "cover": 13.6,
+    "instagram": {
+      "text": "Send this to the one who takes every wave.\n\nWe drew it, so everybody understands.",
+      "comment": "The duck is fine. (Brody)"
+    },
+    "youtube": {
+      "title": "Why everyone hates foilers (we drew it).",
+      "text": "So everybody understands. 🏄‍♂️",
+      "comment": "The duck is fine. (Brody)"
+    },
+    "tiktok": {
+      "text": "Send this to the one who takes every wave.\n\nWe drew it, so everybody understands.",
+      "comment": "The duck is fine. (Brody)"
+    }
   }
- },
- "m-ironing-board": {
-  "cta": "question",
-  "cover": 11.8,
-  "instagram": {
-   "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.\n\nWho do you know who does everything himself, to save money? 👇",
-   "comment": "My friend has decided on the blue one. (Brody)"
-  },
-  "youtube": {
-   "title": "He shaped his own board. To save money.",
-   "text": "Forty euros. The iron was included. 🏄‍♂️",
-   "comment": "My friend has decided on the blue one. (Brody)"
-  },
-  "tiktok": {
-   "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.\n\nWho do you know who does everything himself, to save money? 👇",
-   "comment": "My friend has decided on the blue one. (Brody)"
-  }
- },
- "m-spots-short": {
-  "cta": "profile",
-  "cover": 3.5,
-  "time": "12:00",
-  "instagram": {
-   "text": "“My coffee has bigger waves.” ☕ Nazaré, second attempt. The first one lasted seven words. It's on our profile.",
-   "comment": "I told him to bring a jacket. (Gary)"
-  },
-  "youtube": {
-   "title": "What it's like to surf... with coffee",
-   "text": "Nazaré, Cloud 9, Chicama, and the one you drive to every morning anyway. The first attempt at Nazaré lasted seven words. It's on this channel.",
-   "comment": "“Getting crowded.” Population of the cup: one."
-  }
- },
- "m-shark-scroll": {
-  "cta": "send",
-  "instagram": {
-   "text": "Four surfers, five boards. Send this to the one who's missing. 🦈",
-   "comment": "The board is free. The barnacles are staying. (Gary)"
-  },
-  "youtube": {
-   "title": "He only wanted to ask you something",
-   "text": "Four surfers, five boards, one very polite question. 🦈",
-   "comment": "He stops circling when you stop watching. It has been a long day for him."
-  }
- },
- "m-gary-edit": {
-  "cta": "none",
-  "cover": 1.1,
-  "instagram": {
-   "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)",
-   "video": "studio/clips/m-gary-final.mp4"
-  },
-  "youtube": {
-   "title": "Everything is fine. Gary has coffee.",
-   "text": "Nine disasters, one cup, not a drop spilled. ☕\n\nSong: waera - harinezumi [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/harinezumi",
-   "comment": "The ship is the 7:40. It's usually on time. (Gary)",
-   "video": "studio/clips/m-gary-final.mp4"
-  },
-  "tiktok": {
-   "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)",
-   "video": "studio/clips/m-gary-final.mp4"
-  }
- },
- "m-naughty-list": {
-  "cta": "send",
-  "instagram": {
-   "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
-   "comment": "One entry. I stand by it. (Gary)"
-  },
-  "youtube": {
-   "title": "Santa read the list. That was January.",
-   "text": "“Back in ten minutes.” She is still in the car. 🎅 Merry Christmas from the line-up.",
-   "comment": "The presents were on time. Look behind Gary. 🦈"
-  },
-  "tiktok": {
-   "text": "Send this to someone you dropped in on this year. It counts as an apology. 🎅",
-   "comment": "What is your one entry? Mine is Bodyboard. (Gary)"
-  }
- },
- "m-parents": {
-  "cta": "send",
-  "cover": 5.0,
-  "instagram": {
-   "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
-   "comment": "Third is a podium. (Brody)"
-  },
-  "youtube": {
-   "title": "“He doesn't talk.” “He listens.”",
-   "text": "Send this to the father of a surfboard. He will say his is gifted, too. (The teacher) 🎒",
-   "comment": "Third is a podium. (Brody)"
-  },
-  "tiktok": {
-   "text": "“He doesn't talk.” “He listens.” 🎒 Send this to the father of a surfboard. He will say his is gifted, too. (The teacher)",
-   "comment": "Third is a podium. (Brody)"
-  }
- },
- "shark-vlog": {
-  "cta": "send",
-  "cover": 13.6,
-  "instagram": {
-   "text": "Send this to the friend who asks about sharks every single time. 🦈",
-   "comment": "We say good morning. That's all it is. (Gary)"
-  },
-  "youtube": {
-   "title": "“Nice costume.” “Thank you. I was born in it.”",
-   "text": "A very polite shark looks for friends. 🦈",
-   "comment": "Would you be his friend? Be honest."
-  },
-  "tiktok": {
-   "text": "Send this to the friend who asks about sharks every single time. 🦈",
-   "comment": "We say good morning. That's all it is. (Gary)"
-  }
- },
- "m-spots-cold": {
-  "cta": "profile",
-  "instagram": {
-   "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on our profile. (Gary)",
-   "comment": "The board is fine. It has the heating on. (Brody)"
-  },
-  "youtube": {
-   "title": "What it's like to surf... the cold ones",
-   "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on this channel. (Gary)",
-   "comment": "The board is fine. It has the heating on. (Brody)"
-  },
-  "tiktok": {
-   "text": "“Is he okay?” “Ask me again in June.” 🧊 In part one he asked to go home. We should have listened. It's on our profile. (Gary)",
-   "comment": "The board is fine. It has the heating on. (Brody)"
-  }
- },
- "m-only-for-kids": {
-  "cta": "send",
-  "cover": 3.3,
-  "instagram": {
-   "text": "It's true. The adults are too scared. 🟧 Send this to the surfer who keeps saying it.\n\n🎵 ANGELPLAYA - PSYCHOPATHIC [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "She starts kindergarten next year. I'm in her beginners' group. (Gary)"
-  },
-  "youtube": {
-   "title": "“Bodyboards are only for kids”",
-   "text": "Correct. 🟧\n\nSong: ANGELPLAYA - PSYCHOPATHIC [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/psychopathic",
-   "comment": "The armbands are a loan. (Gary)"
-  },
-  "tiktok": {
-   "text": "It's true. The adults are too scared. 🟧\n\n🎵 ANGELPLAYA - PSYCHOPATHIC [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "She starts kindergarten next year. I'm in her beginners' group. (Gary)"
-  }
- },
- "m-school-day": {
-  "cta": "send",
-  "cover": 38.0,
-  "instagram": {
-   "video": "fertig/m-secret-spot.mp4",
-   "text": "Send this to the friend who posted it. 📍",
-   "comment": "It has a car park now. (Gary)",
-   "cover": 8.0
-  },
-  "youtube": {
-   "title": "Surfing with Gary, day 1: nobody knows this place",
-   "text": "One secret spot, one surf school, 4,002 beginners. 🚌",
-   "comment": "Which one were you: the bus, the wave or the police? (Gary)"
-  },
-  "tiktok": {
-   "video": "fertig/m-secret-spot.mp4",
-   "text": "He only told his followers. All of them. 📍",
-   "comment": "It has a car park now. (Gary)",
-   "cover": 8.0
-  }
- },
- "m-friend-sleeps": {
-  "cta": "send",
-  "cover": 7.7,
-  "instagram": {
-   "text": "Send this to them. They'll see it when they wake up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "He woke up once. We had just found him a bed. (Gary)"
-  },
-  "youtube": {
-   "title": "That one friend who can sleep anywhere",
-   "text": "He isn't tired. He's just good at it. (Gary) 😴\n\nSong: waera - harinezumi [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/harinezumi",
-   "comment": "That was my peg. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to them. They'll see it when they wake up. 😴\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "That was my peg. (Gary)"
-  }
- },
- "m-friend-confident": {
-  "cta": "question",
-  "cover": 4.4,
-  "instagram": {
-   "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Syn Cole, Nakama - Feel Good Funk [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "Which friend is missing? Three words. No names, he can read. (Gary)"
-  },
-  "youtube": {
-   "title": "That one friend who thinks he nailed it",
-   "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\nSong: Syn Cole, Nakama - Feel Good Funk [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/feelgoodfunk",
-   "comment": "The sun is fine. It got a plaster. (Brody)"
-  },
-  "tiktok": {
-   "text": "He asked me if I got that on film. I said yes. (Gary) 🏅\n\n🎵 Syn Cole, Nakama - Feel Good Funk [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "Parking up there is two euros an hour. He thinks that's fair. (Gary)"
-  }
- },
- "m-gary-cafe": {
-  "cta": "none",
-  "instagram": {
-   "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 sakuracloud - miffy cafe [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
-  },
-  "youtube": {
-   "title": "Everything is fine. Gary has coffee.",
-   "text": "Nine disasters, one cup, not a drop spilled. ☕\n\nSong: sakuracloud - miffy cafe [NCS Release]\nMusic provided by NoCopyrightSounds @nocopyrightsounds #ncs\nFree Download/Stream: https://ncs.io/miffycafe",
-   "comment": "The ship is the 7:40. It's usually on time. (Gary)"
-  },
-  "tiktok": {
-   "text": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 sakuracloud - miffy cafe [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "Brody is fine too. He's been going round since Tuesday. (Gary)"
-  }
- },
- "m-secret-spot": {
-  "cta": "send",
-  "instagram": {
-   "text": "Send this to the friend who posted it. 📍",
-   "comment": "It has a car park now. (Gary)"
-  },
-  "tiktok": {
-   "text": "He only told his followers. All of them. 📍",
-   "comment": "It has a car park now. (Gary)"
-  }
- },
- "m-i-also-surf": {
-  "cta": "question",
-  "cover": 11.6,
-  "instagram": {
-   "text": "A man on the beach. New board, 99 dollars.\nHe also surfs. Once. On holiday.\nThe board is blue. The wave was warm.\n\nWho do you know who also surfs? 👇",
-   "comment": "It's more of a turquoise. (Gary)"
-  },
-  "youtube": {
-   "title": "“What board is it?” “Blue.”",
-   "text": "Everybody knows this guy. 🟦",
-   "comment": "What was your first board? Blue counts."
-  },
-  "tiktok": {
-   "text": "A man on the beach. New board, 99 dollars.\nHe also surfs. Once. On holiday.\nThe board is blue. The wave was warm.\n\nWho do you know who also surfs? 👇",
-   "comment": "It's more of a turquoise. (Gary)"
-  }
- },
- "the-edit": {
-  "cta": "none",
-  "cover": 26.9,
-  "instagram": {
-   "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
-   "comment": "The wardrobe would like to stay anonymous. (Gary)"
-  },
-  "youtube": {
-   "title": "How it felt. How it looked.",
-   "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
-   "comment": "The wardrobe would like to stay anonymous. (Gary)"
-  },
-  "tiktok": {
-   "text": "“How did I look?” “Like a falling wardrobe.” 🚪🌊",
-   "comment": "The wardrobe would like to stay anonymous. (Gary)"
-  }
- },
- "m-slang": {
-  "cta": "none",
-  "instagram": {
-   "text": "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.",
-   "comment": "I understood “noodles”. (Gary)"
-  },
-  "youtube": {
-   "title": "“He sounds like a blender full of flip-flops.”",
-   "text": "Surf slang, lesson one. Cowabunga, noodles. 🤙",
-   "comment": "I understood “noodles”. (Gary)"
-  },
-  "tiktok": {
-   "text": "“He sounds like a blender full of flip-flops.” 🤙 Cowabunga, noodles.",
-   "comment": "I understood “noodles”. (Gary)"
-  }
- },
- "m-in-my-dreams": {
-  "cta": "send",
-  "cover": 19.8,
-  "instagram": {
-   "text": "Send this to the friend who always goes home too early. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "He asked if he missed something. I said no. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to the friend who always goes home too early. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "He asked if he missed something. I said no. (Gary)"
-  },
-  "youtube": {
-   "title": "“They said six foot.” “It's about six foot deep.”",
-   "text": "Surfing in my dreams. Surfing in real life. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/downforanything",
-   "comment": "Should he have told him the truth?"
-  }
- },
- "m-empty-beach": {
-  "cta": "send",
-  "cover": 45.9,
-  "instagram": {
-   "text": "Send this to the one who always sits down right next to you. 🏄‍♂️",
-   "comment": "I only came because there were two people. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to the one who always sits down right next to you. 🏄‍♂️",
-   "comment": "I only came because there were two people. (Gary)"
-  },
-  "youtube": {
-   "title": "“Is this seat taken?”",
-   "text": "Two miles of empty beach. He looked at all of it. 🏄‍♂️",
-   "comment": "Who does this? And why is it always a new board?"
-  }
- },
- "m-ten-minutes": {
-  "cta": "send",
-  "cover": 28.25,
-  "instagram": {
-   "text": "Send this to the one who is still checking the waves. 🌊",
-   "comment": "We go in when it gets good. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to the one who is still checking the waves. 🌊",
-   "comment": "We go in when it gets good. (Gary)"
-  },
-  "youtube": {
-   "title": "“Nobody out.” “Must be a reason.”",
-   "text": "Every surf check ever. Let's give it ten minutes. 🌊",
-   "comment": "How long do you check the waves before you go in? Be honest."
-  }
- },
- "m-first-time": {
-  "cta": "send",
-  "cover": 2.95,
-  "instagram": {
-   "text": "Send this to the friend you took surfing once. 🍦\n\n🎵 Elliot Kings, Riggs & Mykyl - Paper Walls [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "He did everything I said. That was the problem. (Brody)"
-  },
-  "tiktok": {
-   "text": "Send this to the friend you took surfing once. 🍦\n\n🎵 Elliot Kings, Riggs & Mykyl - Paper Walls [NCS Release] @nocopyrightsounds #ncs",
-   "comment": "He did everything I said. That was the problem. (Brody)"
-  },
-  "youtube": {
-   "title": "“Did you wax?” “Yes. It hurt.”",
-   "text": "First time surfing. He does exactly what you say. 🍦\n\n🎵 Elliot Kings, Riggs & Mykyl - Paper Walls [NCS Release] @nocopyrightsounds #ncs\nMusic provided by NoCopyrightSounds\nFree Download/Stream: https://ncs.io/paperwalls",
-   "comment": "What is the first thing you say to a beginner?"
-  }
- },
- "m-judge": {
-  "cta": "send",
-  "cover": 37.5,
-  "instagram": {
-   "text": "Send this to the friend who rates everybody from the sand. 🏖️",
-   "comment": "I kept the zero. (Dale)"
-  },
-  "tiktok": {
-   "text": "Send this to the friend who rates everybody from the sand. 🏖️",
-   "comment": "I kept the zero. (Dale)"
-  },
-  "youtube": {
-   "title": "“Do you surf too?” “Not today.”",
-   "text": "He gives everybody points. From the beach. 🏖️",
-   "comment": "What score do you give Brody?"
-  }
- },
- "m-six-apps": {
-  "cta": "question",
-  "cover": 12.4,
-  "instagram": {
-   "text": "Six apps.\nOne says six feet. One says flat. One says rain. One says Tuesday.\nDale only has the window. It says waves.\n\nHow many surf apps are on your phone? 👇",
-   "comment": "Mine never needs an update. (Dale)"
-  },
-  "tiktok": {
-   "text": "Six apps.\nOne says six feet. One says flat. One says rain. One says Tuesday.\nDale only has the window. It says waves.\n\nHow many surf apps are on your phone? 👇",
-   "comment": "Mine never needs an update. (Dale)"
-  },
-  "youtube": {
-   "title": "“Mine says waves.” “That's a window.”",
-   "text": "Six apps. One window. 🌊",
-   "comment": "How many surf apps do you have?"
-  }
- },
- "m-airport": {
-  "cta": "question",
-  "cover": 11.7,
-  "instagram": {
-   "text": "Golf bags fly for free. A surfboard costs 150 dollars.\nSo it's a golf bag. Two metres long. One big club.\nIt came back as two golf bags.\n\nWhat did your board cost you at the airport? 👇",
-   "comment": "Mine arrived in one piece. (Dale)"
-  },
-  "tiktok": {
-   "text": "Golf bags fly for free. A surfboard costs 150 dollars.\nSo it's a golf bag. Two metres long. One big club.\nIt came back as two golf bags.\n\nWhat did your board cost you at the airport? 👇",
-   "comment": "Mine arrived in one piece. (Dale)"
-  },
-  "youtube": {
-   "title": "“What's your handicap?” “Paddling.”",
-   "text": "Golf bags fly for free. Surfboards don't. ✈️",
-   "comment": "What did your board cost you at the airport?"
-  }
- },
- "m-nazare": {
-  "cta": "question",
-  "cover": 62.1,
-  "instagram": {
-   "text": "Which spot should Brody rate next? 🌊📋",
-   "comment": "I would go again. (Dale)"
-  },
-  "tiktok": {
-   "text": "Which spot should Brody rate next? 🌊📋",
-   "comment": "I would go again. (Dale)"
-  },
-  "youtube": {
-   "title": "“And the wave?” “It's blocking the view.”",
-   "text": "Brody visits the biggest waves in the world. He has notes about the car park. 🌊",
-   "comment": "Which spot should Brody rate next?"
-  }
- },
- "wave-pool": {
-  "cta": "send",
-  "cover": 41.2,
-  "instagram": {
-   "text": "Send this to the friend who complains about every wave. 🌊",
-   "comment": "I liked it. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to the friend who complains about every wave. 🌊",
-   "comment": "I liked it. (Gary)"
-  },
-  "youtube": {
-   "title": "“Could you make a bad one?”",
-   "text": "Perfect waves, every eight seconds. He can't take it. 🌊",
-   "comment": "Perfect pool or bad real waves? Choose one, forever."
-  }
- },
- "m-yesterday": {
-  "cta": "send",
-  "cover": 43.7,
-  "instagram": {
-   "text": "Send this to the one who was here yesterday. 🌊",
-   "comment": "I wrote it down. Four fifteen. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to the one who was here yesterday. 🌊",
-   "comment": "I wrote it down. Four fifteen. (Gary)"
-  },
-  "youtube": {
-   "title": "“You should have been here yesterday.” “I was.”",
-   "text": "He was there in the morning. He was there in the afternoon. 🌊",
-   "comment": "I wrote it down. Four fifteen. (Gary)"
-  }
- },
- "m-hold-on": {
-  "cta": "none",
-  "cover": 1.0,
-  "instagram": {
-   "text": "Forty years. Not one finished sentence. 🌊",
-   "comment": "It was a nice wedding. (Gary)"
-  },
-  "tiktok": {
-   "text": "Forty years. Not one finished sentence. 🌊",
-   "comment": "It was a nice wedding. (Gary)"
-  },
-  "youtube": {
-   "title": "“Would you be my” “Hold on.”",
-   "text": "Forty years. Not one finished sentence. 🌊",
-   "comment": "He did pull it a little. (Gary)"
-  }
- },
- "m-mirror": {
-  "cta": "none",
-  "cover": 12.8,
-  "instagram": {
-   "text": "Every time you leave. 🚐",
-   "comment": "It was there. (Brody)"
-  },
-  "tiktok": {
-   "text": "Every time you leave. 🚐",
-   "comment": "It was there. (Brody)"
-  },
-  "youtube": {
-   "title": "“It was there.” “In the mirror.”",
-   "text": "Every time you leave. 🚐",
-   "comment": "We are keeping the mirror. (Gary)"
-  }
- },
- "m-two-foot": {
-  "cta": "send",
-  "cover": 2.3,
-  "instagram": {
-   "text": "Send this to the one who said two foot. 🌊",
-   "comment": "Three on the sets. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to the one who said two foot. 🌊",
-   "comment": "Three on the sets. (Gary)"
-  },
-  "youtube": {
-   "title": "“Two foot.” “That was twenty.”",
-   "text": "Ask a surfer how big it is. 🌊",
-   "comment": "He asked how big. I told him. (Gary)"
-  }
- },
- "m-first-wave": {
-  "cta": "question",
-  "cover": 42.9,
-  "instagram": {
-   "text": "Seven waves in the set. He took the first one. It left without him.\nNumber two did not.\nThree, four, five and six came to see if he was all right.\n\nWho do you know who always goes on the first one? 👇",
-   "comment": "Whose trunks are they? (Dale)"
-  },
-  "tiktok": {
-   "text": "Seven waves in the set. He took the first one. It left without him.\nNumber two did not.\nThree, four, five and six came to see if he was all right.\n\nWho do you know who always goes on the first one? 👇",
-   "comment": "Whose trunks are they? (Dale)"
-  },
-  "youtube": {
-   "title": "“How many are there?” “Seven.”",
-   "text": "He took the first one. 🌊",
-   "comment": "Whose trunks are they? (Dale)"
-  }
- },
- "m-longer": {
-  "cta": "question",
-  "cover": 81.4,
-  "instagram": {
-   "text": "The customer brought his own board. On a leash. 🐕\nFive foot six. He is six foot two. He weighs 220. It carries 130.\nHe wants it longer.\n\nWho surfs with a guy like this? 👇",
-   "comment": "It came empty. (Dale)"
-  },
-  "tiktok": {
-   "text": "The customer brought his own board. On a leash. 🐕\nFive foot six. He is six foot two. He weighs 220. It carries 130.\nHe wants it longer.\n\nWho surfs with a guy like this? 👇",
-   "comment": "It came empty. (Dale)"
-  },
-  "youtube": {
-   "title": "“How many liters?” “It came empty.”",
-   "text": "He bought it online. Half price. 🏄",
-   "comment": "Sensitive skin. (Gary)"
-  }
- },
- "m-warm": {
-  "cta": "send",
-  "cover": 9.6,
-  "instagram": {
-   "text": "Send this to the one who says he never does it.\n\nFour degrees. Three men. Suddenly it's warm.",
-   "comment": "It was just a warm current. (Dale)"
-  },
-  "youtube": {
-   "title": "Nobody pees in his wetsuit.",
-   "text": "Surfing in the cold be like. It was just a warm current. 🏄‍♂️",
-   "comment": "It was just a warm current. (Dale)"
-  },
-  "tiktok": {
-   "text": "Send this to the one who says he never does it.\n\nFour degrees. Three men. Suddenly it's warm.",
-   "comment": "It was just a warm current. (Dale)"
-  }
- },
- "m-local": {
-  "cta": "send",
-  "cover": 2.2,
-  "instagram": {
-   "text": "Send this to your local.\n\nEvery surf spot has one. He was here first.",
-   "comment": "It really was a closeout. (Gary)"
-  },
-  "youtube": {
-   "title": "Every surf spot has this local.",
-   "text": "He was here first. 🏄‍♂️",
-   "comment": "It really was a closeout. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to your local.\n\nEvery surf spot has one. He was here first.",
-   "comment": "It really was a closeout. (Gary)"
-  }
- },
- "m-barrel": {
-  "cta": "send",
-  "cover": 5.2,
-  "instagram": {
-   "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
-   "comment": "He is still looking for the second one. (Gary)"
-  },
-  "youtube": {
-   "title": "The longest barrel ever surfed.",
-   "text": "33 seconds. Wait for the end. 🏄‍♂️",
-   "comment": "He is still looking for the second one. (Gary)"
-  },
-  "tiktok": {
-   "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
-   "comment": "He is still looking for the second one. (Gary)"
-  }
- }
 }
