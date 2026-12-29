@@ -1,354 +1,98 @@
 [
  {
-  "key": "efa1396e880119f5",
-  "who": "Z",
-  "text": "Morning. Is this the line?",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, like a man in a bakery"
- },
- {
-  "key": "0d4efdbed81ac511",
-  "who": "Z",
-  "text": "Morning. Is this the line?",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
- },
- {
-  "key": "8df84d69feaf7bd3",
+  "key": "011f7d7a756de8e2",
   "who": "T",
-  "text": "There's nobody here.",
+  "text": "A wave.",
   "speed": 1.0,
-  "feel": 0.35,
-  "act": "quiet, controlled, trying to stay polite, dry"
+  "feel": 0.15,
+  "act": "very low, dead dry, bored, short, clear"
  },
  {
-  "key": "1b4c3a2fcf21b9c3",
+  "key": "8d4063bc270092da",
   "who": "T",
-  "text": "There's nobody here.",
+  "text": "A wave.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "low, tired, matter of fact, clear"
+ },
+ {
+  "key": "ac0a985c63f69dd9",
+  "who": "T",
+  "text": "A wave.",
+  "speed": 1.0,
+  "feel": 0.4,
+  "act": "deep voice, flat, quick, clear"
+ },
+ {
+  "key": "b5b2bad5949f21fd",
+  "who": "T",
+  "text": "Just a wave.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "39095e096f62ea3a",
-  "who": "Z",
-  "text": "Good. Then I'm second.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, as if this explained everything"
- },
- {
-  "key": "951ed1eb7282319a",
-  "who": "Z",
-  "text": "Good. Then I'm second.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, content, clear"
- },
- {
-  "key": "8c78f9fc785bb874",
-  "who": "Z",
-  "text": "What are you having?",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, quiet, like a neighbour in a bakery"
- },
- {
-  "key": "47b79efacb3372b1",
-  "who": "Z",
-  "text": "What are you having?",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, really interested"
- },
- {
-  "key": "b852430735a8d091",
+  "key": "2546402240a00222",
   "who": "T",
-  "text": "A wave.",
+  "text": "Just a wave.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "very low, dead dry, bored, short, clear"
+ },
+ {
+  "key": "401f91892301ca09",
+  "who": "T",
+  "text": "Just a wave.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "low, tired, matter of fact, clear"
+ },
+ {
+  "key": "9eb2ee4ac3e4c011",
+  "who": "T",
+  "text": "Just the wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "58131e80310f048d",
+  "who": "T",
+  "text": "Just the wave.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "low, tired, matter of fact, clear"
+ },
+ {
+  "key": "be360f7e1ed22a15",
+  "who": "T",
+  "text": "The next wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "c2e8ee2735ab39ae",
+  "who": "T",
+  "text": "The next wave.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "calm, a little superior, like an expert"
  },
  {
-  "key": "23238fa4c85354d0",
+  "key": "c0a71f1aafdfbb54",
   "who": "T",
-  "text": "A wave.",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "0dbe5d2f53634d05",
-  "who": "Z",
-  "text": "Two, please.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, ordering at a counter, clear"
- },
- {
-  "key": "ee57c1116b181f65",
-  "who": "Z",
-  "text": "Two, please.",
-  "speed": 0.93,
-  "feel": 0.5,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, calling to the waiter, clear"
- },
- {
-  "key": "88efca836a965106",
-  "who": "Z",
-  "text": "Excuse me. I think you're next.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, helpful"
- },
- {
-  "key": "bfbbdf2833cd9c2f",
-  "who": "Z",
-  "text": "Excuse me. I think you're next.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, kind, a little excited for him, clear"
- },
- {
-  "key": "5d854158a1d35def",
-  "who": "T",
-  "text": "What?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "short, irritated, half asleep, clear"
- },
- {
-  "key": "964105a1c0a94c47",
-  "who": "T",
-  "text": "What?",
-  "speed": 1.0,
-  "feel": 0.45,
-  "act": "annoyed, dry, short, clear"
- },
- {
-  "key": "e64c11578363d8d6",
-  "who": "Z",
-  "text": "You missed your turn.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, sorry for him"
- },
- {
-  "key": "7cbaee86e8c556ca",
-  "who": "Z",
-  "text": "You missed your turn.",
-  "speed": 0.93,
-  "feel": 0.3,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, matter of fact, clear"
- },
- {
-  "key": "ec4e66017d219f68",
-  "who": "Z",
-  "text": "Back of the line.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, polite but firm"
- },
- {
-  "key": "884fe686da0bd15b",
-  "who": "Z",
-  "text": "Back of the line.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "polite, controlled, dead serious, slow and clear, like a regular in his pub"
- },
- {
-  "key": "89c62dffdc44d3f2",
-  "who": "G",
-  "text": "Who's last?",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "babe1b829928cf08",
-  "who": "G",
-  "text": "Who's last?",
-  "speed": 1.0,
-  "feel": 0.25,
-  "act": "dry, calm, clear, every word easy to understand"
- },
- {
-  "key": "fb802949780b8dee",
-  "who": "T",
-  "text": "Me.",
-  "speed": 0.95,
-  "feel": 0.25,
-  "act": "very small, dry, defeated, one short word"
- },
- {
-  "key": "67a92dae84791a76",
-  "who": "T",
-  "text": "Me.",
+  "text": "I'm having a wave.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "c586797736d4cdeb",
-  "who": "L",
-  "text": "I only want one. Can I go first?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "calm, matter of fact, friendly, in a hurry, clear"
- },
- {
-  "key": "803009f1efd508ba",
-  "who": "L",
-  "text": "I only want one. Can I go first?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "friendly, relaxed, certain, conversational, clear"
- },
- {
-  "key": "ab7a7ff849ff6086",
-  "who": "Z",
-  "text": "Of course.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, generous"
- },
- {
-  "key": "1b7b87d55a276365",
-  "who": "Z",
-  "text": "Of course.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "f4bcec9fc13289e1",
-  "who": "I",
-  "text": "I'm with her.",
+  "key": "f76789f121ddda52",
+  "who": "T",
+  "text": "I'm having a wave.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "dry, matter of fact, like an expert, clear"
- },
- {
-  "key": "52b5656eda50722c",
-  "who": "I",
-  "text": "I'm with her.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "quick, casual, not looking at anybody, clear"
- },
- {
-  "key": "6685a59cb5f7807c",
-  "who": "H",
-  "text": "Hi. Is this the line?",
-  "speed": 0.95,
-  "feel": 0.4,
-  "act": "friendly, polite, calm, clear"
- },
- {
-  "key": "dc6eea3529ba1948",
-  "who": "H",
-  "text": "Hi. Is this the line?",
-  "speed": 0.95,
-  "feel": 0.4,
-  "act": "friendly, polite, calm, a little shy, clear"
- },
- {
-  "key": "474c35c662b8d408",
-  "who": "T",
-  "text": "Back of the line.",
-  "speed": 1.0,
-  "feel": 0.45,
-  "act": "annoyed, dry, controlled, like explaining it to a child, clear"
- },
- {
-  "key": "71735a457e4047d7",
-  "who": "T",
-  "text": "Back of the line.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, strict, flat, quiet, clear"
- },
- {
-  "key": "75ab20ed2e545dad",
-  "who": "Z",
-  "text": "Next!",
-  "speed": 0.93,
-  "feel": 0.55,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, calling out loud over the water, clear"
- },
- {
-  "key": "4513f11675d83c08",
-  "who": "Z",
-  "text": "Next!",
-  "speed": 0.93,
-  "feel": 0.6,
-  "act": "loud, friendly, like a man behind a counter, clear"
- },
- {
-  "key": "a9ee725ce4139a4c",
-  "who": "T",
-  "text": "One wave, please.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "polite, tired, hopeful, quiet, clear"
- },
- {
-  "key": "5db272ed7c40d20a",
-  "who": "T",
-  "text": "One wave, please.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "calm, dry, finally his turn, clear"
- },
- {
-  "key": "8f654578148da2ba",
-  "who": "Z",
-  "text": "Sold out.",
-  "speed": 0.93,
-  "feel": 0.3,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, sorry, matter of fact, clear"
- },
- {
-  "key": "163cd50d8325555e",
-  "who": "Z",
-  "text": "Sold out.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, polite, final, clear"
- },
- {
-  "key": "7b46d382cd85ae3f",
-  "who": "T",
-  "text": "When do you open?",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "ae27b3395b77cfbb",
-  "who": "T",
-  "text": "When do you open?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "polite, controlled, very tired, clear"
- },
- {
-  "key": "e4f8fc29ffb72d73",
-  "who": "Z",
-  "text": "Six a.m.",
-  "speed": 0.93,
-  "feel": 0.35,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "d78c66b5328992c3",
-  "who": "Z",
-  "text": "Six a.m.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, proud, clear"
+  "act": "low, tired, matter of fact, clear"
  }
 ]
