@@ -40,7 +40,7 @@ def snd(name, rate=1.):
     if k not in C_: y, r = sf_.read(EAR / f"{name}.wav", dtype="float32"); y = y.mean(1) if y.ndim > 1 else y; y = lr_.resample(y, orig_sr=int(r * rate), target_sr=sr); C_[k] = y / (np.abs(y).max() + 1e-9)
     return C_[k]
 def play(name, at, vol, pan=0., rate=1., a=0., b=None, fi=.004, fo=.03):   # a..b: which part of the recording
-    y = snd(name, rate); y = y[int(a * sr):int(b * sr) if b else None].copy(); n, m = int(fi * sr), int(fo * sr); y[:n] *= np.linspace(0, 1, n); y[-m:] *= np.linspace(1, 0, m); put(at, y, vol, pan)
+    y = snd(name, rate); y = y[int(a * sr):int(b * sr) if b else None].copy(); n, m = min(int(fi * sr), len(y) // 2), min(int(fo * sr), len(y) // 2); y[:n] *= np.linspace(0, 1, n); y[-m:] *= np.linspace(1, 0, m); put(at, y, vol, pan)
 def bed_(name, a, b, vol, pan=0., rate=1., off=0., f=.35):   # as long as it takes
     y = snd(name, rate); n = int((b - a) * sr); y = np.tile(y[int(off * sr):], int(np.ceil(n / (len(y) - off * sr))) + 1)[:n].copy(); m = min(int(f * sr), n // 2); y[:m] *= np.linspace(0, 1, m); y[-m:] *= np.linspace(1, 0, m); put(a, y, vol, pan)
 def air(at, d, vol, pan=0., lo=260, hi=2600, p=1.5): n = int(d * sr); t = np.linspace(0, 1, n); put(at, one(bp(nz(n), lo, hi)) * np.sin(np.pi * t) ** p, vol, pan)
@@ -48,32 +48,35 @@ def teeth(a, b, vol, pan=0., rate=1., off=0.):   # starts and stops hard: that i
     bed_("teeth", a, b, vol, pan, rate, off, .012)
 E = float(F[-1] / 30); I = lambda k, n=0: S[k] + L[k][n]["start"]; O = lambda k, n=0: S[k] + L[k][n]["end"]
 bed_("wind", 0, E, .055, -.2); bed_("lap", 0, E, .070, .15, 1., 3.)
-# 0 the gull
-F0 = .40; air(.0, F0, .16, -.5, 500, 3600, .8); play("thump", F0, .42, -.4, .8); play("ice", F0 + .01, .34, -.35, 1.15); play("plop2", F0 + .03, .20, -.35); play("cubes", F0 + .06, .20, -.4, 1.2, 0, .5); play("thump2", F0 + .285, .14, -.4, 1.2)
-teeth(0, S[1], .15, -.55, .92, .3); teeth(0, S[1], .12, .0, 1.12, 1.1); teeth(0, S[1], .13, .55, .82, 1.9)
-# 1 three faces, and then one of them is quiet
-A1, A2, W0 = S[1] + .62, S[1] + 1.24, S[1] + 2.05; teeth(S[1], A1, .30, .15, .82, .4); teeth(A1, A2, .30, -.15, .92, 1.0); teeth(A2, W0, .32, 0, 1.12, .2)
-play("bubble", W0 + .50, .10, .0, .8); play("sizzle", W0 + .62, .075, .0, .9, fo=.5); play("sigh", W0 + .95, .26, .0, 1.0, 0, 1.5, fo=.4); bed_("boil", W0 + 1.1, S[2], .030, 0, .8)
-# 2 "...Are you?" "No."
-teeth(S[2], S[2] + .52, .20, -.3, .92, .7); teeth(O(2, 1) + 1.0, S[3], .12, -.1, .92, 2.1); bed_("boil", S[2], S[3], .026, .25, .8, .4)
-# 3 one hand, very quietly
-for z in range(3): play("hand", S[3] + .30 + z * .75, .12 - .015 * z, -.35 - .1 * z, .82 + .05 * z)
-bed_("boil", S[3], S[4], .016, .5, .8, 1.); teeth(S[3] + .1, S[4], .035, .7, .82, .5)
-# 4 Gary drifts into it
-WG = S[4] + 1.35; teeth(S[4], WG, .28, .35, .82, .9); play("bubble", WG + .30, .08, .1, .75); bed_("boil", S[4], S[5], .028, -.2, .8, .2)
+# 0 surfing in the cold: a real wave, and teeth
+G0, C1_, C2_ = .50, .88, 1.62; bed_("rocks", 0, S[1], .30, .1, 1., 2., .06); bed_("rocks", 0, S[1], .22, -.3, .72, 7., .06); teeth(0, S[1], .17, -.1, .92, .3)
+air(.0, G0, .14, .1, 500, 3600, .8); play("thump", G0, .44, .25, .8); play("ice", G0 + .01, .34, .25, 1.15); play("cubes", G0 + .05, .18, .25, 1.2, 0, .5); play("thump2", G0 + .20, .14, .25, 1.2)
+play("bigsplash", C2_ - .02, .34, .35, 1.05, 0, 1.0, fo=.3); play("pant", C2_ + .22, .20, .3, .95, 0, .8, fo=.2); teeth(C2_ + .15, S[1], .20, .35, .82, 1.2); play("hand", C2_ + .62, .16, .1, .85); play("hand", C2_ + .98, .14, .2, .92)
+# 1 and then nothing. They wait
+teeth(S[1], S[2], .15, -.5, .92, .3); teeth(S[1], S[2], .12, .0, 1.12, 1.1); teeth(S[1], S[2], .13, .5, .82, 1.9); play("lap", S[1] + .2, .10, -.2, 1.1, 6, 7.2, fo=.4)
+# 2 three faces, and then one of them is quiet
+A1, A2, W0 = S[2] + .45, S[2] + .90, S[2] + 1.65; teeth(S[2], A1, .30, .15, .82, .4); teeth(A1, A2, .30, -.15, .92, 1.0); teeth(A2, W0, .32, 0, 1.12, .2)
+play("bubble", W0 + .50, .10, .0, .8); play("sizzle", W0 + .62, .075, .0, .9, fo=.5); play("sigh", W0 + .95, .26, .0, 1.0, 0, 1.5, fo=.4); bed_("boil", W0 + 1.1, S[3], .030, 0, .8)
+# 3 "...Are you?" "No."
+teeth(S[3], S[3] + .52, .20, -.3, .92, .7); teeth(O(3, 1) + 1.0, S[4], .12, -.1, .92, 2.1); bed_("boil", S[3], S[4], .026, .25, .8, .4)
+# 4 one hand, very quietly
+for z in range(3): play("hand", S[4] + .30 + z * .75, .15 - .015 * z, -.35 - .1 * z, .82 + .05 * z)
+bed_("boil", S[4], S[5], .016, .5, .8, 1.); teeth(S[4] + .1, S[5], .035, .7, .82, .5)
+# 5 Gary drifts into it
+WG = S[5] + 1.35; teeth(S[5], WG, .28, .35, .82, .9); play("bubble", WG + .30, .08, .1, .75); bed_("boil", S[5], S[6], .028, -.2, .8, .2)
 for z, (d, p_) in enumerate(((0, -.15), (.16, .2), (.32, -.05), (.48, .1))): play("plink", WG + .74 + d, .10, p_, 1.5 + .15 * z); play("plop", WG + 1.06 + d, .11, p_, 1.2)
-# 5 "Gary. Don't."
-teeth(S[5], I(5) - .06, .20, -.2, .92, 1.3); teeth(O(5) + .08, S[6], .20, -.2, .92, .2)
-# 6 he stays
-bed_("boil", S[6], S[7], .030, .1, .8, .6); play("sigh", S[6] + 1.10, .30, .15, .72, 0, 1.6, fo=.4)
-# 7 20 minutes later
-teeth(S[7], S[8], .22, -.65, .92, .1); bed_("boil", S[7], S[8], .060, .45, .8, .3); play("bubble", S[7] + .5, .09, .4, .8); play("bubble", S[7] + 1.7, .08, .55, .65)
-# 8 he looks to the right, he looks to the left. Then nothing chatters any more
-S0 = S[8] + 2.55; teeth(S[8], S0, .34, 0, .92, .5); play("bubble", S0 + .62, .08, 0, .7); play("sizzle", S0 + .75, .070, 0, .85, fo=.5); bed_("boil", S0 + 1.1, S[9], .026, 0, .8)
-# 9
-bed_("boil", S[9], S[10], .034, .1, .8, .5)
-# 10 the gull thaws
-U0, U1 = S[10] + .75, S[10] + 1.25; bed_("boil", S[10], E, .024, 0, .8); play("ice", S[10] + .30, .12, -.05, 1.5); play("ice", U0, .40, 0, 1.0); play("cubes", U0 + .05, .26, .1, 1.0, 0, .9); play("gull", U0 + .22, .30, 0, 1.12, 0, 1.0, fo=.2); play("wings", U1 - .16, .55, 0, 1.25, .25, 1.1); air(U1 + .05, .5, .10, 0, 300, 2400)
+# 6 "Gary. Don't."
+teeth(S[6], I(6) - .06, .20, -.2, .92, 1.3); teeth(O(6) + .08, S[7], .20, -.2, .92, .2)
+# 7 he stays
+bed_("boil", S[7], S[8], .030, .1, .8, .6); play("sigh", S[7] + 1.10, .30, .15, .72, 0, 1.6, fo=.4)
+# 8 20 minutes later
+teeth(S[8], S[9], .22, -.65, .92, .1); bed_("boil", S[8], S[9], .060, .45, .8, .3); play("bubble", S[8] + .4, .09, .4, .8); play("bubble", S[8] + 1.3, .08, .55, .65)
+# 9 he looks to the right, he looks to the left. Then nothing chatters any more
+S0 = S[9] + 2.55; teeth(S[9], S[9] + .72, .34, 0, .92, .5); teeth(S[9] + .72, S[9] + 1.42, .12, -.5, .92, 1.2); bed_("boil", S[9] + .72, S[9] + 1.42, .070, .2, .8, .3, .02); play("sigh", S[9] + .78, .16, .4, .72, 0, .6, fo=.15); teeth(S[9] + 1.42, S0, .34, 0, .92, .2); play("bubble", S0 + .62, .08, 0, .7); play("sizzle", S0 + .75, .070, 0, .85, fo=.5); bed_("boil", S0 + 1.1, S[10], .026, 0, .8)
+# 10
+bed_("boil", S[10], S[11], .034, .1, .8, .5)
+# 11 the gull thaws
+U0, U1 = S[11] + .75, S[11] + 1.25; bed_("boil", S[11], E, .024, 0, .8); play("ice", S[11] + .30, .12, -.05, 1.5); play("ice", U0, .40, 0, 1.0); play("cubes", U0 + .05, .26, .1, 1.0, 0, .9); play("gull", U0 + .22, .30, 0, 1.12, 0, 1.0, fo=.2); play("wings", U1 - .16, .55, 0, 1.25, .25, 1.1); air(U1 + .05, .5, .10, 0, 300, 2400)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))
