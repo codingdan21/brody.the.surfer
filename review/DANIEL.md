@@ -194,3 +194,4 @@
 - 29 Dec 22:11: "Also it's time for a review of our channel please!" -> studio/numbers.md, top. 22:16: "Also give me a prompt for another video" -> "Got any wax?" (in the chat; he pastes it when he wants it)
 - 29 Dec 22:45, about "Please wait your turn": "When Brody says a wave it sounds strange" -> new takes, chosen by pitch (Brody lies at 110 to 140 Hz; "A wave." was at 161)
 - 30 Dec 10:55: "Rate each video on how viral it will go. Then reorder the upload accordingly. For the videos with less vitality potential, consider improvements." -> studio/numbers.md (top), config.json plan from 30 Dec on, best chance first
+- 30 Dec 11:15: "Do forecast and the local today and tomorrow. Do research on clips in our niche of Instagram videos with more than 1mio clicks and what they do different. Also do we need to upload it differently or change Instagram settings or something else?" -> m-six-apps tonight (improved), m-local on 31 Dec, m-line moves to 1 Jan
