@@ -5,7 +5,7 @@ RT = 1.5
 def shore(a, b, v=.10, off=0.): bed_("rocks", a, b, v, .2, .75, off, .04); bed_("lap", a, b, v * .8, -.2, .95, off + 1, .04)
 def klonk(T, g, pan=0., k=0): grit(T - .20, .20, .16 * g, pan); bonk(T, .42 * g, 150 + 18 * (k % 3), pan); play("woodk", T, .62 * g, pan, .78 + .07 * (k % 3)); play("card", T + .015, .30 * g, pan, .72); play("ice", T + .02, .12 * g, pan, 1.3, 0, .30, fo=.12); thud(T, .16 * g, pan, 92)
 def krrk(T, g=1.): play("creak", T - .34, .30 * g, .1, 1.5, 0, .36, fo=.05); grit(T - .10, .30, .40 * g, .1); play("ice", T, .55 * g, .1, .95, 0, .5, fo=.2); play("rip", T - .02, .28 * g, .1, 1.3, 0, .30, fo=.1); bonk(T, .24 * g, 230, .1); play("plink", T + .55, .16 * g, .3, .8); play("card", T + .56, .20 * g, .3, 1.4)
-for k in range(len(plan)): shore(S[k], S[k + 1], {13: .07, 14: .035, 15: .04, 16: .05, 17: .035, 18: .045, 20: .16, 21: .05, 22: .02}.get(k, .10), 1.7 * k % 9)
+for k in range(len(plan)): shore(S[k], S[k + 1], {13: .07, 14: .035, 15: .04, 16: .05, 17: .035, 18: .045, 20: .34, 21: .08, 22: .05}.get(k, .10), 1.7 * k % 9)
 # 0: he drags it
 n = 1
 while (n - .45) / RT < S[1] - .1: klonk((n - .45) / RT, 1.0, .05, n); step((n - .45) / RT - .22, .16, -.1, .6); n += 1
@@ -27,8 +27,8 @@ T = S[12]; play("whsoft", T + .52, .26, 0, 1.1); L_ = T + .98; play("ice", L_, 1
 T = S[13]; play("creak", T + .12, .22, 0, .8, 0, .9, fo=.2); klonk(T + 1.10, .55, 0, 2); play("card", T + 1.24, .12, 0, 1.3)
 play("gull", S[14] + .75, .06, .5, .8, 0, .9, fo=.3)
 # 20, 21: the sea comes up to him, and he surfs
-T = S[20]; [step(T + .12 + .40 * k, .22) for k in range(3)]; rise(T, T + 1.3, .20, 120, 1400); play("bigsplash", T + 1.18, .42, 0, .85, 0, 1.2, fo=.5); play("plunge", T + 1.30, .24)
-bed_("rocks", S[21], S[22], .34, .1, .9, 2., .04); bed_("rocks", S[21], S[22], .20, -.3, .62, 6., .04); play("bigsplash", S[21] + .1, .30, -.2, .6, 0, 1.8, fo=.5)
+T = S[20]; [step(T + .12 + .40 * k, .22) for k in range(3)]; rise(T, T + 1.3, .42, 120, 1400); play("bigsplash", T + 1.18, .95, 0, .85, 0, 1.2, fo=.5); play("plunge", T + 1.30, .50)
+bed_("rocks", S[21], S[22], .72, .1, .9, 2., .04); bed_("rocks", S[21], S[22], .42, -.3, .62, 6., .04); play("bigsplash", S[21] + .1, .62, -.2, .6, 0, 1.8, fo=.5)
 # 22: the van
-T = S[22]; bed_("wind", T, E, .10, 0, .8, 0, .10); play("page", T + .9, .10, .3); play("page", T + 2.5, .07, .3, 1.1); play("gull", T + 1.6, .07, -.5, .85, 0, 1.0, fo=.3)
+T = S[22]; bed_("wind", T, E, .26, 0, .8, 0, .10); play("page", T + .9, .24, .3); play("page", T + 2.5, .16, .3, 1.1); play("gull", T + 1.6, .13, -.5, .85, 0, 1.0, fo=.3)
 finish()

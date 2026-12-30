@@ -60,3 +60,11 @@ Before anything is built, the script has to pass this. The four films he likes (
 4. Slapstick at most once, and nobody comments on it.
 5. Strong emotions and "hard to watch" come from the person (he is so sure of himself), not from effects.
 6. New film = script to Daniel first, he reads it, then it is filmed.
+
+### How "Somebody borrows your board" was made (30 Dec 2026, five rounds with Daniel)
+1. One engine before any joke: the viewer knows something the hero does not (it is HIS board). Every ordinary sentence becomes a joke.
+2. Everybody wants something else (studio/cast.md). The want goes into the talk ("Somebody's asking me something"), not to a narrator.
+3. Narrator: one line at the start, time and place first ("Tuesday morning. Low tide. This is Dale. That's not his board."), then quiet. He introduces nobody else and explains nothing.
+4. The stupid thing in the picture gets a stupid reason near the end (why does he drag it? "Do not touch." So he pulled it).
+5. The last picture tells the last joke without words.
+6. Ordinary words, exact pictures. No invented swear words.
