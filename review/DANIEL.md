@@ -197,3 +197,4 @@
 - 30 Dec 11:15: "Do forecast and the local today and tomorrow. Do research on clips in our niche of Instagram videos with more than 1mio clicks and what they do different. Also do we need to upload it differently or change Instagram settings or something else?" -> m-six-apps tonight (improved), m-local on 31 Dec, m-line moves to 1 Jan
 - 30 Dec 11:22: "The videos should do something with the watcher. Elicit strong emotions for example." -> rule in studio/production.md: one strong feeling per film, chosen before the script
 - 30 Dec 12:34, after the new forecast film ("That friend who trusts the app"): "Great clip"
+- 30 Dec 13:29: "Make just one foto. Also something about wipe outs. And one about: wave looks small but when paddling out it is huge." "And something about current annoying" 13:30: "And something about the Eddie invite Hawaii series"
