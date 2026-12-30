@@ -50,12 +50,12 @@ const phoneIn = (w, f, k, t, { tilt = -.5, up = .08, yaw = 0 } = {}) => { const 
 
 // ================= 00: the perfect wave. And somebody who cannot read his screen because of the sun
 const PH = f => reach(f, 'R', -.04, .36, .42, 1, [.9, .1, 1.7, .5]), CUT0 = 1.0
-const tO = (w, t) => { seaT(w, t, -3.0, 1.25); w.tb.visible = w.G.root.visible = w.d.root.visible = false; const CL = CUT0 + .42, k = ease(clamp((t - CL) / .22)); w.cu.forEach(q => q.set(1 - k, Math.exp(-Math.max(0, t - CL - .15) * 4) * sin(t * 16) * (t > CL ? 1 : 0))); const out = t < CUT0; cuts(w, t, [[-9, [.62, 1.62, .62 - .06 * t], 860, 46, [.62, 1.6, WZ]], [CUT0, [.42, 1.60, 3.05], 800, 33, [.42, 1.45, WZ]]]); w.sg2 = 1 - k
+const tO = (w, t) => { seaT(w, t, -3.0, 1.25); w.tb.visible = w.G.root.visible = w.d.root.visible = false; const CL = CUT0 + .42, k = ease(clamp((t - CL) / .22)); w.cu.forEach(q => q.set(1 - k, Math.exp(-Math.max(0, t - CL - .15) * 4) * sin(t * 16) * (t > CL ? 1 : 0))); const out = t < CUT0; cuts(w, t, [[-9, [.62, 1.62, .62 - .06 * t], 860, 46, [.62, 1.6, WZ]], [CUT0, [.42, 1.60, 3.05], 960, 33, [.42, 1.45, WZ]]]); w.sg2 = 1 - k
   w.wv.position.z = -10.5; const f = w.T, up = ramp(t, CL - .34, CL - .04), dn = ramp(t, CL + .32, CL + .70), A = mixA(HANG[0], mixA([1.35, 1.35, .10, 0], [1.40, .30, .50, .1], k), up * (1 - dn)); stands(f, t, { ...CRIT, x: .02, z: -.62, yaw: .20, K: [[-9, -.06, .34], [CL + .46, -.02, .40]], rest: [A, PH(f)], beat: 0, sway: .3, lid: mix(.80, .50, ramp(t, CL + .15, CL + .4)) }); f.root.visible = !out; if (!out) phoneIn(w, f, 'R', t, { tilt: .55, yaw: PI }); else w.ph.visible = false }
 
 // ================= 0: five in the morning. Six screens, a closed curtain
 const BX = -.30, GX = -.90, CBT = [[-.24, 1.34, 2.95], 850, 28, [-.30, 1.2, 0], [3.0, 6, 6]]
-const t0 = (w, t, i) => { const [a, b] = i.L; seaT(w, t); w.cu.forEach(c => c.set(0)); cuts(w, t, [[-9, [-.14, 1.66, 5.7 - .05 * t], 700, 34, [-.14, 1.22, 0]], [b.start - .26, ...CBT]]); const T2 = TABLE(w.T)
+const t0 = (w, t, i) => { const [a, b] = i.L; seaT(w, t); w.cu.forEach(c => c.set(0)); cuts(w, t, [[-9, [-.14, 1.66, 5.7 - .05 * t], 790, 34, [-.14, 1.22, 0]], [b.start - .26, CBT[0], 930, ...CBT.slice(2)]]); const T2 = TABLE(w.T)
   sitT(w.T, t, { ...CRIT, x: BX, say: [i, 'T'], K: [[-9, .15, .42], [.45, -.12, .44], [a.end + .05, .10, .40], [b.start - .14, .52, .0], [b.end + .22, .0, .42]], rest: T2, talk: [mixA(T2[0], [1.0, .30, .8, .1], .7), T2[1]], beat: .3 })
   sitT(w.G, t, { x: GX, z: -.18, n: 2, lid: .46, K: [[-9, .12, .30], [a.start + .3, .55, .02], [b.end + .1, .10, .30]], rest: [reach(w.G, 'L', .05, .26, .46, 1, [.8, .1, 1.5, .4]), reach(w.G, 'R', -.12, .22, .44, 1, [.8, .1, 1.4, .4])] }); phoneIn(w, w.G, 'L', t, { tilt: .55, yaw: PI })
   stands(w.d, t, { ...DL, x: .56, z: -.62, yaw: -.38, say: [i, 'Z'], K: [[-9, -.10, .0], [a.start - .05, -.30, .22], [b.end + .10, .10, .0]], rest: HANG, sway: .5, beat: .4 }); swing(w.d, t) }
@@ -131,16 +131,17 @@ export default {
   nr: 139, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'I do this every morning -> look out of the window! -> they only believe it in the app',
   hook: '', title: 'What does the forecast say?', caption: 'Six apps. One window.', comment: 'Mine never needs an update. (Dale)', tags: ['#surfing', '#surfforecast', '#surflife'], tag: '',
   shots: [
-    S({ min: 1.95, over: morning, tick: tO }),
-    S({ pre: .30, post: .40, tick: t0, lines: [say('Z', 'What does the forecast say?', Z2, { speed: 1, feel: .4 }), say('T', 'Which one?', D2, { speed: 1, feel: .3, beat: .45 })] }),
-    S({ pre: .25, post: .50, init: above, tick: t1, lines: [say('T', 'Six feet. Flat. Two feet. Rain.', D1, { speed: 1, feel: .2 }), say('T', 'This one says Tuesday.', D2, { speed: 1, feel: .3, beat: .40 })] }),
-    S({ pre: .98, post: .55, tick: t2, lines: [say('Z', 'Mine says waves.', Z1, { speed: 1, feel: .35 }), say('T', "That's a window.", D2, { speed: 1, feel: .3, beat: .50 }), say('Z', "It's live.", 'proud, sincere, friendly, clear', { speed: 1, feel: .4, beat: .45 })] }),
-    S({ pre: .30, post: .75, tick: t3, lines: [say('T', 'Four stars. Two hours north.', D1, { speed: 1, feel: .2 }), say('Z', 'Mine only has one star.', Z1, { speed: 1, feel: .35, beat: .40 }), say('T', "That's the sun.", D2, { speed: 1, feel: .3, beat: .60 })] }),
-    S({ time: 'fc2', min: 2.3, init: road, tick: t4 }),
-    S({ time: 'fc3', pre: 1.75, post: 1.30, init: lake, tick: t5, lines: [say('G', 'Four stars.', G1, { speed: 1, feel: .25 }), say('T', "It's still loading.", D2, { speed: 1, feel: .3, beat: .95 })] }),
-    S({ time: 'fc4', pre: .55, post: 1.60, init: news, tick: t6, over: flash, lines: [say('Z', "Mine hasn't changed.", Z1, { speed: 1, feel: .35 })] }),
-    S({ time: 'fc4', pre: .80, post: .75, subY: 1500, init: news, tick: t7, lines: [say('G', 'Mine says waves now.', G1, { speed: 1, feel: .25 }), say('T', 'Finally.', D2, { speed: 1, feel: .3, beat: .45 })] }),
+    // 30 Dec (Daniel: "Do forecast ... today"): somebody speaks in the first second, over the best wave of the year. 50 s -> 42 s
+    S({ pre: .10, min: 1.95, over: morning, tick: tO, lines: [say('Z', 'What does the forecast say?', Z2, { speed: 1, feel: .4 })] }),
+    S({ pre: .62, post: .32, tick: (w, t, i) => t0(w, t, { ...i, L: [{ who: '-', start: -9, end: -8, env: [] }, ...i.L] }), lines: [say('T', 'Which one?', D2, { speed: 1, feel: .3 })] }),
+    S({ pre: .22, post: .35, init: above, tick: t1, lines: [say('T', 'Six feet. Flat. Two feet. Rain.', D1, { speed: 1, feel: .2, tempo: 1.12 }), say('T', 'This one says Tuesday.', D2, { speed: 1, feel: .3, beat: .30 })] }),
+    S({ pre: .70, post: .42, tick: t2, lines: [say('Z', 'Mine says waves.', Z1, { speed: 1, feel: .35 }), say('T', "That's a window.", D2, { speed: 1, feel: .3, beat: .50 }), say('Z', "It's live.", 'proud, sincere, friendly, clear', { speed: 1, feel: .4, beat: .45 })] }),
+    S({ pre: .22, post: .55, tick: t3, lines: [say('T', 'Four stars. Two hours north.', D1, { speed: 1, feel: .2, tempo: 1.12 }), say('Z', 'Mine only has one star.', Z1, { speed: 1, feel: .35, beat: .28 }), say('T', "That's the sun.", D2, { speed: 1, feel: .3, beat: .60 })] }),
+    S({ time: 'fc2', min: 1.75, init: road, tick: t4 }),
+    S({ time: 'fc3', pre: 1.35, post: .95, init: lake, tick: t5, lines: [say('G', 'Four stars.', G1, { speed: 1, feel: .25 }), say('T', "It's still loading.", D2, { speed: 1, feel: .3, beat: .80 })] }),
+    S({ time: 'fc4', pre: .40, post: 1.45, init: news, tick: t6, over: flash, lines: [say('Z', "Mine hasn't changed.", Z1, { speed: 1, feel: .35 })] }),
+    S({ time: 'fc4', pre: .52, post: .60, subY: 1500, init: news, tick: t7, lines: [say('G', 'Mine says waves now.', G1, { speed: 1, feel: .25 }), say('T', 'Finally.', D2, { speed: 1, feel: .3, beat: .45 })] }),
     S({ time: 'fc4', min: 1.70, init: dusk, tick: t8, over: night }),
-    S({ time: 'fc5', pre: .85, post: 2.35, init: night2, tick: t9, over: (g, t, i, w) => glass(g, .35), lines: [say('G', "It's dark.", G1, { speed: 1, feel: .25 }), say('T', 'Four stars.', D1, { speed: 1, feel: .2, beat: .40 }), say('Z', 'Mine has more.', 'amazed, quiet, warm, sincere, looking up at the night sky, clear', { speed: 1, feel: .4, beat: 1.0 })] }),
+    S({ time: 'fc5', pre: .50, post: 1.85, init: night2, tick: t9, over: (g, t, i, w) => glass(g, .35), lines: [say('G', "It's dark.", G1, { speed: 1, feel: .25 }), say('T', 'Four stars.', D1, { speed: 1, feel: .2, beat: .40 }), say('Z', 'Mine has more.', 'amazed, quiet, warm, sincere, looking up at the night sky, clear', { speed: 1, feel: .4, beat: .85 })] }),
   ],
 }
