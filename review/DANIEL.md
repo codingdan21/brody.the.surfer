@@ -198,3 +198,4 @@
 - 30 Dec 11:22: "The videos should do something with the watcher. Elicit strong emotions for example." -> rule in studio/production.md: one strong feeling per film, chosen before the script
 - 30 Dec 12:34, after the new forecast film ("That friend who trusts the app"): "Great clip"
 - 30 Dec 13:29: "Make just one foto. Also something about wipe outs. And one about: wave looks small but when paddling out it is huge." "And something about current annoying" 13:30: "And something about the Eddie invite Hawaii series"
+- 14:00: "Let dale enter the rocky beach (its like a rocky piere) with him pulling his board on the floor. And then he surfs. Everyone else slips, tangles theit leash on the rocks etc. very difficult to enter but dale just doesn't care" → film 6, m-rocks (nr 152).
