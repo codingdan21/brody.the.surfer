@@ -208,3 +208,4 @@
 - 30 Dec 15:12: "The narrator doesn't need to introduce everyone. You are a highly paid story and jokes and comedy teller and writer. Go over the script" → script 6, new engine: the board is Brody's, only the viewer knows it, and Brody helps to destroy it.
 - 30 Dec 15:29 on script 6: "The narrator is doing too much" → one line only, at the start. The rest of the script had no complaint → voices and filming started.
 - 30 Dec 15:30: "Also say something like Tuesday morning, low tide ..." → the narrator: "Tuesday morning. Low tide. This is Dale. That's not his board."
+- 30 Dec 17:20, after "Somebody borrows your board" and the question whether it replaces The local on 31 Dec: "Great!!?" → taken as yes. m-note on Instagram + TikTok 31 Dec 20:00, m-local moved to 9 Jan.
