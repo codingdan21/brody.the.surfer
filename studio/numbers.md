@@ -2,6 +2,7 @@
 - Instagram 21 films, 54,098 views, 52 shares, 6 followers. YouTube 17 films, 21,415 views, 12 followers. TikTok 7 films with numbers, 684 views, 0 followers.
 - **Swiped away against views (Instagram, 21 films): rank correlation -0.71.** Middle views: under 23 % swiped 3,671 (7 films), 23 to 30 % 2,029 (8), over 30 % 1,045 (6).
 - **m-first-wave: 42.2 % swiped (read about 2 h after posting; in other films the rate moved by 1 to 6 points later).** Opening: legs in white water, no title, first word after about 3 s. m-longer also has no title and the first word after 2.2 s, but only 18.1 % swiped: there you understand the first picture at once (a board dragged on a leash). So: either the first picture explains itself, or title and voice within the first second. Best is both.
+  - Correction, 30 Dec 10:23: m-first-wave came down from 42.2 % (2 h) to 37.5 % (14 h), 1,725 views, 3 shares. Do not judge the rate of a film that is only 2 hours old; the opening is still weaker than the best ones (18 to 20 %).
 - **Shares: 42 of 52 come from five films** (Empty Beach 11, Ten Minutes 11, Spots 9, This Big 6, Dreams 5). m-longer: 0 shares with 2,624 views and the longest watching time of all (43 s). Watching long is not sharing: it needs somebody you know in it.
 - YouTube: 14 of 17 films between 1,156 and 1,400 views. Likes per 1,000: tax 20.7, parents 16.6, middle film 5.3.
 - The five films waiting (I also surf, Judge, Six apps, Airport, Ironing board) all begin with 2 to 2.7 s without a word. Fix the openings before they go out, or post the new ones first.
