@@ -46,3 +46,17 @@ A little glow and colour, in RGB (format=gbrp), never in YUV: there it turns the
 - Drawn films: web/doodle.js (marker drawings cut out and moved on a notebook page, 8 drawings a second), example episodes/m-foil-drawn.js. It takes the shots, voices and timing of the 3D film.
 - **Very short lines (one or two words) come out sung** ("A wave." went up to 177 Hz, Brody lies at 110 to 140; Daniel heard it at once, 29 Dec, 22:45). Order three takes, one of them a word longer ("Just a wave."), and compare the pitch before filming: it must fall from start to end, middle value near the voice's normal one.
 - **One strong feeling per film, chosen before the script** (Daniel, 30 Dec, 11:22: "The videos should do something with the watcher. Elicit strong emotions"). Write it as what the watcher shouts at the screen: "Look out of the window!", "That was MY wave!", "Don't say it!", "Yes! Finally!". Five that work: **anger at something unfair and then revenge**, **shame that makes you look away**, **tension (we know it, he doesn't)**, **joy at somebody else's bad luck**, **longing (the perfect wave you cannot have)**. Build it up at least twice before you let it out. If nobody would shout, the script is not ready.
+
+## The style check (Daniel, 30 Dec 2026, 14:32: "trying too hard to be funny without actually laughters")
+Before anything is built, the script has to pass this. The four films he likes (Ten minutes, Empty beach, Make it longer, Forecast) against the three he did not (Photo, Dignity, Two feet):
+| | liked | not liked |
+|---|---|---|
+| lines | 18 to 46 | 7 to 10 |
+| words | 58 to 174 | 14 to 30 |
+| what happens | two people talk, one is wrong and stays polite | things happen to them |
+1. One place, one conversation. Somebody wants something ordinary and asks for it seriously.
+2. The joke is in the logic of the answer, not in the event. Read the script aloud without pictures: if nobody smiles, do not build it.
+3. No line of one or two words at the start. No cartoon physics, no new set for every gag, no costume as the joke.
+4. Slapstick at most once, and nobody comments on it.
+5. Strong emotions and "hard to watch" come from the person (he is so sure of himself), not from effects.
+6. New film = script to Daniel first, he reads it, then it is filmed.
