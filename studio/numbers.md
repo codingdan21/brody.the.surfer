@@ -1,3 +1,27 @@
+# Rating of the films that wait (30 Dec 2026; Daniel, 10:55: "Rate each video on how viral it will go. Then reorder the upload accordingly. For the videos with less vitality potential, consider improvements.")
+Four questions, from our own numbers: understood in the first second? (rank correlation of swiping away and views: -0.71) / somebody you know in it, to send it to? (42 of 52 shares) / does every surfer know it? / a picture that you must see? These are estimates, no film of ours has gone viral yet (best: 9,615 views).
+
+| Film | Rating | Why |
+|---|---|---|
+| m-line | 8.5 | sister of our best one for shares, title and first sentence at once, the line from above, loops |
+| m-foil | 8 | everybody has an opinion on foilers, 24 s |
+| m-warm | 8 | everybody does it, nobody says it |
+| m-local | 7.5 | every spot has him, 23 s, surprise at the end |
+| m-barrel | 7 | strongest pictures, but nobody you would send it to |
+| m-i-also-surf | 6.5 | everybody knows him, but 2 s silent at the start, no title, long talk while standing |
+| m-ironing-board | 6.5 | good insults, but the ironing board only comes at 7 s, no title |
+| m-first-time (parked) | 6.5 | good opening, many jokes with words |
+| m-airport | 6 | everybody hates the fee, but 79 s and no title |
+| m-foil-drawn (parked) | 6 | same joke as m-foil, not before mid January |
+| m-judge | 5.5 | good picture, but first word at 2 s and 14 s of stretching in the middle |
+| m-six-apps | 5.5 | true, but indoors, quiet, no title |
+| shark-vlog, wave-pool (parked) | 5 | nice, but nobody recognises himself |
+
+**After it is out: write the real numbers next to the rating, so that the rating gets better.**
+Improvements offered to Daniel (wait for his yes): title from the first picture on in all five; I also surf: first question at once, the interview while they paddle out; Ironing board: open with the ironing board; Airport: open with the price sign, 79 -> about 55 s; Judge: the score during the wave, cut the stretching, 56 -> about 42 s; Six apps: open with "What does the forecast say?" "Which one?", 50 -> about 40 s.
+
+---
+
 # Review of the first two weeks (29 Dec 2026, 22:14; asked by Daniel at 22:11)
 - Instagram 21 films, 54,098 views, 52 shares, 6 followers. YouTube 17 films, 21,415 views, 12 followers. TikTok 7 films with numbers, 684 views, 0 followers.
 - **Swiped away against views (Instagram, 21 films): rank correlation -0.71.** Middle views: under 23 % swiped 3,671 (7 films), 23 to 30 % 2,029 (8), over 30 % 1,045 (6).
