@@ -1,7 +1,7 @@
 # Dale borrows a board (m-rocks, script 6, 30 Dec 2026, waiting for Daniel's word)
 Engine: the viewer knows more than Brody. Every KLONK hurts, Brody laughs about it, gives advice and breaks the board himself. Why does Dale drag it? The note said "Do not touch." So he pulled it.
 Wants: Brody = to be asked for advice. Gary = to say it, too late, only once. Dale = to do it properly and bring it back.
-N This is Dale. That's not his board. (the only line of the narrator)
+N Tuesday morning. Low tide. This is Dale. That's not his board. (the only line of the narrator)
 T I've seen shipwrecks with more style. / G Brody. That board... / T Not now.
 Z Morning! It's stuck. What should I do? / T Pull. / Z Something fell off. / T That's a fin. You've got two more.
 G Brody... / T Not now. Somebody's asking me something. / Z And now? / T Now it's lighter. / T Who buys a board like this? / G You'd be surprised.

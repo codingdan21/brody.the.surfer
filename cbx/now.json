@@ -1,19 +1,27 @@
 [
  {
-  "key": "e8cf818fef8168bc",
+  "key": "e36a56246bdb0c35",
   "who": "N",
-  "text": "This is Dale. That's not his board.",
+  "text": "Tuesday morning. Low tide. This is Dale. That's not his board.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "bone dry storyteller, calm, completely serious, clear"
  },
  {
-  "key": "a8a43bd0aafb0e40",
+  "key": "7aa78f3439f5da7b",
   "who": "N",
-  "text": "This is Dale. That's not his board.",
+  "text": "Tuesday morning. Low tide. This is Dale. That's not his board.",
   "speed": 1.05,
-  "feel": 0.3,
+  "feel": 0.25,
   "act": "telling a true story about a neighbour, dry, relaxed, clear"
+ },
+ {
+  "key": "a5217969d2fd71d8",
+  "who": "N",
+  "text": "Tuesday morning. Low tide. This is Dale. That's not his board.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, warm, unhurried, a small pause after every sentence, clear"
  },
  {
   "key": "3a2005a564dd9671",
