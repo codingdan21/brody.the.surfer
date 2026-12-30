@@ -1,154 +1,130 @@
 [
  {
-  "key": "7a7d3ab854efb986",
+  "key": "85615ebded1d68c6",
   "who": "T",
-  "text": "You wait for the right moment.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "like an old expert, dry, calm, clear"
- },
- {
-  "key": "bf4e975f2d8e3a23",
-  "who": "T",
-  "text": "You wait for the right moment.",
+  "text": "It's only two feet.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "bb6d3eaef4225a79",
-  "who": "K",
-  "text": "Not now.",
-  "speed": 1.05,
-  "feel": 0.35,
-  "act": "low, dark, very serious, slow, clear"
- },
- {
-  "key": "5863a8a939a6f92f",
-  "who": "K",
-  "text": "Not now.",
-  "speed": 1.05,
+  "key": "ebf7bed2f095c883",
+  "who": "T",
+  "text": "It's only two feet.",
+  "speed": 1.0,
   "feel": 0.3,
-  "act": "low, dark, quiet, certain, clear"
+  "act": "calm, dignified, dry, clear"
  },
  {
-  "key": "51fb590273a0fea2",
-  "who": "K",
-  "text": "No. Not now.",
-  "speed": 1.05,
+  "key": "22339f570e16ef17",
+  "who": "T",
+  "text": "It's only two feet.",
+  "speed": 1.0,
   "feel": 0.35,
-  "act": "low, dark, very serious, slow, clear"
+  "act": "dry, matter of fact, talking to a friend, clear"
  },
  {
-  "key": "de764badcb220af7",
+  "key": "b1155119edba29d1",
+  "who": "T",
+  "text": "That's two feet.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "1db347a4041f6e3f",
+  "who": "T",
+  "text": "That's two feet.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "dry, matter of fact, talking to a friend, clear"
+ },
+ {
+  "key": "f9594b702fce6f28",
+  "who": "T",
+  "text": "Two feet. Maybe.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "69207c36c77fe07d",
   "who": "G",
-  "text": "I'm fine.",
+  "text": "That's boring.",
   "speed": 0.97,
   "feel": 0.15,
   "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "ce55fbd6e34bada9",
+  "key": "da428dc9a4ac925f",
   "who": "G",
-  "text": "I'm fine.",
+  "text": "That's boring.",
   "speed": 1.0,
-  "feel": 0.25,
+  "feel": 0.3,
   "act": "dry, calm, clear"
  },
  {
-  "key": "56b277d5575145dc",
-  "who": "Z",
-  "text": "Excuse me!",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "5d0da89794b5d727",
-  "who": "Z",
-  "text": "Excuse me!",
-  "speed": 0.93,
-  "feel": 0.5,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, cheerful, passing by, clear"
- },
- {
-  "key": "76e2adc4705935f7",
-  "who": "T",
-  "text": "He's going to die.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "44c9a00d58364877",
-  "who": "T",
-  "text": "He's going to die.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, like an expert, clear"
- },
- {
-  "key": "724bd2ce28f75774",
+  "key": "c31284dc50c6a964",
   "who": "G",
-  "text": "Yes.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "a183ec481e1beba8",
-  "who": "G",
-  "text": "Yes.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "dry, short, clear"
- },
- {
-  "key": "858378ebafa1ca2f",
-  "who": "T",
-  "text": "That doesn't count.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "7d94b20318f89243",
-  "who": "T",
-  "text": "That doesn't count.",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "dry, offended, quiet, clear"
- },
- {
-  "key": "79e1f01be09fce21",
-  "who": "Z",
-  "text": "The water's lovely!",
-  "speed": 0.93,
-  "feel": 0.5,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "aff02874795559b8",
-  "who": "Z",
-  "text": "The water's lovely!",
-  "speed": 0.93,
-  "feel": 0.6,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, out of breath, very happy, clear"
- },
- {
-  "key": "ad4e3db14103e8dd",
-  "who": "T",
-  "text": "Not now, Dale.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "99fc7d7ef2f40048",
-  "who": "T",
-  "text": "Not now, Dale.",
+  "text": "That's boring.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "dry, controlled, short, clear"
+  "act": "dry, a little bored, talking to a friend, clear"
+ },
+ {
+  "key": "88f816cc45f39ca1",
+  "who": "G",
+  "text": "Boring.",
+  "speed": 1.05,
+  "feel": 0.35,
+  "act": "dry, calm, clear"
+ },
+ {
+  "key": "28e7c5ee94c93a9f",
+  "who": "G",
+  "text": "Boring.",
+  "speed": 1.05,
+  "feel": 0.35,
+  "act": "dry, a little bored, talking to a friend, clear"
+ },
+ {
+  "key": "e942a5a8825a6d7d",
+  "who": "G",
+  "text": "Too small.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, calm, clear"
+ },
+ {
+  "key": "9d93b117016541df",
+  "who": "H",
+  "text": "It's only two feet.",
+  "speed": 0.95,
+  "feel": 0.3,
+  "act": "relaxed, bored, clear"
+ },
+ {
+  "key": "9a3a1a03d4153552",
+  "who": "H",
+  "text": "It's only two feet.",
+  "speed": 0.95,
+  "feel": 0.35,
+  "act": "calm, like an expert, clear"
+ },
+ {
+  "key": "688f8600fdb7142e",
+  "who": "L",
+  "text": "That's boring.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "bored, dry, clear"
+ },
+ {
+  "key": "4f48c15a1621ef70",
+  "who": "L",
+  "text": "That's boring.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "relaxed, bored, clear"
  }
 ]
