@@ -68,3 +68,13 @@ Before anything is built, the script has to pass this. The four films he likes (
 4. The stupid thing in the picture gets a stupid reason near the end (why does he drag it? "Do not touch." So he pulled it).
 5. The last picture tells the last joke without words.
 6. Ordinary words, exact pictures. No invented swear words.
+
+## Something rises, then silence (Daniel, 30 Dec 2026, 17:30: "Learn this", a reel about sound by an editor)
+The reel says: (1) a rising sound tells people that something important is coming; (2) no background song that repeats the same chords; (3) on a busy picture show where to look (highlight, big words, arrow); (4) take the sound away right before the important moment: everything gets quieter, so the voice gets louder.
+How we do it, in our own way (first film: m-note, `tide()` in tools/mix_note.py):
+1. **What rises is something that is really there**: the tide, the wind, a creak, a tap. Never a trailer whoosh, never a song. It starts so low that nobody notices it and gets a little louder with every shot.
+2. **Then it is gone, completely** (0.4 to 2.5 s, no bed at all, also no quiet sea), at most twice per film: right before the hit, and when somebody understands. Silence only works when something was there before: a sea at -35 dB that stops is not a silence.
+3. One small real sound may live in the silence (a gull), so that nobody thinks the sound is broken.
+4. The first words after the silence are the most important line of the film.
+5. Under words the bed goes down to 60 %. Check with /tmp/hear.py: every word must still be understood.
+6. Where to look: we do it with the camera (close to the thing), light, or the white bar with big words. No arrows, that is a different kind of video.

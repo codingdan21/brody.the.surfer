@@ -210,3 +210,4 @@
 - 30 Dec 15:30: "Also say something like Tuesday morning, low tide ..." → the narrator: "Tuesday morning. Low tide. This is Dale. That's not his board."
 - 30 Dec 17:20, after "Somebody borrows your board" and the question whether it replaces The local on 31 Dec: "Great!!?" → taken as yes. m-note on Instagram + TikTok 31 Dec 20:00, m-local moved to 9 Jan.
 - 30 Dec 17:25 on "Just one photo", script 2 (walks backwards, camera the wrong way round): "Nah don't film this" → dropped. Not to be offered again.
+- 30 Dec 17:30: "Learn this" + a reel (an editor explains: rising sound, no looping songs, show where to look, silence before the important moment) → rule "Something rises, then silence" in studio/production.md, first used in m-note (new sound, same picture).
