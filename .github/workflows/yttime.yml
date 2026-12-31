@@ -1,0 +1,22 @@
+name: YouTube at another hour
+on:
+  workflow_dispatch:
+    inputs:
+      films: { description: "Films whose waiting YouTube post is cancelled and handed over again at the time in config.json (times.youtube), separated by spaces", type: string, required: true }
+      days: { description: "Hand over the films of so many days again", type: string, default: "4" }
+permissions: { contents: write }
+concurrency: studio
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests && for f in $FILMS; do python unplan.py "$f" youtube || exit 1; done && python post.py --days "$DAYS"
+        env: { FILMS: "${{ inputs.films }}", DAYS: "${{ inputs.days }}", UPLOAD_POST_KEY: "${{ secrets.UPLOAD_POST_KEY }}" }
+      - if: always()
+        run: |
+          git config user.name studio && git config user.email studio@users.noreply.github.com
+          git add posted.json && (git diff --cached --quiet || (git commit -m "YouTube at another hour" && for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1))

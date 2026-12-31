@@ -203,7 +203,7 @@
   "same_note": "25 Dec 2026, 12:38, Daniel: TikTok and Instagram should all be the same. plan.instagram decides for both; tiktok.plan is only for exceptions."
  },
  "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec.",
- "plan_note": "30 Dec 2026, 10:55, Daniel: \"Rate each video on how viral it will go. Then reorder the upload accordingly.\" Order = rating (studio/numbers.md, 30 Dec), best first. m-foil-drawn (same joke as m-foil) stays parked until about 14 Jan. m-only-for-kids and m-friend-confident (songs), shark-vlog, wave-pool, m-first-time: parked until Daniel decides. 25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube.",
+ "plan_note": "30 Dec 2026, 10:55, Daniel: \"Rate each video on how viral it will go. Then reorder the upload accordingly.\" Order = rating (studio/numbers.md, 30 Dec), best first. m-foil-drawn (same joke as m-foil) stays parked until about 14 Jan. m-only-for-kids and m-friend-confident (songs), shark-vlog, wave-pool, m-first-time: parked until Daniel decides. 25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube. 31 Dec 2026: m-longer failed on YouTube on 30 Dec at 21:00 (YouTube's daily limit for all Upload-Post customers together, resets at 09:00 German time): so YouTube goes out at 15:00 from now on, and m-longer gets 4 Jan.",
  "plan": {
   "instagram": {
    "2026-12-25": "m-gary-edit",
@@ -232,15 +232,16 @@
    "2027-01-01": "m-line",
    "2027-01-02": "m-foil",
    "2027-01-03": "m-warm",
-   "2027-01-04": "m-note",
-   "2027-01-05": "m-barrel",
-   "2027-01-06": "m-airport",
-   "2027-01-07": "m-i-also-surf",
-   "2027-01-08": "m-ironing-board",
-   "2027-01-09": "m-judge",
-   "2027-01-10": "m-six-apps",
-   "2027-01-11": "m-spots-short",
-   "2027-01-12": "m-local"
+   "2027-01-04": "m-longer",
+   "2027-01-05": "m-note",
+   "2027-01-06": "m-barrel",
+   "2027-01-07": "m-airport",
+   "2027-01-08": "m-i-also-surf",
+   "2027-01-09": "m-ironing-board",
+   "2027-01-10": "m-judge",
+   "2027-01-11": "m-six-apps",
+   "2027-01-12": "m-spots-short",
+   "2027-01-13": "m-local"
   }
  },
  "times": {
@@ -259,6 +260,22 @@
    "2027-01-07": "20:00",
    "2027-01-08": "20:00",
    "2027-01-09": "20:00"
+  },
+  "youtube": {
+   "2026-12-31": "15:00",
+   "2027-01-01": "15:00",
+   "2027-01-02": "15:00",
+   "2027-01-03": "15:00",
+   "2027-01-04": "15:00",
+   "2027-01-05": "15:00",
+   "2027-01-06": "15:00",
+   "2027-01-07": "15:00",
+   "2027-01-08": "15:00",
+   "2027-01-09": "15:00",
+   "2027-01-10": "15:00",
+   "2027-01-11": "15:00",
+   "2027-01-12": "15:00",
+   "2027-01-13": "15:00"
   }
  },
  "on_hold": {

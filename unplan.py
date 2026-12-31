@@ -4,6 +4,7 @@ import json, sys
 import requests
 from post import API, DONE, KEY
 
+only = sys.argv[2] if len(sys.argv) > 2 else ""   # "youtube": only the waiting YouTube post, for example to move it to an earlier hour (31 Dec 2026)
 name = sys.argv[1]; done = json.loads(DONE.read_text("utf-8")); e = next((d for d in reversed(done) if d["name"] == name), None)
 if e is None:
     sys.exit(f"{name} is not handed over, nothing to cancel.")
@@ -21,13 +22,13 @@ def cancel(rid):
 
 ok = True
 for m in list(e.get("reposts", [])):
-    if m["platforms"] == ["instagram"]:
+    if m["platforms"] == [only or "instagram"]:
         if cancel(m["request_id"]): e["reposts"].remove(m)
         else: ok = False
-if e.get("tiktok_request"):
+if e.get("tiktok_request") and not only:
     if cancel(e["tiktok_request"]): e.pop("tiktok_request"); e.pop("tiktok", None)
     else: ok = False
-if not e.get("reposts") and not e.get("platforms") and not e.get("tiktok"):
+if not only and not e.get("reposts") and not e.get("platforms") and not e.get("tiktok"):
     done.remove(e)
 DONE.write_text(json.dumps(done, indent=1), "utf-8")
 if not ok:

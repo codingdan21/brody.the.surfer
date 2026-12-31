@@ -362,13 +362,6 @@
      "instagram"
     ],
     "at": "2026-12-28T20:00"
-   },
-   {
-    "request_id": "68bca90769334b4c80fa5ceee6dd5b22",
-    "platforms": [
-     "youtube"
-    ],
-    "at": "2026-12-30T21:00"
    }
   ],
   "removed": [],
@@ -377,7 +370,17 @@
    "youtube": 85.5
   },
   "tiktok": "2026-12-28",
-  "tiktok_request": "57102c7bd23540a28c7e652c1d0f61fa"
+  "tiktok_request": "57102c7bd23540a28c7e652c1d0f61fa",
+  "failed": [
+   {
+    "request_id": "68bca90769334b4c80fa5ceee6dd5b22",
+    "platforms": [
+     "youtube"
+    ],
+    "at": "2026-12-30T21:00",
+    "why": "YouTube daily limit of Upload-Post"
+   }
+  ]
  },
  {
   "name": "m-first-wave",
