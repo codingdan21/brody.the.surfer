@@ -166,15 +166,15 @@
     "profileViews": "Profile Views (30d)"
    },
    "primary_impressions_field": "impressions",
-   "as_of": "2026-12-31T09:24:23.569188Z",
-   "next_refresh_at": "2026-12-31T09:34:23.569188Z",
+   "as_of": "2026-12-31T14:55:41.318803Z",
+   "next_refresh_at": "2026-12-31T15:05:41.318803Z",
    "views_field": "impressions"
   },
   "instagram": {
    "followers": 7,
-   "reach": 38207.0,
-   "views": 56855.0,
-   "impressions": 56855.0,
+   "reach": 38233.0,
+   "views": 56897.0,
+   "impressions": 56897.0,
    "profileViews": 942.0,
    "likes": 962.0,
    "comments": 24.0,
@@ -295,7 +295,7 @@
     },
     {
      "date": "2026-12-31",
-     "value": 10.0
+     "value": 36.0
     }
    ],
    "follower_demographics": {},
@@ -324,11 +324,11 @@
     },
     "reach": {
      "media_product_type": {
-      "REEL": 32695
+      "REEL": 32740
      },
      "follow_type": {
       "FOLLOWER": 4,
-      "NON_FOLLOWER": 32695
+      "NON_FOLLOWER": 32740
      }
     },
     "saves": {
@@ -348,7 +348,7 @@
     },
     "views": {
      "media_product_type": {
-      "REEL": 56855
+      "REEL": 56897
      }
     }
    },
@@ -370,8 +370,8 @@
     "profileViews": "Accounts Engaged"
    },
    "primary_impressions_field": "reach",
-   "as_of": "2026-12-31T09:24:23.569223Z",
-   "next_refresh_at": "2026-12-31T09:34:23.569223Z",
+   "as_of": "2026-12-31T14:55:41.318857Z",
+   "next_refresh_at": "2026-12-31T15:05:41.318857Z",
    "views_field": "views"
   },
   "youtube": {
@@ -508,405 +508,10 @@
    "watch_time_minutes": 4011,
    "average_view_duration_seconds": 11,
    "metric_type": "views",
-   "data_source": "youtube_analytics_api",
-   "subscribers_gained": 16,
-   "subscribers_lost": 4,
-   "subscribers_net": 12,
-   "engaged_views": 8886,
-   "subscribers_timeseries": [
-    {
-     "date": "2026-12-02",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-03",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-04",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-05",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-06",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-07",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-08",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-09",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-10",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-11",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-12",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-13",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-14",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-15",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 0
-    },
-    {
-     "date": "2026-12-16",
-     "subscribers_gained": 2,
-     "subscribers_lost": 0,
-     "engaged_views": 388
-    },
-    {
-     "date": "2026-12-17",
-     "subscribers_gained": 3,
-     "subscribers_lost": 1,
-     "engaged_views": 637
-    },
-    {
-     "date": "2026-12-18",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 167
-    },
-    {
-     "date": "2026-12-19",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 1319
-    },
-    {
-     "date": "2026-12-20",
-     "subscribers_gained": 0,
-     "subscribers_lost": 0,
-     "engaged_views": 1367
-    },
-    {
-     "date": "2026-12-21",
-     "subscribers_gained": 1,
-     "subscribers_lost": 0,
-     "engaged_views": 736
-    },
-    {
-     "date": "2026-12-22",
-     "subscribers_gained": 1,
-     "subscribers_lost": 0,
-     "engaged_views": 954
-    },
-    {
-     "date": "2026-12-23",
-     "subscribers_gained": 1,
-     "subscribers_lost": 0,
-     "engaged_views": 935
-    },
-    {
-     "date": "2026-12-24",
-     "subscribers_gained": 3,
-     "subscribers_lost": 1,
-     "engaged_views": 1024
-    },
-    {
-     "date": "2026-12-25",
-     "subscribers_gained": 1,
-     "subscribers_lost": 0,
-     "engaged_views": 252
-    },
-    {
-     "date": "2026-12-26",
-     "subscribers_gained": 2,
-     "subscribers_lost": 1,
-     "engaged_views": 788
-    },
-    {
-     "date": "2026-12-27",
-     "subscribers_gained": 1,
-     "subscribers_lost": 0,
-     "engaged_views": 214
-    },
-    {
-     "date": "2026-12-28",
-     "subscribers_gained": 1,
-     "subscribers_lost": 1,
-     "engaged_views": 105
-    }
-   ],
-   "demographics": [
-    {
-     "ageGroup": "age13-17",
-     "gender": "female",
-     "viewerPercentage": 6.6
-    },
-    {
-     "ageGroup": "age13-17",
-     "gender": "male",
-     "viewerPercentage": 11
-    },
-    {
-     "ageGroup": "age18-24",
-     "gender": "female",
-     "viewerPercentage": 3.2
-    },
-    {
-     "ageGroup": "age18-24",
-     "gender": "male",
-     "viewerPercentage": 3.7
-    },
-    {
-     "ageGroup": "age25-34",
-     "gender": "female",
-     "viewerPercentage": 17.5
-    },
-    {
-     "ageGroup": "age25-34",
-     "gender": "male",
-     "viewerPercentage": 15.2
-    },
-    {
-     "ageGroup": "age35-44",
-     "gender": "female",
-     "viewerPercentage": 18.9
-    },
-    {
-     "ageGroup": "age35-44",
-     "gender": "male",
-     "viewerPercentage": 13.9
-    },
-    {
-     "ageGroup": "age45-54",
-     "gender": "female",
-     "viewerPercentage": 4.7
-    },
-    {
-     "ageGroup": "age45-54",
-     "gender": "male",
-     "viewerPercentage": 4.9
-    },
-    {
-     "ageGroup": "age55-64",
-     "gender": "female",
-     "viewerPercentage": 0.2
-    },
-    {
-     "ageGroup": "age55-64",
-     "gender": "male",
-     "viewerPercentage": 0.3
-    }
-   ],
-   "countries": [
-    {
-     "country": "DE",
-     "views": 5440
-    },
-    {
-     "country": "US",
-     "views": 3328
-    },
-    {
-     "country": "PH",
-     "views": 2315
-    },
-    {
-     "country": "GB",
-     "views": 1352
-    },
-    {
-     "country": "ID",
-     "views": 783
-    },
-    {
-     "country": "ZA",
-     "views": 510
-    },
-    {
-     "country": "IN",
-     "views": 417
-    },
-    {
-     "country": "AU",
-     "views": 403
-    },
-    {
-     "country": "MY",
-     "views": 358
-    },
-    {
-     "country": "AT",
-     "views": 319
-    },
-    {
-     "country": "KE",
-     "views": 166
-    },
-    {
-     "country": "BR",
-     "views": 153
-    },
-    {
-     "country": "CH",
-     "views": 152
-    },
-    {
-     "country": "UZ",
-     "views": 98
-    },
-    {
-     "country": "SA",
-     "views": 96
-    },
-    {
-     "country": "MX",
-     "views": 93
-    },
-    {
-     "country": "RO",
-     "views": 86
-    },
-    {
-     "country": "CA",
-     "views": 83
-    },
-    {
-     "country": "NL",
-     "views": 69
-    },
-    {
-     "country": "VN",
-     "views": 60
-    },
-    {
-     "country": "NZ",
-     "views": 59
-    },
-    {
-     "country": "IQ",
-     "views": 53
-    },
-    {
-     "country": "BD",
-     "views": 50
-    },
-    {
-     "country": "SE",
-     "views": 50
-    },
-    {
-     "country": "DZ",
-     "views": 45
-    }
-   ],
-   "traffic_sources": [
-    {
-     "insightTrafficSourceType": "SHORTS",
-     "views": 20377
-    },
-    {
-     "insightTrafficSourceType": "YT_SEARCH",
-     "views": 588
-    },
-    {
-     "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 139
-    },
-    {
-     "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 59
-    },
-    {
-     "insightTrafficSourceType": "HASHTAGS",
-     "views": 4
-    },
-    {
-     "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 3
-    },
-    {
-     "insightTrafficSourceType": "EXT_URL",
-     "views": 2
-    },
-    {
-     "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 1
-    }
-   ],
-   "devices": [
-    {
-     "deviceType": "MOBILE",
-     "views": 13693
-    },
-    {
-     "deviceType": "TABLET",
-     "views": 3593
-    },
-    {
-     "deviceType": "TV",
-     "views": 3302
-    },
-    {
-     "deviceType": "DESKTOP",
-     "views": 522
-    }
-   ],
-   "content_types": [
-    {
-     "creatorContentType": "shorts",
-     "views": 21179,
-     "engagedViews": 8884,
-     "estimatedMinutesWatched": 4014
-    },
-    {
-     "creatorContentType": "creatorContentTypeUnspecified",
-     "views": 7,
-     "engagedViews": 5,
-     "estimatedMinutesWatched": 2
-    }
-   ],
+   "data_source": "youtube_analytics_last_read",
+   "as_of": "2026-12-31T09:23:44.349000Z",
+   "stale": true,
+   "stale_reason": "analytics_api_unavailable",
    "available_metrics": [
     "followers",
     "impressions",
@@ -923,8 +528,8 @@
     "average_view_duration_seconds": "Avg. View Duration (s)"
    },
    "primary_impressions_field": "impressions",
-   "as_of": "2026-12-31T09:23:44.569234Z",
-   "next_refresh_at": "2026-12-31T09:53:44.569234Z",
+   "missing_reason": "quota",
+   "next_refresh_at": "2026-12-31T15:05:41.318905Z",
    "missing": {
     "reach": "not_supported",
     "saves": "not_supported",
@@ -1262,7 +867,7 @@
    "OTHERS",
    "FINANCE_AND_INVESTING"
   ],
-  "as_of": "2026-12-31T09:24:24.426468Z",
+  "as_of": "2026-12-31T14:55:42.103459Z",
   "next_refresh_at": null
  },
  "audience_instagram": {
@@ -1287,7 +892,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:20.969000",
+     "captured_at": "2026-12-31T14:55:35.738000",
      "metrics": {
       "views": 82,
       "likes": 0,
@@ -1481,18 +1086,6 @@
       ],
       "impression_sources": [
        {
-        "impression_source": "For You",
-        "percentage": 1
-       },
-       {
-        "impression_source": "Others",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Personal Profile",
-        "percentage": 0
-       },
-       {
         "impression_source": "Search",
         "percentage": 0
        },
@@ -1506,6 +1099,18 @@
        },
        {
         "impression_source": "Follow",
+        "percentage": 0
+       },
+       {
+        "impression_source": "For You",
+        "percentage": 1
+       },
+       {
+        "impression_source": "Others",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Personal Profile",
         "percentage": 0
        }
       ],
@@ -1540,7 +1145,7 @@
      "origin": "upload_post",
      "request_id": "89ef363647e344d9978d47f8e64d93ed",
      "post_title": "Send this to the friend who trusts the app more than the window. 📱🌊\n\nOne app says six feet. One says flat. One says Tuesday.\n\n#brodythesurfer #surfing #surfforecast #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:20.969000Z",
+     "as_of": "2026-12-31T14:55:35.738000Z",
      "next_refresh_at": null
     },
     {
@@ -1548,7 +1153,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:18.966000",
+     "captured_at": "2026-12-31T14:55:33.861000",
      "metrics": {
       "views": 73,
       "likes": 1,
@@ -1802,14 +1407,6 @@
       ],
       "impression_sources": [
        {
-        "impression_source": "Direct Message",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Follow",
-        "percentage": 0
-       },
-       {
         "impression_source": "For You",
         "percentage": 1
        },
@@ -1828,17 +1425,17 @@
        {
         "impression_source": "Sound",
         "percentage": 0
+       },
+       {
+        "impression_source": "Direct Message",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Follow",
+        "percentage": 0
        }
       ],
       "audience_types": [
-       {
-        "percentage": 0,
-        "type": "FOLLOWER_PERCENT"
-       },
-       {
-        "percentage": 0.77,
-        "type": "NEW_VIEWER"
-       },
        {
         "percentage": 1,
         "type": "NON_FOLLOWER_PERCENT"
@@ -1846,6 +1443,14 @@
        {
         "percentage": 0.23,
         "type": "RETURN_VIEWER"
+       },
+       {
+        "percentage": 0,
+        "type": "FOLLOWER_PERCENT"
+       },
+       {
+        "percentage": 0.77,
+        "type": "NEW_VIEWER"
        }
       ],
       "media_type": "VIDEO",
@@ -2099,7 +1704,7 @@
      "origin": "upload_post",
      "request_id": "a06d3253e48e4e2897c842511048d342",
      "post_title": "Seven waves in the set. He took the first one. It left without him.\nNumber two did not.\nThree, four, five and six came to see if he was all right.\n\nWho do you know who always goes on the first one? 👇\n\n#brodythesurfer #surfing #surfhumor #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:18.966000Z",
+     "as_of": "2026-12-31T14:55:33.861000Z",
      "next_refresh_at": null
     },
     {
@@ -2107,7 +1712,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:17.137000",
+     "captured_at": "2026-12-31T14:55:31.968000",
      "metrics": {
       "views": 74,
       "likes": 2,
@@ -2469,6 +2074,10 @@
       ],
       "impression_sources": [
        {
+        "impression_source": "Follow",
+        "percentage": 0
+       },
+       {
         "impression_source": "For You",
         "percentage": 1
        },
@@ -2491,17 +2100,9 @@
        {
         "impression_source": "Direct Message",
         "percentage": 0
-       },
-       {
-        "impression_source": "Follow",
-        "percentage": 0
        }
       ],
       "audience_types": [
-       {
-        "percentage": 1,
-        "type": "NON_FOLLOWER_PERCENT"
-       },
        {
         "percentage": 0.18,
         "type": "RETURN_VIEWER"
@@ -2513,6 +2114,10 @@
        {
         "percentage": 0.82,
         "type": "NEW_VIEWER"
+       },
+       {
+        "percentage": 1,
+        "type": "NON_FOLLOWER_PERCENT"
        }
       ],
       "media_type": "VIDEO",
@@ -2874,7 +2479,7 @@
      "origin": "upload_post",
      "request_id": "57102c7bd23540a28c7e652c1d0f61fa",
      "post_title": "The customer brought his own board. On a leash. 🐕\nFive foot six. He is six foot two. He weighs 220. It carries 130.\nHe wants it longer.\n\nWho surfs with a guy like this? 👇\n\n#brodythesurfer #surfing #surfhumor #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:17.137000Z",
+     "as_of": "2026-12-31T14:55:31.968000Z",
      "next_refresh_at": null
     },
     {
@@ -2882,7 +2487,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:14.197000",
+     "captured_at": "2026-12-31T14:55:29.113000",
      "metrics": {
       "views": 82,
       "likes": 3,
@@ -3120,10 +2725,6 @@
       ],
       "impression_sources": [
        {
-        "impression_source": "Sound",
-        "percentage": 0
-       },
-       {
         "impression_source": "Direct Message",
         "percentage": 0
        },
@@ -3146,6 +2747,10 @@
        {
         "impression_source": "Search",
         "percentage": 0.011
+       },
+       {
+        "impression_source": "Sound",
+        "percentage": 0
        }
       ],
       "audience_types": [
@@ -3401,7 +3006,7 @@
      "origin": "upload_post",
      "request_id": "ac8547ba389145658950122dc30514a3",
      "post_title": "Send this to the one who is still checking the waves. 🌊\n\n🎵 Netrum & Halvorsen - Glowing [NCS Release] @nocopyrightsounds #ncs\n\n#brodythesurfer #surfing #surfcheck #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:14.197000Z",
+     "as_of": "2026-12-31T14:55:29.113000Z",
      "next_refresh_at": null
     },
     {
@@ -3409,7 +3014,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:12.445000",
+     "captured_at": "2026-12-31T14:55:26.827000",
      "metrics": {
       "views": 73,
       "likes": 4,
@@ -3655,18 +3260,6 @@
       ],
       "impression_sources": [
        {
-        "impression_source": "Personal Profile",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Search",
-        "percentage": 0.063
-       },
-       {
-        "impression_source": "Sound",
-        "percentage": 0
-       },
-       {
         "impression_source": "Direct Message",
         "percentage": 0
        },
@@ -3681,17 +3274,21 @@
        {
         "impression_source": "Others",
         "percentage": 0
+       },
+       {
+        "impression_source": "Personal Profile",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Search",
+        "percentage": 0.063
+       },
+       {
+        "impression_source": "Sound",
+        "percentage": 0
        }
       ],
       "audience_types": [
-       {
-        "percentage": 0,
-        "type": "FOLLOWER_PERCENT"
-       },
-       {
-        "percentage": 0.96,
-        "type": "NEW_VIEWER"
-       },
        {
         "percentage": 1,
         "type": "NON_FOLLOWER_PERCENT"
@@ -3699,6 +3296,14 @@
        {
         "percentage": 0.04,
         "type": "RETURN_VIEWER"
+       },
+       {
+        "percentage": 0,
+        "type": "FOLLOWER_PERCENT"
+       },
+       {
+        "percentage": 0.96,
+        "type": "NEW_VIEWER"
        }
       ],
       "media_type": "VIDEO",
@@ -3944,7 +3549,7 @@
      "origin": "upload_post",
      "request_id": "e9b8490c415344c2924f5ed2d7a99f20",
      "post_title": "Send this to the one who always sits down right next to you. 🏄‍♂️\n\n#brodythesurfer #surfing #bodyboarding #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:12.445000Z",
+     "as_of": "2026-12-31T14:55:26.827000Z",
      "next_refresh_at": null
     },
     {
@@ -3952,7 +3557,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:06.565000",
+     "captured_at": "2026-12-31T14:55:23.976000",
      "metrics": {
       "views": 73,
       "likes": 6,
@@ -4074,18 +3679,6 @@
       ],
       "impression_sources": [
        {
-        "impression_source": "Search",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Sound",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Direct Message",
-        "percentage": 0
-       },
-       {
         "impression_source": "Follow",
         "percentage": 0
        },
@@ -4100,17 +3693,21 @@
        {
         "impression_source": "Personal Profile",
         "percentage": 0.025
+       },
+       {
+        "impression_source": "Search",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Sound",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Direct Message",
+        "percentage": 0
        }
       ],
       "audience_types": [
-       {
-        "percentage": 1,
-        "type": "NON_FOLLOWER_PERCENT"
-       },
-       {
-        "percentage": 0.03,
-        "type": "RETURN_VIEWER"
-       },
        {
         "percentage": 0,
         "type": "FOLLOWER_PERCENT"
@@ -4118,6 +3715,14 @@
        {
         "percentage": 0.97,
         "type": "NEW_VIEWER"
+       },
+       {
+        "percentage": 1,
+        "type": "NON_FOLLOWER_PERCENT"
+       },
+       {
+        "percentage": 0.03,
+        "type": "RETURN_VIEWER"
        }
       ],
       "media_type": "VIDEO",
@@ -4239,7 +3844,7 @@
      "origin": "upload_post",
      "request_id": "3bdb4c2926a248dc9ecfc8557c998156",
      "post_title": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs\n\n#brodythesurfer #bodyboarding #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:06.565000Z",
+     "as_of": "2026-12-31T14:55:23.976000Z",
      "next_refresh_at": null
     },
     {
@@ -4247,7 +3852,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:03.666000",
+     "captured_at": "2026-12-31T14:55:21.254000",
      "metrics": {
       "views": 74,
       "likes": 1,
@@ -4361,6 +3966,18 @@
       ],
       "impression_sources": [
        {
+        "impression_source": "Search",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Sound",
+        "percentage": 0
+       },
+       {
+        "impression_source": "Direct Message",
+        "percentage": 0
+       },
+       {
         "impression_source": "Follow",
         "percentage": 0
        },
@@ -4375,18 +3992,6 @@
        {
         "impression_source": "Personal Profile",
         "percentage": 0.012
-       },
-       {
-        "impression_source": "Search",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Sound",
-        "percentage": 0
-       },
-       {
-        "impression_source": "Direct Message",
-        "percentage": 0
        }
       ],
       "audience_types": [
@@ -4518,7 +4123,7 @@
      "origin": "upload_post",
      "request_id": "0b63cbb7c9374be9abdbb98b3c0fbd73",
      "post_title": "Send this to someone you dropped in on this year. It counts as an apology. 🎅\n\n#brodythesurfer #surfchristmas #surfhumor #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:03.666000Z",
+     "as_of": "2026-12-31T14:55:21.254000Z",
      "next_refresh_at": null
     },
     {
@@ -4526,7 +4131,7 @@
      "platform": "tiktok",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:57.587000",
+     "captured_at": "2026-12-31T14:55:13.913000",
      "metrics": {
       "views": 258,
       "likes": 2,
@@ -4724,6 +4329,14 @@
       ],
       "impression_sources": [
        {
+        "impression_source": "Follow",
+        "percentage": 0
+       },
+       {
+        "impression_source": "For You",
+        "percentage": 0.983
+       },
+       {
         "impression_source": "Others",
         "percentage": 0
        },
@@ -4742,25 +4355,9 @@
        {
         "impression_source": "Direct Message",
         "percentage": 0
-       },
-       {
-        "impression_source": "Follow",
-        "percentage": 0
-       },
-       {
-        "impression_source": "For You",
-        "percentage": 0.983
        }
       ],
       "audience_types": [
-       {
-        "percentage": 1,
-        "type": "NON_FOLLOWER_PERCENT"
-       },
-       {
-        "percentage": 0.01,
-        "type": "RETURN_VIEWER"
-       },
        {
         "percentage": 0,
         "type": "FOLLOWER_PERCENT"
@@ -4768,6 +4365,14 @@
        {
         "percentage": 0.99,
         "type": "NEW_VIEWER"
+       },
+       {
+        "percentage": 1,
+        "type": "NON_FOLLOWER_PERCENT"
+       },
+       {
+        "percentage": 0.01,
+        "type": "RETURN_VIEWER"
        }
       ],
       "media_type": "VIDEO",
@@ -4956,51 +4561,59 @@
       "audience": {
        "countries": [
         {
-         "country": "DE",
-         "percentage": 0.266
-        },
-        {
-         "country": "AD",
-         "percentage": 0.007
-        },
-        {
-         "country": "CH",
-         "percentage": 0.407
-        },
-        {
-         "country": "LU",
-         "percentage": 0.01
-        },
-        {
          "country": "Others",
          "percentage": 0.056
-        },
-        {
-         "country": "IT",
-         "percentage": 0.017
-        },
-        {
-         "country": "LI",
-         "percentage": 0.014
-        },
-        {
-         "country": "ES",
-         "percentage": 0.01
         },
         {
          "country": "GB",
          "percentage": 0.042
         },
         {
-         "country": "US",
-         "percentage": 0.031
+         "country": "IT",
+         "percentage": 0.017
+        },
+        {
+         "country": "LU",
+         "percentage": 0.01
         },
         {
          "country": "AT",
          "percentage": 0.14
+        },
+        {
+         "country": "CH",
+         "percentage": 0.407
+        },
+        {
+         "country": "DE",
+         "percentage": 0.266
+        },
+        {
+         "country": "ES",
+         "percentage": 0.01
+        },
+        {
+         "country": "LI",
+         "percentage": 0.014
+        },
+        {
+         "country": "AD",
+         "percentage": 0.007
+        },
+        {
+         "country": "US",
+         "percentage": 0.031
         }
        ],
        "cities": [
+        {
+         "city_name": "US Cobb",
+         "percentage": 0.0034
+        },
+        {
+         "city_name": "US Other",
+         "percentage": 0.0138
+        },
         {
          "city_name": "US Richland",
          "percentage": 0.0034
@@ -5020,14 +4633,6 @@
         {
          "city_name": "ES Barcelona",
          "percentage": 0.01
-        },
-        {
-         "city_name": "US Cobb",
-         "percentage": 0.0034
-        },
-        {
-         "city_name": "US Other",
-         "percentage": 0.0138
         }
        ],
        "genders": [
@@ -5057,7 +4662,7 @@
      "origin": "upload_post",
      "request_id": "e8a43bb6958349b0ac8e4e5699c6c77c",
      "post_title": "Every spot is different. Except yours. 🌊\n\n#brodythesurfer #nazare #mavericks #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:23:57.587000Z",
+     "as_of": "2026-12-31T14:55:13.913000Z",
      "next_refresh_at": null
     }
    ],
@@ -5066,7 +4671,7 @@
    "has_more": false,
    "cached_posts_in_range": 8,
    "published_posts_in_range": 8,
-   "as_of": "2026-12-31T09:23:57.587000Z",
+   "as_of": "2026-12-31T14:55:13.913000Z",
    "next_refresh_at": null
   },
   "instagram": {
@@ -5082,26 +4687,26 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:52.708000",
+     "captured_at": "2026-12-31T14:55:10.197000",
      "metrics": {
       "likes": 14,
       "comments": 1,
       "media_product_type": "REELS",
-      "views": 1359,
-      "impressions": 1359,
-      "reach": 857,
+      "views": 1370,
+      "impressions": 1370,
+      "reach": 861,
       "saves": 1,
       "shares": 2,
       "likes_insight": 14,
       "comments_insight": 1,
       "total_interactions": 18,
-      "ig_reels_avg_watch_time": 10364,
-      "ig_reels_video_view_total_time": 9079119,
+      "ig_reels_avg_watch_time": 10367,
+      "ig_reels_video_view_total_time": 9143982,
       "crossposted_views": null,
       "facebook_views": null,
-      "reels_skip_rate": 32.8,
-      "avg_watch_seconds": 10.364,
-      "watch_time_seconds": 9079.119
+      "reels_skip_rate": 32.7,
+      "avg_watch_seconds": 10.367,
+      "watch_time_seconds": 9143.982
      },
      "post_url": "https://www.instagram.com/reel/DhI-Pc6hmba/",
      "media_type": "video",
@@ -5111,7 +4716,7 @@
      "request_id": "dc52c52c57dd4b31b93f437ef1805d22",
      "post_title": "Send this to the surfer who still says \"boogie board\". 🟧\n\n#brodythesurfer #bodyboarding #bodyboarder #surfmemes #surferproblems",
      "caption_preview": "Send this to the surfer who still says \"boogie board\". 🟧\n\n#brodythesurfer #bodyboarding #bodyboarder #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:23:52.708000Z",
+     "as_of": "2026-12-31T14:55:10.197000Z",
      "next_refresh_at": null
     },
     {
@@ -5119,7 +4724,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:54.448000",
+     "captured_at": "2026-12-31T14:55:11.852000",
      "metrics": {
       "likes": 42,
       "comments": 1,
@@ -5148,7 +4753,7 @@
      "request_id": "01f9cee56d454204ac7474305452341d",
      "post_title": "Every lineup has this guy. 🙄🌊\n\n#brodythesurfer #dropin #surfetiquette #surfmemes #surferproblems",
      "caption_preview": "Every lineup has this guy. 🙄🌊\n\n#brodythesurfer #dropin #surfetiquette #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:23:54.448000Z",
+     "as_of": "2026-12-31T14:55:11.852000Z",
      "next_refresh_at": null
     },
     {
@@ -5156,7 +4761,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:47.461000",
+     "captured_at": "2026-12-31T14:55:06.473000",
      "metrics": {
       "likes": 41,
       "comments": 1,
@@ -5185,7 +4790,7 @@
      "request_id": "70fa8c56b454499387743aacf2a49cff",
      "post_title": "Sharks are friendlier than your surf buddies. Tag yours.\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
      "caption_preview": "Sharks are friendlier than your surf buddies. Tag yours.\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
-     "as_of": "2026-12-31T09:23:47.461000Z",
+     "as_of": "2026-12-31T14:55:06.473000Z",
      "next_refresh_at": null
     },
     {
@@ -5193,7 +4798,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:01.587000",
+     "captured_at": "2026-12-31T14:55:18.961000",
      "metrics": {
       "likes": 48,
       "comments": 1,
@@ -5222,7 +4827,7 @@
      "request_id": "f7e07eb808ab48a8a297b3f490437020",
      "post_title": "Four surfers, five boards. Send this to the one who's missing.\n\n#brodythesurfer #shark #surflife #surfmemes #surferproblems",
      "caption_preview": "Four surfers, five boards. Send this to the one who's missing. 🦈\n\n#brodythesurfer #shark #surflife #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:01.587000Z",
+     "as_of": "2026-12-31T14:55:18.961000Z",
      "next_refresh_at": null
     },
     {
@@ -5230,7 +4835,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:15.192000",
+     "captured_at": "2026-12-31T14:55:29.975000",
      "metrics": {
       "likes": 53,
       "comments": 1,
@@ -5259,7 +4864,7 @@
      "request_id": "1096c1c8963d4f859457c18f1a52eebd",
      "post_title": "Nobody told me about the car park.\n\n#brodythesurfer #surfing #bodyboarding #surfmemes #surferproblems",
      "caption_preview": "Send this to the friend who always goes home too early. 🌅\n\n🎵 Daniel Levi - Down For Anything [NCS Release] @nocopyrightsounds #ncs\n\n#brodyth…",
-     "as_of": "2026-12-31T09:24:15.192000Z",
+     "as_of": "2026-12-31T14:55:29.975000Z",
      "next_refresh_at": null
     },
     {
@@ -5267,26 +4872,26 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:07.910000",
+     "captured_at": "2026-12-31T14:55:25.352000",
      "metrics": {
       "likes": 90,
       "comments": 1,
       "media_product_type": "REELS",
-      "views": 5893,
-      "impressions": 5893,
+      "views": 5894,
+      "impressions": 5894,
       "reach": 3745,
       "saves": 3,
       "shares": 12,
       "likes_insight": 90,
       "comments_insight": 1,
       "total_interactions": 107,
-      "ig_reels_avg_watch_time": 30023,
-      "ig_reels_video_view_total_time": 116341965,
+      "ig_reels_avg_watch_time": 30016,
+      "ig_reels_video_view_total_time": 116343406,
       "crossposted_views": null,
       "facebook_views": null,
       "reels_skip_rate": 19.6,
-      "avg_watch_seconds": 30.023,
-      "watch_time_seconds": 116341.965
+      "avg_watch_seconds": 30.016,
+      "watch_time_seconds": 116343.406
      },
      "post_url": "https://www.instagram.com/reel/DhYzh8IMGRJ/",
      "media_type": "video",
@@ -5296,7 +4901,7 @@
      "request_id": "8852fa4e7d6f4f6fae7e1245b225cb11",
      "post_title": "He looked at all of it.\n\n#brodythesurfer #surfing #bodyboarding #surfmemes #surferproblems",
      "caption_preview": "Send this to the one who always sits down right next to you. 🏄‍♂️\n\n#brodythesurfer #surfing #bodyboarding #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:07.910000Z",
+     "as_of": "2026-12-31T14:55:25.352000Z",
      "next_refresh_at": null
     },
     {
@@ -5304,7 +4909,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:00",
+     "captured_at": "2026-12-31T14:55:17.231000",
      "metrics": {
       "likes": 22,
       "comments": 1,
@@ -5333,7 +4938,7 @@
      "request_id": "f2d1fb7d9a644d4da8a1bdbf5e513a77",
      "post_title": "Never. Lend. Your. Board. 💔🏄‍♂️\n\n#brodythesurfer #surfboard #kook #surfmemes #surferproblems",
      "caption_preview": "Never. Lend. Your. Board. 💔🏄‍♂️\n\n#brodythesurfer #surfboard #kook #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:00Z",
+     "as_of": "2026-12-31T14:55:17.231000Z",
      "next_refresh_at": null
     },
     {
@@ -5341,7 +4946,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:53.501000",
+     "captured_at": "2026-12-31T14:55:11.042000",
      "metrics": {
       "likes": 1,
       "comments": 1,
@@ -5370,7 +4975,7 @@
      "request_id": "f387bfa8df4e40f3981bb86964180109",
      "post_title": "Everyone has met this guy. 📱🌊\n\n#brodythesurfer #surfetiquette #bodyboarding #surfmemes #surferproblems",
      "caption_preview": "Everyone has met this guy. 📱🌊\n\n#brodythesurfer #surfetiquette #bodyboarding #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:23:53.501000Z",
+     "as_of": "2026-12-31T14:55:11.042000Z",
      "next_refresh_at": null
     },
     {
@@ -5378,26 +4983,26 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:20.003000",
+     "captured_at": "2026-12-31T14:55:34.833000",
      "metrics": {
       "likes": 33,
       "comments": 1,
       "media_product_type": "REELS",
-      "views": 2321,
-      "impressions": 2321,
-      "reach": 1642,
+      "views": 2355,
+      "impressions": 2355,
+      "reach": 1661,
       "saves": 0,
       "shares": 1,
       "likes_insight": 33,
       "comments_insight": 1,
       "total_interactions": 35,
-      "ig_reels_avg_watch_time": 22997,
-      "ig_reels_video_view_total_time": 37393334,
+      "ig_reels_avg_watch_time": 23006,
+      "ig_reels_video_view_total_time": 37845004,
       "crossposted_views": null,
       "facebook_views": null,
       "reels_skip_rate": 22.4,
-      "avg_watch_seconds": 22.997,
-      "watch_time_seconds": 37393.334
+      "avg_watch_seconds": 23.006,
+      "watch_time_seconds": 37845.004
      },
      "post_url": "https://www.instagram.com/reel/DhlWo9pyxKi/",
      "media_type": "video",
@@ -5407,7 +5012,7 @@
      "request_id": "ca768cfa2b214201ab6208bd205e8b21",
      "post_title": "Six apps. One window.\n\n#brodythesurfer #surfing #surfforecast #surfmemes #surferproblems",
      "caption_preview": "Send this to the friend who trusts the app more than the window. 📱🌊\n\nOne app says six feet. One says flat. One says Tuesday.\n\n#brodythesurfe…",
-     "as_of": "2026-12-31T09:24:20.003000Z",
+     "as_of": "2026-12-31T14:55:34.833000Z",
      "next_refresh_at": null
     },
     {
@@ -5415,7 +5020,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:48.476000",
+     "captured_at": "2026-12-31T14:55:07.398000",
      "metrics": {
       "likes": 38,
       "comments": 1,
@@ -5444,7 +5049,7 @@
      "request_id": "cebf1d34efc3490dbd1a99da0dcb4220",
      "post_title": "Send this to whoever was driving. 🚐\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
      "caption_preview": "Send this to whoever was driving. 🚐\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
-     "as_of": "2026-12-31T09:23:48.476000Z",
+     "as_of": "2026-12-31T14:55:07.398000Z",
      "next_refresh_at": null
     },
     {
@@ -5452,7 +5057,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:18.013000",
+     "captured_at": "2026-12-31T14:55:32.937000",
      "metrics": {
       "likes": 42,
       "comments": 1,
@@ -5481,7 +5086,7 @@
      "request_id": "7fb8d39e43bf40dc98fc083af3916689",
      "post_title": "He took the first one.\n\n#brodythesurfer #surfing #surfhumor #surfmemes #surferproblems",
      "caption_preview": "Seven waves in the set. He took the first one. It left without him.\nNumber two did not.\nThree, four, five and six came to see if he was all …",
-     "as_of": "2026-12-31T09:24:18.013000Z",
+     "as_of": "2026-12-31T14:55:32.937000Z",
      "next_refresh_at": null
     },
     {
@@ -5489,7 +5094,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:15.879000",
+     "captured_at": "2026-12-31T14:55:30.953000",
      "metrics": {
       "likes": 44,
       "comments": 1,
@@ -5518,7 +5123,7 @@
      "request_id": "b7117a5db8bd4b1182be4bdae0170ee5",
      "post_title": "He bought it online. Half price.\n\n#brodythesurfer #surfing #surfhumor #surfmemes #surferproblems",
      "caption_preview": "The customer brought his own board. On a leash. 🐕\nFive foot six. He is six foot two. He weighs 220. It carries 130.\nHe wants it longer.\n\nWho…",
-     "as_of": "2026-12-31T09:24:15.879000Z",
+     "as_of": "2026-12-31T14:55:30.953000Z",
      "next_refresh_at": null
     },
     {
@@ -5526,26 +5131,26 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:58.377000",
+     "captured_at": "2026-12-31T14:55:15.407000",
      "metrics": {
       "likes": 37,
       "comments": 1,
       "media_product_type": "REELS",
-      "views": 2030,
-      "impressions": 2030,
+      "views": 2032,
+      "impressions": 2032,
       "reach": 1554,
       "saves": 1,
       "shares": 6,
       "likes_insight": 37,
       "comments_insight": 1,
       "total_interactions": 45,
-      "ig_reels_avg_watch_time": 12372,
-      "ig_reels_video_view_total_time": 19411691,
+      "ig_reels_avg_watch_time": 12367,
+      "ig_reels_video_view_total_time": 19417004,
       "crossposted_views": null,
       "facebook_views": null,
       "reels_skip_rate": 23.8,
-      "avg_watch_seconds": 12.372,
-      "watch_time_seconds": 19411.691
+      "avg_watch_seconds": 12.367,
+      "watch_time_seconds": 19417.004
      },
      "post_url": "https://www.instagram.com/reel/DhOBT6jxHbn/",
      "media_type": "video",
@@ -5555,7 +5160,7 @@
      "request_id": "74c26583550545a081e27d4b764b1a30",
      "post_title": "Every surfer. Every time. 🌊📏\n\n#brodythesurfer #surferproblems #doubleoverhead #surfmemes",
      "caption_preview": "Every surfer. Every time. 🌊📏\n\n#brodythesurfer #surferproblems #doubleoverhead #surfmemes",
-     "as_of": "2026-12-31T09:23:58.377000Z",
+     "as_of": "2026-12-31T14:55:15.407000Z",
      "next_refresh_at": null
     },
     {
@@ -5563,7 +5168,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:46.329000",
+     "captured_at": "2026-12-31T14:55:05.335000",
      "metrics": {
       "likes": 38,
       "comments": 0,
@@ -5592,7 +5197,7 @@
      "request_id": "82bdd41965bb4d1aa615a7cb9c6ad1bc",
      "post_title": "Never negotiate with a seagull. Tag someone who would.\n\n#surf #surfing #surfhumor #bodyboarding #surflife #comedy #animation",
      "caption_preview": "Never negotiate with a seagull. Tag someone who would.\n\n#surf #surfing #surfhumor #bodyboarding #surflife #comedy #animation",
-     "as_of": "2026-12-31T09:23:46.329000Z",
+     "as_of": "2026-12-31T14:55:05.335000Z",
      "next_refresh_at": null
     },
     {
@@ -5600,7 +5205,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:13.266000",
+     "captured_at": "2026-12-31T14:55:27.683000",
      "metrics": {
       "likes": 74,
       "comments": 1,
@@ -5629,7 +5234,7 @@
      "request_id": "91eb0cfb3f3c4300a090affb0171654a",
      "post_title": "It's getting better.\n\n#brodythesurfer #surfing #surfcheck #surfmemes #surferproblems",
      "caption_preview": "Send this to the one who is still checking the waves. 🌊\n\n🎵 Netrum & Halvorsen - Glowing [NCS Release] @nocopyrightsounds #ncs\n\n#brodythesurf…",
-     "as_of": "2026-12-31T09:24:13.266000Z",
+     "as_of": "2026-12-31T14:55:27.683000Z",
      "next_refresh_at": null
     },
     {
@@ -5637,7 +5242,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:02.718000",
+     "captured_at": "2026-12-31T14:55:20.314000",
      "metrics": {
       "likes": 3,
       "comments": 1,
@@ -5666,7 +5271,7 @@
      "request_id": "7650b9794f4645c4ba6082208387e1a8",
      "post_title": "Send this to someone you dropped in on this year. It counts as an apology. 🎅\n\n#brodythesurfer #surfchristmas #surfhumor #surfmemes #surferproblems",
      "caption_preview": "Send this to someone you dropped in on this year. It counts as an apology. 🎅\n\n#brodythesurfer #surfchristmas #surfhumor #surfmemes #surferpr…",
-     "as_of": "2026-12-31T09:24:02.718000Z",
+     "as_of": "2026-12-31T14:55:20.314000Z",
      "next_refresh_at": null
     },
     {
@@ -5674,7 +5279,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:49.993000",
+     "captured_at": "2026-12-31T14:55:08.735000",
      "metrics": {
       "likes": 30,
       "comments": 1,
@@ -5703,7 +5308,7 @@
      "request_id": "ba2c7fed14134551bdc2c76ce3c2cbe0",
      "post_title": "Nobody knows this beach. Nobody.\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
      "caption_preview": "Nobody knows this beach. Nobody.\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
-     "as_of": "2026-12-31T09:23:49.993000Z",
+     "as_of": "2026-12-31T14:55:08.735000Z",
      "next_refresh_at": null
     },
     {
@@ -5711,7 +5316,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:05.607000",
+     "captured_at": "2026-12-31T14:55:23",
      "metrics": {
       "likes": 6,
       "comments": 1,
@@ -5740,7 +5345,7 @@
      "request_id": "724339dde6294f7681cc37417af5efc7",
      "post_title": "Every friend group has a Gary. He has seen your message. ☕\n\n#brodythesurfer #bodyboarding #surfmemes #surferproblems",
      "caption_preview": "Every friend group has a Gary. He has seen your message. ☕\n\n🎵 waera - harinezumi [NCS Release] @nocopyrightsounds #ncs\n\n#brodythesurfer #bod…",
-     "as_of": "2026-12-31T09:24:05.607000Z",
+     "as_of": "2026-12-31T14:55:23Z",
      "next_refresh_at": null
     },
     {
@@ -5748,7 +5353,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:00.738000",
+     "captured_at": "2026-12-31T14:55:18.157000",
      "metrics": {
       "likes": 13,
       "comments": 1,
@@ -5777,7 +5382,7 @@
      "request_id": "5decafeb1e954580a7c6312f01e9db41",
      "post_title": "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁\n\n#brodythesurfer #wetsuit #kook #surfmemes #surferproblems",
      "caption_preview": "“...It's fine.” Send this to whoever gets a wetsuit for Christmas. Before they cut the label off. 🎁\n\n#brodythesurfer #wetsuit #kook #surfmem…",
-     "as_of": "2026-12-31T09:24:00.738000Z",
+     "as_of": "2026-12-31T14:55:18.157000Z",
      "next_refresh_at": null
     },
     {
@@ -5785,7 +5390,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:56.505000",
+     "captured_at": "2026-12-31T14:55:12.952000",
      "metrics": {
       "likes": 200,
       "comments": 4,
@@ -5814,7 +5419,7 @@
      "request_id": "490733ab4cbe46b0bfa6626004f79665",
      "post_title": "Every spot is different. Except yours. 🌊\n\n#brodythesurfer #nazare #mavericks #surfmemes #surferproblems",
      "caption_preview": "Every spot is different. Except yours. 🌊\n\n#brodythesurfer #nazare #mavericks #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:23:56.505000Z",
+     "as_of": "2026-12-31T14:55:12.952000Z",
      "next_refresh_at": null
     },
     {
@@ -5822,7 +5427,7 @@
      "platform": "instagram",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:59.034000",
+     "captured_at": "2026-12-31T14:55:16.332000",
      "metrics": {
       "likes": 40,
       "comments": 1,
@@ -5851,7 +5456,7 @@
      "request_id": "dce33bf150d945958dc77df486077c0a",
      "post_title": "All I want for Christmas is offshore wind. 🎄🌊\n\n#brodythesurfer #surfmemes #surferproblems",
      "caption_preview": "All I want for Christmas is offshore wind. 🎄🌊\n\n#brodythesurfer #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:23:59.034000Z",
+     "as_of": "2026-12-31T14:55:16.332000Z",
      "next_refresh_at": null
     }
    ],
@@ -5860,7 +5465,7 @@
    "has_more": false,
    "cached_posts_in_range": 21,
    "published_posts_in_range": 22,
-   "as_of": "2026-12-31T09:23:46.329000Z",
+   "as_of": "2026-12-31T14:55:05.335000Z",
    "next_refresh_at": null
   },
   "youtube": {
@@ -5876,7 +5481,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:46.076000",
+     "captured_at": "2026-12-31T14:55:04.898000",
      "metrics": {
       "views": 1322,
       "likes": 10,
@@ -5899,7 +5504,7 @@
      "request_id": "82bdd41965bb4d1aa615a7cb9c6ad1bc",
      "post_title": "The Ransom | Yesterday Was Better #shorts",
      "caption_preview": "Never negotiate with a seagull. Tag someone who would.\n\n#surf #surfing #surfhumor #bodyboarding #surflife #comedy #animation",
-     "as_of": "2026-12-31T09:23:46.076000Z",
+     "as_of": "2026-12-31T14:55:04.898000Z",
      "next_refresh_at": null
     },
     {
@@ -5907,7 +5512,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:02.537000",
+     "captured_at": "2026-12-31T14:55:20.067000",
      "metrics": {
       "views": 1158,
       "likes": 5,
@@ -5930,7 +5535,7 @@
      "request_id": "7650b9794f4645c4ba6082208387e1a8",
      "post_title": "Santa read the list. That was January. 🏄 #shorts",
      "caption_preview": "“Back in ten minutes.” She is still in the car. 🎅 Merry Christmas from the line-up.\n\n#brodythesurfer #surfchristmas #surfhumor #surfmemes #s…",
-     "as_of": "2026-12-31T09:24:02.537000Z",
+     "as_of": "2026-12-31T14:55:20.067000Z",
      "next_refresh_at": null
     },
     {
@@ -5938,7 +5543,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:04.474000",
+     "captured_at": "2026-12-31T14:55:22.175000",
      "metrics": {
       "views": 486,
       "likes": 8,
@@ -5961,7 +5566,30 @@
      "request_id": "734eeda29c134a2999c952a2a9e1507f",
      "post_title": "“He doesn't talk.” “He listens.” 🏄 #shorts",
      "caption_preview": "Send this to the father of a surfboard. He will say his is gifted, too. (The teacher) 🎒\n\n#brodythesurfer #surferlife #surfboard #surfmemes #…",
-     "as_of": "2026-12-31T09:24:04.474000Z",
+     "as_of": "2026-12-31T14:55:22.175000Z",
+     "next_refresh_at": null
+    },
+    {
+     "post_id": "hkNBeM7UX_M",
+     "platform": "youtube",
+     "profile_username": "default",
+     "date": "2026-12-31",
+     "captured_at": "2026-12-31T14:55:28.151000",
+     "metrics": {
+      "views": 25,
+      "likes": 2,
+      "comments": 1,
+      "favorites": 0
+     },
+     "post_url": "https://www.youtube.com/watch?v=hkNBeM7UX_M",
+     "media_type": "video",
+     "upload_timestamp": "2026-12-31T14:00:20.175000",
+     "account_id": "UCUZEdLJQHK8KgY_8Jn9mSxw",
+     "origin": "upload_post",
+     "request_id": "53b01882b1464baa96ad998bb8d54069",
+     "post_title": "“Nobody out.” “Must be a reason.” 🏄 #shorts",
+     "caption_preview": "Every surf check ever. Let's give it ten minutes. 🌊\n\n#brodythesurfer #surfing #surfcheck #surfmemes #surferproblems",
+     "as_of": "2026-12-31T14:55:28.151000Z",
      "next_refresh_at": null
     },
     {
@@ -5969,7 +5597,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:55.959000",
+     "captured_at": "2026-12-31T14:55:12.332000",
      "metrics": {
       "views": 1354,
       "likes": 8,
@@ -5992,7 +5620,7 @@
      "request_id": "490733ab4cbe46b0bfa6626004f79665",
      "post_title": "What it's like to surf... 🏄 Every spot is different. Except yours. 🌊 #shorts",
      "caption_preview": "Every spot is different. Except yours. 🌊\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episodes every week.\n\n…",
-     "as_of": "2026-12-31T09:23:55.959000Z",
+     "as_of": "2026-12-31T14:55:12.332000Z",
      "next_refresh_at": null
     },
     {
@@ -6000,7 +5628,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:49.459000",
+     "captured_at": "2026-12-31T14:55:08.351000",
      "metrics": {
       "views": 1363,
       "likes": 5,
@@ -6023,7 +5651,7 @@
      "request_id": "ba2c7fed14134551bdc2c76ce3c2cbe0",
      "post_title": "The Secret Spot 🏄 Nobody knows this beach. Nobody. #shorts",
      "caption_preview": "Nobody knows this beach. Nobody.\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
-     "as_of": "2026-12-31T09:23:49.459000Z",
+     "as_of": "2026-12-31T14:55:08.351000Z",
      "next_refresh_at": null
     },
     {
@@ -6031,7 +5659,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:51.068000",
+     "captured_at": "2026-12-31T14:55:09.788000",
      "metrics": {
       "views": 1270,
       "likes": 6,
@@ -6054,7 +5682,7 @@
      "request_id": "dc52c52c57dd4b31b93f437ef1805d22",
      "post_title": "What surfers think we do 🏄 Send this to the surfer who still says \"boogie board\". 🟧 #shorts",
      "caption_preview": "Send this to the surfer who still says \"boogie board\". 🟧\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episod…",
-     "as_of": "2026-12-31T09:23:51.068000Z",
+     "as_of": "2026-12-31T14:55:09.788000Z",
      "next_refresh_at": null
     },
     {
@@ -6062,10 +5690,10 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:17.513000",
+     "captured_at": "2026-12-31T14:55:32.437000",
      "metrics": {
-      "views": 393,
-      "likes": 4,
+      "views": 432,
+      "likes": 5,
       "comments": 1,
       "favorites": 0
      },
@@ -6077,7 +5705,7 @@
      "request_id": "7fb8d39e43bf40dc98fc083af3916689",
      "post_title": "“How many are there?” “Seven.” 🏄 #shorts",
      "caption_preview": "He took the first one. 🌊\n\n#brodythesurfer #surfing #surfhumor #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:17.513000Z",
+     "as_of": "2026-12-31T14:55:32.437000Z",
      "next_refresh_at": null
     },
     {
@@ -6085,7 +5713,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:48.964000",
+     "captured_at": "2026-12-31T14:55:07.872000",
      "metrics": {
       "views": 1920,
       "likes": 4,
@@ -6108,7 +5736,7 @@
      "request_id": "197398afb255474eb6f97898393a7952",
      "post_title": "Let's check the other beach 🏄 Send this to whoever was driving. 🚐 #shorts",
      "caption_preview": "Send this to whoever was driving. 🚐\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
-     "as_of": "2026-12-31T09:23:48.964000Z",
+     "as_of": "2026-12-31T14:55:07.872000Z",
      "next_refresh_at": null
     },
     {
@@ -6116,9 +5744,9 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:07.084000",
+     "captured_at": "2026-12-31T14:55:24.455000",
      "metrics": {
-      "views": 970,
+      "views": 976,
       "likes": 7,
       "comments": 2,
       "favorites": 0,
@@ -6139,7 +5767,7 @@
      "request_id": "9c053a8f74dc480081fd501f5a47751b",
      "post_title": "Surfing with Gary, day 1: nobody knows this place 🏄 #shorts",
      "caption_preview": "One secret spot, one surf school, 4,002 beginners. 🚌\n\n#brodythesurfer #surfschool #beginnersurf #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:07.084000Z",
+     "as_of": "2026-12-31T14:55:24.455000Z",
      "next_refresh_at": null
     },
     {
@@ -6147,7 +5775,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:53.165000",
+     "captured_at": "2026-12-31T14:55:10.678000",
      "metrics": {
       "views": 1221,
       "likes": 2,
@@ -6170,7 +5798,7 @@
      "request_id": "f387bfa8df4e40f3981bb86964180109",
      "post_title": "The Influencer 🏄 Everyone has met this guy. 📱🌊 #shorts",
      "caption_preview": "Everyone has met this guy. 📱🌊\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episodes every week.\n\n#brodythesu…",
-     "as_of": "2026-12-31T09:23:53.165000Z",
+     "as_of": "2026-12-31T14:55:10.678000Z",
      "next_refresh_at": null
     },
     {
@@ -6178,7 +5806,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:46.801000",
+     "captured_at": "2026-12-31T14:55:05.837000",
      "metrics": {
       "views": 1393,
       "likes": 9,
@@ -6201,7 +5829,7 @@
      "request_id": "70fa8c56b454499387743aacf2a49cff",
      "post_title": "The Shark 🏄 Sharks are friendlier than your surf buddies. Tag yours. #shorts",
      "caption_preview": "Sharks are friendlier than your surf buddies. Tag yours.\n\n#surfing #surfhumor #bodyboarding #animation #comedy",
-     "as_of": "2026-12-31T09:23:46.801000Z",
+     "as_of": "2026-12-31T14:55:05.837000Z",
      "next_refresh_at": null
     },
     {
@@ -6209,7 +5837,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:02.074000",
+     "captured_at": "2026-12-31T14:55:19.428000",
      "metrics": {
       "views": 1245,
       "likes": 5,
@@ -6232,7 +5860,7 @@
      "request_id": "0c9147c85b0749b7b49da050423cd7be",
      "post_title": "He only wanted to ask you something 🏄 #shorts",
      "caption_preview": "Four surfers, five boards, one very polite question. 🦈\n\n#brodythesurfer #shark #surflife #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:02.074000Z",
+     "as_of": "2026-12-31T14:55:19.428000Z",
      "next_refresh_at": null
     },
     {
@@ -6240,7 +5868,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:58.858000",
+     "captured_at": "2026-12-31T14:55:15.911000",
      "metrics": {
       "views": 1300,
       "likes": 9,
@@ -6263,7 +5891,7 @@
      "request_id": "dce33bf150d945958dc77df486077c0a",
      "post_title": "Dear Santa 🏄 All I want for Christmas is offshore wind. 🎄🌊 #shorts",
      "caption_preview": "All I want for Christmas is offshore wind. 🎄🌊\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episodes every we…",
-     "as_of": "2026-12-31T09:23:58.858000Z",
+     "as_of": "2026-12-31T14:55:15.911000Z",
      "next_refresh_at": null
     },
     {
@@ -6271,7 +5899,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:11.464000",
+     "captured_at": "2026-12-31T14:55:25.866000",
      "metrics": {
       "views": 1229,
       "likes": 8,
@@ -6288,7 +5916,7 @@
      "request_id": "e810aae29f5446e58d1d4f9ec4af83a7",
      "post_title": "“Is this seat taken?” 🏄 #shorts",
      "caption_preview": "Two miles of empty beach. He looked at all of it. 🏄‍♂️\n\n#brodythesurfer #surfing #bodyboarding #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:11.464000Z",
+     "as_of": "2026-12-31T14:55:25.866000Z",
      "next_refresh_at": null
     },
     {
@@ -6296,7 +5924,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:24:00.513000",
+     "captured_at": "2026-12-31T14:55:17.750000",
      "metrics": {
       "views": 1272,
       "likes": 11,
@@ -6319,7 +5947,7 @@
      "request_id": "5decafeb1e954580a7c6312f01e9db41",
      "post_title": "Man: L. Wetsuit: S. 🏄 #shorts",
      "caption_preview": "He looks like a sausage in cling film. 🌭 But it was on sale.\n\n#brodythesurfer #wetsuit #kook #surfmemes #surferproblems",
-     "as_of": "2026-12-31T09:24:00.513000Z",
+     "as_of": "2026-12-31T14:55:17.750000Z",
      "next_refresh_at": null
     },
     {
@@ -6327,7 +5955,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:53.967000",
+     "captured_at": "2026-12-31T14:55:11.529000",
      "metrics": {
       "views": 1318,
       "likes": 3,
@@ -6350,7 +5978,7 @@
      "request_id": "01f9cee56d454204ac7474305452341d",
      "post_title": "Didn't see you 🏄 Every lineup has this guy. 🙄🌊 #shorts",
      "caption_preview": "Every lineup has this guy. 🙄🌊\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episodes every week.\n\n#brodythesu…",
-     "as_of": "2026-12-31T09:23:53.967000Z",
+     "as_of": "2026-12-31T14:55:11.529000Z",
      "next_refresh_at": null
     },
     {
@@ -6358,7 +5986,7 @@
      "platform": "youtube",
      "profile_username": "default",
      "date": "2026-12-31",
-     "captured_at": "2026-12-31T09:23:58.039000",
+     "captured_at": "2026-12-31T14:55:15.060000",
      "metrics": {
       "views": 1238,
       "likes": 6,
@@ -6381,16 +6009,16 @@
      "request_id": "74c26583550545a081e27d4b764b1a30",
      "post_title": "It was this big 🏄 Every surfer. Every time. 🌊📏 #shorts",
      "caption_preview": "Every surfer. Every time. 🌊📏\n\nBrody and Gary: a surfer and a bodyboarder, best friends, worst rivals. New episodes every week.\n\n#brodythesur…",
-     "as_of": "2026-12-31T09:23:58.039000Z",
+     "as_of": "2026-12-31T14:55:15.060000Z",
      "next_refresh_at": null
     }
    ],
    "limit": 50,
    "next_cursor": null,
    "has_more": false,
-   "cached_posts_in_range": 17,
-   "published_posts_in_range": 18,
-   "as_of": "2026-12-31T09:23:46.076000Z",
+   "cached_posts_in_range": 18,
+   "published_posts_in_range": 19,
+   "as_of": "2026-12-31T14:55:04.898000Z",
    "next_refresh_at": null
   }
  }
