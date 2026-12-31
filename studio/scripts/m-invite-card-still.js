@@ -1,0 +1,17 @@
+// STILL ONLY, NOT A FILM (31 Dec 2026). The card from studio/scripts/m-invite.md: the pen crosses YES, I'M COMING. Not in episodes/, so nothing can film or post it.
+import { T, clamp } from '../../web/world.js'
+import { V, PI, M, B, add, bx, cy, canvas, stage, reach, span } from '../../web/friend.js'
+import { stands } from '../../web/duo.js'
+import { soft, glass } from '../../web/lens.js'
+import { cuts, DL, cloud } from '../../web/lineup.js'
+import { coast, water, bather, hideAll } from '../../web/shore.js'
+const CW = .60, CH = .80, CX = 0, CY = 1.50, PW = 900, PH = 1200, BOX = [330, 800, 270]   // the box on the card: x, y, size.
+const at = (x, y, z = 0) => V(CX + (x / PW - .5) * CW, CY + (.5 - y / PH) * CH, z), P0 = 34, stroke = k => [BOX[0] + BOX[2] + P0 - (BOX[2] + 2 * P0) * k, BOX[1] - P0 + (BOX[2] + 2 * P0) * k]
+const face = u => canvas(PW, PH, (g, W, H) => { g.fillStyle = '#fffdf4'; g.fillRect(0, 0, W, H); for (let i = 0; i < 30; i++) { g.fillStyle = i % 2 ? '#e8362d' : '#2f8fe0'; g.fillRect(i * 30, 0, 30, 30); g.fillRect(i * 30, H - 30, 30, 30) } for (let i = 0; i < 40; i++) { g.fillStyle = i % 2 ? '#e8362d' : '#2f8fe0'; g.fillRect(0, i * 30, 30, 30); g.fillRect(W - 30, i * 30, 30, 30) }
+  g.fillStyle = '#10212e'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '330px Lilita'; g.fillText('YES,', W / 2, 270); g.font = '136px Lilita'; g.fillText("I'M COMING", W / 2, 555); const [x, y, s] = BOX; g.lineWidth = 20; g.strokeStyle = '#10212e'; g.strokeRect(x, y, s, s)
+  g.strokeStyle = '#e8362d'; g.lineWidth = 46; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - P0, y - P0); g.lineTo(x + s + P0, y + s + P0); g.stroke(); const e = stroke(u); g.beginPath(); g.moveTo(...stroke(0)); g.lineTo(...e); g.stroke() })
+const set = w => { coast(w, { dunes: 0, wave: false }); hideAll(w, w.T, w.G, w.kb, w.bb); w.d = bather(); w.P.add(w.d.root); w.temp.push(w.d.root); const b = add(w.P, new T.CapsuleGeometry(.47, 2.6, 10, 40), M('#fbfaf4', .4), 0, 1.3, -.085); b.scale.z = .12; bx(w.P, .03, 3.4, .004, '#e8362d', 0, 1.3, -.026); w.card = add(w.P, new T.PlaneGeometry(CW, CH), B('#ffffff', { map: face(.70) }), CX, CY, .0); w.pen = cy(w.P, .017, .017, 1, '#2f8fe0', 0, 0, 0, 20); w.tip = add(w.P, new T.ConeGeometry(.017, .05, 20), M('#e8362d', .5), 0, 0, 0) }
+const tick = (w, t) => { water(w, t); const e = at(...stroke(.70), .004), f = w.d, X = .86, Z = .50, DY = -.42, h = V(e.x + .17, e.y - .14, .17), A = reach(f, 'L', -(h.x - X), h.y - .86 - DY, Z - h.z, 1, [1.2, .5, .3, .1]); stands(f, t, { ...DL, x: X, y: DY, z: Z, yaw: PI, sway: 0, still: 1, K: [[-9, .5, .1]], rest: [A, [.1, .15, .28, 0]], talk: [A, [.1, .15, .28, 0]], beat: 0 }); f.root.visible = true
+  const q = f.j.hL.getWorldPosition(V(0, 0, 0)), d = q.clone().sub(e).normalize(); span(w.pen, e.clone().addScaledVector(d, .05), e.clone().addScaledVector(d, .27)); w.tip.position.copy(e).addScaledVector(d, .025); w.tip.quaternion.setFromUnitVectors(V(0, -1, 0), d)
+  w.dbg = [q.toArray(), e.toArray()]; cuts(w, t, [[-9, 'L', [-.05, 1.50, 1.60], [0, 1.49, 0], 38, [1.7, 20, 4]]]) }
+export default { nr: 0, tight: true, loop: true, end: false, kind: 'test', hook: '', title: '', caption: '', comment: '', tags: [], shots: [{ music: null, set: 'none', time: 'sho', sea: 0, freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], push: 0, punch: 0, pre: 0, post: 0, min: 1.2, lines: [], sfx: [], init: set, tick, over: (g, t, i, w) => glass(g, .4) }] }

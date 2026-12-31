@@ -42,6 +42,12 @@ Gut: "Great ending. When does it start?" **What stays:** 7 to 13, 17 and 18, 22 
 6. **First picture:** gut: "Why do both hold the letter?" Brody's right hand sits on its top edge: arm up or behind him, clear sky between hand and paper. Gary holds it in front of his belly with both hands, fully in the picture (hat and arm are cut off on the right), HAWAII larger. The wave does not look tiny, it runs through the whole picture: show both its ends, up to Gary's shins. The board floats above the foam and is orange like Gary's: put it into the water, white with the red stripe.
 **Bet** if draft 3 holds: Instagram 24 % skipped, 2.0 shares per 1,000; YouTube 7.0 likes per 1,000. No voices before draft 3 has a FILM IT, no filming before Daniel has read it.
 
+### m-invite, draft 3, final verdict: FILM IT (voices now, filming only after Daniel has read it; my yes is not his)
+Gut: "He says yes without knowing it. Good." Read on paper, new still seen, no voices. 29 lines, no hole: the thirty-nine comes as the second line, and every word of the last line is his own.
+**One line changes, 16 (Gary):** `Tell Hawaii it's your knee.` After "Chicken." nobody knows who "them" is. Everything else stays word for word.
+**First picture:** good. Tiny wave, big letter, two people, one glance. Nothing to change.
+**Decides everything when filming:** the cross at YES, 1.5 s, card filling the picture. If a stranger misses it, lines 14 to 21 are only odd questions. Show that still to somebody before the rest is filmed. The bet stays: 24 % / 2.0 / 7.0.
+
 ## Mon 28 Dec, 11:50: state after the round (studio head)
 - We wrote four talking films; Daniel dropped one and put one aside before he saw the rest. Lesson for the next brief: at least half of the ideas must be something that happens IN the water. The team's FILM IT is worth little without that.
 - Bets for m-yesterday and m-hold-on do not count, the films are not made.

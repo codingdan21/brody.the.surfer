@@ -1,466 +1,506 @@
 [
  {
-  "key": "e36a56246bdb0c35",
-  "who": "N",
-  "text": "Tuesday morning. Low tide. This is Dale. That's not his board.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "bone dry storyteller, calm, completely serious, clear"
+  "key": "f24733fb7a0a83cf",
+  "who": "G",
+  "text": "Hawaii invited you. Forty-foot waves.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "7aa78f3439f5da7b",
-  "who": "N",
-  "text": "Tuesday morning. Low tide. This is Dale. That's not his board.",
-  "speed": 1.05,
+  "key": "332a81e55d2ab85f",
+  "who": "G",
+  "text": "Hawaii invited you. Forty-foot waves.",
+  "speed": 1.0,
   "feel": 0.25,
-  "act": "telling a true story about a neighbour, dry, relaxed, clear"
+  "act": "dry, reading out a letter like an electricity bill, clear"
  },
  {
-  "key": "a5217969d2fd71d8",
-  "who": "N",
-  "text": "Tuesday morning. Low tide. This is Dale. That's not his board.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, warm, unhurried, a small pause after every sentence, clear"
- },
- {
-  "key": "3a2005a564dd9671",
+  "key": "8a5b4fe3b4556038",
   "who": "T",
-  "text": "I've seen shipwrecks with more style.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "8e6db345dd0c9e49",
-  "who": "T",
-  "text": "I've seen shipwrecks with more style.",
+  "text": "What if it's thirty-nine?",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
+  "act": "quick, casual, a little too casual, dry, clear"
  },
  {
-  "key": "8a48a8b1f92d55fb",
+  "key": "68d1f3149f5316b2",
   "who": "T",
-  "text": "I've seen shipwrecks with more style.",
+  "text": "What if it's thirty-nine?",
   "speed": 1.0,
   "feel": 0.35,
   "act": "dry, matter of fact, talking to a friend, clear"
  },
  {
-  "key": "b72c6887b12369e7",
+  "key": "2e09736716ee8a9d",
   "who": "G",
-  "text": "Brody. That board.",
+  "text": "Then they cancel it.",
   "speed": 0.97,
   "feel": 0.15,
   "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "ce23994e3e77ce62",
+  "key": "e9b4c6288614aed0",
   "who": "G",
-  "text": "Brody. That board.",
+  "text": "Then they cancel it.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dry, calm, clear"
  },
  {
-  "key": "46ae68ba200faa1b",
+  "key": "40807974dfc22cb3",
   "who": "T",
-  "text": "Not now, Gary.",
+  "text": "So there's hope.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "relieved, quiet, dry, talking to himself, clear"
+ },
+ {
+  "key": "12b3a7dce8dddd29",
+  "who": "T",
+  "text": "So there's hope.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "3195e7c0ee0dcce3",
+  "key": "f121841d979864f0",
+  "who": "G",
+  "text": "Why did they pick you?",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "5ae0e48898151a03",
+  "who": "G",
+  "text": "Why did they pick you?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, honestly curious, calm, clear"
+ },
+ {
+  "key": "3ec6613bee6ff01b",
   "who": "T",
-  "text": "Not now, Gary.",
+  "text": "I sent them a photo.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "a little proud, dry, clear"
+ },
+ {
+  "key": "bdcfb5078f69941a",
+  "who": "T",
+  "text": "I sent them a photo.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "like an old expert, dry, very sure of himself, clear"
+ },
+ {
+  "key": "f4cdc40de4952ed3",
+  "who": "G",
+  "text": "A photo of you?",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "fc99f4642ff821d3",
+  "who": "G",
+  "text": "A photo of you?",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, calm, clear"
+ },
+ {
+  "key": "c6928b71f5dc4f50",
+  "who": "T",
+  "text": "Of a wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "bf764d6c3257842c",
+  "who": "T",
+  "text": "Of a wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "a little smaller, dry, honest, clear"
+ },
+ {
+  "key": "56d95b136902ea9a",
+  "who": "T",
+  "text": "It was of a wave.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "cd8202593781608e",
+  "who": "G",
+  "text": "So you're going.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "2b64dc15b924b9ce",
+  "who": "G",
+  "text": "So you're going.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, calm, clear"
+ },
+ {
+  "key": "bb3b4d63e040a2f0",
+  "who": "T",
+  "text": "Have you seen that wave?",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "low, serious, dry, clear"
+ },
+ {
+  "key": "d3cc38842d3d1743",
+  "who": "T",
+  "text": "Have you seen that wave?",
   "speed": 1.0,
   "feel": 0.35,
   "act": "annoyed, dry, controlled, clear"
  },
  {
-  "key": "4960a9c572de719d",
-  "who": "Z",
-  "text": "Morning! It's stuck. What should I do?",
-  "speed": 0.93,
-  "feel": 0.5,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "912b7aec2a49af87",
-  "who": "Z",
-  "text": "Morning! It's stuck. What should I do?",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, a little worried, clear"
- },
- {
-  "key": "d39698629eaef1ff",
+  "key": "efffd2f7dcfa34d6",
   "who": "G",
-  "text": "Brody, that board is...",
+  "text": "On your photo.",
   "speed": 0.97,
   "feel": 0.15,
   "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "cae36b3c8fc1c6d5",
+  "key": "87e555d3e6344d35",
   "who": "G",
-  "text": "Brody, that board is...",
+  "text": "On your photo.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dry, calm, clear"
  },
  {
-  "key": "ca0d1c2c0bd4cf45",
-  "who": "T",
-  "text": "Not now. Somebody's asking me something.",
-  "speed": 1.0,
+  "key": "c17bb55a0fe771f3",
+  "who": "G",
+  "text": "Only on your photo.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "c48c76c8dd887c59",
+  "who": "Z",
+  "text": "It's rude not to answer. Are you Brody?",
+  "speed": 0.93,
   "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, like a neighbour with a parcel, clear"
+ },
+ {
+  "key": "9b7abde9a1a3b366",
+  "who": "Z",
+  "text": "It's rude not to answer. Are you Brody?",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
+ },
+ {
+  "key": "20685c0ca7b5fd8d",
+  "who": "T",
+  "text": "Yes. Why?",
+  "speed": 1.0,
+  "feel": 0.35,
   "act": "annoyed, dry, controlled, clear"
  },
  {
-  "key": "f2b580b4ba63e40e",
+  "key": "40923e1f2eb5bf41",
   "who": "T",
-  "text": "Not now. Somebody's asking me something.",
+  "text": "Yes. Why?",
   "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
+  "feel": 0.3,
+  "act": "short, busy, not interested, dry, clear"
  },
  {
-  "key": "6387084ac6a95013",
+  "key": "74151e87f177509e",
   "who": "T",
-  "text": "You have to pull harder.",
+  "text": "Yes, I am. Why?",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
+  "act": "annoyed, dry, controlled, clear"
  },
  {
-  "key": "a863dce11e8621ac",
-  "who": "T",
-  "text": "You have to pull harder.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking to a friend, clear"
- },
- {
-  "key": "3f44f1b0cc43ebcf",
+  "key": "f94ebe08b0c7b348",
   "who": "Z",
-  "text": "Something fell off.",
+  "text": "Fish or chicken?",
   "speed": 0.93,
   "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, like a waiter, clear"
  },
  {
-  "key": "05695a4a4d394d95",
+  "key": "f76c2d4902c3f561",
   "who": "Z",
-  "text": "Something fell off.",
+  "text": "Fish or chicken?",
   "speed": 0.93,
   "feel": 0.45,
   "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
  },
  {
-  "key": "1f4b13db4bf22d1e",
+  "key": "68780a330cd20c8b",
   "who": "T",
-  "text": "That's just a fin. You've got two more.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
- },
- {
-  "key": "f69bc29faeb6dd05",
-  "who": "T",
-  "text": "That's just a fin. You've got two more.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking to a friend, clear"
- },
- {
-  "key": "fe181bdff88abc54",
-  "who": "T",
-  "text": "That's just a fin. You've got two more.",
+  "text": "Chicken.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "278063028b8aa438",
-  "who": "Z",
-  "text": "And now?",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
- },
- {
-  "key": "95c0b3e8c1f15909",
-  "who": "Z",
-  "text": "They are all gone now.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "91367b70365a18c5",
-  "who": "Z",
-  "text": "They are all gone now.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, helpful, clear"
- },
- {
-  "key": "b4269dac0ff06c9c",
+  "key": "02e3b21ca819fc2f",
   "who": "T",
-  "text": "Good. Now it's lighter.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
- },
- {
-  "key": "1e5f0def6d19b692",
-  "who": "T",
-  "text": "Good. Now it's lighter.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking to a friend, clear"
- },
- {
-  "key": "6810b19532485bc0",
-  "who": "T",
-  "text": "Good. Now it's lighter.",
+  "text": "Chicken.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
+  "act": "casual, thinking of lunch, dry, clear"
  },
  {
-  "key": "bb567f8abf422a08",
+  "key": "7ae09aed88a2205c",
   "who": "T",
-  "text": "Who even buys a board like that?",
+  "text": "Chicken, please.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
+  "act": "casual, thinking of lunch, dry, clear"
  },
  {
-  "key": "37448f4b3c82449f",
-  "who": "T",
-  "text": "Who even buys a board like that?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking to a friend, clear"
- },
- {
-  "key": "110d02f79bc68386",
+  "key": "33c3858ee92f28b0",
   "who": "G",
-  "text": "You'd be surprised.",
+  "text": "Tell Hawaii it's your knee.",
   "speed": 0.97,
   "feel": 0.15,
   "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "bae48ad274822742",
+  "key": "708299bbe2bece89",
   "who": "G",
-  "text": "You'd be surprised.",
+  "text": "Tell Hawaii it's your knee.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "dry, calm, clear"
+  "act": "dry, helpful, calm, clear"
  },
  {
-  "key": "c1fdf53ffe866e64",
-  "who": "Z",
-  "text": "It's stuck again.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "5ba6c2c6a8a6e9bf",
-  "who": "Z",
-  "text": "It's stuck again.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, a little sorry, clear"
- },
- {
-  "key": "a88acab38f3f0a3f",
+  "key": "7637ce283dceae72",
   "who": "T",
-  "text": "Don't move. I'm coming over.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
- },
- {
-  "key": "009c432b737067b3",
-  "who": "T",
-  "text": "Don't move. I'm coming over.",
+  "text": "You mean like this?",
   "speed": 1.0,
   "feel": 0.35,
   "act": "dry, matter of fact, talking to a friend, clear"
  },
  {
-  "key": "93d4a61b1426c44c",
-  "who": "Z",
-  "text": "Is there a better way?",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
+  "key": "d51df5a929b215e6",
+  "who": "T",
+  "text": "You mean like this?",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "serious, concentrating, dry, clear"
  },
  {
-  "key": "25add80d9f38ddef",
+  "key": "8e01e26cfba95581",
+  "who": "G",
+  "text": "That's both knees.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "aee26de3c1b037ce",
+  "who": "G",
+  "text": "That's both knees.",
+  "speed": 1.0,
+  "feel": 0.25,
+  "act": "dry, like a doctor, calm, clear"
+ },
+ {
+  "key": "aa7ec5f71ed7b449",
   "who": "Z",
-  "text": "Is there a better way?",
+  "text": "Are you fit and healthy?",
   "speed": 0.93,
   "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, filling in a form, clear"
+ },
+ {
+  "key": "f05d2843e9c72c32",
+  "who": "Z",
+  "text": "Are you fit and healthy?",
+  "speed": 0.93,
+  "feel": 0.45,
   "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
  },
  {
-  "key": "cbf02b70d0efe584",
+  "key": "ef8ad22b4631224b",
   "who": "T",
-  "text": "No. There isn't.",
+  "text": "Like a horse.",
   "speed": 1.0,
   "feel": 0.4,
-  "act": "in pain, controlled, dry, through his teeth, clear"
+  "act": "proud, instantly, very sure of himself, dry, clear"
  },
  {
-  "key": "729635f7f147b2f4",
+  "key": "40066dc3821028cb",
   "who": "T",
-  "text": "No. There isn't.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "59c4f018a6074a0a",
-  "who": "T",
-  "text": "You have to show it who's boss.",
+  "text": "Like a horse.",
   "speed": 1.0,
   "feel": 0.35,
   "act": "like an old expert, dry, very sure of himself, clear"
  },
  {
-  "key": "926810ba70b6d490",
+  "key": "19fde1acf3d1bb9b",
+  "who": "Z",
+  "text": "Are you bringing anybody?",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
+ },
+ {
+  "key": "0979b1fb9e0e444c",
+  "who": "Z",
+  "text": "Are you bringing anybody?",
+  "speed": 0.93,
+  "feel": 0.4,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, filling in a form, clear"
+ },
+ {
+  "key": "166259b74d9414c0",
   "who": "T",
-  "text": "You have to show it who's boss.",
+  "text": "If I go, Gary goes.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "1fdbcb305cfa8a80",
+  "who": "T",
+  "text": "If I go, Gary goes.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "exhausted, dry, stubborn, clear"
+  "act": "dry, a small revenge, very sure of himself, clear"
  },
  {
-  "key": "e5fe0e043a3d5db5",
-  "who": "Z",
-  "text": "Oh. Now there are two.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, surprised, clear"
- },
- {
-  "key": "0bc78843c7f7e841",
-  "who": "Z",
-  "text": "Oh. Now there are two.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, pleased, clear"
- },
- {
-  "key": "0c655595af7ab962",
-  "who": "T",
-  "text": "Where did you get this board?",
+  "key": "45e7dd9cd6bfadb0",
+  "who": "G",
+  "text": "I've got a thing that day.",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "very quiet, slow, controlled, clear"
+  "act": "dry, a little too quick, calm, clear"
  },
  {
-  "key": "17edc33ae678e74c",
+  "key": "9fdbb8f4a33f2016",
+  "who": "G",
+  "text": "I've got a thing that day.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "5ea8651a7facd4bb",
   "who": "T",
-  "text": "Where did you get this board?",
+  "text": "Nobody knows which day.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "5ecbf114613436ad",
-  "who": "Z",
-  "text": "It was standing by a van. There was a note on it.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "d75c56d4ed54ced4",
-  "who": "Z",
-  "text": "It was standing by a van. There was a note on it.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, telling a nice story, clear"
- },
- {
-  "key": "b5a522d6293d76bd",
+  "key": "a8d7c3da18fdb454",
   "who": "T",
-  "text": "What did the note say?",
+  "text": "Nobody knows which day.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "dry, matter of fact, talking to a friend, clear"
+ },
+ {
+  "key": "dc66544b27f40f5b",
+  "who": "G",
+  "text": "It's a long thing.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "15134ae8cfc8d95a",
+  "who": "G",
+  "text": "It's a long thing.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, calm, clear"
+ },
+ {
+  "key": "5016a890e4224c4c",
+  "who": "T",
+  "text": "What was that?",
   "speed": 1.0,
   "feel": 0.3,
   "act": "very quiet, slow, controlled, clear"
  },
  {
-  "key": "412cc623cd627df7",
+  "key": "9b899f03f2c46da6",
   "who": "T",
-  "text": "What did the note say?",
+  "text": "What was that?",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "ffc3d44f0cf4b57c",
+  "key": "902c73fbf2d4714a",
   "who": "Z",
-  "text": "Do not touch.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, reading it out, clear"
- },
- {
-  "key": "a87493c7055f1901",
-  "who": "Z",
-  "text": "Do not touch.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "f768a3e0d5132c68",
-  "who": "Z",
-  "text": "So I pulled it.",
+  "text": "Your answer.",
   "speed": 0.93,
   "feel": 0.45,
   "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, proud, clear"
  },
  {
-  "key": "681da97d4dd34d44",
+  "key": "e135d7b686878a02",
   "who": "Z",
-  "text": "So I pulled it.",
+  "text": "Your answer.",
   "speed": 0.93,
   "feel": 0.4,
   "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
  },
  {
-  "key": "ecccc19c9b78ba77",
-  "who": "G",
-  "text": "I did try to tell you.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+  "key": "ef0f7cdc366874dc",
+  "who": "Z",
+  "text": "That was your answer.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, proud, clear"
  },
  {
-  "key": "ee6cc839a03569bb",
-  "who": "G",
-  "text": "I did try to tell you.",
+  "key": "4d2a668b83ca6b6c",
+  "who": "T",
+  "text": "What did I say?",
   "speed": 1.0,
   "feel": 0.3,
-  "act": "dry, calm, clear"
+  "act": "very quiet, slow, controlled, clear"
  },
  {
-  "key": "729aa32ee5c3da2b",
-  "who": "G",
-  "text": "I did try.",
+  "key": "c6fc02adedbda7d6",
+  "who": "T",
+  "text": "What did I say?",
   "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
+  "feel": 0.35,
+  "act": "very quiet, afraid of the answer, dry, clear"
+ },
+ {
+  "key": "a395291489c5b1d3",
+  "who": "Z",
+  "text": "Yes. With Gary. And chicken.",
+  "speed": 0.93,
+  "feel": 0.45,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, reading out good news, clear"
+ },
+ {
+  "key": "58caae92b3d0fd2d",
+  "who": "Z",
+  "text": "Yes. With Gary. And chicken.",
+  "speed": 0.93,
+  "feel": 0.5,
+  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, proud, clear"
  }
 ]
