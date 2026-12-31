@@ -1,3 +1,11 @@
+# 31 Dec 2026, 10:30 (GitHub numbers)
+- **Forecast ("That friend who trusts the app"), about 14 h old:** Instagram 2,321 views, 22.4 % swiped, 23 of 43 s watched, 1 share. Better start than Never take the first wave at the same age (1,725 views, 37.5 % swiped), but like m-longer: people watch and do not send.
+- **Shares on Instagram, films from 25 Dec on:** Ten Minutes 12, Empty Beach 12, Dreams 6, First wave 3, Forecast 1, Longer 0. The two with 12 are both: "the friend who always wants to wait / look at one more beach". A friend with ONE habit you can send it to.
+- **TikTok: 73 to 82 views for each of the last films**, whatever the film is; half are gone after 1 to 2 s. That is too few people to judge a film. 0 followers.
+- **YouTube:** m-longer failed on 30 Dec, 21:00 (daily limit of YouTube for all Upload-Post customers together, new at 09:00 German time). From 31 Dec on YouTube at 15:00. m-longer again on 4 Jan.
+
+---
+
 # Rating of the films that wait (30 Dec 2026; Daniel, 10:55: "Rate each video on how viral it will go. Then reorder the upload accordingly. For the videos with less vitality potential, consider improvements.")
 Four questions, from our own numbers: understood in the first second? (rank correlation of swiping away and views: -0.71) / somebody you know in it, to send it to? (42 of 52 shares) / does every surfer know it? / a picture that you must see? These are estimates, no film of ours has gone viral yet (best: 9,615 views).
 
