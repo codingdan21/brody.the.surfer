@@ -17,10 +17,10 @@
     }
   },
   "m-ironing-board": {
-    "cta": "question",
+    "cta": "none",
     "cover": 11.8,
     "instagram": {
-      "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.\n\nWho do you know who does everything himself, to save money? 👇",
+      "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.",
       "comment": "My friend has decided on the blue one. (Brody)"
     },
     "youtube": {
@@ -29,7 +29,7 @@
       "comment": "My friend has decided on the blue one. (Brody)"
     },
     "tiktok": {
-      "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.\n\nWho do you know who does everything himself, to save money? 👇",
+      "text": "Forty euros. The iron was included.\nHe shaped the board himself. He also cut his hair himself.\nOne wave later my friend has a question.",
       "comment": "My friend has decided on the blue one. (Brody)"
     }
   },
@@ -363,14 +363,14 @@
     }
   },
   "m-judge": {
-    "cta": "send",
+    "cta": "none",
     "cover": 37.5,
     "instagram": {
-      "text": "Send this to the friend who rates everybody from the sand. 🏖️",
+      "text": "A man on a log gives everybody points.\nTwo point five. Three. One.\nThen somebody asks if he surfs too. First he has to stretch.",
       "comment": "I kept the zero. (Dale)"
     },
     "tiktok": {
-      "text": "Send this to the friend who rates everybody from the sand. 🏖️",
+      "text": "A man on a log gives everybody points.\nTwo point five. Three. One.\nThen somebody asks if he surfs too. First he has to stretch.",
       "comment": "I kept the zero. (Dale)"
     },
     "youtube": {
@@ -545,7 +545,7 @@
     },
     "youtube": {
       "title": "“How many liters?” “It came empty.”",
-      "text": "He bought it online. Half price. 🏄",
+      "text": "Five foot six. He is six foot two. He did the math. 🏄",
       "comment": "Sensitive skin. (Gary)"
     }
   },
@@ -584,19 +584,19 @@
     }
   },
   "m-barrel": {
-    "cta": "send",
+    "cta": "none",
     "cover": 13.5,
     "instagram": {
-      "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
+      "text": "The world record is thirty seconds.\nOne man, one wave, one stopwatch.\n33 seconds. Nobody on the beach was breathing.",
       "comment": "He is still looking for the second one. (Gary)"
     },
     "youtube": {
       "title": "The longest barrel ever surfed.",
-      "text": "33 seconds. Wait for the end. 🏄‍♂️",
+      "text": "The world record was thirty seconds. Nobody on the beach was breathing. 🏄‍♂️",
       "comment": "He is still looking for the second one. (Gary)"
     },
     "tiktok": {
-      "text": "Send this to somebody who thinks he got barreled.\n\n33 seconds. Nobody on the beach was breathing.",
+      "text": "The world record is thirty seconds.\nOne man, one wave, one stopwatch.\n33 seconds. Nobody on the beach was breathing.",
       "comment": "He is still looking for the second one. (Gary)"
     }
   },
@@ -659,8 +659,8 @@
       "comment": "He did put it back. (Dale)"
     },
     "youtube": {
-      "title": "“Do not touch.” So he pulled it.",
-      "text": "Somebody borrows your board. He even left a note. 🏄‍♂️",
+      "title": "“That's not his board.”",
+      "text": "Tuesday morning. Low tide. This is Dale. 🏄‍♂️",
       "comment": "Would you ever lend somebody your board?"
     },
     "tiktok": {

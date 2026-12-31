@@ -1,3 +1,47 @@
+## Thu 31 Dec, small round
+I saw stills (one per second, five per second at the start), covers in the profile crop, measured sound. I did not listen. Pictures looked at before the scripts. Nothing here is Daniel's yes.
+**Short: no film that is already handed over (up to 3 Jan) needs to be cancelled. Two texts are wrong or give too much away, three films become "none", one cover is missing.**
+
+**1. m-note** (tonight). Gut: "Oh no. It's HIS board." Works: the red BRODY on the broken half at 60 s, then silence. Weakest: 78 to 81 s, Dale's ride between the last word and the sign. Small slip: "He did put it back. (Dale)" is Dale talking about himself as "he". Order: **nothing** for tonight, not worth a cancelled post.
+ - **MUST, YouTube 5 Jan (still free):** the title spends the best joke, which comes at 71 to 74 s. Title: `“That's not his board.”` Text: `Tuesday morning. Low tide. This is Dale. 🏄‍♂️` Comment stays.
+**2. m-line** (1 Jan). Gut: "He queues. In the sea." Works: 34 to 36 s, the rope line from above up to the car park. Weakest: 42 to 47 s, three times "Next!" from the same height. Cover: beads at thumb size, no face; still odd enough. Order: **nothing**.
+**3. m-foil** (2 Jan). Gut: "Go away, you cheerful man." Works: a new place every few seconds, the bathtub, 24 s. Weakest: 9 to 12 s, he paddles and nobody speaks. Order: **nothing**. The best cover of the five.
+**4. m-warm** (3 Jan). Gut: "I know that face." Works: the second "Are you?" "No." at 40 s, now Brody. Weakest: 5 to 14 s without a word; the drone shot at 7.5 to 8.4 shows nothing new. Taking it out wins one second and costs a new handover. Order: **nothing**.
+**5. m-barrel** (4 Jan). Gut: "A washing machine. Fine." Works: light, laundromat, "Did you see my sock?" Weakest: 2.0 to 3 s, the white bar covers Dale's eyes behind the two talkers. That needs a new shot, so leave it; next film: check every cut under the bar, not only the first.
+ - **MUST:** cta none (texts below). **NICE, YouTube 6 Jan:** "Wait for the end." is begging. Text: `The world record was thirty seconds. Nobody on the beach was breathing. 🏄‍♂️`
+**6. m-ten-minutes** (YouTube, today 15:00). Gut: "Me. Every Saturday." Works: "Nobody out." "Must be a reason." with the whole fence full. Weakest: 35 to 38 s, headstand, no word. Sound -15.9 LUFS, the others -14.2 to -15.2: about 1.4 dB quieter, no reason to touch it. Order: **nothing**.
+**7. m-longer** (YouTube 4 Jan). Gut: "He walks it like a dog." Works: the leash at 0 s, the sunscreen that grows. Weakest: 46 to 53 s, the 200 videos and the moon landing. No title on the picture, but the first picture explains itself (18.2 % swiped on Instagram).
+ - **MUST:** the text "He bought it online. Half price." is wrong: at 65 to 69 s it turns out that Brody sold it to him. Text: `Five foot six. He is six foot two. He did the math. 🏄` Title and comment stay.
+
+**Dead air:** real silence only in m-note (1.7 s, ends at 62.5 s, on purpose) and m-ten-minutes (two of 0.7 s). Subtitles never touch a title. In the others the sea covers every pause, so there I judged by subtitles and pictures.
+
+(" / " = new line.) **Calls to action from 4 Jan (Instagram and TikTok, same text): every second one is "none".** barrel none, i-also-surf question (stays), ironing-board none, airport question (stays), judge none, local send (stays). Set "cta" to "none" in studio/posts.json. Honest limit: this compares different films, so one round is a hint. For judge, YouTube keeps its question as comment: count "none" on Instagram and TikTok only.
+ - **m-barrel, caption:** `The world record is thirty seconds. / One man, one wave, one stopwatch. / 33 seconds. Nobody on the beach was breathing.` **Comment** (stays): `He is still looking for the second one. (Gary)`
+ - **m-ironing-board, caption:** `Forty euros. The iron was included. / He shaped the board himself. He also cut his hair himself. / One wave later my friend has a question.` **Comment** (stays): `My friend has decided on the blue one. (Brody)`
+ - **m-judge, caption:** `A man on a log gives everybody points. / Two point five. Three. One. / Then somebody asks if he surfs too. First he has to stretch.` **Comment** (stays): `I kept the zero. (Dale)`
+**m-judge, cover: MUST before 8 Jan.** The only film left in the Instagram plan without studio/covers/NAME.jpg; second 37.5 is not a reason to click. Still at 5.0 s (Gary, Brody, card 2.5): `tools/cover.py STILL m-judge "EVERYONE'S|A JUDGE" "HE FELL."` I tried it: the old white title looks out behind the yellow one, so paint sky over y 200 to 480 first.
+The opening fixes for the five older films wait for Daniel; not ordered here.
+
+**Bets after 7 days** (start: 23.8 % for two people talking, 28.1 % for the rest, at most 3 points away). Instagram skipped / shares per 1,000 / YouTube likes per 1,000:
+m-note 24 / 2.0 / 7.0 (dragged board and a voice at once, but 86 s). m-line 23 / 2.3 / 7.5 (sister of Empty Beach). m-foil 26 / 2.4 / 4.5 (four people sit still, first word after 2 s, but everybody knows a foiler). m-warm 24 / 2.0 / 6.5 (a rule at once, but grey light). m-barrel 26 / 1.0 / 6.5 (nobody to send it to).
+Who sends it to whom: note to the one who still has your board; line to the one who was here first; foil to the foiler; warm to the one who says never.
+
+### Script draft 2: m-invite, "Invited to surf 40-foot waves". Verdict: DRAFT 3 (the last one). Read on paper, one still seen, no voices.
+Gut: "Great ending. When does it start?" **What stays:** 7 to 13, 17 and 18, 22 to 35. "If I go, Gary goes." to "It's a long thing." is the best run. The card belongs to the logic, so this passes the style check, except the start.
+1. **Engine: not clear yet.** It starts at line 20 (about 24 s), and Brody never says yes: Dale crosses YES for no reason, so the last line is not true. Let him really say it. Dale: "Are you Brody?" "Yes. Why?" Cross at YES. Now every word of line 35 is his own.
+2. **Smile by second 5** (my estimate, no voices measured): the stakes go into one sentence, and thirty-nine is the first thing he says.
+3. **Weakest third, 1 to 6, 14 to 16 and 19** (the new script has 29 lines):
+ - 1: `Hawaii invited you. Forty-foot waves.` (G) / 2, 3, 4, 5, 6: cut. "Congratulations!" was already in The list.
+ - 7: `What if it's thirty-nine?` (T) / 8 to 13: unchanged.
+ - 14: `So you're going.` (G) / 15, 16: cut / 17, 18: unchanged.
+ - 19: `It's rude not to answer. Are you Brody?` (Z) / new 19b: `Yes. Why?` (T, without turning round). Pen, cross at YES. Then 20 to 35 unchanged.
+ - The desk: Brody may not hold it still for him, then he would have to see the card. The board stands in the sand behind his back, Dale writes on it there. We see it, Brody does not.
+ - Hawaii at the end: take out the five serious men. One wave, one sign, two men; 39 FT and 40 FT at least 1.5 s each.
+4. **The list: no problem.** Daniel stopped the style (events, one-word lines), and the subject was his own wish; tell him openly that it is the same subject. **m-note: a real one.** Again Dale, a piece of paper, and we know more than Brody. Instagram not before 15 Jan, YouTube not before 20 Jan.
+5. **Who sends it:** to the friend who talks big all week and hopes for wind on Saturday: "So there's hope. That's you." The caption asks a question although the cta is "none". New: `One letter from Hawaii. One photo of a wave. / Forty feet, or they cancel it. He takes the chicken.` "Fish or chicken?" is then no question for the comments either.
+6. **First picture:** gut: "Why do both hold the letter?" Brody's right hand sits on its top edge: arm up or behind him, clear sky between hand and paper. Gary holds it in front of his belly with both hands, fully in the picture (hat and arm are cut off on the right), HAWAII larger. The wave does not look tiny, it runs through the whole picture: show both its ends, up to Gary's shins. The board floats above the foam and is orange like Gary's: put it into the water, white with the red stripe.
+**Bet** if draft 3 holds: Instagram 24 % skipped, 2.0 shares per 1,000; YouTube 7.0 likes per 1,000. No voices before draft 3 has a FILM IT, no filming before Daniel has read it.
+
 ## Mon 28 Dec, 11:50: state after the round (studio head)
 - We wrote four talking films; Daniel dropped one and put one aside before he saw the rest. Lesson for the next brief: at least half of the ideas must be something that happens IN the water. The team's FILM IT is worth little without that.
 - Bets for m-yesterday and m-hold-on do not count, the films are not made.

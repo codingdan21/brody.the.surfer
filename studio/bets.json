@@ -8,7 +8,19 @@
   "skipped": 23,
   "likes_per_1000": null,
   "why": "New cut (31 s): the man and his label are in the first frame, and the caption names one person (gets a wetsuit for Christmas). Above our middle film (0.6; skipped 24.9 %), far below It Was This Big (3.0), because the tight suit is told, not seen. If the old cut goes out instead: 0.7 and 26 %.",
-  "result": null
+  "result": {
+   "read": "2026-12-31",
+   "age_days": 6.9,
+   "shares_per_1000": 0.0,
+   "skipped": 26.1,
+   "likes_per_1000": null,
+   "views": 2264,
+   "shares": 0,
+   "closer": {
+    "skipped": "middle film",
+    "shares_per_1000": "middle film"
+   }
+  }
  },
  {
   "film": "m-wetsuit-s",
@@ -19,7 +31,18 @@
   "skipped": null,
   "likes_per_1000": 6.0,
   "why": "New cut: ends on the best line and loops into the first one, Steve asks for likes in character. Usual so far about 5 (1.6 to 7.6). If the old cut goes out instead: 4.5.",
-  "result": null
+  "result": {
+   "read": "2026-12-31",
+   "age_days": 6.9,
+   "shares_per_1000": null,
+   "skipped": null,
+   "likes_per_1000": 8.6,
+   "views": 1272,
+   "likes": 11,
+   "closer": {
+    "likes_per_1000": "consultant"
+   }
+  }
  },
  {
   "film": "m-not-you",
@@ -96,7 +119,19 @@
   "skipped": 19,
   "likes_per_1000": null,
   "why": "Brief stage, no pictures yet (studio/brief-m-shark-scroll.md). A fin and people in the first half second, and a sentence that can be sent as it is ('Dude, what are you doing?'). Our middle film 0.6 shares and 24.9 % skipped, best 3.0. Risk: sounds like a motivation page if the butler voice fails. On the side: more plays per person than m-spots-short, otherwise the loop did not work.",
-  "result": null
+  "result": {
+   "read": "2026-12-31",
+   "age_days": 7.4,
+   "shares_per_1000": 1.1,
+   "skipped": 32.7,
+   "likes_per_1000": null,
+   "views": 1820,
+   "shares": 2,
+   "closer": {
+    "skipped": "middle film",
+    "shares_per_1000": "middle film"
+   }
+  }
  },
  {
   "film": "m-shark-scroll",
@@ -107,7 +142,18 @@
   "skipped": null,
   "likes_per_1000": 5.5,
   "why": "Brief stage. Short clips so far 4.4, stories 6.5. The last second is a second laugh and starts the film again. Risk: no word for six seconds.",
-  "result": null
+  "result": {
+   "read": "2026-12-31",
+   "age_days": 7.1,
+   "shares_per_1000": null,
+   "skipped": null,
+   "likes_per_1000": 4.0,
+   "views": 1245,
+   "likes": 5,
+   "closer": {
+    "likes_per_1000": "middle film"
+   }
+  }
  },
  {
   "film": "m-gary-edit",
@@ -140,7 +186,19 @@
   "skipped": 21,
   "likes_per_1000": null,
   "why": "Brief stage, no pictures yet (studio/brief-m-naughty-list.md). Sharks in harness in the first frame, and 'Back in ten minutes. She is still in the car.' can be sent alone. Dear Santa 0.7 shares and 24.9 % skipped at 38 s. Risk: two men and a sheet of paper in shot 2, and a Christmas film is old on 27 Dec.",
-  "result": null
+  "result": {
+   "read": "2026-12-31",
+   "age_days": 6.9,
+   "shares_per_1000": 0.0,
+   "skipped": 46.9,
+   "likes_per_1000": null,
+   "views": 288,
+   "shares": 0,
+   "closer": {
+    "skipped": "middle film",
+    "shares_per_1000": "middle film"
+   }
+  }
  },
  {
   "film": "m-naughty-list",
@@ -151,7 +209,18 @@
   "skipped": null,
   "likes_per_1000": 6.5,
   "why": "Brief stage. Dear Santa 6.9, short clips so far 4.4. The biggest picture and the best line come last. Wrong if the drop-in is not understood without sound.",
-  "result": null
+  "result": {
+   "read": "2026-12-31",
+   "age_days": 6.9,
+   "shares_per_1000": null,
+   "skipped": null,
+   "likes_per_1000": 4.3,
+   "views": 1158,
+   "likes": 5,
+   "closer": {
+    "likes_per_1000": "middle film"
+   }
+  }
  },
  {
   "film": "m-ironing-board",

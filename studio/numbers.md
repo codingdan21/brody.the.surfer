@@ -1,3 +1,40 @@
+# Thu 31 Dec 2026 (GitHub data from 10:24 German time; vidIQ: 0 credits used, 0 left, renewal 23 Jan)
+
+**In one sentence:** The forecast film ("Six apps") started well with 2,321 views in 14 hours, but it has 1 share, and "First wave" with the weakest opening of the three has the most shares (3).
+
+| Film | Platform | Age | Views | Swiped away | Shares (per 1,000) | Likes (per 1,000) |
+|---|---|---|---|---|---|---|
+| m-longer | Instagram | 62 h | 2,639 | 18.4 % | 0 (0) | 44 (16.7) |
+| m-first-wave | Instagram | 38 h | 2,027 | 37.9 % | 3 (1.5) | 42 (20.7) |
+| m-six-apps | Instagram | **14 h, too young** | 2,321 | 22.4 % | 1 (0.4) | 33 (14.2) |
+| m-first-wave | YouTube | **25 h, too young** | 393 | missing | missing | 4 (10.2) |
+| m-longer / m-first-wave / m-six-apps | TikTok | 62 / 38 / 14 h | 74 / 73 / 82 | missing | 0 / 0 / 0 | 2 / 1 / 0 |
+
+- Compare: the middle of our other 21 Instagram films is 2,200 views, 25.8 % swiped, 0.6 shares per 1,000 (different ages).
+- m-longer has stood still since yesterday (2,637 to 2,639 views): best opening of 22 films, still 0 shares.
+- Openings (22 films): swiped away against views -0.66, without best and worst film -0.53 (28 Dec: -0.73 and -0.60). Still there, a little weaker.
+
+**Bets due today: 3 films, 9 predictions (in bets.json).** Compared with simply writing down our old middle film (24.9 % swiped, 0.6 shares, 4.9 likes). Age 6.9 to 7.4 days.
+
+| Film | Swiped, bet / real | Shares per 1,000, bet / real | YouTube likes per 1,000, bet / real |
+|---|---|---|---|
+| m-wetsuit-s | 23 / 26.1 | 1.6 / 0 | 6.0 / **8.6** (11 likes) |
+| m-shark-scroll | 19 / 32.7 | 2.4 / 1.1 (2 shares) | 5.5 / 4.0 (5 likes) |
+| m-naughty-list | 21 / 46.9 | 2.5 / 0 (only 288 views) | 6.5 / 4.3 (5 likes) |
+
+**Score: consultant closer 1 of 9 (wetsuit likes), middle film 8 of 9.** On Instagram he was too optimistic 6 of 6 times. Three films, few shares and likes: a warning, no verdict. Next: Gary and Parents 1 Jan, School Day 3 Jan.
+
+**Followers:** Instagram 7 (6 on 28 Dec), YouTube 12 (13 on 28 Dec), TikTok 0. **Instagram profile visits: missing** (the 942 "profileViews" are accounts engaged).
+
+**Call-to-action test: the plan does not allow it.** Instagram 1 to 9 Jan: 6 "send", 3 "question" (5, 6, 7 Jan in a row), 0 "none". The best rated films are "send", the questions sit on weaker ones. YouTube 1 to 13 Jan: 8 "send", 4 "question", 1 "profile", 0 "none", but no YouTube text there says "send this", so the label is wrong for YouTube.
+**Split needed (Instagram and TikTok):** "send" = line, foil, warm (1 to 3 Jan), i-also-surf (5), airport (7). "None" = barrel (4), ironing-board (6), judge (8), local (9): caption without a request. "Question" waits. The "send" films are still rated higher (middle 8 against 6.75), so only a big difference counts. YouTube needs its own cta field.
+
+**Test next (at most two):**
+1. "Send" against "none" as above. Only the caption changes. Measured: shares per 1,000 at 7 days; readable on 16 Jan.
+2. The opening test from Monday (judge against six-apps) cannot be read on 4 Jan: judge moved to 8 Jan. Read judge at about 38 h, on 10 Jan, against six-apps at the same age. six-apps was recut since the bet, so it stays a hint.
+
+---
+
 # 31 Dec 2026, 10:30 (GitHub numbers)
 - **Forecast ("That friend who trusts the app"), about 14 h old:** Instagram 2,321 views, 22.4 % swiped, 23 of 43 s watched, 1 share. Better start than Never take the first wave at the same age (1,725 views, 37.5 % swiped), but like m-longer: people watch and do not send.
 - **Shares on Instagram, films from 25 Dec on:** Ten Minutes 12, Empty Beach 12, Dreams 6, First wave 3, Forecast 1, Longer 0. The two with 12 are both: "the friend who always wants to wait / look at one more beach". A friend with ONE habit you can send it to.
@@ -22,7 +59,7 @@ Four questions, from our own numbers: understood in the first second? (rank corr
 | m-airport | 6 | everybody hates the fee, but 79 s and no title |
 | m-foil-drawn (parked) | 6 | same joke as m-foil, not before mid January |
 | m-judge | 5.5 | good picture, but first word at 2 s and 14 s of stretching in the middle |
-| m-six-apps | 5.5 | true, but indoors, quiet, no title |
+| m-six-apps | 5.5 | true, but indoors, quiet, no title. **Real, 31 Dec, only 14 h old: 2,321 views, 22.4 % swiped, 1 share.** The rating was for the old cut (50 s); the improved one (43.5 s) went out |
 | shark-vlog, wave-pool (parked) | 5 | nice, but nobody recognises himself |
 
 **After it is out: write the real numbers next to the rating, so that the rating gets better.**
