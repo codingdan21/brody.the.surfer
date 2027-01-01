@@ -68,7 +68,7 @@ const MO = (act, feel) => ['A', 'Morning!', { act, speed: 1, feel }]
 const M1 = MO('unbearably cheerful, relaxed, passing by, clear', .6), M2 = MO('friendly, smug, very relaxed, clear', .45), M3 = MO('bright, singing it a little, clear', .6)
 export default {
   nr: 144, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'waiting -> finally -> morning! -> further out -> morning! -> the bathtub -> the plug',
-  hook: '', title: 'Why everyone hates foilers', caption: 'Send this to somebody with a foil.', comment: 'Morning! (Canada)', tags: ['#foil', '#surfing', '#surfhumor'], tag: '',
+  hook: '', title: 'That friend who foils', caption: 'Send this to somebody with a foil.', comment: 'Morning! (Canada)', tags: ['#foil', '#surfing', '#surfhumor'], tag: '',
   shots: [
     S({ min: .90, tick: t0, over: withCard('40 MINUTES', 'NO WAVES') }),
     S({ pre: .55 - 9 / 30, post: .15, tick: t1, lines: [['T', 'Finally.', { act: 'dead dry, relieved, quiet, clear', speed: 1, feel: .3 }]] }),

@@ -87,6 +87,7 @@ The seven questions, for every film before it goes out:
 4. Is it a friend with ONE habit you can send it to?
 5. Is the joke in the answer, not in an event or a strange object?
 6. Does it have a place with sound and a place with silence?
+8. No "hate" in a title, a cover or a text (Daniel, 1 Jan). We laugh about a friend, we do not hate a group.
 7. Look at stills at full size: arms and hands in one piece? (In "I also surf" a forearm went through the board and the hand floated in the air for 20 s. Nobody had seen it.)
 Result: m-foil, m-airport (shorter start), m-judge, m-i-also-surf (bar with the friend's habit, arm repaired) changed; m-warm, m-barrel, m-local stay; m-ironing-board out.
 
