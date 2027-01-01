@@ -214,3 +214,4 @@
 - 1 Jan 2027 18:42: "Produce some stuff based on your best learnings so far what might help our channel grow" → m-five-away (new), m-invite (his Hawaii idea, script shown to him that morning).
 - 1 Jan 2027 18:44: "Also review the produced videos in line. Decide if they suit what you learned so far. If not, adjust, delete, or refilm the idea. It's not bad to throw away an idea if it is in line with our current learnings" → see "Review of the line" in studio/production.md.
 - 1 Jan 2027 21:49: "Not: why everyone hates foilers. Something without hate" → new title "That friend who foils" (bar, cover, YouTube). Rule: no "hate" in titles, covers or texts.
+- 1 Jan 2027 21:51, about m-invite: "The invite is super weird. Don't know what is funny here" → out of the plan. Do not offer it again.

@@ -93,3 +93,9 @@ Result: m-foil, m-airport (shorter start), m-judge, m-i-also-surf (bar with the 
 
 ### How "That friend who's five minutes away" was made (m-five-away)
 He never lies: every sentence must still be true when you know the end (write the end first, then test each line against it). The window in his bedroom shows the real beach, the rider passes by in it at "That was twelve". Outside loud sea, inside only the clock: the hard cut between the two is half the joke. One evening only: voices ordered first, sets built while they were made.
+
+### Why "Invited to surf 40-foot waves" failed (Daniel, 1 Jan 2027: "super weird. Don't know what is funny here")
+Nobody who watches has ever got an invitation to Hawaii. The films he likes start in a situation every surfer has been in (waiting, looking for an empty beach, asking the app, lending a board). Here you first have to understand a letter, a 40-foot rule, a reply card, a pen and a letter box, and only then comes a joke.
+- **First question for every idea: has this happened to (almost) every surfer, or to their friend? If not, no film.**
+- **Count the things somebody must understand before the first laugh: one.**
+- An unanswered script is not a yes. He had seen it and said nothing, and it was filmed anyway.

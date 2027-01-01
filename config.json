@@ -164,7 +164,8 @@
   "m-two-feet",
   "m-current",
   "m-list",
-  "m-ironing-board"
+  "m-ironing-board",
+  "m-invite"
  ],
  "parked_note": "20 Dec, plan review (review/PLAN-REVIEW-2026-12-20.md): long, soft or random stories that don't fit what works. Not deleted, just not posted. Re-cut later if useful. 21 Dec: m-this-big and m-dear-santa are being reworked and go out by hand today; m-spots-2 is split into three memes; m-paddle-out is being rebuilt as a story. New memes (Teahupo'o, wave pool bill, surf camp, ONE wave, surf edit) wait for Daniel's OK.",
  "pause": [
@@ -204,7 +205,7 @@
   "same_note": "25 Dec 2026, 12:38, Daniel: TikTok and Instagram should all be the same. plan.instagram decides for both; tiktok.plan is only for exceptions."
  },
  "tiktok_note": "Daniel, 21 Dec: TikTok is live. One film a day, best Instagram performers first (views, then shares+saves). New films go to Instagram/YouTube first and reach TikTok once their numbers are in. Christmas films only until 26 Dec.",
- "plan_note": "30 Dec 2026, 10:55, Daniel: \"Rate each video on how viral it will go. Then reorder the upload accordingly.\" Order = rating (studio/numbers.md, 30 Dec), best first. m-foil-drawn (same joke as m-foil) stays parked until about 14 Jan. m-only-for-kids and m-friend-confident (songs), shark-vlog, wave-pool, m-first-time: parked until Daniel decides. 25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube. 31 Dec 2026: m-longer failed on YouTube on 30 Dec at 21:00 (YouTube's daily limit for all Upload-Post customers together, resets at 09:00 German time): so YouTube goes out at 15:00 from now on, and m-longer gets 4 Jan. 1 Jan 2027, 18:44, Daniel: \"Also review the produced videos in line. Decide if they suit what you learned so far. If not, adjust, delete, or refilm the idea.\" m-ironing-board out (an ironing board is a strange object, jokes are events); new: m-five-away 5 Jan, m-invite 10 Jan; recut or refilmed: m-foil, m-airport, m-judge, m-i-also-surf.",
+ "plan_note": "30 Dec 2026, 10:55, Daniel: \"Rate each video on how viral it will go. Then reorder the upload accordingly.\" Order = rating (studio/numbers.md, 30 Dec), best first. m-foil-drawn (same joke as m-foil) stays parked until about 14 Jan. m-only-for-kids and m-friend-confident (songs), shark-vlog, wave-pool, m-first-time: parked until Daniel decides. 25 Dec 2026 (Daniel: which film will go viral, reorder, and do it separately for YouTube and Instagram): each platform has its own order, best chance first (studio/numbers.md, 25 Dec). This replaces 'dates' for these films. 11:50, Daniel: tonight the boogie board film on Instagram, Gary's edit with a TikTok song on TikTok, a story on YouTube. 31 Dec 2026: m-longer failed on YouTube on 30 Dec at 21:00 (YouTube's daily limit for all Upload-Post customers together, resets at 09:00 German time): so YouTube goes out at 15:00 from now on, and m-longer gets 4 Jan. 1 Jan 2027, 18:44, Daniel: \"Also review the produced videos in line. Decide if they suit what you learned so far. If not, adjust, delete, or refilm the idea.\" m-ironing-board out (an ironing board is a strange object, jokes are events); new: m-five-away 5 Jan, m-invite 10 Jan; recut or refilmed: m-foil, m-airport, m-judge, m-i-also-surf. 1 Jan 2027, 21:51, Daniel: \"The invite is super weird. Don't know what is funny here\": m-invite is out, 10 Jan (Instagram, TikTok) and 14 Jan (YouTube) are free.",
  "plan": {
   "instagram": {
    "2026-12-25": "m-gary-edit",
@@ -221,8 +222,7 @@
    "2027-01-06": "m-i-also-surf",
    "2027-01-07": "m-airport",
    "2027-01-08": "m-judge",
-   "2027-01-09": "m-local",
-   "2027-01-10": "m-invite"
+   "2027-01-09": "m-local"
   },
   "youtube": {
    "2026-12-25": "m-parents",
@@ -243,8 +243,7 @@
    "2027-01-10": "m-judge",
    "2027-01-11": "m-six-apps",
    "2027-01-12": "m-spots-short",
-   "2027-01-13": "m-local",
-   "2027-01-14": "m-invite"
+   "2027-01-13": "m-local"
   }
  },
  "times": {
