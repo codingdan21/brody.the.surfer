@@ -1,3 +1,11 @@
+# 1 Jan 2027, 10:25 (GitHub numbers)
+- **m-note ("Somebody borrows your board"), 14 h old, Instagram: 3,018 views, 13.8 % swiped (best opening of all films, before: m-longer 18.4 %), 48 of 86 s watched, 48 likes, 2 comments (1 is ours), 0 shares.** Same age: m-six-apps 2,321 views, m-first-wave 1,725. TikTok: 95 views, 22 s watched (the others: 5 to 19 s), 25 % still there at 28 s.
+- What the best openings have in common (m-note, m-longer): a board is dragged over the ground in the first second. But both have 0 shares. Shares come from "a friend with one habit" (Ten Minutes, Empty Beach: 12 each). Not combined yet: a picture that hurts at once AND a friend with one habit.
+- YouTube at 15:00 works: m-ten-minutes went out on 31 Dec, 678 views after 19 h (m-first-wave had 393 after 25 h).
+- m-line: Instagram and TikTok 1 Jan 20:00, YouTube 15:00, all handed over.
+
+---
+
 # Thu 31 Dec 2026 (GitHub data from 10:24 German time; vidIQ: 0 credits used, 0 left, renewal 23 Jan)
 
 **In one sentence:** The forecast film ("Six apps") started well with 2,321 views in 14 hours, but it has 1 share, and "First wave" with the weakest opening of the three has the most shares (3).
