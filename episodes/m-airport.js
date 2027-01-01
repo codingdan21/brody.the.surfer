@@ -142,8 +142,8 @@ export default {
   nr: 140, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'the 150 dollars! -> golf -> they really throw it -> two bags',
   hook: '', title: 'Flying with a surfboard.', caption: 'Golf flies free.', comment: 'Mine arrived in one piece. (Dale)', tags: ['#surfing', '#surftrip', '#travel'], tag: '',
   shots: [
-    S({ min: 2.75, init: entrance, tick: tR }),
-    S({ pre: .35, post: .45, subY: 1480, tick: t0, lines: [say('G', 'Surfboard. A hundred and fifty.', G1, { speed: 1, feel: .25 }), say('G', 'Golf bag. Free.', G1, { speed: 1, feel: .25, beat: .20 }), say('T', 'I play golf.', D1, { speed: 1, feel: .2, beat: .90 })] }),
+    S({ min: 1.90, init: entrance, tick: tR }),
+    S({ pre: .35 - 7 / 30, post: .45, subY: 1480, tick: t0, lines: [say('G', 'Surfboard. A hundred and fifty.', G1, { speed: 1, feel: .25 }), say('G', 'Golf bag. Free.', G1, { speed: 1, feel: .25, beat: .20 }), say('T', 'I play golf.', D1, { speed: 1, feel: .2, beat: .90 })] }),
     S({ pre: .45, post: .55, subY: 1480, tick: t1, lines: [say('O', 'What is it?', O1, { speed: 1, feel: .35 }), say('T', 'Golf.', D2, { speed: 1, feel: .3, beat: .35 }), say('O', "It's two metres long.", O1, { speed: 1, feel: .35, beat: .35 }), say('T', 'Long game.', D2, { speed: 1, feel: .3, beat: .30 }), say('O', 'Where are the clubs?', O1, { speed: 1, feel: .35, beat: .30 }), say('T', "It's one big club.", D2, { speed: 1, feel: .3, beat: .30 }), say('O', "What's your handicap?", O1, { speed: 1, feel: .35, beat: .30 }), say('T', 'Paddling.', D2, { speed: 1, feel: .3, beat: .45 })] }),
     S({ pre: .25, post: .40, tick: t2, lines: [say('O', "That's a surfboard.", O1, { speed: 1, feel: .35 }), say('O', 'One hundred and fifty dollars.', O1, { speed: 1, feel: .35, beat: 1.05 }), say('O', 'Next.', O1, { speed: 1, feel: .35, beat: .60 })] }),
     S({ pre: .85, post: 1.15, tick: t3, lines: [say('Z', 'Golf, please.', Z2, { speed: 1, feel: .4 }), say('O', 'Lovely. Window or aisle?', 'warm for once, polite, clear', { speed: 1, feel: .4, beat: .35 }), say('Z', 'Window, please.', Z2, { speed: 1, feel: .4, beat: .30 })] }),

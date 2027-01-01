@@ -246,7 +246,7 @@
   },
   "m-i-also-surf": {
     "cta": "question",
-    "cover": 11.6,
+    "cover": 10.9,
     "instagram": {
       "text": "A man on the beach. New board, 99 dollars.\nHe also surfs. Once. On holiday.\nThe board is blue. The wave was warm.\n\nWho do you know who also surfs? 👇",
       "comment": "It's more of a turquoise. (Gary)"
@@ -398,7 +398,7 @@
   },
   "m-airport": {
     "cta": "question",
-    "cover": 11.7,
+    "cover": 10.7,
     "instagram": {
       "text": "Golf bags fly for free. A surfboard costs 150 dollars.\nSo it's a golf bag. Two metres long. One big club.\nIt came back as two golf bags.\n\nWhat did your board cost you at the airport? 👇",
       "comment": "Mine arrived in one piece. (Dale)"
@@ -602,7 +602,7 @@
   },
   "m-foil": {
     "cta": "send",
-    "cover": 14.1,
+    "cover": 13.0,
     "instagram": {
       "text": "Send this to somebody who foils.\n\n40 minutes. No waves. And then: \"Morning!\"",
       "comment": "He took off in Canada. (Gary)"
@@ -666,6 +666,40 @@
     "tiktok": {
       "text": "Send this to the friend who still has your board. 🏄‍♂️\n\nThe note said do not touch. So he pulled it.",
       "comment": "He did put it back. (Dale)"
+    }
+  },
+  "m-five-away": {
+    "cta": "send",
+    "cover": 8.7,
+    "instagram": {
+      "text": "Send this to the friend who is five minutes away. 🏄‍♂️\n\nHe said he wasn't going very fast.",
+      "comment": "I was early. (Gary)"
+    },
+    "tiktok": {
+      "text": "Send this to the friend who is five minutes away. 🏄‍♂️\n\nHe said he wasn't going very fast.",
+      "comment": "I was early. (Gary)"
+    },
+    "youtube": {
+      "title": "“I'm five minutes away.”",
+      "text": "Saturday morning. Perfect waves. They are waiting for Gary. 🏄‍♂️",
+      "comment": "Who are you waiting for right now?"
+    }
+  },
+  "m-invite": {
+    "cta": "none",
+    "cover": 0.6,
+    "instagram": {
+      "text": "One letter from Hawaii. One photo of a wave.\nForty feet, or they cancel it. He takes the chicken.",
+      "comment": "It was thirty-nine when I looked. (Gary)"
+    },
+    "tiktok": {
+      "text": "One letter from Hawaii. One photo of a wave.\nForty feet, or they cancel it. He takes the chicken.",
+      "comment": "It was thirty-nine when I looked. (Gary)"
+    },
+    "youtube": {
+      "title": "“What if it's thirty-nine?”",
+      "text": "Hawaii invited him. Forty-foot waves. 🌊",
+      "comment": "Would you go? Fish or chicken?"
     }
   }
 }

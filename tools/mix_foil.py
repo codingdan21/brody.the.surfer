@@ -54,7 +54,7 @@ def glide(a, b, p0, p1, v=.34):   # he goes by: nothing but air and a thin hum, 
     n = int((b - a) * sr); t = np.linspace(0, 1, n); w = np.sin(np.pi * t) ** 1.6; y = one(bp(nz(n), 700, 5200)) * w * .55 + one(bp(nz(n), 180, 420)) * w * .5 + np.sin(2 * np.pi * np.cumsum(330 - 70 * t) / sr) * w * .16; pan = mix_(p0, p1, t); i = int(a * sr); m = min(n, N - i); x[0, i:i + m] += (y * v * np.minimum(1, 1 - pan))[:m]; x[1, i:i + m] += (y * v * np.minimum(1, 1 + pan))[:m]
 mix_ = lambda a, b, k: a + (b - a) * k
 # 0 nothing happens
-play("gull", .30, .10, .6, .85, 0, .8, fo=.3); play("sigh", .55, .16, .3, .72, 0, 1.1, fo=.4); play("plop", 1.15, .12, -.2, 1.)
+play("gull", .04, .10, .6, .85, 0, .8, fo=.3); play("sigh", .10, .20, .3, .80, 0, 1.0, fo=.4); play("plop", .62, .12, -.2, 1.)
 # 1 a line on the horizon
 bed_("rocks", S[1], S[2], .10, 0, .6, 3., .5); play("whdeep", S[1] + .05, .22, 0, .9)
 # 2 everybody paddles

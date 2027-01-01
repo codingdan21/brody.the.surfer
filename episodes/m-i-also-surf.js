@@ -20,9 +20,9 @@ const man = p => { const f = dude({ skin: '#f1c6a8', lid: '#dba98b', hair: '#5a3
 const GO = [1.05, .40, 1.25, .25]   // his free hand helps him to explain
 const DL = { n: 4, lid: .18, brow: [.02, .035] }, CRIT = { n: 1, lid: .50, brow: [-.012, -.006] }, GAR = { n: 2, lid: .46 }
 const HANG = [[.06, .13, .22, .05], [.06, .13, .22, .05]]
-const HOLD = f => reach(f, 'R', -.30, .22, .20, 1, [.6, .4, 1.1, .1])   // his hand on the board
+const HOLD = () => [.02, .16, .30, .05]   // 1 Jan 2027: the arm hangs in front of the board (before, the forearm went through the board and the hand floated in the air)
 const X = { T: -.74, G: -.12, Z: .70 }
-const bdOn = (w, x, z, lean = .05) => { w.nb.position.set(x - .44, 1.09, z - .15); w.nb.rotation.set(-.04, .16, lean) }
+const bdOn = (w, x, z, lean = .05) => { w.nb.position.set(x - .40, 1.09, z - .46); w.nb.rotation.set(-.04, .16, lean) }
 
 // ---- the beach with the sea behind them. A small, perfect wave, nobody on it
 const front = w => { const p = w.P = stage(w, 5); w.scene.fog = null; w.bc = beach(w, p, { shore: -5.4, ...DAY }); w.wv = peel(p, { H: 2.0, L: 3.1, W: 30, z0: -30, y0: .02, ...WAVE }); w.d = man(p); w.temp.push(w.d.root); w.nb = newBoard('#2f8fe0'); p.add(w.nb) }
@@ -47,7 +47,7 @@ const tN = (w, t, i) => { back(w, t + 2); const f = w.d, p1 = t < CT; w.d.root.v
 
 // ================= 0: "I also surf." They look at him, from the slippers up
 const t0 = (w, t, i) => { const [a, b] = i.L; back(w, t); const s = 0, k = 0, x = X.Z, up = a.end + .02, u = ease(clamp((t - up) / .90)), look = b.start - .16
-  cuts(w, t, [[-9, ...V1(t)], [up, [.42, mix(.42, 1.50, u), 2.95], mix(960, 1040, u), mix(34, 30, u), [X.Z - .10, mix(.22, 1.46, u), .05]], [look, [-.36, 1.56, 3.6 - .05 * (t % 3)], 960, 30, [X.T + .06, 1.42, 0]]])
+  cuts(w, t, [[-9, [-.02, 1.46, 6.6 - .05 * t], 860, 33, [-.03, 1.22, 0]], [up, [.42, mix(.42, 1.50, u), 2.95], mix(960, 1040, u), mix(34, 30, u), [X.Z - .10, mix(.22, 1.46, u), .05]], [look, [-.36, 1.56, 3.6 - .05 * (t % 3)], 960, 30, [X.T + .06, 1.42, 0]]])
   const R = HOLD(w.d); if (k > .02) walks(w.d, t, { ...DL, x, z: .04, yaw: mix(-PI / 2 + .3, -.22, 1 - k), s, stride: .62, amt: k, aR: R, K: [[-9, 0]] }); else stands(w.d, t, { ...DL, x, z: .04, yaw: -.22, say: [i, 'H'], K: [[-9, -.45, -.06]], rest: [HANG[0], R], talk: [[2.35, .55, .35, .1], R], sway: .5, beat: .6 }); bdOn(w, x, .04, .05 + .03 * sin(t * 9) * k)
   brody(w, t, i, { K: [[-9, .60, .0], [a.end + .15, .60, .50], [b.start - .35, .60, .06]] }); gary(w, t, i, { K: [[-9, .60, -.04], [a.end + .25, .60, .42], [b.start - .10, .62, -.05]] }); hatTo(w, 1) }
 
@@ -103,7 +103,7 @@ export default {
   nr: 106, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'I know this guy -> blue! -> oh, his house -> now Brody is this guy -> warm',
   hook: '', title: 'I also surf.', caption: '“What board is it?” “Blue.” Everybody knows this guy.', comment: 'What was your first board? Blue counts. (Dale)', tags: ['#surfer', '#kook', '#surfhumor'], tag: '',
   shots: [
-    S({ min: 2.05, tick: tN }),
+    S({ min: 1.35, tick: (w, t, i) => tN(w, t + .70, i) }),   // 1 Jan 2027: it starts with the board that turns round. The first word comes .7 s earlier
     S({ pre: .30, post: .30, tick: t0, lines: [say('H', 'I also surf.', HP, h6(0)), say('T', 'Where?', DQ, c1(1.45))] }),
     S({ pre: .16, post: .55, tick: t1, lines: [say('H', 'On holiday.', HP, h6(0)), say('T', 'How often?', D2, c1(.28)), say('H', 'Once.', HP, h6(.26)), say('T', 'What board is it?', DQ, c1(.50)), say('H', 'Blue.', HP, h6(1.00)), say('T', 'Regular or goofy?', D2, c1(.50)), say('H', 'Medium.', HP, h6(.45)), say('T', 'How big was the wave?', D2, c1(.55)), say('H', 'Warm.', HP, h6(.40)), say('G', 'That was a bathtub.', G1, g1(.60)), say('H', 'How did you know?', HQ, h5(.50))] }),
     S({ pre: .35, post: .95, tick: t2, lines: [say('T', "And what do you do when you don't surf?", D2, c1(0)), say('H', "I'm a dentist.", HC, h5(.35)), say('H', "That's my house.", HC, h5(1.00))] }),

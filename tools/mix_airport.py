@@ -46,7 +46,7 @@ JAM, C0 = .52, 1.05; n = int(S[0] * sr); t = np.arange(n) / sr; put(0., nrm(bp(n
 n = int(JAM * sr); t = np.arange(n) / sr; put(0., (.7 * nrm(bp(nz(n), 90, 480)) + .5 * np.sin(2 * np.pi * 74 * t)) * np.minimum(1, t / .02) * (1 - .3 * t / JAM), .10, -.2); whoosh(.05, .42, .09, -.3, 200, 1500)
 thud(JAM, .85, -.15, 104.); slap(JAM, .30, -.15); n = int(.55 * sr); t = np.arange(n) / sr; put(JAM + .005, sum(np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, k in ((236, 10), (412, 13), (655, 17), (1130, 24))) * .3, .42, -.1)   # board, glass, metal
 for z in range(6): tick(JAM + .05 + z * .045, .10 * .72 ** z, 2100. - 120 * z, -.1); thud(JAM + .06 + z * .09, .10 * .6 ** z, 0, 170.)
-for z in range(5): step(C0 + .10 + z * .30, .12 - .012 * z, .45, .8); [tick(C0 + .16 + z * .30 + y_ * .035, .055 - .012 * y_, 3000. + 350 * y_, .5) for y_ in range(3)]
+for z in range(3): step(C0 + .10 + z * .30, .12 - .012 * z, .45, .8); [tick(C0 + .16 + z * .30 + y_ * .035, .055 - .012 * y_, 3000. + 350 * y_, .5) for y_ in range(3)]
 # --- 0 the sign: gong, zoom, zoom, paper
 hallnoise(0, 4, .013); gong(S[0] + .02, .040); a, b, c = L[0]; whoosh(S[0] + a["start"] - .22, .30, .11); whoosh(S[0] + b["start"] - .22, .28, .11, 0, 500, 4200)
 SL = S[0] + c["start"] - .34; cloth(SL - .30, .05, -.1, .25); slap(SL, .34, -.2); thud(SL, .16, -.2, 160.); wheels(S[0] + b["end"] + .1, 2.2, .020)

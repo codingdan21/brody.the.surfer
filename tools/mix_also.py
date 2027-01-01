@@ -33,10 +33,10 @@ def tick(at, vol, f=2300., pan=0.): n = int(.03 * sr); t = np.arange(n) / sr; pu
 surf(0, 3, .021); surf(3, 4, .012); surf(4, 5, .021)
 # --- 00 he comes, he turns round, the hat flies
 for c, pan in ((0, -.7), (1, .7)): n = int(S[0] * sr); t = np.arange(n) / sr; put(0., nrm(bp(nz(n), 120, 900) + .45 * bp(nz(n), 900, 5200)) * (.8 + .2 * np.sin(2 * np.pi * .23 * t + c)) * edge(n), .021, pan)
-HIT = 1.26
-for z in range(3): step(.04 + z * .17, .13 - .02 * z, .7 - .15 * z, .8)
+OF = .70; HIT = 1.26 - OF
+for z in range(3): step(.04 + z * .17 - OF, .13 - .02 * z, .7 - .15 * z, .8)
 def air(at, d, vol, p0, p1, lo=260, hi=2600): n = int(d * sr); t = np.linspace(0, 1, n); y = one(bp(nz(n), lo, hi)) * np.sin(np.pi * t) ** 1.5; q = p0 + (p1 - p0) * t; i = int(at * sr); x[0, i:i + n] += y * vol * np.minimum(1, 1 - q); x[1, i:i + n] += y * vol * np.minimum(1, 1 + q)
-air(.82, .44, .30, .6, -.2); n = int(.30 * sr); t = np.arange(n) / sr; put(HIT, (np.sin(2 * np.pi * (330 * t - 260 * t * t)) + .6 * np.sin(2 * np.pi * 612 * t)) * np.exp(-t * 26) * .5 + .5 * one(bp(nz(n), 300, 2600)) * np.exp(-t * 60), .62, -.1); thud(HIT, .30, -.1, 130.)   # foam board against head: tok
+air(max(0, .82 - OF), .44, .30, .6, -.2); n = int(.30 * sr); t = np.arange(n) / sr; put(HIT, (np.sin(2 * np.pi * (330 * t - 260 * t * t)) + .6 * np.sin(2 * np.pi * 612 * t)) * np.exp(-t * 26) * .5 + .5 * one(bp(nz(n), 300, 2600)) * np.exp(-t * 60), .62, -.1); thud(HIT, .30, -.1, 130.)   # foam board against head: tok
 for z in range(5): cloth(HIT + .05 + z * .062, .07, -.15 - .06 * z, .06)
 slap(HIT + .37, .11, -.45); cloth(HIT + .37, .05, -.45, .12)
 gull(S[0] + .05, .016)

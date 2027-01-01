@@ -70,8 +70,8 @@ export default {
   nr: 144, tight: true, loop: true, end: false, kind: 'meme', angle: 'relatable', feel: 'waiting -> finally -> morning! -> further out -> morning! -> the bathtub -> the plug',
   hook: '', title: 'Why everyone hates foilers', caption: 'Send this to somebody with a foil.', comment: 'Morning! (Canada)', tags: ['#foil', '#surfing', '#surfhumor'], tag: '',
   shots: [
-    S({ min: 1.70, tick: t0, over: withCard('40 MINUTES', 'NO WAVES') }),
-    S({ pre: .55, post: .15, tick: t1, lines: [['T', 'Finally.', { act: 'dead dry, relieved, quiet, clear', speed: 1, feel: .3 }]] }),
+    S({ min: .90, tick: t0, over: withCard('40 MINUTES', 'NO WAVES') }),
+    S({ pre: .55 - 9 / 30, post: .15, tick: t1, lines: [['T', 'Finally.', { act: 'dead dry, relieved, quiet, clear', speed: 1, feel: .3 }]] }),
     S({ pre: 1.05, post: .25, tick: t2, lines: [M1] }),
     S({ min: 1.15, tick: t3 }),
     S({ pre: .20, post: .30, tick: t4, lines: [['Z', 'Where did he take off?', { act: 'amazed, confused, completely sincere, clear', speed: 1, feel: .5 }], ['G', 'Canada.', { act: 'deadpan, dry, flat, clear', speed: 1, feel: .25, beat: .30 }]] }),

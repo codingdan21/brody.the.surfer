@@ -211,3 +211,5 @@
 - 30 Dec 17:20, after "Somebody borrows your board" and the question whether it replaces The local on 31 Dec: "Great!!?" → taken as yes. m-note on Instagram + TikTok 31 Dec 20:00, m-local moved to 9 Jan.
 - 30 Dec 17:25 on "Just one photo", script 2 (walks backwards, camera the wrong way round): "Nah don't film this" → dropped. Not to be offered again.
 - 30 Dec 17:30: "Learn this" + a reel (an editor explains: rising sound, no looping songs, show where to look, silence before the important moment) → rule "Something rises, then silence" in studio/production.md, first used in m-note (new sound, same picture).
+- 1 Jan 2027 18:42: "Produce some stuff based on your best learnings so far what might help our channel grow" → m-five-away (new), m-invite (his Hawaii idea, script shown to him that morning).
+- 1 Jan 2027 18:44: "Also review the produced videos in line. Decide if they suit what you learned so far. If not, adjust, delete, or refilm the idea. It's not bad to throw away an idea if it is in line with our current learnings" → see "Review of the line" in studio/production.md.

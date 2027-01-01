@@ -78,3 +78,17 @@ How we do it, in our own way (first film: m-note, `tide()` in tools/mix_note.py)
 4. The first words after the silence are the most important line of the film.
 5. Under words the bed goes down to 60 %. Check with /tmp/hear.py: every word must still be understood.
 6. Where to look: we do it with the camera (close to the thing), light, or the white bar with big words. No arrows, that is a different kind of video.
+
+## Review of the line (Daniel, 1 Jan 2027, 18:44: "Decide if they suit what you learned so far. If not, adjust, delete, or refilm the idea")
+The seven questions, for every film before it goes out:
+1. Is the first picture strong in the first second (a board that suffers, a wave, somebody falls)? No four people who sit still.
+2. Does a white bar say who or what it is about ("THAT FRIEND WHO ...", "THAT GUY WHO ...")? It never covers a face (put it low if the faces are high).
+3. Is the first word there by second 1.5 to 2?
+4. Is it a friend with ONE habit you can send it to?
+5. Is the joke in the answer, not in an event or a strange object?
+6. Does it have a place with sound and a place with silence?
+7. Look at stills at full size: arms and hands in one piece? (In "I also surf" a forearm went through the board and the hand floated in the air for 20 s. Nobody had seen it.)
+Result: m-foil, m-airport (shorter start), m-judge, m-i-also-surf (bar with the friend's habit, arm repaired) changed; m-warm, m-barrel, m-local stay; m-ironing-board out.
+
+### How "That friend who's five minutes away" was made (m-five-away)
+He never lies: every sentence must still be true when you know the end (write the end first, then test each line against it). The window in his bedroom shows the real beach, the rider passes by in it at "That was twelve". Outside loud sea, inside only the clock: the hard cut between the two is half the joke. One evening only: voices ordered first, sets built while they were made.

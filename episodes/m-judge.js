@@ -136,7 +136,7 @@ const t10 = (w, t, i) => { const [a, b, c, d] = i.L; beachTick(w.bc, t); boards(
   const LB = reach(w.T, 'L', .06, .02, .36, 1, [.6, .1, 1.2, .3]), RB = reach(w.T, 'R', -.06, .02, .34, 1, [.6, .1, 1.2, .3]); bench(w.T, t, { ...CRIT, x: b3, y: LOG + .34 * (1 - dn), say: [i, 'T'], K: [[-9, .10, .20], [.55, .04, .0], [a.end + .16, -.50, .0], [b.start - .05, -.42, .02], [b.end + .25, .04, .0], [c.end + .05, -.30, .02], [d.end + .1, -.10, .0], [tk + .95, -.55, .12], [tk + 1.9, .02, .0]], rest: [LB, RB], talk: [LB, RB], beat: .15 })
   for (const s in w.c) w.c[s].visible = false; if (up < .12) pile(w, w.d, 'L', t, ''); else { inHand(w.c['0'], w.d, 'L', t, { up: mix(.05, .13, up), out: .03, back: mix(-.95, -.08, up) }); if (t < tk) inHand(w.c['1'], w.d, 'R', t, { up: mix(.05, .13, up), out: -.03, back: mix(-.95, -.08, up) }); else inHand(w.c['1'], w.G, 'L', t, { up: mix(.10, .02, bk), back: mix(-.08, -1.2, bk), fwd: .05 }) } }
 
-const head = title([['Everyone’s'], ['a judge']], 292, 112), none = () => {}
+const head = () => {}   /* 1 Jan 2027: the title stood in the picture for the whole film; now a white bar for 4.5 s says who it is about */, none = () => {}
 const S = o => ({ music: null, set: 'none', time: 'ju1', sea: 0, freecam: true, cam: [[0, 1, 5], [0, 1, 0], 44], push: 0, punch: 0, pre: .2, post: .2, subY: 1590, lines: [], sfx: [], over: head, init: w => land(w), ...o })
 const D1 = 'dead dry, completely flat, no emotion at all, quiet, matter of fact, clear', D2 = 'deadpan, bored, slow, monotone, like a tired critic, clear', G1 = 'deadpan, bored, flat, quiet, dry, clear', Z1 = 'calm, polite, completely serious, friendly, natural, clear', Z2 = 'warm, polite, sincere, interested, natural, clear'
 export default {

@@ -21,14 +21,17 @@ def cancel(rid):
 
 
 ok = True
+if only == "all" and e.get("request_id") and e.get("platforms"):   # the film was cut again: every waiting post goes, then post.py hands over the new file (1 Jan 2027)
+    if cancel(e["request_id"]): e["request_id"], e["platforms"] = None, []
+    else: ok = False
 for m in list(e.get("reposts", [])):
-    if m["platforms"] == [only or "instagram"]:
+    if only == "all" or m["platforms"] == [only or "instagram"]:
         if cancel(m["request_id"]): e["reposts"].remove(m)
         else: ok = False
-if e.get("tiktok_request") and not only:
+if e.get("tiktok_request") and only in ("", "all"):
     if cancel(e["tiktok_request"]): e.pop("tiktok_request"); e.pop("tiktok", None)
     else: ok = False
-if not only and not e.get("reposts") and not e.get("platforms") and not e.get("tiktok"):
+if only in ("", "all") and not e.get("reposts") and not e.get("platforms") and not e.get("tiktok"):
     done.remove(e)
 DONE.write_text(json.dumps(done, indent=1), "utf-8")
 if not ok:
