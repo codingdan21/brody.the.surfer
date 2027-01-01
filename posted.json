@@ -362,6 +362,13 @@
      "instagram"
     ],
     "at": "2026-12-28T20:00"
+   },
+   {
+    "request_id": "86d4abdb86d542489ef9a2ac27f283d5",
+    "platforms": [
+     "youtube"
+    ],
+    "at": "2027-01-04T15:00"
    }
   ],
   "removed": [],
@@ -477,30 +484,6 @@
   "tiktok_request": "e74fa496b37940d08bf48f047da51a8d"
  },
  {
-  "name": "m-foil",
-  "date": "2027-01-02",
-  "request_id": "8415394207714f8481baa31334f5a812",
-  "platforms": [
-   "instagram"
-  ],
-  "seconds": 23.8,
-  "cta": "send",
-  "seconds_by": {
-   "instagram": 23.8,
-   "youtube": 23.8
-  },
-  "reposts": [
-   {
-    "request_id": "21c37dc6c888447dac4a8c204f34bff2",
-    "platforms": [
-     "youtube"
-    ],
-    "at": "2027-01-02T15:00"
-   }
-  ],
-  "removed": []
- },
- {
   "name": "m-warm",
   "date": "2027-01-03",
   "request_id": "d965d82a312340afa2bc337107ee5de0",
@@ -523,5 +506,42 @@
    }
   ],
   "removed": []
+ },
+ {
+  "name": "m-foil",
+  "date": "2027-01-02",
+  "request_id": "b8f5da2af0df43d6bf38aa970f743d19",
+  "platforms": [
+   "instagram"
+  ],
+  "seconds": 22.7,
+  "cta": "send",
+  "seconds_by": {
+   "instagram": 22.7,
+   "youtube": 22.7
+  },
+  "reposts": [
+   {
+    "request_id": "2328f3c323fb40b688467f65143afdf3",
+    "platforms": [
+     "youtube"
+    ],
+    "at": "2027-01-02T15:00"
+   }
+  ],
+  "removed": []
+ },
+ {
+  "name": "m-barrel",
+  "date": "2027-01-04",
+  "request_id": "ec23c0946a514ba790bf395ab25dc16c",
+  "platforms": [
+   "instagram"
+  ],
+  "seconds": 38.0,
+  "cta": "none",
+  "seconds_by": {
+   "instagram": 38.0
+  }
  }
 ]
