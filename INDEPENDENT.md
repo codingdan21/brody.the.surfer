@@ -40,6 +40,7 @@ Until 9 Jan Upload-Post stays the safety net: whatever he has approved at vidIQ 
 - **Sun 27 Dec, 17:00:** TikTok test through vidIQ, secret spot film. Draft 7de2431f-d63f-4c48-bd07-4dfe92621294, revision ff2daeca, publication ca446997-e2fb-469b-835c-81237cdaf94d. **Scheduled 25 Dec, 14:02, after his yes, and noted in posted.json.** Check at 17:20.
 - **27 Dec, 17:00, first real TikTok through vidIQ: worked.** "There's a secret spot", status completed, link https://www.tiktok.com/@brody.the.surfer/video/7724014816037178663 (still open: he looks whether comments are on and the AI label is there).
 - **Sat 2 Jan:** list for 4 to 10 Jan to him, Instagram and TikTok through vidIQ, one yes. (config.json `plan` ends on 6 Jan: fill it in Monday's round.)
+- **2 Jan, done:** TikTok through vidIQ worked on 27 Dec, all three accounts are connected and may publish. No drafts for 5 to 9 Jan: Upload-Post is paid until then and also posts the first comments, and the endings may still change (test "follow button"). The list for 10 Jan onward goes to Daniel on 8 Jan (YouTube 10 to 13 Jan is planned, Instagram and TikTok still need films).
 - **Fri 8 Jan:** all numbers saved once more (stats.yml), `route` to `vidiq` for all three from 10 Jan, timers of post.yml off, remind him to cancel if it renews by itself. No song from TikTok's library after 9 Jan.
 - **From Sun 10 Jan:** everything through vidIQ. Upload-Post's free plan (10 uploads a month, no TikTok, numbers included) may keep the daily numbers of Instagram and YouTube alive: check on 11 Jan.
 
