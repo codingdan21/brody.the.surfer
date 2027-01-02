@@ -1,594 +1,146 @@
 [
  {
-  "key": "863c6e0b447f9bcd",
-  "who": "N",
-  "text": "Saturday morning. Perfect waves. They're waiting for Gary.",
+  "key": "45edcb76135a90ad",
+  "who": "T",
+  "text": "Please don't follow me.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "telling a true story about a neighbour, dry, relaxed, clear"
+  "act": "tired, slow, serious, talking straight to one person, dry, clear"
  },
  {
-  "key": "f16ac6289cdc5242",
-  "who": "N",
-  "text": "Saturday morning. Perfect waves. They're waiting for Gary.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "bone dry storyteller, calm, completely serious, clear"
- },
- {
-  "key": "be49ecdf1a19a85d",
+  "key": "6558adc92c49d191",
   "who": "T",
-  "text": "Gary, where are you? It's perfect.",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "dry, matter of fact, talking on the phone to a friend, clear"
- },
- {
-  "key": "22f380e5c76d6c7b",
-  "who": "T",
-  "text": "Gary, where are you? It's perfect.",
-  "speed": 1.0,
-  "feel": 0.45,
-  "act": "dry, impatient, controlled, talking on the phone, clear"
- },
- {
-  "key": "31bbd11009e68dc2",
-  "who": "G",
-  "text": "I'm five minutes away.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "9bd6c8736f3f1273",
-  "who": "G",
-  "text": "I'm five minutes away.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "d00cac2f8c7a31e8",
-  "who": "G",
-  "text": "I'm five minutes away.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "a0427f899a972891",
-  "who": "T",
-  "text": "You said that an hour ago.",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "86ef62b052d15919",
-  "who": "T",
-  "text": "You said that an hour ago.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking on the phone to a friend, clear"
- },
- {
-  "key": "44f769b6bff86e8e",
-  "who": "G",
-  "text": "And it's still true.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "d2a8b3054ae54dac",
-  "who": "G",
-  "text": "And it's still true.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "ca7ab88a245ff6a2",
-  "who": "Z",
-  "text": "Can't we start without him?",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
- },
- {
-  "key": "ed91db1406f3a0f1",
-  "who": "Z",
-  "text": "Can't we start without him?",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "291b4a7e0b6789d2",
-  "who": "T",
-  "text": "He's got our boards.",
+  "text": "Please don't follow me.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "dafa299e4ec94e68",
+  "key": "b9aca6632ec0b650",
   "who": "T",
-  "text": "He's got our boards.",
+  "text": "Please don't follow me.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "dry, matter of fact, talking on the phone to a friend, clear"
+  "act": "very quiet, slow, controlled, embarrassed, clear"
  },
  {
-  "key": "096d23ec451051cf",
-  "who": "T",
-  "text": "Why can't I hear the engine?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "89d19ff9b5fdda0a",
-  "who": "T",
-  "text": "Why can't I hear the engine?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "suspicious, dry, clear"
- },
- {
-  "key": "b6f25297c7c8199e",
+  "key": "b0089fb62528903a",
   "who": "G",
-  "text": "I'm not going very fast.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "7aa3e79d029ae8fa",
-  "who": "G",
-  "text": "I'm not going very fast.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "b27b6538c3ae27c2",
-  "who": "G",
-  "text": "I'm not going very fast.",
+  "text": "Nobody does.",
   "speed": 0.97,
   "feel": 0.15,
   "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "8e64090446ae9bb8",
-  "who": "Z",
-  "text": "Tell him to watch out for cows.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, caring, clear"
+  "key": "7fa5429aeebf40c6",
+  "who": "G",
+  "text": "Nobody does.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, calm, clear"
  },
  {
-  "key": "ee07ba2004602715",
-  "who": "Z",
-  "text": "Tell him to watch out for cows.",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
+  "key": "c53d39b006fc0eee",
+  "who": "G",
+  "text": "Nobody follows you, Brody.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "aa097a439e07c55e",
+  "key": "0093e1a06c60d9fb",
+  "who": "G",
+  "text": "Nobody follows you, Brody.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dry, calm, clear"
+ },
+ {
+  "key": "f1717897b83c96ff",
+  "who": "G",
+  "text": "Nobody does, Brody.",
+  "speed": 0.97,
+  "feel": 0.15,
+  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
+ },
+ {
+  "key": "47a528dd9cfa43b4",
   "who": "T",
-  "text": "Watch out for cows.",
+  "text": "Good. Tomorrow is worse.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "tired, slow, serious, talking straight to one person, dry, clear"
+ },
+ {
+  "key": "67cb701b19e37b38",
+  "who": "T",
+  "text": "Good. Tomorrow is worse.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "1e47ab93faede323",
+  "key": "e8bd89f05b6634fb",
   "who": "T",
-  "text": "Watch out for cows.",
+  "text": "Good. Tomorrow is worse.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
+  "act": "relieved, dry, slow, clear"
  },
  {
-  "key": "42d50ac073bfc48c",
-  "who": "G",
-  "text": "I can't see any cows.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "ce481da564825bd5",
-  "who": "G",
-  "text": "I can't see any cows.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "fe25df226a9f29b4",
+  "key": "ccc961a92ed54d97",
   "who": "T",
-  "text": "What can you see?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking on the phone to a friend, clear"
- },
- {
-  "key": "50ddada820cc09e9",
-  "who": "T",
-  "text": "What can you see?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "4f9436d01669fd91",
-  "who": "G",
-  "text": "I can see the sea.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "01ca587a5ea497dd",
-  "who": "G",
-  "text": "I can see the sea.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "0ac13a844cd784e1",
-  "who": "T",
-  "text": "Good. Then you're close.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
- },
- {
-  "key": "bfd1518bdd74c20f",
-  "who": "T",
-  "text": "Good. Then you're close.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "relieved, dry, clear"
- },
- {
-  "key": "47fc8bf40fa3fc0e",
-  "who": "G",
-  "text": "Closer than you think.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "1a361239b3c47e11",
-  "who": "G",
-  "text": "Closer than you think.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "c7589ed397e4f0dc",
-  "who": "T",
-  "text": "That man has had eleven waves, Gary.",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "b694a87b41689742",
-  "who": "T",
-  "text": "That man has had eleven waves, Gary.",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "dry, suffering, controlled, clear"
- },
- {
-  "key": "98e2afea321df04f",
-  "who": "G",
-  "text": "That was twelve.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "a0e638c678610a10",
-  "who": "G",
-  "text": "That was twelve.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "61d060ec30e5e13e",
-  "who": "G",
-  "text": "No. That was twelve.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "eb552456cd890e54",
-  "who": "Z",
-  "text": "How does he know that?",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, curious, clear"
- },
- {
-  "key": "004679cbba9bd695",
-  "who": "Z",
-  "text": "How does he know that?",
-  "speed": 0.93,
-  "feel": 0.4,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, impressed, clear"
- },
- {
-  "key": "42a8c684ecd26012",
-  "who": "T",
-  "text": "That's experience.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
- },
- {
-  "key": "2b3ee3de73315de5",
-  "who": "T",
-  "text": "That's experience.",
+  "text": "Good. Tomorrow will be worse.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "40cca0b2a9d8e63e",
+  "key": "2c8b16f0ae910fdd",
   "who": "T",
-  "text": "That's just experience.",
+  "text": "You didn't see that.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
+  "act": "very quiet, slow, controlled, embarrassed, clear"
  },
  {
-  "key": "b90b04d80eb88b8d",
+  "key": "ea789546476abdb1",
   "who": "T",
-  "text": "What's that noise?",
+  "text": "You didn't see that.",
   "speed": 1.0,
   "feel": 0.35,
-  "act": "annoyed, dry, controlled, clear"
+  "act": "tired, slow, serious, talking straight to one person, dry, clear"
  },
  {
-  "key": "ccd5a2cdf32d5361",
+  "key": "7ade90ddd3fd613e",
   "who": "T",
-  "text": "What's that noise?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "dry, matter of fact, talking on the phone to a friend, clear"
- },
- {
-  "key": "d184172cc87ffcf5",
-  "who": "G",
-  "text": "That's my alarm clock.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "3fd4bca7f8b8fb04",
-  "who": "G",
-  "text": "That's my alarm clock.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "cf24ebe735ce2e32",
-  "who": "T",
-  "text": "Why is your alarm clock in the van?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "912fe5c6482bcd9b",
-  "who": "T",
-  "text": "Why is your alarm clock in the van?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "suspicious, slow, dry, clear"
- },
- {
-  "key": "0b716297457a4b18",
-  "who": "G",
-  "text": "So that I'm not late.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "fe1bce146007906a",
-  "who": "G",
-  "text": "So that I'm not late.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "1d3bfbdbc82348c8",
-  "who": "G",
-  "text": "So that I'm not late.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "a4a6647dda40349b",
-  "who": "T",
-  "text": "Gary. Be honest. Are you still in bed?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "very quiet, slow, controlled, clear"
- },
- {
-  "key": "03e6fff4727c5e26",
-  "who": "T",
-  "text": "Gary. Be honest. Are you still in bed?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "slow, serious, dry, controlled, clear"
- },
- {
-  "key": "4450fe8eceea5668",
-  "who": "G",
-  "text": "Yes.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "48ba9af0f4340fad",
-  "who": "G",
-  "text": "Yes.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "bd4a232351e2c1dd",
-  "who": "G",
-  "text": "Yes, I am.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "aa85750c87591c0d",
-  "who": "G",
-  "text": "Yes, I am.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "8b5342d68a77c5d1",
-  "who": "T",
-  "text": "I knew it. And where is the bed?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "ba9c2a11b795e7a5",
-  "who": "T",
-  "text": "I knew it. And where is the bed?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "like an old expert, dry, very sure of himself, clear"
- },
- {
-  "key": "942bfce757cfcd13",
-  "who": "G",
-  "text": "It's in the van.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "42fa5a1ea5d85d09",
-  "who": "G",
-  "text": "It's in the van.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "a83e4d76168cebae",
-  "who": "T",
-  "text": "And where is the van?",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "very quiet, slow, controlled, clear"
- },
- {
-  "key": "04cf4b5e8d791d50",
-  "who": "T",
-  "text": "And where is the van?",
-  "speed": 1.0,
-  "feel": 0.4,
-  "act": "annoyed, dry, controlled, clear"
- },
- {
-  "key": "9ee25efc845a37e9",
-  "who": "G",
-  "text": "Turn round.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "d163390251ec5add",
-  "who": "G",
-  "text": "Turn round, Brody.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, a little sleepy, lying in bed, no emotion at all, clear"
- },
- {
-  "key": "c8923a2632d71372",
-  "who": "G",
-  "text": "Turn round, Brody.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "53f801e42ee1f7f6",
-  "who": "Z",
-  "text": "Oh, good. He's early.",
-  "speed": 0.93,
-  "feel": 0.5,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, delighted, clear"
- },
- {
-  "key": "ffc70363446e25ba",
-  "who": "Z",
-  "text": "Oh, good. He's early.",
-  "speed": 0.93,
-  "feel": 0.45,
-  "act": "friendly, calm, polite, sincerely happy, completely serious, not a trace of irony, clear"
- },
- {
-  "key": "a6b13f5be6b4674d",
-  "who": "T",
-  "text": "Gary. That's ten feet.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "very quiet, slow, controlled, clear"
- },
- {
-  "key": "5a1de6b59e42577b",
-  "who": "T",
-  "text": "Gary. That's ten feet.",
+  "text": "You didn't see that.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "bf1aec3f0897cfaf",
+  "key": "4ed2d3b3428ff777",
   "who": "G",
-  "text": "I told you. I'm not going very fast.",
+  "text": "He does this every day.",
   "speed": 0.97,
   "feel": 0.15,
   "act": "bone dry, flat, no emotion at all, matter of fact, clear"
  },
  {
-  "key": "cd86f66babce600d",
+  "key": "9862f795934509f4",
   "who": "G",
-  "text": "I told you. I'm not going very fast.",
+  "text": "He does this every day.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dry, calm, clear"
+ },
+ {
+  "key": "ccf9412b423d3aa9",
+  "who": "G",
+  "text": "He does this every day.",
+  "speed": 1.0,
+  "feel": 0.2,
+  "act": "bone dry, a little bored, calm, clear"
  }
 ]
