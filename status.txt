@@ -1,5 +1,3 @@
-== TikTok: m-first-wave 2026-12-29 (a06d3253)
-tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7724802914308459809
 == TikTok: m-six-apps 2026-12-30 (89ef3636)
 tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7725174018617249057
 == TikTok: m-note 2026-12-31 (9c525ef5)
@@ -14,9 +12,9 @@ youtube: online https://www.youtube.com/watch?v=Ut-dRSuIInE
 instagram: waiting (queued),  retry at ?
 == m-warm 2027-01-03 (1b527b3b)
 youtube: waiting (queued),  retry at ?
-== m-foil 2027-01-02 (b8f5da2a)
-instagram: waiting (queued),  retry at ?
-== m-foil 2027-01-02 (2328f3c3)
-youtube: waiting (queued),  retry at ?
 == m-barrel 2027-01-04 (ec23c094)
 instagram: waiting (queued),  retry at ?
+== m-foil 2027-01-02 (b6eee378)
+instagram: waiting (queued),  retry at ?
+== m-foil 2027-01-02 (634d3637)
+youtube: waiting (queued),  retry at ?
