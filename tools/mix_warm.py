@@ -80,6 +80,8 @@ S0 = S[9] + 2.55; teeth(S[9], S[9] + .72, .34, 0, .92, .5); teeth(S[9] + .72, S[
 bed_("boil", S[10], S[11], .034, .1, .8, .5)
 # 11 the gull thaws
 U0, U1 = S[11] + .75, S[11] + 1.25; bed_("boil", S[11], E, .024, 0, .8); play("ice", S[11] + .30, .12, -.05, 1.5); play("ice", U0, .40, 0, 1.0); play("cubes", U0 + .05, .26, .1, 1.0, 0, .9); play("gull", U0 + .22, .30, 0, 1.12, 0, 1.0, fo=.2); play("wings", U1 - .16, .55, 0, 1.25, .25, 1.1); air(U1 + .05, .5, .10, 0, 300, 2400)
+# 12 he sees that we have seen it. Nothing but the small sea. And then again (2 Jan 2027)
+if len(S) > 13: Q = O(12, 2); play("bubble", Q + 1.0, .12, 0, .7); play("sizzle", Q + 1.12, .080, 0, .85, fo=.5); play("sigh", Q + 1.05, .16, 0, .80, 0, 1.0, fo=.3)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 S = S_ALL

@@ -78,6 +78,8 @@ if DR:   # paper: the page turns, things are laid down, a pencil
     for k, z in ((0, .02), (0, .10), (5, .02), (7, .02)): play("card", S[k] + z, .22, .2, 1.)
     bed_("pencil", S[5] + .1, S[5] + 1.6, .24, 0, 1., .2, .05); play("pencil", .0, .12, -.3, 1., 0, .8, fo=.2)
     for ln in ((1, 0), (2, 0), (4, 0), (4, 1), (6, 0), (6, 1), (7, 0), (8, 0), (9, 0)): play("pop", I(*ln) - .03, .10, 0, 1.2)
+# 10 he opens his eyes, and we are there: a drop, then only the room (2 Jan 2027)
+if len(S) > 11: play("plink", S[10] + .22, .16, .3, 1.); play("plink", O(10, 0) + .16, .09, .3, 1.12); play("plink", O(10, 2) + .34, .15, .3, .94)
 x[:, -240:] *= np.linspace(1, 0, 240)
 wavfile.write(out, sr, (np.clip(x * .8, -1, 1).T * 32767).astype(np.int16))
 for i in range(len(plan)): y = x[:, int(S[i] * sr):int(S[i + 1] * sr)]; print(i, f"{S[i]:.2f}", plan[i]["frames"], "dB", round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9), 1), "peak", round(float(np.abs(y).max()), 2))

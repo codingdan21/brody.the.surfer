@@ -1,146 +1,82 @@
 [
  {
-  "key": "45edcb76135a90ad",
+  "key": "bbea864e7a6f7820",
   "who": "T",
-  "text": "Please don't follow me.",
+  "text": "Please don't press the follow button.",
   "speed": 1.0,
   "feel": 0.35,
   "act": "tired, slow, serious, talking straight to one person, dry, clear"
  },
  {
-  "key": "6558adc92c49d191",
+  "key": "4fd40d8d37355afe",
   "who": "T",
-  "text": "Please don't follow me.",
+  "text": "Please don't press the follow button.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "b9aca6632ec0b650",
+  "key": "1ea177c271c1e8fe",
   "who": "T",
-  "text": "Please don't follow me.",
+  "text": "Please don't press the follow button.",
   "speed": 1.0,
   "feel": 0.35,
   "act": "very quiet, slow, controlled, embarrassed, clear"
  },
  {
-  "key": "b0089fb62528903a",
-  "who": "G",
-  "text": "Nobody does.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "7fa5429aeebf40c6",
-  "who": "G",
-  "text": "Nobody does.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "c53d39b006fc0eee",
-  "who": "G",
-  "text": "Nobody follows you, Brody.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "0093e1a06c60d9fb",
-  "who": "G",
-  "text": "Nobody follows you, Brody.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "f1717897b83c96ff",
-  "who": "G",
-  "text": "Nobody does, Brody.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "47a528dd9cfa43b4",
+  "key": "3dd3e63a544a43be",
   "who": "T",
-  "text": "Good. Tomorrow is worse.",
+  "text": "Please don't follow this channel.",
   "speed": 1.0,
   "feel": 0.35,
   "act": "tired, slow, serious, talking straight to one person, dry, clear"
  },
  {
-  "key": "67cb701b19e37b38",
+  "key": "4f65aed7d97de659",
   "who": "T",
-  "text": "Good. Tomorrow is worse.",
+  "text": "Please don't follow this channel.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
  },
  {
-  "key": "e8bd89f05b6634fb",
+  "key": "760a6db452f83e92",
   "who": "T",
-  "text": "Good. Tomorrow is worse.",
+  "text": "Good. Tomorrow's video is worse.",
+  "speed": 1.0,
+  "feel": 0.35,
+  "act": "tired, slow, serious, talking straight to one person, dry, clear"
+ },
+ {
+  "key": "a7791cbc47d51f71",
+  "who": "T",
+  "text": "Good. Tomorrow's video is worse.",
+  "speed": 1.0,
+  "feel": 0.3,
+  "act": "dead dry, flat, quiet, clear"
+ },
+ {
+  "key": "b6330d084b40a311",
+  "who": "T",
+  "text": "Good. Tomorrow's video is worse.",
   "speed": 1.0,
   "feel": 0.35,
   "act": "relieved, dry, slow, clear"
  },
  {
-  "key": "ccc961a92ed54d97",
+  "key": "abfddb6e6ab04742",
   "who": "T",
-  "text": "Good. Tomorrow will be worse.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "2c8b16f0ae910fdd",
-  "who": "T",
-  "text": "You didn't see that.",
-  "speed": 1.0,
-  "feel": 0.35,
-  "act": "very quiet, slow, controlled, embarrassed, clear"
- },
- {
-  "key": "ea789546476abdb1",
-  "who": "T",
-  "text": "You didn't see that.",
+  "text": "Good. Tomorrow's video is even worse.",
   "speed": 1.0,
   "feel": 0.35,
   "act": "tired, slow, serious, talking straight to one person, dry, clear"
  },
  {
-  "key": "7ade90ddd3fd613e",
+  "key": "015edfa33e3d94d1",
   "who": "T",
-  "text": "You didn't see that.",
+  "text": "Good. Tomorrow's video is even worse.",
   "speed": 1.0,
   "feel": 0.3,
   "act": "dead dry, flat, quiet, clear"
- },
- {
-  "key": "4ed2d3b3428ff777",
-  "who": "G",
-  "text": "He does this every day.",
-  "speed": 0.97,
-  "feel": 0.15,
-  "act": "bone dry, flat, no emotion at all, matter of fact, clear"
- },
- {
-  "key": "9862f795934509f4",
-  "who": "G",
-  "text": "He does this every day.",
-  "speed": 1.0,
-  "feel": 0.3,
-  "act": "dry, calm, clear"
- },
- {
-  "key": "ccf9412b423d3aa9",
-  "who": "G",
-  "text": "He does this every day.",
-  "speed": 1.0,
-  "feel": 0.2,
-  "act": "bone dry, a little bored, calm, clear"
  }
 ]
