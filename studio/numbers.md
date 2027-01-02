@@ -1,3 +1,17 @@
+# 2 Jan 2027, 10:30: forecast for 3 Jan to 2 Feb (Daniel: "What is your prediction for the next month of growth?"). Check on 2 Feb
+**Now:** Instagram 9 followers, 65,656 views, 181 profile visits (vidIQ, 16 Dec to 2 Jan). YouTube 12, 22,000 views. TikTok 0, about 80 views a film.
+| | Views in the month | Followers on 2 Feb | How it was worked out |
+|---|---|---|---|
+| Instagram | 70,000 to 120,000 | 20 to 40 | last 8 films: middle 2,950, average 3,540; 31 films = 100,000 to 120,000, 22 films = 69,000 to 87,000 (drawn 20,000 times from our own films). Followers: 6 per 28,900 views since 25 Dec = 1 per 4,800 |
+| YouTube | 25,000 to 40,000 | 20 to 35 | 1,000 to 1,300 a film, 12 net subscribers per 22,000 views |
+| TikTok | 2,000 to 3,000 | 0 to 3 | 73 to 136 a film, whatever the film is |
+- One film near 10,000 is likely (1 of 24 so far). A film over 100,000 has never happened, so it cannot be calculated; guess: 1 in 10.
+- **Views are not the bottleneck, profile visits are:** 16 to 24 Dec about 131 visits per 20,600 people reached (6.4 per 1,000), 25 Dec to 2 Jan 50 per 16,261 (3.1 per 1,000). Of the 50, 6 stayed (before: 3 of 131; our own visits may be in there). Even 100,000 more views bring only about 20 followers at this rate.
+- The bio still sells the old channel ("Brody surfs every spot on Earth. Badly. ... Which spot next?"). Only Daniel can change it.
+- Own sentences (tools/same.py, 29 films): no joke said twice since 20 Dec, only small talk ("Thank you", "Of course"). "Yesterday was better" was in the first three films. **But 4 of the next 8 films are called "That friend/guy who ...":** at most two a week from now on, never two in a row.
+
+---
+
 # 1 Jan 2027, 10:25 (GitHub numbers)
 - **m-note ("Somebody borrows your board"), 14 h old, Instagram: 3,018 views, 13.8 % swiped (best opening of all films, before: m-longer 18.4 %), 48 of 86 s watched, 48 likes, 2 comments (1 is ours), 0 shares.** Same age: m-six-apps 2,321 views, m-first-wave 1,725. TikTok: 95 views, 22 s watched (the others: 5 to 19 s), 25 % still there at 28 s.
 - What the best openings have in common (m-note, m-longer): a board is dragged over the ground in the first second. But both have 0 shares. Shares come from "a friend with one habit" (Ten Minutes, Empty Beach: 12 each). Not combined yet: a picture that hurts at once AND a friend with one habit.

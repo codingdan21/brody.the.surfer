@@ -99,3 +99,10 @@ Nobody who watches has ever got an invitation to Hawaii. The films he likes star
 - **First question for every idea: has this happened to (almost) every surfer, or to their friend? If not, no film.**
 - **Count the things somebody must understand before the first laugh: one.**
 - An unanswered script is not a yes. He had seen it and said nothing, and it was filmed anyway.
+
+## Not like ourselves, not like others (Daniel, 2 Jan 2027: "make sure our content ... not being repetitive to our own and other channels content (stay unique)")
+Before a script goes to Daniel:
+1. **Ourselves:** `python3 tools/same.py FILM` (same sentences), and compare by hand: place, who is wrong, last picture. Two of the three the same as in the last seven films = change it.
+2. **Others:** search the joke on Instagram, TikTok and YouTube (not the topic, the joke). If somebody has told it, ours needs another end, or it is out.
+3. At most two films a week called "That friend who ...", never two in a row.
+4. One film a week tries something we have never done. It may fail.
