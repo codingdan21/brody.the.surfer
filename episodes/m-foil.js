@@ -83,6 +83,6 @@ export default {
     S({ pre: 1.05, post: .60, time: 'ice', init: ice, tick: t7, over: withCard('EVEN FURTHER', '', .6, .92), lines: [M3] }),
     S({ pre: 1.75, post: .55, time: 'bath', init: tub, tick: t8, over: head(0), lines: [M1] }),
     S({ pre: 1.75, post: .55, time: 'bath', init: tub, tick: t9, over: head(0), lines: [['T', 'Finally.', { act: 'tired, slow, hopeful, clear', speed: 1, feel: .35 }]] }),
-    S({ pre: .85, post: .70, time: 'bath', init: tub, tick: t10, over: head(0), lines: [['T', "Please don't follow me.", { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35 }], ['G', 'Nobody does.', { act: 'bone dry, flat, no emotion at all, matter of fact, clear', speed: .97, feel: .15, beat: .42 }], ['T', 'Good. Tomorrow is worse.', { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35, beat: .55 }]] }),
+    S({ pre: .85, post: .70, time: 'bath', init: tub, tick: t10, over: head(0), lines: [['T', "Please don't press the follow button.", { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35 }], ['G', 'Nobody does.', { act: 'bone dry, flat, no emotion at all, matter of fact, clear', speed: .97, feel: .15, beat: .42 }], ['T', "Good. Tomorrow's video is worse.", { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35, beat: .55 }]] }),
   ],
 }

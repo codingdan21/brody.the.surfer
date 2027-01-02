@@ -10,6 +10,10 @@
 - The bio still sells the old channel ("Brody surfs every spot on Earth. Badly. ... Which spot next?"). Only Daniel can change it.
 - Own sentences (tools/same.py, 29 films): no joke said twice since 20 Dec, only small talk ("Thank you", "Of course"). "Yesterday was better" was in the first three films. **But 4 of the next 8 films are called "That friend/guy who ...":** at most two a week from now on, never two in a row.
 
+## The test "Please don't press the follow button" (m-foil 2 Jan, m-warm 3 Jan; Daniel: "If we get more followers, keep")
+- Before: 9 Instagram followers, 181 profile visits (vidIQ, 16 Dec to 2 Jan, read at 10:21), YouTube 12, TikTok 0. Usual: 3.1 visits per 1,000 people reached and 1 follower per 4,800 views, so two ordinary films = about 11 visits and 1 to 2 followers.
+- Read on 4 Jan at 21:00 (24 h after m-warm). **Keep** = 22 visits or more, or 4 new followers or more. 2 or 3 followers = too close to chance, try two more films. Also look at "watched": does the longer ending (9 s) lose people?
+
 ---
 
 # 1 Jan 2027, 10:25 (GitHub numbers)

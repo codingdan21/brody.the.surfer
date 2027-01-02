@@ -153,6 +153,6 @@ export default {
     S({ min: 4.70, init: later, tick: t8 }),
     S({ pre: .50, post: .75, init: later, tick: t9, lines: [['G', '...Are you?', { act: 'deadpan, bored, dry, quiet question, clear', say: 'Are you?', speed: 1, feel: .25 }], ['T', 'No.', { act: 'dead dry, short, immediate, looking straight ahead, clear', speed: 1, feel: .2, beat: .30 }]] }),
     S({ min: 1.90, init: later, tick: t10 }),
-    S({ pre: .75, post: 1.75, init: later, tick: t11, lines: [['T', "You didn't see that.", { act: 'very quiet, slow, controlled, embarrassed, clear', speed: 1, feel: .35 }], ['T', "Please don't follow me.", { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35, beat: .55 }], ['G', 'He does this every day.', { act: 'bone dry, flat, no emotion at all, matter of fact, clear', speed: .97, feel: .15, beat: .45 }]] }),
+    S({ pre: .75, post: 1.75, init: later, tick: t11, lines: [['T', "You didn't see that.", { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35 }], ['T', "Please don't press the follow button.", { act: 'tired, slow, serious, talking straight to one person, dry, clear', speed: 1, feel: .35, beat: .55 }], ['G', 'He does this every day.', { act: 'bone dry, flat, no emotion at all, matter of fact, clear', speed: .97, feel: .15, beat: .45 }]] }),
   ],
 }
