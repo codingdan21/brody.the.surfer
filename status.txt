@@ -4,17 +4,19 @@ tiktok: online https://www.tiktok.com/@brody.the.surfer/video/772517401861724905
 tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7725545230878969127
 == TikTok: m-line 2027-01-01 (e74fa496)
 tiktok: online https://www.tiktok.com/@brody.the.surfer/video/7725916800583470369
+== TikTok: m-foil 2027-01-02 (9ba50a0f)
+tiktok: waiting (queued),  retry at ?
 == m-line 2027-01-01 (ffefdd15)
 instagram: online https://www.instagram.com/reel/DhqgWNENx-r/
 == m-line 2027-01-01 (aecf89b2)
 youtube: online https://www.youtube.com/watch?v=Ut-dRSuIInE
-== m-warm 2027-01-03 (d965d82a)
-instagram: waiting (queued),  retry at ?
-== m-warm 2027-01-03 (1b527b3b)
-youtube: waiting (queued),  retry at ?
 == m-barrel 2027-01-04 (ec23c094)
 instagram: waiting (queued),  retry at ?
-== m-foil 2027-01-02 (b6eee378)
+== m-foil 2027-01-02 (1f0cc89a)
 instagram: waiting (queued),  retry at ?
-== m-foil 2027-01-02 (634d3637)
+== m-foil 2027-01-02 (ada471ff)
+youtube: waiting (queued),  retry at ?
+== m-warm 2027-01-03 (03f39ed6)
+instagram: waiting (queued),  retry at ?
+== m-warm 2027-01-03 (89204631)
 youtube: waiting (queued),  retry at ?
